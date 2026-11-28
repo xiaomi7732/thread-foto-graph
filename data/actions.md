@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (42)
+## Needs Reply (43)
 
 ### Left Behind Friday favorites 🏆 5 left-behinds that stopped … ([thread](https://www.threads.com/@saars.foto/post/DgRxb2aHEB4))
 - **fabienne_journey**: Congrats everyone, I will definitely try to do better. ([link](https://www.threads.com/@fabienne_journey/post/DgR7MpQDr_7))
@@ -27,6 +27,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Hung on the branch like a tiny trophy - was it left there o…_
 - **hummingbird411**: Anytime! I appreciate the prompts. They not only remind me of photos I already have, but inspire me for future shots! ([link](https://www.threads.com/@hummingbird411/post/DgShmYwG4mY))
   - _Replying to: Oddities are the best kind of find. Thanks for sharing this…_
+- **moshicamera**: a huji date stamp on two lonely drinks is peak time capsule 📸 do you shoot everything on huji or just the chill moments? ([link](https://www.threads.com/@moshicamera/post/DgSoEtNJRR5))
+  - _Replying to: (photo reply, no text)_
 - **ben.bennion**:  ([link](https://www.threads.com/@ben.bennion/post/DgQrz1wAshp))
   - Photo: Description: An elderly woman with short, light-colored hair stands on a pebble beach, holding two smooth, rounded stones, with the sea and a cloudy sky in the background. Photograph read: The image is evenly lit under an overcast sky, with no visible shadows or high-contrast areas. The subject is in focus, and the background shows a shallow depth of field, blurring the distant shoreline and sea. The rendering is clean, with no visible digital artifacts or motion blur. Photo type: Portrait
   - _Replying to: I photographed my mother holding one and made her put it ba…_
