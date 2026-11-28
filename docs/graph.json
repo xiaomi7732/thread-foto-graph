@@ -21,7 +21,7 @@
         "",
         ""
       ],
-      "reply_count": 8,
+      "reply_count": 9,
       "replies": [
         {
           "username": "fabienne_journey",
@@ -51,7 +51,18 @@
           "needs_response": false,
           "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "karen_osato_photography",
+              "text": "This is Irvine Lake. Shot in 850nm infrared. Looks like barren desert but was just a dried lakebed.",
+              "permalink": "https://www.threads.com/@karen_osato_photography/post/DgSl_0wGxuM",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "saars.foto",
