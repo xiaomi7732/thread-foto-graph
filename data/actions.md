@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (63)
+## Needs Reply (40)
 
 ### Left Behind Friday favorites 🏆 5 left-behinds that stopped … ([thread](https://www.threads.com/@saars.foto/post/DgRxb2aHEB4))
 - **fabienne_journey**: Congrats everyone, I will definitely try to do better. ([link](https://www.threads.com/@fabienne_journey/post/DgR7MpQDr_7))
@@ -15,8 +15,14 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @owenstewartjr The middle slide of the Left Behind Friday f…_
 
 ### Left Behind Friday 🧤 Today's prompt is the things we leave … ([thread](https://www.threads.com/@saars.foto/post/DgP8qvEFPRT))
+- **sherriebcrow**: Doll’s Head Trail, Constitution Lakes, Atlanta. ([link](https://www.threads.com/@sherriebcrow/post/DgSgnYGIWnK))
+  - Photo: Description: A weathered doll with matted hair and an orange ribbon around its neck leans against a tree trunk, with a pink plastic toy phone resting on a fallen log nearby; the background consists of dense green foliage and tree trunks. Photograph read: The image is taken in natural daylight with visible texture in the tree bark and foliage. The doll and phone are in focus, though the image has a slightly soft resolution. Lighting is even, with no obvious shadows or overexposure. Photo type: Documentary
+- **favourite_pics_by_katie**: This was taken at Herculaneum, Italy. One of many victims of the eruption of Vesuvius in 79BCE. ([link](https://www.threads.com/@favourite_pics_by_katie/post/DgShUHtjquE))
+  - _Replying to: That grin has waited a long time to be found. Was this an e…_
 - **ulrike6417**: Ich denke, ein Baby hat es verloren, und jemand hat es dort hingehängt! ([link](https://www.threads.com/@ulrike6417/post/DgRl-NHAKU7))
   - _Replying to: Hung on the branch like a tiny trophy - was it left there o…_
+- **hummingbird411**: Anytime! I appreciate the prompts. They not only remind me of photos I already have, but inspire me for future shots! ([link](https://www.threads.com/@hummingbird411/post/DgShmYwG4mY))
+  - _Replying to: Oddities are the best kind of find. Thanks for sharing this…_
 - **ben.bennion**:  ([link](https://www.threads.com/@ben.bennion/post/DgQrz1wAshp))
   - Photo: Description: An elderly woman with short, light-colored hair stands on a pebble beach, holding two smooth, rounded stones, with the sea and a cloudy sky in the background. Photograph read: The image is evenly lit under an overcast sky, with no visible shadows or high-contrast areas. The subject is in focus, and the background shows a shallow depth of field, blurring the distant shoreline and sea. The rendering is clean, with no visible digital artifacts or motion blur. Photo type: Portrait
   - _Replying to: I photographed my mother holding one and made her put it ba…_
@@ -109,78 +115,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **peanutbutterscotch_**:  ([link](https://www.threads.com/@peanutbutterscotch_/post/DgLPZhjE8MJ))
   - Photo: Description: The photograph shows the interior of a church with black-and-white striped columns, a checkered floor, and an altar with an organ behind it, viewed from the nave aisle. Photograph read: The image is taken from a central aisle perspective, with rows of wooden pews on either side. Lighting comes from windows and chandeliers, illuminating the space evenly. The composition is symmetrical, with the altar and organ centered. The ceiling has exposed dark wooden beams and arched vaults. The floor pattern is clearly visible, and the columns are sharply defined. Photo type: Architectural
 
-### Pattern Tuesday 🔷 Patterns hide in plain sight - today's pr… ([thread](https://www.threads.com/@saars.foto/post/DgIOPVlGyZo))
-- **2408bridget**:  ([link](https://www.threads.com/@2408bridget/post/DgLWoyyjup-))
-  - Photo: Description: The image displays a close-up of a textile surface composed of black and white woven patterns, with a solid dark gray background section visible in the corners. Photograph read: The composition is a flat, direct overhead view with even, diffuse lighting. The image is sharp and in focus, revealing detailed weave structures. No visible signs of motion blur, lens distortion, or color banding. Photo type: Textile macro
-- **mataherry**:  ([link](https://www.threads.com/@mataherry/post/DgK5SkjEpQB))
-  - Photo: Description: A long, arched pedestrian walkway with a herringbone-patterned floor, glass and metal railings, and large windows along one side, leading toward a darkened entrance at the far end. Photograph read: The image is evenly lit with diffuse light, showing a symmetrical perspective down the corridor. The ceiling has a segmented, curved design with visible seams and pipes. The floor pattern is clearly defined, and the railings are sharp. The far end is dark, with no discernible detail. Photo type: Architectural
-- **mssapi_**: Hello 👋🏻 ([link](https://www.threads.com/@mssapi_/post/DgK4KXwmAvY))
-  - Photo: Description: The photograph shows a dimly lit interior hallway leading to a brighter outdoor courtyard with greenery, including a palm tree. A plaque mounted on the wall to the right contains partially legible text, and a traffic cone stands near its base. Photograph read: The image features strong contrast between deep shadows in the foreground and midground and bright, striped sunlight cast across the tiled floor. The composition is framed by architectural elements, with the plaque and cone positioned on the right. The lighting appears natural and directional, casting distinct shadows. The plaque’s text is readable in parts but not fully legible due to low contrast and slight blurriness. Photo type: Architectural
-    - Watch-outs: - The plaque’s text is partially obscured by low contrast and slight blurriness, making full readability difficult. - The foreground and midground are underexposed, limiting visibility of fine details on the tiled floor and surrounding walls.
-- **foto.by.gc**: They did not pose, I just got lucky, right place at the right time 😊 ([link](https://www.threads.com/@foto.by.gc/post/DgKybvVlUHy))
-  - _Replying to: Did you catch them mid-shoot, or did they pose for the fram…_
-- **mcdonald6162**: Didn’t have to wait long, they were a pair of sticky beaks. I think it took me longer to stretch out over the balcony and set the shot than it took for them to come and peek, 😂 ([link](https://www.threads.com/@mcdonald6162/post/DgLNmalEpDH))
-  - _Replying to: The slats run straight up and down, and then a nose pokes t…_
-- **mcdonald6162**: It runs the whole walk on all the bridge sections. ([link](https://www.threads.com/@mcdonald6162/post/DgLNJ37Eknn))
-  - _Replying to: A whole wall of colored slats curving away beside the water…_
-- **marysticht79**: I didn't knit it. My older sister did it as a gift for her daughter. But it's a really beautiful pattern. ([link](https://www.threads.com/@marysticht79/post/DgLUTDOkcFM))
-  - _Replying to: Did you crochet it yourself? Stitch after stitch in pink, a…_
-- **camera_clare**: Thank you very much. This was taken in one of my campus buildings at UCL on Gordon Square, just by Tavistock Square Garden. I love seeing this every week. ([link](https://www.threads.com/@camera_clare/post/DgKzM4SjT5s))
-  - _Replying to: The tiled floor does geometry in black and white, and then …_
-- **christinabreitenfeldt**: When the blossoms fall it looks like snow. ([link](https://www.threads.com/@christinabreitenfeldt/post/DgJ5lEKG3Ze))
-  - _Replying to: Is the whole orchard in bloom like this, or just the row ac…_
-- **shiawasemainichi5**: Yes, you're absolutely right. Thank you very much. ([link](https://www.threads.com/@shiawasemainichi5/post/DgLYz7hE4P-))
-  - _Replying to: Tokyo Tower in both moods - a fine symbol to keep._
-- **shel_bee_g**: Last one, same trestle ([link](https://www.threads.com/@shel_bee_g/post/DgJwa3FIKOX))
-  - Photo: Description: A long, dark silhouette of a bridge spans a body of water at sunset, with the sun low on the horizon behind it, casting golden reflections on the water and illuminating clouds above. Photograph read: The bridge’s structure is sharply defined against a sky transitioning from deep blue to golden orange near the horizon. The water reflects the bridge’s pillars and the sun’s glow, with some ripples distorting the reflections. Clouds are illuminated from below, creating contrast with the darker sky above. Photo type: Landscape
-  - _Replying to: A second view and the reflection doubles the whole trestle …_
-- **codydog3**: On the way up. My l library. In Branford ct ([link](https://www.threads.com/@codydog3/post/DgO7BBpG8WJ))
-  - _Replying to: That wooden rail winds up toward the little glowing window …_
-- **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/DgJaw0wjEnN))
-  - Photo: Description: The image is a four-panel collage showing people using escalators inside a store, with one panel depicting the exterior of Macy’s with a red sign reading “THE WORLD’S LARGEST STORE.” The interior scenes show individuals ascending escalators, with one person in an orange sweater clearly visible. Photograph read: The collage uses a selective color technique, with the exterior sign in color and the rest in black and white. The lighting is even indoors, with some reflections on escalator surfaces. The escalator panels and handrails show signs of wear and rust. A warning sticker is visible on the side of one escalator. Photo type: Collage
-    - Watch-outs: - The top-left panel shows motion blur on a person ascending the escalator, obscuring fine detail on their clothing and surroundings. - The top-right panel has a visible “No Stairs” warning sticker on the escalator, which is partially legible but not fully readable due to low contrast and small print.
-  - Photo: Description: A person in an orange sweater and dark pants is ascending an escalator, viewed from below. To the right, a sign for “CUCINA & CO.” is visible, and to the left, a “RESTROOMS” sign and retail displays are partially visible. Photograph read: The image is taken from a low angle looking up the escalator, with the subject centered. Lighting is even and artificial, typical of an indoor commercial space. The escalator steps show motion blur, and the image has a slightly desaturated color palette with the orange sweater being the most saturated element. Photo type: Commercial interior
-    - Watch-outs: Motion blur is visible on the escalator steps and the person’s lower body, reducing detail. The sign on the right is partially obscured by the escalator’s structure and has low contrast, making text less legible.
-  - Photo: Description: The photograph shows an interior space with sweeping white curved walls and multiple levels, populated by people in motion and stillness; a blurred figure dominates the foreground, while others are visible on upper levels. Photograph read: The image is in black and white, with even, diffused lighting from ceiling fixtures. The composition uses strong diagonal and curved lines, and the foreground figure exhibits motion blur, while background figures are sharper. Photo type: Architectural
-    - Watch-outs: Foreground figure is blurred, obscuring facial and bodily detail. Text on the left wall is partially legible but not fully readable due to low contrast and proximity to the blur.
-  - Photo: Description: The photograph shows a fire escape ladder attached to a brick building, with metal railings and grates, viewed from a low angle looking upward. Photograph read: The image is composed with diagonal lines from the ladder structure, lit by direct sunlight casting strong shadows. Rendering is sharp on the metal and brick surfaces, with some paint peeling visible on the ladder’s upper section. Photo type: Architectural
-  - _Replying to: The Macy's escalator, then - the city handed you the assign…_
-- **lucillepippetti**: Hmmmm burrowing sea creatures and aliens cover the whole spectrum. You're probably correct... someone must have built them. ([link](https://www.threads.com/@lucillepippetti/post/DgJFRUkIBQM))
-  - _Replying to: I found them. I believe some sort of burrowing sea creature…_
-- **pattymooney69**: The spikes along with the sky behind them ([link](https://www.threads.com/@pattymooney69/post/DgMHRwYFExj))
-  - _Replying to: Three starbursts of spiky leaves, each one throwing itself …_
-- **chris.prut**: And the color kinda fits in ([link](https://www.threads.com/@chris.prut/post/DgKQMmTiGYn))
-  - _Replying to: A stowaway shoe, then - the pattern keeps it._
-- **stefano_svizzeretto**: 6 piani. È il Centro Commerciale Millenium a Caracas. ([link](https://www.threads.com/@stefano_svizzeretto/post/DgIh4wxlYAi))
-  - Photo: Description: A sepia-toned photograph shows a large, modern architectural structure with a prominent angular roof supported by slender pillars, surrounded by a crowd of pedestrians on a paved plaza. In the background, urban buildings are visible under an overcast sky. Photograph read: The image is rendered in monochrome with a flat, even exposure. The composition is dominated by the building’s sweeping roofline, with the crowd and background buildings receding into the frame. Lighting is diffuse, lacking strong directional highlights or shadows. The image has a moderate level of detail, but lacks sharpness in the foreground and midground. Photo type: Architectural
-  - Photo: Description: An overhead, black-and-white view of a crowded indoor dining area with numerous round tables and seated patrons, framed by curved architectural elements on the left and right. Photograph read: The image is composed with a high-angle perspective, showing a grid of tables and chairs with people seated. Lighting is even across the scene, with no obvious shadows or highlights suggesting a specific light source. The rendering is monochromatic, with no visible color information. Photo type: Architectural interior
-  - _Replying to: How many floors of escalators is that? They zigzag up throu…_
-- **patrickcullie**: Yes. 15 years ago. ([link](https://www.threads.com/@patrickcullie/post/DgJdpskG49b))
-  - _Replying to: A window above in Cadaquez - the stones were already waitin…_
-- **jen.isenor**: Thanks, I love this one. I took it at the Louvre in the fall of 2022. ([link](https://www.threads.com/@jen.isenor/post/DgIh0k_kXLW))
-  - _Replying to: The glass grid goes on forever overhead, and then that pill…_
-- **kennethstevenson9**: Like ships passing in the…………..daylight😁. ([link](https://www.threads.com/@kennethstevenson9/post/DgJtOJwmwaq))
-  - _Replying to: A neighbor's eye and a one-of-a-kind ship - the river keeps…_
-- **kennethstevenson9**: A row of lifeboats. ([link](https://www.threads.com/@kennethstevenson9/post/DgIaXj3m4qc))
-  - _Replying to: Rows of windows on a cruise ship as it passes by my house i…_
-- **auerbach_photos**: Beautiful patterns found in nature. A tree root hugging a boulder. New Zealand. ([link](https://www.threads.com/@auerbach_photos/post/DgIVS_GFiuS))
-  - Photo: Description: The photograph shows the interior of a narrow, rocky passage with rough, textured walls and a dark, receding tunnel ahead. Photograph read: The composition is framed by the vertical rock faces, with light illuminating the upper portions of the walls and casting deep shadows into the tunnel. The rendering is naturalistic, with visible surface textures and subtle tonal variations. Photo type: Natural
-- **rolivertarheels**:  ([link](https://www.threads.com/@rolivertarheels/post/DgITGuTkddE))
-  - Photo: Description: The image shows the Gateway Arch in St. Louis, Missouri, under a partly cloudy sky, with visitors visible at its base and a bridge in the distant background. Photograph read: The arch dominates the frame, captured from a low angle, with bright daylight illuminating its metallic surface. Clouds are visible in the sky, and a tree is partially framing the left side. The image appears sharp, with clear definition on the arch’s structure and surrounding elements. Photo type: Architectural
-- **d1xshooter**: In the Milwaukee River downtown. It’s fun I actually can fish right out of my apartment. Thank you for the interest ([link](https://www.threads.com/@d1xshooter/post/DgIU4QvFZfw))
-  - _Replying to: Fishing for Lake Trout, probably a spoon_
-- **charhedman**: Totally. We are so small. ([link](https://www.threads.com/@charhedman/post/DgIWfhcmgXM))
-  - _Replying to: Good eye - they give the whole grid its scale._
-- **infamous_harsh1t**:  ([link](https://www.threads.com/@infamous_harsh1t/post/DgIP0yVCP4f))
-  - Photo: Description: The image shows a dimly lit interior staircase or corridor with angular concrete walls and a single illuminated triangular section on the upper wall, casting a warm, orange glow. Photograph read: The composition is dominated by geometric angles and shadows, with a single light source illuminating a narrow triangular area. The rendering is low-contrast, with deep shadows obscuring most of the scene. The texture of the walls is visible in the lit area but not elsewhere. Photo type: Architecture
-    - Watch-outs: The lower portion of the image is almost entirely black, obscuring any detail of the staircase or floor. The upper right corner is underexposed, making it difficult to discern texture or form.
-
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (25)
+## Needs Like (13)
 
 ### Left Behind Friday 🧤 Today's prompt is the things we leave … ([thread](https://www.threads.com/@saars.foto/post/DgP8qvEFPRT))
 - scott6666a: Thank you ([link](https://www.threads.com/@scott6666a/post/DgRG5Aqmq86))
@@ -204,18 +144,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - bendlesmaid269: Always 💙🐶 ([link](https://www.threads.com/@bendlesmaid269/post/DgLGaM7EYVb))
 - mssapi_: Most welcome! 🫶🏻 ([link](https://www.threads.com/@mssapi_/post/DgMPbpZE42c))
 - 2killamockingbird: My pleasure 🙏 ([link](https://www.threads.com/@2killamockingbird/post/DgK22vHADtH))
-
-### Pattern Tuesday 🔷 Patterns hide in plain sight - today's pr… ([thread](https://www.threads.com/@saars.foto/post/DgIOPVlGyZo))
-- pattykl: Beautiful selection ([link](https://www.threads.com/@pattykl/post/DgKD7LzldTf))
-- unclediss: 😎🙏 ([link](https://www.threads.com/@unclediss/post/DgKoEPxm_Y_))
-- moon1990beam25: Love this ([link](https://www.threads.com/@moon1990beam25/post/DgLQYYCn8UL))
-- posts.by.norman: Always. ▓ ([link](https://www.threads.com/@posts.by.norman/post/DgJ1HUZH12V))
-- nitisharma2086: Really nice👌 ([link](https://www.threads.com/@nitisharma2086/post/DgJ7DRro-oh))
-- mazpaz46: Ty ([link](https://www.threads.com/@mazpaz46/post/DgKNXH5CH-a))
-- jh1962bike: Nice description 👍🏼 ([link](https://www.threads.com/@jh1962bike/post/DgI9ppGiBtg))
-- newblueday:  ([link](https://www.threads.com/@newblueday/post/DgJD27pES1A))
-- jessgperry: Thanks! ([link](https://www.threads.com/@jessgperry/post/DgIaUzAmr6e))
-- jphbb: Thanks ([link](https://www.threads.com/@jphbb/post/DgIjQXjGARA))
-- dwordops: Thank you ! ([link](https://www.threads.com/@dwordops/post/DgIWbc2kXrB))
-- beckiefitzgerald: Thanks! ☺️ ([link](https://www.threads.com/@beckiefitzgerald/post/DgIZVxZoFhi))
 
