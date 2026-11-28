@@ -21,7 +21,7 @@
         "",
         ""
       ],
-      "reply_count": 9,
+      "reply_count": 11,
       "replies": [
         {
           "username": "fabienne_journey",
@@ -57,10 +57,21 @@
               "text": "This is Irvine Lake. Shot in 850nm infrared. Looks like barren desert but was just a dried lakebed.",
               "permalink": "https://www.threads.com/@karen_osato_photography/post/DgSl_0wGxuM",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "That infrared glow makes the whole place feel like another planet. Thanks for sharing it.",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DgTPxmfnQYd",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -88,10 +99,21 @@
               "text": "I looked up the band a while back \u2026.. they were kinda like a bluegrass folk fusion outfit. They reminded me of Mumford and Sons mixed with maybe The Proclaimers. I\u2019m not sure how the bus got there. I was driving to get takeout and had a film camera with me that I was testing out, when I saw it. It was sitting in what looked like the front yard of a business that looked like it was a residential building at some point in time.",
               "permalink": "https://www.threads.com/@owenstewartjr/post/DgSCpMem9_X",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "The bus mystery makes the whole shot even better. Thanks for sharing the backstory.",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DgTPyrElgcb",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
