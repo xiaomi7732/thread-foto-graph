@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (44)
+## Needs Reply (45)
 
 ### Left Behind Friday favorites 🏆 5 left-behinds that stopped … ([thread](https://www.threads.com/@saars.foto/post/DgRxb2aHEB4))
 - **fabienne_journey**: Congrats everyone, I will definitely try to do better. ([link](https://www.threads.com/@fabienne_journey/post/DgR7MpQDr_7))
@@ -97,6 +97,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: - Multiple images show faded or washed-out color, particularly in the upper right quadrant where a child in a light dress appears indistinct. - Several photographs exhibit visible creases or paper damage, especially along the edges of the lower-left and center images, affecting legibility of subjects.
 - **syldelteglia**: Thanks to you for your kindness. ([link](https://www.threads.com/@syldelteglia/post/DgNcpnhHL5T))
   - _Replying to: Fragrance and color both - a lovely sight indeed. Thanks fo…_
+- **suz_sharperphotos**: That’s a good question. They’re all beautiful. I guess I lean towards the red or pinkish ones, although one day I would love to find the elusive bright blue rocks. ([link](https://www.threads.com/@suz_sharperphotos/post/DgTF6yhGLb7))
+  - _Replying to: If you could only pocket one, which color would it be? The …_
 - **tiv34**: Fam in Norfolk. ([link](https://www.threads.com/@tiv34/post/DgNZEMOCFVX))
   - Photo: Description: A group of adults and children are gathered on a sandy beach in front of a large, layered cliff face, with some individuals seated on a green blanket and others standing or sitting nearby. Photograph read: The image is taken in natural daylight with even, diffused illumination. The composition is centered on the group, with the cliff forming a textured background. The rendering is clear enough to distinguish facial features, clothing, and objects, though some areas are slightly soft or out of focus. Photo type: Natural
 
