@@ -116,7 +116,7 @@
       "photos": [
         "Description: A worn skateboard rests on a paved surface, surrounded by out-of-focus green and yellow foliage in the background. Photograph read: The image features a shallow depth of field with the skateboard in focus, while the background is softly blurred. Lighting appears natural and diffused, casting no harsh shadows. The rendering preserves texture on the skateboard\u2019s deck and wheels, though the background remains indistinct. Photo type: Natural"
       ],
-      "reply_count": 248,
+      "reply_count": 256,
       "replies": [
         {
           "username": "favourite_pics_by_katie",
@@ -125,10 +125,21 @@
           "photos": [
             "Description: A human skull and partial skeleton are visible in a dirt-filled excavation, with the skull positioned prominently in the foreground and surrounding bones partially embedded in soil. Photograph read: The image is a close-up shot with natural lighting, showing the skull\u2019s surface texture and surrounding bones. The composition is tight, focusing on the skull and adjacent skeletal elements. The rendering is clear enough to discern bone structure and soil texture, though some areas are shadowed. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That grin has waited a long time to be found. Was this an excavation, or a chance find on a walk?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgSebeJm6XN",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "keithandrewbell",
@@ -137,10 +148,21 @@
           "photos": [
             "Description: A child\u2019s bicycle with a green and blue Batman-themed frame lies on its side on a forest floor covered in dry leaves and exposed tree roots, resting against a fallen log. Photograph read: The image is taken from a slightly elevated angle, with natural daylight illuminating the scene. The focus is generally sharp on the bicycle and surrounding foliage, though some areas of the background are less distinct. The rendering preserves texture and color without obvious distortion or color shift. Photo type: Natural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The Batman logo on the saddle is still bright while everything else has gone to rust and leaves. Did someone outgrow it, or did the trail just keep it?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgSecpLHLlL",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "karen_osato_photography",
@@ -190,10 +212,21 @@
                   "text": "It's been gone when I walked around that dirt road again.",
                   "permalink": "https://www.threads.com/@lizetteniemand/post/DgR7hVliOex",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "That is the whole story of the day, really. Thanks for going back to check.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgSehXhkWOy",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -284,10 +317,21 @@
                   "text": "Pelicans are always the landlords of the docks.",
                   "permalink": "https://www.threads.com/@kellsmt365/post/DgR8Khem8ga",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Landlords of the docks - I like that. Thanks for sharing the find.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgSeiVOFteE",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -584,10 +628,21 @@
                   "text": "Back about 2K",
                   "permalink": "https://www.threads.com/@hibbys_cheap_watches/post/DgR2RmUFg7I",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A truck from 2K, still holding its ground in the woods. Thanks for the story behind it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgSemlQm7hu",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -636,10 +691,21 @@
                           "text": "I like oddities like that.",
                           "permalink": "https://www.threads.com/@hummingbird411/post/DgSISVim7Pb",
                           "photos": [],
-                          "needs_response": true,
-                          "action": "reply",
+                          "needs_response": false,
+                          "action": null,
                           "hidden": false,
-                          "replies": []
+                          "replies": [
+                            {
+                              "username": "saars.foto",
+                              "text": "Oddities are the best kind of find. Thanks for sharing this one.",
+                              "permalink": "https://www.threads.com/@saars.foto/post/DgSenSnGxhx",
+                              "photos": [],
+                              "needs_response": false,
+                              "action": null,
+                              "hidden": false,
+                              "replies": []
+                            }
+                          ]
                         }
                       ]
                     }
@@ -722,10 +788,21 @@
                   "text": "It was taken with the HUJI camera. We were playing bean bags and this is where our drinks sat.",
                   "permalink": "https://www.threads.com/@krsamae/post/DgSWQYxkdXc",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A HUJI date stamp and two drinks going nowhere - a proper time capsule. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgSeoLJG7Cu",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -801,10 +878,21 @@
                   "text": "It\u2019s was just lying there, left behind, it\u2019s was there for days.",
                   "permalink": "https://www.threads.com/@fabienne_journey/post/DgRwQeJDoN5",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Days on the pavement and still waiting - that is exactly what the day was about. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgSepEOm7kX",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }

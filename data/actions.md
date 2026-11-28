@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (71)
+## Needs Reply (63)
 
 ### Left Behind Friday favorites 🏆 5 left-behinds that stopped … ([thread](https://www.threads.com/@saars.foto/post/DgRxb2aHEB4))
 - **fabienne_journey**: Congrats everyone, I will definitely try to do better. ([link](https://www.threads.com/@fabienne_journey/post/DgR7MpQDr_7))
@@ -15,24 +15,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @owenstewartjr The middle slide of the Left Behind Friday f…_
 
 ### Left Behind Friday 🧤 Today's prompt is the things we leave … ([thread](https://www.threads.com/@saars.foto/post/DgP8qvEFPRT))
-- **favourite_pics_by_katie**:  ([link](https://www.threads.com/@favourite_pics_by_katie/post/DgST9iljiiU))
-  - Photo: Description: A human skull and partial skeleton are visible in a dirt-filled excavation, with the skull positioned prominently in the foreground and surrounding bones partially embedded in soil. Photograph read: The image is a close-up shot with natural lighting, showing the skull’s surface texture and surrounding bones. The composition is tight, focusing on the skull and adjacent skeletal elements. The rendering is clear enough to discern bone structure and soil texture, though some areas are shadowed. Photo type: Documentary
-- **keithandrewbell**:  ([link](https://www.threads.com/@keithandrewbell/post/DgSJSorCNnB))
-  - Photo: Description: A child’s bicycle with a green and blue Batman-themed frame lies on its side on a forest floor covered in dry leaves and exposed tree roots, resting against a fallen log. Photograph read: The image is taken from a slightly elevated angle, with natural daylight illuminating the scene. The focus is generally sharp on the bicycle and surrounding foliage, though some areas of the background are less distinct. The rendering preserves texture and color without obvious distortion or color shift. Photo type: Natural
-- **lizetteniemand**: It's been gone when I walked around that dirt road again. ([link](https://www.threads.com/@lizetteniemand/post/DgR7hVliOex))
-  - _Replying to: A whole small life out there in the grass - matted fur, one…_
 - **ulrike6417**: Ich denke, ein Baby hat es verloren, und jemand hat es dort hingehängt! ([link](https://www.threads.com/@ulrike6417/post/DgRl-NHAKU7))
   - _Replying to: Hung on the branch like a tiny trophy - was it left there o…_
-- **kellsmt365**: Pelicans are always the landlords of the docks. ([link](https://www.threads.com/@kellsmt365/post/DgR8Khem8ga))
-  - _Replying to: Did the pelicans move in after the dock gave up, or were th…_
-- **hibbys_cheap_watches**: Back about 2K ([link](https://www.threads.com/@hibbys_cheap_watches/post/DgR2RmUFg7I))
-  - _Replying to: Black and white suits it - the rust reads like pencil shadi…_
-- **hummingbird411**: I like oddities like that. ([link](https://www.threads.com/@hummingbird411/post/DgSISVim7Pb))
-  - _Replying to: Good dog, and a sharp eye on your part too. Thanks for shar…_
-- **krsamae**: It was taken with the HUJI camera. We were playing bean bags and this is where our drinks sat. ([link](https://www.threads.com/@krsamae/post/DgSWQYxkdXc))
-  - _Replying to: Two full glasses, nobody drinking, and a date stamp from 98…_
-- **fabienne_journey**: It’s was just lying there, left behind, it’s was there for days. ([link](https://www.threads.com/@fabienne_journey/post/DgRwQeJDoN5))
-  - _Replying to: I think the selective color is doing the talking here - eve…_
 - **ben.bennion**:  ([link](https://www.threads.com/@ben.bennion/post/DgQrz1wAshp))
   - Photo: Description: An elderly woman with short, light-colored hair stands on a pebble beach, holding two smooth, rounded stones, with the sea and a cloudy sky in the background. Photograph read: The image is evenly lit under an overcast sky, with no visible shadows or high-contrast areas. The subject is in focus, and the background shows a shallow depth of field, blurring the distant shoreline and sea. The rendering is clean, with no visible digital artifacts or motion blur. Photo type: Portrait
   - _Replying to: I photographed my mother holding one and made her put it ba…_
