@@ -127,7 +127,7 @@
       "photos": [
         "Description: A worn skateboard rests on a paved surface, surrounded by out-of-focus green and yellow foliage in the background. Photograph read: The image features a shallow depth of field with the skateboard in focus, while the background is softly blurred. Lighting appears natural and diffused, casting no harsh shadows. The rendering preserves texture on the skateboard\u2019s deck and wheels, though the background remains indistinct. Photo type: Natural"
       ],
-      "reply_count": 261,
+      "reply_count": 262,
       "replies": [
         {
           "username": "formerly_geemanp",
@@ -839,7 +839,29 @@
               "needs_response": true,
               "action": "reply",
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "krsamae",
+                  "text": "I use it often, mostly in chill moments.",
+                  "permalink": "https://www.threads.com/@krsamae/post/DgSq_6rEUKI",
+                  "photos": [
+                    "Description: A round, golden-brown tart with layered, caramelized apple slices sits on a white plate. In the background, multiple glassware items, including water glasses and wine glasses, are arranged on a table with a patterned tablecloth. Photograph read: The image is taken from a slightly elevated angle, with strong directional lighting casting highlights and shadows across the tart and tableware. The plate has a faint red monogram and a vertical date stamp on its left edge. The image exhibits a noticeable color cast, particularly in the background, and some lens flare or chromatic aberration is visible around the glass rims. Photo type: Candid restaurant food photography",
+                    "Description: A circular, fringed lampshade made of light-brown, fibrous material hangs from a ceiling, with a central bulb emitting light. The background shows a blurred ceiling surface and a vertical color gradient on the left. Photograph read: The image is taken from a low angle looking upward, with the lampshade centered. Lighting is warm and directional, casting highlights on the fringes. The image exhibits a noticeable motion blur or soft focus, particularly in the background and fringes. A vertical color gradient with red, orange, and yellow tones is visible on the left edge. Photo type: Artistic",
+                    "Description: A tree with white blossoms fills the lower-left to center of the frame, set against a sky that transitions from deep blue to magenta at the top. Photograph read: The blossoms are in sharp focus relative to the background, which includes a gradient sky and faint wisps of cloud. The image exhibits a noticeable chromatic aberration artifact, particularly along the edges of the blossoms and branches, with color fringing visible. The overall rendering has a stylized, saturated color palette. Photo type: Stylized",
+                    "Description: A hanging lantern emits light against a dark night sky, surrounded by tree branches and leaves. Below, blurred lights suggest a distant structure or pathway. Photograph read: The lantern is the primary illuminated subject, casting a warm glow on surrounding foliage. The background contains indistinct, colorful lights. A digital timestamp is visible in the lower right corner. The image exhibits motion blur and a noticeable chromatic aberration artifact. Photo type: Night photography with motion blur"
+                  ],
+                  "watch_outs": [
+                    "- The plate\u2019s edge and the date stamp are partially obscured by glare and overexposure, reducing legibility. - Background glassware is slightly out of focus, reducing sharpness and detail compared to the main subject.",
+                    "Motion blur affects the fringes and background, reducing fine detail. The vertical gradient on the left obscures the left edge of the lampshade and adjacent area, making it difficult to discern texture or context.",
+                    "Chromatic fringing is visible along the edges of the blossoms and branches, affecting clarity. The upper sky area shows a smooth gradient with no discernible texture or detail.",
+                    "Motion blur affects the entire image, obscuring fine detail in the lantern and foliage. Chromatic aberration is visible as a purple fringing artifact near the lantern\u2019s light source."
+                  ],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "saars.foto",
