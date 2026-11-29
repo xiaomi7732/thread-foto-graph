@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (42)
+## Needs Reply (43)
 
 ### Left Behind Friday favorites 🏆 5 left-behinds that stopped … ([thread](https://www.threads.com/@saars.foto/post/DgRxb2aHEB4))
 - **fabienne_journey**: Congrats everyone, I will definitely try to do better. ([link](https://www.threads.com/@fabienne_journey/post/DgR7MpQDr_7))
@@ -19,6 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A weathered doll with matted hair and an orange ribbon around its neck leans against a tree trunk, with a pink plastic toy phone resting on a fallen log nearby; the background consists of dense green foliage and tree trunks. Photograph read: The image is taken in natural daylight with visible texture in the tree bark and foliage. The doll and phone are in focus, though the image has a slightly soft resolution. Lighting is even, with no obvious shadows or overexposure. Photo type: Documentary
 - **favourite_pics_by_katie**: This was taken at Herculaneum, Italy. One of many victims of the eruption of Vesuvius in 79BCE. ([link](https://www.threads.com/@favourite_pics_by_katie/post/DgShUHtjquE))
   - _Replying to: That grin has waited a long time to be found. Was this an e…_
+- **vernspics**: Great shot.. As usual ([link](https://www.threads.com/@vernspics/post/DgU_r46m4Ql))
+  - _Replying to: (photo reply, no text)_
 - **ulrike6417**: Ich denke, ein Baby hat es verloren, und jemand hat es dort hingehängt! ([link](https://www.threads.com/@ulrike6417/post/DgRl-NHAKU7))
   - _Replying to: Hung on the branch like a tiny trophy - was it left there o…_
 - **hummingbird411**: Anytime! I appreciate the prompts. They not only remind me of photos I already have, but inspire me for future shots! ([link](https://www.threads.com/@hummingbird411/post/DgShmYwG4mY))
