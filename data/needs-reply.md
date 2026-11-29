@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (43)
+## Needs Reply (35)
 
 ### Left Behind Friday favorites 🏆 5 left-behinds that stopped … ([thread](https://www.threads.com/@saars.foto/post/DgRxb2aHEB4))
 - **fabienne_journey**: Congrats everyone, I will definitely try to do better. ([link](https://www.threads.com/@fabienne_journey/post/DgR7MpQDr_7))
@@ -101,27 +101,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ### Looking Back Wednesday favorites 🏆 5 faces that stopped my … ([thread](https://www.threads.com/@saars.foto/post/DgMjQrmEZy5))
 - **ben.bennion**: No I was there a week and took many photos . They have weird chimneys I hadn’t seen before and door knobs always I find interesting . ([link](https://www.threads.com/@ben.bennion/post/DgMrH5VAg-T))
   - _Replying to: @ben.bennion The middle slide of the Looking Back Wednesday…_
-
-### Looking Back Wednesday 👀 Today's prompt is things that look… ([thread](https://www.threads.com/@saars.foto/post/DgKy_JioK1F))
-- **juliahh**:  ([link](https://www.threads.com/@juliahh/post/DgOVWXYEcVT))
-  - Photo: Description: A mural painted on the side of a utility box depicts a bearded man in a sailor’s cap with a ship in the background; the box has a small warning sticker and the text “ARTUNIQUE.de” visible. Photograph read: The image is taken at eye level with the mural as the central subject; the background shows a building with warm tones and a blue sky. The mural is rendered with clear detail, but the utility box’s vertical seams divide the image into panels. Lighting appears natural and even, with no visible shadows or overexposure. Photo type: Street photography
-- **ashu_anu87**: Thanks for inspiring words here is one more he built ([link](https://www.threads.com/@ashu_anu87/post/DgMM8-8mNW-))
-  - Photo: Description: A LEGO-built sports car model, primarily gray with orange and blue accents, is positioned on a dark wooden surface, with a blurred background containing office furniture and a plant. Photograph read: The image is taken from a low angle, focusing on the car’s side and front. Lighting is even and diffused, with no harsh shadows or overexposed areas. The depth of field is shallow, causing the background to be out of focus while the car is relatively sharp. The car’s internal mechanical components are visible but not sharply detailed. Photo type: Product photography
-    - Watch-outs: - The front bumper and lower chassis area are slightly out of focus, reducing clarity of mechanical parts. - The rear engine compartment and upper body panels show minor motion blur or soft focus, obscuring fine details of the LEGO construction.
-  - _Replying to: Months of patience in one little car - your son built a pro…_
-- **raylehr1783**: Toilet seat in the sky. Get ready to get dumped on! 😳 ([link](https://www.threads.com/@raylehr1783/post/DgLXY1doLjD))
-  - Photo: Description: A single, elongated white cloud formation floats against a deep blue sky, with a small contrail visible within it and a tree silhouette in the lower right corner. Photograph read: The cloud is centrally positioned, with bright illumination from above, casting subtle shadows within its structure. The sky is uniformly blue with no visible atmospheric haze or lens distortion. The tree branches are sharply defined against the sky. Photo type: Natural landscape
-- **tiv34**: Owls. They’re there if you look. ([link](https://www.threads.com/@tiv34/post/DgLVwiuCodH))
-  - Photo: Description: The photograph shows a close-up of a weathered wooden fence composed of vertical planks, with a partly cloudy sky and tree foliage visible in the background. Photograph read: The image is taken in bright daylight with strong contrast between sunlit and shadowed areas on the fence. The wood grain and knots are visible, but some planks show minor imperfections like holes and small cracks. The background elements are slightly out of focus compared to the fence. Photo type: Documentary
-    - Watch-outs: - The top edge of the fence is slightly out of focus, reducing clarity of the horizontal rail. - Some planks exhibit visible wear and small holes, which are not sharply defined due to shallow depth of field or natural surface texture.
-- **kennethstevenson9**: The act was Capo Chino. ([link](https://www.threads.com/@kennethstevenson9/post/DgL77Xskh61))
-  - Photo: Description: A dimly lit indoor venue features a large screen displaying a colorful, stylized illustration of a skull with curly hair holding a steaming, ornate cup. Silhouettes of audience members and a performer are visible in the foreground. Photograph read: The image is taken from the audience perspective, with the screen as the primary subject. The screen emits bright, saturated colors against a dark background. The foreground is mostly black, with only silhouettes and minimal detail visible. The screen’s content is sharp and clearly rendered, while the surrounding environment is underexposed. Photo type: Event Photography
-  - _Replying to: An eye in a steaming cup, held up by skeleton hands - the s…_
-- **kennethstevenson9**: You are welcome, it was a very goodshow! ([link](https://www.threads.com/@kennethstevenson9/post/DgM2MwnGyzR))
-  - _Replying to: Capo Chino behind the staring cup - the whole room was in o…_
-- **l_faefife**:  ([link](https://www.threads.com/@l_faefife/post/DgK-Y90CPc-))
-  - Photo: Description: The photograph captures an indoor event with silhouetted figures against a brightly lit stage, featuring green laser beams and a backdrop resembling a theater facade. A large feather arrangement is prominent in the foreground, with tables and chairs partially visible. Photograph read: The image is dominated by strong backlighting from stage lights, creating high contrast between dark silhouettes and bright beams. The foreground elements are underexposed, while the stage area is overexposed, with visible light rays and haze. The composition is framed from a seated perspective, looking toward the stage. Photo type: Event photography
-    - Watch-outs: - Foreground tables and chairs are underexposed, obscuring details of table settings and chair shapes. - Silhouetted figures are indistinct, with no discernible facial features or clothing details due to backlighting.
-- **ranbalam**: Exactly how I saw it. ([link](https://www.threads.com/@ranbalam/post/DgK2zWupbE5))
-  - _Replying to: Wait - looking again, it is not a field of starers at all. …_
 
