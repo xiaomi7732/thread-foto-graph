@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (42)
+## Needs Reply (41)
 
 ### Left Behind Friday favorites 🏆 5 left-behinds that stopped … ([thread](https://www.threads.com/@saars.foto/post/DgRxb2aHEB4))
 - **fabienne_journey**: Congrats everyone, I will definitely try to do better. ([link](https://www.threads.com/@fabienne_journey/post/DgR7MpQDr_7))
@@ -122,10 +122,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: - Foreground tables and chairs are underexposed, obscuring details of table settings and chair shapes. - Silhouetted figures are indistinct, with no discernible facial features or clothing details due to backlighting.
 - **ranbalam**: Exactly how I saw it. ([link](https://www.threads.com/@ranbalam/post/DgK2zWupbE5))
   - _Replying to: Wait - looking again, it is not a field of starers at all. …_
-
-### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgKAo7jlpa4))
-- **peanutbutterscotch_**:  ([link](https://www.threads.com/@peanutbutterscotch_/post/DgLPZhjE8MJ))
-  - Photo: Description: The photograph shows the interior of a church with black-and-white striped columns, a checkered floor, and an altar with an organ behind it, viewed from the nave aisle. Photograph read: The image is taken from a central aisle perspective, with rows of wooden pews on either side. Lighting comes from windows and chandeliers, illuminating the space evenly. The composition is symmetrical, with the altar and organ centered. The ceiling has exposed dark wooden beams and arched vaults. The floor pattern is clearly visible, and the columns are sharply defined. Photo type: Architectural
 
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
