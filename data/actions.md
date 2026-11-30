@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (34)
+## Needs Reply (20)
 
 ### Left Behind Friday favorites 🏆 5 left-behinds that stopped … ([thread](https://www.threads.com/@saars.foto/post/DgRxb2aHEB4))
 - **fabienne_journey**: Congrats everyone, I will definitely try to do better. ([link](https://www.threads.com/@fabienne_journey/post/DgR7MpQDr_7))
@@ -64,48 +64,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **2killamockingbird**: My pleasure Saars 🙏 ([link](https://www.threads.com/@2killamockingbird/post/DgQIFtFAE-P))
   - _Replying to: Thank you Dee!_
 
-### Gathered Thursday 🧺 Happy Thanksgiving - today's prompt is … ([thread](https://www.threads.com/@saars.foto/post/DgNX3dslBBI))
-- **iphhoto4u71**: Mine ([link](https://www.threads.com/@iphhoto4u71/post/DgP8PwIlAXu))
-  - Photo: Description: A black-and-white photograph shows a cluttered kitchen sink area with a faucet, a bowl, a plastic bottle, and various containers on the counter, viewed through a reflective or translucent surface that creates a layered, distorted overlay. Photograph read: The image is rendered in monochrome with high contrast, featuring a bright horizontal band at the bottom and a dark, curved foreground. The main subject area is partially obscured by a superimposed, semi-transparent reflection or double exposure, which distorts the shapes and reduces clarity. Lighting appears to originate from above and behind the sink, casting highlights on the tiled wall and faucet. Photo type: Composite
-    - Watch-outs: - A translucent overlay distorts the foreground and midground, obscuring fine detail on the counter items and the sink basin. - The lower portion of the image is dominated by a bright, overexposed horizontal band that washes out detail and creates a strong visual separation from the rest of the scene.
-- **2killamockingbird**: Beautiful picks Saars 👌 ([link](https://www.threads.com/@2killamockingbird/post/DgPuCaAgAtu))
-- **ulrike6417**: Erst genossen und dann durchgeschlendert! ([link](https://www.threads.com/@ulrike6417/post/DgO8Ze-gFNO))
-  - _Replying to: A whole autumn pressed flat into one frame, and every leaf …_
-- **shiawasemainichi5**: You're welcome. Roses are indeed beautiful flowers! ([link](https://www.threads.com/@shiawasemainichi5/post/DgPbhajI9NT))
-  - _Replying to: A bittersweet service, and a lovely idea. Thanks for sharin…_
-- **jbrucewilcox**: It fit your theme!!! lolol... ([link](https://www.threads.com/@jbrucewilcox/post/DgOtI7tDAbE))
-  - _Replying to: A rescue, a series, and three more eyeballs in reserve. Tha…_
-- **mcoger55**: The rest of the story. ‘‘Twas a long day. ([link](https://www.threads.com/@mcoger55/post/DgN97JOlBho))
-  - Photo: Description: A kitchen countertop holds multiple containers filled with fresh green beans, alongside a red toaster, a measuring cup, and various kitchen items against wooden cabinets and a tiled backsplash. Photograph read: The image is taken from a slightly elevated angle, with even indoor lighting illuminating the scene. The composition is centered on the containers of green beans, with background elements including a lotion bottle and a small shelf with figurines. The rendering is clear enough to distinguish objects and textures, though some items are partially obscured or in the background. Photo type: Domestic still life
-  - Photo: Description: A large quantity of fresh green beans rests on a light-colored towel spread over a surface, with a wooden knife block and a paper towel roll visible in the background. Photograph read: The image is taken from a slightly elevated angle, with even indoor lighting. The beans are in sharp focus, while the background elements are slightly less defined. The towel’s texture is visible, and the beans’ surfaces reflect light, indicating a non-reflective, diffuse illumination. Photo type: Still life
-  - Photo: Description: The photograph shows multiple bags and containers of fresh green beans arranged on a plain white surface. The beans are packed in clear plastic bags and two light blue cardboard containers. Photograph read: The image is taken from a high angle, with even, diffuse lighting that minimizes shadows. The composition is straightforward, with the beans arranged in rows and clusters. The plastic bags show some wrinkles and reflections, and the cardboard containers have visible perforations. Photo type: Product
-  - _Replying to: I think the tub is the best part - a whole harvest carried …_
-- **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgN1MQEEiPy))
-  - Photo: Description: A holly bush with green, spiky leaves and red berries is in the foreground, surrounded by mossy rocks and grass, with a light-colored building and trees in the background under an overcast sky. Photograph read: The image is taken at natural, diffused lighting with no visible shadows or high-contrast areas. The composition places the holly bush centrally, with the background slightly out of focus. The rendering is clear enough to distinguish leaves, berries, and rock textures. Photo type: Natural
-  - _Replying to: A whole little world of rust and wire in one handful, and t…_
-- **dianelynnturnbull**: I can't find the photo but I will try and share it later. Gotta go cook some thanksgiving food! ☺️ ([link](https://www.threads.com/@dianelynnturnbull/post/DgNu-EpkjQG))
-  - _Replying to: I can't recall anything strange but some things that were c…_
-- **sue_wigs**: Got a feeling they are in there 24 hrs. ([link](https://www.threads.com/@sue_wigs/post/DgNj2jgCCfC))
-  - _Replying to: Row after row of kippers hung up in the dark like laundry o…_
-- **difishing**: Down stream shot looking back up ([link](https://www.threads.com/@difishing/post/DgNeECflvDM))
-  - Photo: Description: A shallow, slow-moving stream with a low stone weir reflects the overcast sky and autumnal trees lining its banks, which display muted orange, yellow, and brown foliage. Photograph read: The image is captured under diffuse, even lighting from an overcast sky, with muted tones and soft contrast. Reflections in the water are visible but slightly distorted. The composition is centered on the stream and weir, with trees framing the scene. No signs of motion blur, chromatic aberration, or lens distortion are evident. Photo type: Natural landscape
-  - _Replying to: Is that one bright yellow leaf the whole reason you stopped…_
-- **brownmgjmu**: Childhood memories ([link](https://www.threads.com/@brownmgjmu/post/DgNa7X4jdq9))
-  - Photo: Description: A collage of numerous vintage photographs depicting children, families, and domestic scenes from various eras, including holiday gatherings, portraits, and outdoor settings. Photograph read: The images vary in color saturation, contrast, and resolution; some are in color, others in black and white, with inconsistent sharpness and exposure. Many show signs of aging, such as fading, creasing, or slight discoloration. Photo type: Vintage family album collage
-    - Watch-outs: - Multiple images show faded or washed-out color, particularly in the upper right quadrant where a child in a light dress appears indistinct. - Several photographs exhibit visible creases or paper damage, especially along the edges of the lower-left and center images, affecting legibility of subjects.
-- **syldelteglia**: Thanks to you for your kindness. ([link](https://www.threads.com/@syldelteglia/post/DgNcpnhHL5T))
-  - _Replying to: Fragrance and color both - a lovely sight indeed. Thanks fo…_
-- **suz_sharperphotos**: That’s a good question. They’re all beautiful. I guess I lean towards the red or pinkish ones, although one day I would love to find the elusive bright blue rocks. ([link](https://www.threads.com/@suz_sharperphotos/post/DgTF6yhGLb7))
-  - _Replying to: If you could only pocket one, which color would it be? The …_
-- **tiv34**: Fam in Norfolk. ([link](https://www.threads.com/@tiv34/post/DgNZEMOCFVX))
-  - Photo: Description: A group of adults and children are gathered on a sandy beach in front of a large, layered cliff face, with some individuals seated on a green blanket and others standing or sitting nearby. Photograph read: The image is taken in natural daylight with even, diffused illumination. The composition is centered on the group, with the cliff forming a textured background. The rendering is clear enough to distinguish facial features, clothing, and objects, though some areas are slightly soft or out of focus. Photo type: Natural
-
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (7)
+## Needs Like (5)
 
 ### Left Behind Friday 🧤 Today's prompt is the things we leave … ([thread](https://www.threads.com/@saars.foto/post/DgP8qvEFPRT))
 - karen_osato_photography: Thanks Vern ([link](https://www.threads.com/@karen_osato_photography/post/DgVDyjJmy9d))
@@ -115,8 +79,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Gathered Thursday favorites 🏆 5 gatherings that stopped my … ([thread](https://www.threads.com/@saars.foto/post/DgPKcU6G8zB))
 - wj.fox: Thank you ([link](https://www.threads.com/@wj.fox/post/DgPvRfMHLyN))
-
-### Gathered Thursday 🧺 Happy Thanksgiving - today's prompt is … ([thread](https://www.threads.com/@saars.foto/post/DgNX3dslBBI))
-- silmarillioncollector: Thank you! ([link](https://www.threads.com/@silmarillioncollector/post/DgNutIejBWo))
-- tim22974: Fall display 👍🍁 ([link](https://www.threads.com/@tim22974/post/DgNcoRgDaOI))
 
