@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (83)
+## Needs Reply (84)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **deputysec**: ☺️🫶🏽 ([link](https://www.threads.com/@deputysec/post/DgdMsPvlVq9))
+  - Photo: Description: A shallow puddle on a paved surface reflects a sky with clouds and tree silhouettes, including what appear to be palm fronds, against a muted blue-gray background. Photograph read: The composition is dominated by the reflection in the puddle, which occupies the upper half of the frame. Lighting is diffuse, with soft, warm tones on the clouds and cooler tones in the sky. The rendering is flat, with no visible depth of field or lens distortion. Photo type: Still life
 - **ali_through_the_looking_glass**: Cozy In a November Storm ([link](https://www.threads.com/@ali_through_the_looking_glass/post/DgdLXfTndMY))
   - Photo: Description: The image shows a view through water, with submerged branches and leaves creating distorted, refracted patterns against a bright, out-of-focus background. Photograph read: The composition is dominated by abstract shapes and bokeh-like circles from light refraction. Lighting is high-contrast, with bright reflections and dark silhouettes of submerged objects. Rendering is characterized by motion blur and refraction artifacts, obscuring fine detail. Photo type: Abstract
     - Watch-outs: - Refraction artifacts obscure the shapes of submerged branches and leaves, making their forms indistinct and distorted. - High-contrast areas, particularly the bright bokeh circles, reduce visibility of underlying detail and create visual noise.
