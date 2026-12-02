@@ -4,28 +4,18 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (64)
+## Needs Reply (60)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
-- **paul.moorman91**:  ([link](https://www.threads.com/@paul.moorman91/post/Dgc43m2G0f-))
-  - Photo: Description: A close-up view of water cascading from a stone fountain structure with twisted, rope-like columns, with a blurred background suggesting an outdoor setting with trees and water. Photograph read: The image is a close-up shot with shallow depth of field, focusing on the water and stone texture. Lighting is even and diffused, likely natural daylight. The water droplets and splashes are visible in motion, with some motion blur. Background elements are out of focus. Photo type: Macro
-    - Watch-outs: Water droplets and splashes obscure fine texture on the stone surface in the foreground. Background elements are indistinct due to shallow depth of field, limiting context and detail.
-- **fabienne_journey**:  ([link](https://www.threads.com/@fabienne_journey/post/Dgc4YqIDe15))
-  - Photo: Description: The image shows a wet, paved backyard or patio area with potted plants, a wooden bench, and a wooden shed, viewed from an elevated position through a window with condensation or raindrops. Photograph read: The image is taken from a high angle, with visible motion blur and condensation streaks across the foreground. Lighting is diffuse and subdued, casting soft shadows. The rendering is grainy and slightly out of focus, with wet surfaces reflecting ambient light. Photo type: Unclear
-    - Watch-outs: - Foreground: Condensation streaks obscure the lower portion of the image, reducing clarity of the immediate surroundings. - Midground: Motion blur affects the bench and surrounding plants, making fine details indistinct.
+- **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/Dgc5WPMAIcA))
+  - Photo: Description: A dark purple, bell-shaped flower, likely a campanula, is shown against a plain, light gray background, with water droplets clinging to its surface and stem. Photograph read: The subject is centered and in focus, with even, diffused lighting that minimizes shadows. The water droplets are visible as distinct, rounded shapes on the petals and stem. The background is uniformly out of focus, creating a soft, non-distracting backdrop. Photo type: Macro
+- **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgc5UcLG2SM))
+  - Photo: Description: A close-up view of a spiderweb strung across a patch of earth and debris, with numerous dewdrops clinging to the threads; the background consists of soil, twigs, and organic matter. Photograph read: The image is a macro shot with shallow depth of field, focusing on the web and droplets; lighting is diffuse and even, with no harsh shadows or highlights; the rendering preserves the web’s fine threads and the spherical shapes of the droplets, though some background elements are out of focus. Photo type: Macro
 - **clmharper**: You choose . Who is wetter, fish or man? ([link](https://www.threads.com/@clmharper/post/Dgc4X85G9jl))
   - Photo: Description: A man with tattoos and sunglasses stands in shallow, clear water, gesturing toward a dolphin swimming beside him; a child is partially visible in the background. Photograph read: The image is taken in bright daylight with natural water surface reflections; the dolphin and man are in focus, though the water’s surface ripples create motion blur. The child is out of focus and partially submerged. Photo type: Natural
     - Watch-outs: - The child in the background is partially submerged and out of focus, obscuring identifiable features. - Surface ripples and reflections in the water reduce clarity of the dolphin’s skin texture and the man’s facial features.
-- **travel.marvin**:  ([link](https://www.threads.com/@travel.marvin/post/Dgc4HKxFmoE))
-  - Photo: Description: A row of graffiti-covered, upright vehicle-like structures stands partially submerged in calm water, with their reflections visible on the surface, under a clear blue sky. Photograph read: The image is taken from a low angle, with foreground vegetation in sharp focus. The main subjects are evenly lit by bright daylight, casting clear shadows on the ground. Reflections in the water are distinct but slightly distorted. The composition is wide, capturing the line of structures and their mirrored images. Photo type: Documentary
-- **artiekay2**:  ([link](https://www.threads.com/@artiekay2/post/Dgc340oEUdm))
-  - Photo: Description: A bird-of-paradise flower with orange and blue petals, covered in water droplets, is centered in the frame, surrounded by green foliage and gravel ground. Photograph read: The image is taken at a close range with natural daylight; the flower is in focus, while the background foliage and ground show shallow depth of field blur. Water droplets are visible on the petals and leaves. Photo type: Natural
-- **paulsparks85**: Determined chap, he stayed there for time aplenty. ([link](https://www.threads.com/@paulsparks85/post/Dgc4vzSCEKb))
-  - _Replying to: One lone figure, waist-deep in the surf, casting under a sk…_
-- **d1xshooter**: 1000 GPM is something awesome to experience. Yup my Bunkers were soaked after training that day ([link](https://www.threads.com/@d1xshooter/post/Dgc4tkKlUXz))
-  - _Replying to: Did you feel that spray from where you stood? The whole fra…_
-- **pappaga11a**: There and under the eaves. Hard weather for the birds. ([link](https://www.threads.com/@pappaga11a/post/Dgc4LMoEfkP))
-  - _Replying to: That hunched little shape on the rail says it all. Did it r…_
+- **silmarillioncollector**: Thanks! It was still raining very lightly. ([link](https://www.threads.com/@silmarillioncollector/post/Dgc5CuPCHk_))
+  - _Replying to: I think getting that close was the right call - every vein …_
 - **2killamockingbird**: It's my pleasure and thank you 😊 ([link](https://www.threads.com/@2killamockingbird/post/Dgc4sWjgPNF))
   - _Replying to: Either way, the shine on those berries tells the story. Tha…_
 
