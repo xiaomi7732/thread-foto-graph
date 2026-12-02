@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (71)
+## Needs Reply (72)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -18,6 +18,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **mr.lubes**:  ([link](https://www.threads.com/@mr.lubes/post/DgcoyQMpaS0))
+  - Photo: Description: A snow-covered chain-link fence occupies the foreground, with a blurred background featuring an American flag, bare trees, and a building under an overcast sky. Photograph read: The foreground fence is in focus, showing textured snow on its wires. The background is softly out of focus, with the flag and trees appearing indistinct. Lighting is diffuse and even, with no harsh shadows or highlights. Photo type: Portrait
 - **documentingordinance**:  ([link](https://www.threads.com/@documentingordinance/post/Dgcnj6VCLxi))
   - Photo: Description: A black-and-white photograph shows a long, curved colonnade with repeating pillars and a grid-like overhead structure, casting strong shadows on a paved walkway. A few distant figures are visible along the path, with trees and an open sky visible beyond the structure. Photograph read: The image is composed with strong linear perspective, emphasizing the repeating grid of shadows and pillars. Lighting is high-contrast, with deep blacks in the shadows and bright highlights on the pillars and sky. The rendering is grainy, with visible texture in the pavement and stone surfaces. Photo type: Architectural
 - **kaarinanlangat**:  ([link](https://www.threads.com/@kaarinanlangat/post/DgclbDmCIsX))
