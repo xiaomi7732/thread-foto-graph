@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (57)
+## Needs Reply (58)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -16,6 +16,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **michel.c1958**:  ([link](https://www.threads.com/@michel.c1958/post/DgcQhBzAH_F))
+  - Photo: Description: The photograph shows the interior of a large greenhouse with rows of green and red lettuce plants under a transparent, geometrically structured roof, with a clear blue sky visible through the panels. Photograph read: The composition is symmetrical, with parallel rows of plants leading into the distance. Bright, direct sunlight illuminates the scene, casting strong shadows between the rows. The rendering is sharp, with clear definition of plant leaves, structural beams, and the sky’s texture. Photo type: Agricultural documentation
 - **adventures.of.antaos**:  ([link](https://www.threads.com/@adventures.of.antaos/post/DgcPP2nDf2V))
   - Photo: Description: A person in a bright blue jacket sits at the base of a large, textured rock formation composed of hexagonal basalt columns. The rock surface is rugged and uneven, with varying shades of gray, brown, and dark tones. Photograph read: The composition is dominated by the rock wall, with the person positioned in the lower right quadrant. Lighting appears natural and directional, casting shadows within the rock columns and highlighting their edges. The image has a high level of detail in the rock texture, with no visible signs of motion blur or focus issues. Photo type: Landscape
 - **rusty_station**:  ([link](https://www.threads.com/@rusty_station/post/DgcJ7L1GIfy))
