@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (85)
+## Needs Reply (88)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **dgriffin980**:  ([link](https://www.threads.com/@dgriffin980/post/DgdOUdrliU7))
+  - Photo: Description: A man in a blue hooded rain jacket stands in the rain, holding a black umbrella with the word "think" visible on its canopy. He is looking toward the camera with a neutral expression, and raindrops are visible on his face and clothing. Photograph read: The image is captured with a shallow depth of field, keeping the man in focus while the background is blurred. Lighting appears diffused, likely from an overcast sky, and the rain is visible as droplets across the frame. The image has a natural color tone and no obvious signs of digital artifacting or exposure error. Photo type: Portrait
 - **photosinnaturebynancy**: Christmas decoration after the rain ([link](https://www.threads.com/@photosinnaturebynancy/post/DgdOFYMGOgM))
   - Photo: Description: A close-up of a Christmas reindeer decoration, featuring a red hat with white trim, a red nose, and a red-and-white striped scarf, covered in water droplets. Photograph read: The image is a direct close-up with focused lighting on the reindeer’s face, showing surface texture and water droplets. The background is dark and indistinct, with no visible depth of field blur or motion blur. Photo type: Holiday decoration
     - Watch-outs: - Water droplets obscure fine surface texture on the reindeer’s face, especially around the nose and eyes. - The red nose is partially crumpled and reflects light unevenly, reducing clarity of its shape.
@@ -29,6 +31,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **im_theresa_too**:  ([link](https://www.threads.com/@im_theresa_too/post/DgdHrvXGm7F))
   - Photo: Description: A flooded street with multiple submerged vehicles, including a white car and a dark SUV, partially visible above the waterline. A stop sign and street sign for “Newbury St” are standing in the water, with trees and floodwaters extending into the background. Photograph read: The image is captured under diffuse, overcast lighting, with muted tones and low contrast. The water surface reflects ambient light, and the scene is rendered with a slightly soft focus, obscuring fine details. The composition centers on the submerged traffic signs and vehicles, with no visible lens distortion or motion blur. Photo type: Documentary
     - Watch-outs: - The stop sign and street sign are partially submerged, with the water level obscuring the lower portions of the signs and making text legibility uncertain. - The vehicles’ details are obscured by water and distance; the white car’s rear and the dark SUV’s roof are the only visible parts, with no discernible markings or damage details.
+- **visage159**: I think it was settling in. ([link](https://www.threads.com/@visage159/post/DgdOsIQCKCl))
+  - _Replying to: The railing beaded all over, and the sea gone soft and grey…_
 - **michelpbeaudry**: Yes I did. It didn’t come out as perfectly as I wanted. But it came close 🤷‍♂️ ([link](https://www.threads.com/@michelpbeaudry/post/DgdLlULuWvX))
   - _Replying to: Every ring overlapping the next, and the ferns leaning in t…_
 - **whoissilver**: No, it was like it after overnight rain. ([link](https://www.threads.com/@whoissilver/post/DgdHnyokUOM))
@@ -47,6 +51,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The big leaf doing all the showing off, every lobe beaded a…_
 - **grantpickup62**: It was on the patio and I saw it from the upstairs window, the sun was just creeping across and it looked like it was made of glass ([link](https://www.threads.com/@grantpickup62/post/DgdII7zo2qL))
   - _Replying to: A feather on the wet ground, every barb holding its own dro…_
+- **bumpy120**: I took this whole sitting at a red light. The rain has stopped about 20 minutes before. ([link](https://www.threads.com/@bumpy120/post/DgdOXdlH_bv))
+  - _Replying to: The fat drop at the end of that one stem is doing all the w…_
 - **soflokittykat**: As I was drinking my coffee....I used to watch the sunrise every single morning, but now I don't Because my heart is broken and I live in mourning. Those 2 words, they sound alike, but what you didn't know. The first one makes you feel like life and the second one makes you want to go. And you know where I wanna go, because my heart is hurt. But we don't make the choice when our body goes to dirt. ([link](https://www.threads.com/@soflokittykat/post/DgdJET_pVqz))
   - _Replying to: A whole chandelier strung under the camper, and every bead …_
 - **achtung_wildwechsel**: With pleasure❣️ ([link](https://www.threads.com/@achtung_wildwechsel/post/DgdH2VmiEnh))
