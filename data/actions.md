@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (89)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **kaarinanlangat**: I give you a wet and thoroughly not pleased burmese ([link](https://www.threads.com/@kaarinanlangat/post/Dgc-4m3DQ-Q))
+  - Photo: Description: A wet, orange tabby cat stands on a tiled floor near a doorway, looking downward with a tense posture, positioned beside a colorful woven rug and a light blue cylindrical object. Photograph read: The image is taken from a slightly low angle, with even indoor lighting. The cat is in focus, but the background and foreground elements are not sharply detailed. The rug’s woven texture is visible, and the tiles show clear grout lines. No motion blur or lens distortion is apparent. Photo type: Documentary
 - **nicolasmacpherson**:  ([link](https://www.threads.com/@nicolasmacpherson/post/Dgc-hivFstz))
   - Photo: Description: A waterfall cascades from a rocky overhang into a stream below, with autumn foliage visible in the background through an opening. The foreground shows wet stone steps and scattered leaves. Photograph read: The image features a waterfall with droplets frozen in motion, creating a misty, sparkling effect. Lighting is directional, illuminating the foliage behind the waterfall with warm tones, while the foreground and rock walls are in shadow. The composition is framed by the cave-like entrance, with a wooden railing visible on the left. Photo type: Natural landscape
     - Watch-outs: The waterfall droplets are rendered as distinct, bright points, which may obscure the actual flow and texture of the water. The background foliage is softly blurred, reducing detail in the autumn leaves and trees.
