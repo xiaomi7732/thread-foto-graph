@@ -10,7 +10,7 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 229,
+      "reply_count": 233,
       "replies": [
         {
           "username": "shellyharry",
@@ -22,10 +22,21 @@
           "watch_outs": [
             "- Background bokeh obscures context of the surface and surrounding environment. - Specular highlights on water droplets reduce contrast and detail in adjacent areas, making surface texture less discernible in some regions."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The big drops are holding the light like little lenses. What is the surface underneath?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdjaXBlipb",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "reef_ausic",
@@ -34,10 +45,21 @@
           "photos": [
             "Description: A close-up view of a sunflower, showing its bright yellow petals and a dark, textured center composed of numerous small florets. Some water droplets are visible on the petals. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower\u2019s center and lower petals. Lighting is even and bright, illuminating the petals and droplets. The background is softly blurred, showing indistinct green foliage. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One little drop per petal, like the flower is keeping count. Did the rain just pass when you found it?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdjbRvGCl_",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "meijering.jan",
@@ -49,10 +71,21 @@
           "watch_outs": [
             "- Reflections in the puddle are clear, but the puddle\u2019s edges and surrounding pavement show minor water stains and debris, reducing visual cleanliness. - The upper right corner shows a pole with stickers and a small patch of debris at its base, indicating surface wear and environmental neglect."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think the black and white was the right call - a whole building, standing in a puddle on a brick street. What made you stop at this one?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdjcXMowYL",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "nanceharder81",
@@ -750,7 +783,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "embram",
+                  "text": "Walked through of course!",
+                  "permalink": "https://www.threads.com/@embram/post/DgdhytaiE1u",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -2796,7 +2840,7 @@
         "Description: A row of identical plastic chairs is positioned along a tiled floor beside a calm indoor pool, with their reflections visible in the water. Behind them, a large window with a repeating pattern of small golden fish is divided by dark frames. Photograph read: The composition is symmetrical, with the chairs and their reflections forming a horizontal axis. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is clear enough to discern the chairs\u2019 perforated backs and the window\u2019s pattern, though the water surface shows slight ripples. Photo type: Still life",
         "Description: A black-and-white photograph shows a long, symmetrical indoor walkway with a geometrically patterned ceiling and walls, featuring angular structural elements and reflective flooring. A single person walks away from the camera toward the far end of the corridor. Photograph read: The composition is symmetrical, with strong leading lines converging toward the center. Lighting is high-contrast, with bright reflections on the floor and deep shadows in the recesses. The rendering is monochrome, with sharp edges and clear patterns, but no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Architectural"
       ],
-      "reply_count": 10,
+      "reply_count": 12,
       "replies": [
         {
           "username": "pattykl",
@@ -2870,10 +2914,21 @@
               "text": "Thank you so much for the honor! Greatly appreciated!! It\u2019s a 2024 Luxury 3 model Lyric. It is the full EV model.",
               "permalink": "https://www.threads.com/@dustbunnyinvasion/post/Dgc1xevkUs5",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "A full EV Lyric - what a road companion. Thanks for sharing it.",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DgdjHYwFD9J",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -2901,10 +2956,21 @@
               "text": "Thanks a lot. This is Frankfurt airport when we left to Maldives last summer.",
               "permalink": "https://www.threads.com/@florian.tuffskull/post/DgcMRrsBVYM",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "Frankfurt to the Maldives - quite the send-off. Thanks for sharing the memory.",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DgdjIySm09B",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         }
@@ -2920,7 +2986,7 @@
       "photos": [
         "Description: A close-up view of a light green perforated surface with numerous circular holes, covered in small water droplets, through which blurred outdoor elements are visible. Photograph read: The image is composed of a uniform grid of circular apertures. Lighting is even and diffused, with no harsh shadows or highlights. The surface texture and water droplets are visible, but the background seen through the holes is out of focus and indistinct. Photo type: Macro"
       ],
-      "reply_count": 534,
+      "reply_count": 535,
       "replies": [
         {
           "username": "meijering.jan",
@@ -5670,7 +5736,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "favourite_pics_by_katie",
+                  "text": "Not too long actually. Was part of a whistle-stop tour whilst day-tripping in Malta.",
+                  "permalink": "https://www.threads.com/@favourite_pics_by_katie/post/DgdieC1CCwW",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

@@ -6,17 +6,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (107)
+## Needs Reply (104)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
-- **shellyharry**:  ([link](https://www.threads.com/@shellyharry/post/Dgdd7r8FYJX))
-  - Photo: Description: The image shows a close-up of water droplets resting on a textured, dark surface, with blurred background bokeh from out-of-focus light sources. Photograph read: The foreground features sharp droplets and surface texture, while the background is heavily blurred with circular bokeh highlights. Lighting creates specular reflections on the water and surface, with a cool, blueish color cast. The depth of field is shallow, isolating the droplets from the background. Photo type: Macro
-    - Watch-outs: - Background bokeh obscures context of the surface and surrounding environment. - Specular highlights on water droplets reduce contrast and detail in adjacent areas, making surface texture less discernible in some regions.
-- **reef_ausic**: Wet. Little droplet 🫢🫢 ([link](https://www.threads.com/@reef_ausic/post/DgddmfUE5JR))
-  - Photo: Description: A close-up view of a sunflower, showing its bright yellow petals and a dark, textured center composed of numerous small florets. Some water droplets are visible on the petals. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center and lower petals. Lighting is even and bright, illuminating the petals and droplets. The background is softly blurred, showing indistinct green foliage. Photo type: Macro
-- **meijering.jan**:  ([link](https://www.threads.com/@meijering.jan/post/Dgddb2MCHa5))
-  - Photo: Description: A wet, herringbone-paved street features a large puddle reflecting the sidewalk, buildings, and a pole, with scattered litter and distant pedestrians. Photograph read: The image is in monochrome, with high contrast between wet pavement and dry surfaces. Reflections in the puddle are sharp and detailed, while the surrounding pavement shows texture and minor debris. Lighting appears diffuse, likely from an overcast sky, with no direct light source visible. Photo type: Urban street photography
-    - Watch-outs: - Reflections in the puddle are clear, but the puddle’s edges and surrounding pavement show minor water stains and debris, reducing visual cleanliness. - The upper right corner shows a pole with stickers and a small patch of debris at its base, indicating surface wear and environmental neglect.
 - **nanceharder81**:  ([link](https://www.threads.com/@nanceharder81/post/Dgda7blmHi4))
   - Photo: Description: A wet, tiled pavement extends into the distance under an overpass or covered walkway, with evenly spaced pillars on the right and metal grates embedded in the left side. Photograph read: The image is composed with a low-angle perspective, showing repeating tile patterns and pillar bases. Lighting is diffuse and dim, with reflections on the wet surface suggesting ambient light. The rendering is flat with minimal contrast, and no visible depth of field or motion blur. Photo type: Architectural
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgdaJpPkiKO))
@@ -78,6 +70,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
 - **steve.cozort**: Waited for the street to clear ([link](https://www.threads.com/@steve.cozort/post/DgdIHH8HewZ))
   - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
+- **embram**: Walked through of course! ([link](https://www.threads.com/@embram/post/DgdhytaiE1u))
+  - _Replying to: Three big puddles in a row, holding the grey sky all the wa…_
 - **mousetriptravel**: I don’t know. I was at a hotel in California and walked out in the morning and there it was. The sidewalks were drying but the plants still had drops. ([link](https://www.threads.com/@mousetriptravel/post/DgdJuTKpRbI))
   - _Replying to: The big leaf doing all the showing off, every lobe beaded a…_
 - **grantpickup62**: It was on the patio and I saw it from the upstairs window, the sun was just creeping across and it looked like it was made of glass ([link](https://www.threads.com/@grantpickup62/post/DgdII7zo2qL))
@@ -119,10 +113,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: Whole-image blur obscures fine detail and texture. No identifiable subject or detail is visible due to the uniform streaking.
   - Photo: Description: The photograph shows a grid of interlocking, square-patterned floor tiles, with the top row in yellow and the rest in varying shades of teal and green, and small patches of green vegetation growing through openings. Photograph read: The image is composed of a uniform grid of repeating square tiles, with a color gradient from yellow to teal. Lighting is even across the surface, with no visible shadows or directional highlights. The rendering shows slight color saturation and contrast enhancement, with visible grain or texture in the tile surfaces. Photo type: Abstract
     - Watch-outs: Top row: Yellow tiles show visible green vegetation growing through openings, with some small white square objects embedded in the grid. Lower rows: Teal tiles exhibit faint, repeating embossed markings and minor surface imperfections, including small dark spots and slight discoloration.
-- **dustbunnyinvasion**: Thank you so much for the honor! Greatly appreciated!! It’s a 2024 Luxury 3 model Lyric. It is the full EV model. ([link](https://www.threads.com/@dustbunnyinvasion/post/Dgc1xevkUs5))
-  - _Replying to: @dustbunnyinvasion The middle slide of the Pattern Tuesday …_
-- **florian.tuffskull**: Thanks a lot. This is Frankfurt airport when we left to Maldives last summer. ([link](https://www.threads.com/@florian.tuffskull/post/DgcMRrsBVYM))
-  - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
 - **meijering.jan**: Mirror, mirror on the wall ([link](https://www.threads.com/@meijering.jan/post/DgdeT9YCA4_))
@@ -185,6 +175,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Diamonds on Argyle Street - the mirrors caught the sky and …_
 - **sothisisfatboi**: Just came upon the scene 🥳 ([link](https://www.threads.com/@sothisisfatboi/post/DgbV8XUkdGY))
   - _Replying to: A turtle paddling through a whole sea of ripples - the wate…_
+- **favourite_pics_by_katie**: Not too long actually. Was part of a whistle-stop tour whilst day-tripping in Malta. ([link](https://www.threads.com/@favourite_pics_by_katie/post/DgdieC1CCwW))
+  - _Replying to: A whole ceiling of gold diamonds spiraling up to one bright…_
 - **dustbunnyinvasion**: I just stood there in amazement! ([link](https://www.threads.com/@dustbunnyinvasion/post/DgbKikkCexb))
   - _Replying to: A giant ball made of nothing but triangles - Epcot's golf b…_
 - **bumpy120**: This is the municipal building in Valletta Malta. ([link](https://www.threads.com/@bumpy120/post/DgbWfLclZwN))
