@@ -6,9 +6,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (83)
+## Needs Reply (84)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **photog84**: Here’s mine. iPhone 14 Pro Max. Droplet & Rain ([link](https://www.threads.com/@photog84/post/Dgdsmbgl10N))
+  - Photo: Description: The image shows a view through a rain-splattered window, with blurred buildings and greenery visible in the background under an overcast sky. Photograph read: The composition is dominated by the foreground raindrops, which obscure the view. Lighting is diffuse and flat, with no strong directional highlights. The background is out of focus, and the image lacks sharpness across the entire frame. Photo type: Unclear
+    - Watch-outs: - Foreground: Raindrops and streaks cover the entire window surface, obscuring the view and reducing clarity of the scene beyond. - Background: The buildings and vegetation are indistinct due to shallow depth of field and atmospheric haze, making fine details unreadable.
 - **photog84**: Very creative and unique image!! Love the selective focus!📷 ([link](https://www.threads.com/@photog84/post/DgdsAFhl9ZM))
 - **seniorfitgal**:  ([link](https://www.threads.com/@seniorfitgal/post/DgdpilVn2Vn))
   - Photo: Description: A metal faucet with a Y-shaped spout is mounted on a weathered stone wall, from which water flows into a shallow pool below, surrounded by moss and mineral stains. Photograph read: The image is a close-up, with even lighting that highlights textures and water droplets. The faucet and stone surface are in focus, while the water flow and pool area show natural motion blur and reflections. Photo type: Documentary
