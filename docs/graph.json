@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,35 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 76,
+      "reply_count": 79,
       "replies": [
+        {
+          "username": "roger_brenzel",
+          "text": "",
+          "permalink": "https://www.threads.com/@roger_brenzel/post/Dgc8PA1EUD2",
+          "photos": [
+            "Description: A close-up of a yellow flower petal covered in water droplets, with a small insect visible on the surface; blurred background elements suggest other flowers and greenery. Photograph read: The image is a macro shot with shallow depth of field, focusing on the foreground petal. Bright, direct lighting creates specular highlights on the droplets and emphasizes petal texture. Background elements are out of focus. The rendering is sharp on the main subject, with no visible signs of motion blur or chromatic aberration. Photo type: Macro"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "dwordops",
+          "text": "",
+          "permalink": "https://www.threads.com/@dwordops/post/Dgc72uCkaYW",
+          "photos": [
+            "Description: A translucent ice formation, shaped like a slender icicle with a pointed tip, hangs from a thin, dark branch. The background consists of out-of-focus, tangled branches and muted earthy tones. Photograph read: The image features a shallow depth of field, with the ice icicle in focus while the background is heavily blurred. Lighting appears diffuse, casting soft highlights along the ice\u2019s surface without harsh shadows. The rendering preserves the ice\u2019s translucency and texture, with minor surface imperfections visible. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "The background is indistinct, obscuring context and depth. The ice\u2019s surface shows minor surface imperfections and slight internal inclusions, but no significant detail is lost due to lighting or focus."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "nimaalaa1",
           "text": "After the rain \ud83e\udd17\ud83d\udc95",
@@ -847,6 +874,16 @@
           "hidden": false,
           "replies": [
             {
+              "username": "suchankovaza",
+              "text": "Very Beautiful",
+              "permalink": "https://www.threads.com/@suchankovaza/post/Dgc77Y-jXvB",
+              "photos": [],
+              "needs_response": true,
+              "action": "like",
+              "hidden": false,
+              "replies": []
+            },
+            {
               "username": "saars.foto",
               "text": "The petals are holding the rain like little cups. Did the whole plant look like that, or was this the best-dressed bloom?",
               "permalink": "https://www.threads.com/@saars.foto/post/Dgc22v-FlTb",
@@ -950,7 +987,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -1078,7 +1115,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",

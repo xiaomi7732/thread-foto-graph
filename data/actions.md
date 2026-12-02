@@ -6,9 +6,14 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (72)
+## Needs Reply (74)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **roger_brenzel**:  ([link](https://www.threads.com/@roger_brenzel/post/Dgc8PA1EUD2))
+  - Photo: Description: A close-up of a yellow flower petal covered in water droplets, with a small insect visible on the surface; blurred background elements suggest other flowers and greenery. Photograph read: The image is a macro shot with shallow depth of field, focusing on the foreground petal. Bright, direct lighting creates specular highlights on the droplets and emphasizes petal texture. Background elements are out of focus. The rendering is sharp on the main subject, with no visible signs of motion blur or chromatic aberration. Photo type: Macro
+- **dwordops**:  ([link](https://www.threads.com/@dwordops/post/Dgc72uCkaYW))
+  - Photo: Description: A translucent ice formation, shaped like a slender icicle with a pointed tip, hangs from a thin, dark branch. The background consists of out-of-focus, tangled branches and muted earthy tones. Photograph read: The image features a shallow depth of field, with the ice icicle in focus while the background is heavily blurred. Lighting appears diffuse, casting soft highlights along the ice’s surface without harsh shadows. The rendering preserves the ice’s translucency and texture, with minor surface imperfections visible. Photo type: Macro
+    - Watch-outs: The background is indistinct, obscuring context and depth. The ice’s surface shows minor surface imperfections and slight internal inclusions, but no significant detail is lost due to lighting or focus.
 - **nimaalaa1**: After the rain 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/Dgc7hsuCAr9))
   - Photo: Description: A close-up of a vertical, cylindrical surface covered in numerous water droplets, with a blurred background featuring indistinct shapes and muted colors. Photograph read: The image is a macro shot with shallow depth of field, focusing sharply on the droplets and surface texture. Lighting is even and diffused, illuminating the droplets’ spherical shapes and surface reflections. Background elements are out of focus, with no discernible sharp features. Photo type: Macro
 - **smilingjeannie**: The atmospheric ruins of Holyrood Abbey in Edinburgh, Scotland. ([link](https://www.threads.com/@smilingjeannie/post/Dgc7c8wETnM))
@@ -185,10 +190,11 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (13)
+## Needs Like (14)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - d1xshooter: Truth ([link](https://www.threads.com/@d1xshooter/post/Dgc5kaDlVqB))
+- suchankovaza: Very Beautiful ([link](https://www.threads.com/@suchankovaza/post/Dgc77Y-jXvB))
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
 - poodletail: Yes. ([link](https://www.threads.com/@poodletail/post/Dgc1T7HO6Tw))
