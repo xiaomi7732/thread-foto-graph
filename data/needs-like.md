@@ -4,14 +4,17 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (5)
+## Needs Like (10)
 
-### Left Behind Friday 🧤 Today's prompt is the things we leave … ([thread](https://www.threads.com/@saars.foto/post/DgP8qvEFPRT))
-- karen_osato_photography: Thanks Vern ([link](https://www.threads.com/@karen_osato_photography/post/DgVDyjJmy9d))
-- scott6666a: Thank you ([link](https://www.threads.com/@scott6666a/post/DgRG5Aqmq86))
-- tiffany.art2020: Nature’s microcosm! ([link](https://www.threads.com/@tiffany.art2020/post/DgQULbeG6vG))
-- kidsdrs: From visit. ([link](https://www.threads.com/@kidsdrs/post/DgQQ6B5mHkI))
-
-### Gathered Thursday favorites 🏆 5 gatherings that stopped my … ([thread](https://www.threads.com/@saars.foto/post/DgPKcU6G8zB))
-- wj.fox: Thank you ([link](https://www.threads.com/@wj.fox/post/DgPvRfMHLyN))
+### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- micoias:  ([link](https://www.threads.com/@micoias/post/Dga_K9wDQaj))
+- ladyelyza: Wow! ([link](https://www.threads.com/@ladyelyza/post/Dgav3XmkXeh))
+- globetoppers: (fibonacci sequence) ([link](https://www.threads.com/@globetoppers/post/DgbN4V-ABdl))
+- dustbunnyinvasion: I love this!! ([link](https://www.threads.com/@dustbunnyinvasion/post/Dga0mLYCc5d))
+- nitisharma2086: Wow! ([link](https://www.threads.com/@nitisharma2086/post/DgbeIm4IxLl))
+- patteeshelia: Thank you ([link](https://www.threads.com/@patteeshelia/post/DgbLvTgEYji))
+- pattykl: 🫶🏻🫶🏻🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatmA4kmsW))
+- steve.cozort: Jacksonville Florida ([link](https://www.threads.com/@steve.cozort/post/DgaiA2Vneyk))
+- pattykl: 😳😳😳😳😳🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatkDAEh00))
+- kes_ward: 😊😊😊🙏🙏🙏 ([link](https://www.threads.com/@kes_ward/post/DgayPgHjRAq))
 

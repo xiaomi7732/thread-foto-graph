@@ -6,77 +6,142 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (20)
+## Needs Reply (50)
+
+### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **mom_lady**:  ([link](https://www.threads.com/@mom_lady/post/Dgb-0oEm_5A))
+  - Photo: Description: A long, covered pedestrian walkway with a geometrically reinforced white steel frame, glass windows along both sides, and a patterned floor, extending into the distance under artificial lighting. Photograph read: The image is taken from a central perspective looking down the length of the walkway, with repeating structural elements creating a strong linear composition. Lighting is even and artificial, with overhead fixtures casting reflections on the polished floor. The floor pattern and structural beams are clearly visible, and the walkway appears clean and uncluttered. Photo type: Architectural
+- **clarygrace1**:  ([link](https://www.threads.com/@clarygrace1/post/Dgb8x7sJT_p))
+  - Photo: Description: The photograph shows the interior of a large circular dome, featuring a central oculus and concentric geometric patterns of recessed panels. A bright circular light source is visible through the oculus, and a second, warmer light fixture hangs below it. Photograph read: The image is taken from a low angle looking upward, emphasizing the dome’s radial symmetry. Lighting is dominated by the bright oculus and the hanging light, creating strong contrast and casting shadows within the paneling. The dome’s surface shows clear texture and depth, with no visible signs of motion blur or focus issues. Photo type: Architectural
+- **wang_fong_ya**: The quiet rhythm of architecture, where repetition becomes a language of its own. ([link](https://www.threads.com/@wang_fong_ya/post/Dgb8su3j430))
+  - Photo: Description: A long, symmetrical colonnade of stone pillars extends into the distance, flanked by a continuous arched ceiling and a paved walkway. At the far end, an arched doorway is visible, with carved details above it. Photograph read: The image is captured from a central perspective, emphasizing the linear perspective of the colonnade. Lighting is even and diffuse, casting soft shadows on the floor. The rendering shows moderate detail in the pillars and ceiling, with no visible signs of motion blur or chromatic aberration. Photo type: Architectural
+- **semolacarla**: Just far enough away to get the shot. ([link](https://www.threads.com/@semolacarla/post/Dgb7Jp-m2JD))
+  - _Replying to: That spiral center is the whole show - white petals all aro…_
+- **ken.price.904**:  ([link](https://www.threads.com/@ken.price.904/post/DgbaZ2OEZvr))
+  - Photo: Description: The photograph shows a modern building with a large glass facade reflecting abstract green and blue patterns, adjacent to a dark brick structure with vertical glass panels. A portion of another building is visible to the right. Photograph read: The composition is dominated by the reflective glass surface, which displays distorted, swirling patterns. Lighting appears to be natural daylight, with a clear sky visible to the right. The rendering is sharp enough to discern window grids and surface reflections, but lacks visible depth of field or motion blur. Photo type: Architectural
+- **fotogirlheather**:  ([link](https://www.threads.com/@fotogirlheather/post/DgbZVvbEVz8))
+  - Photo: Description: The photograph shows a high-angle view of a modern architectural ceiling featuring a grid of square skylights with geometric metal framing, interspersed with recessed circular lights. A few people are visible at the bottom edge, standing on a balcony or walkway. Photograph read: The composition is dominated by the repeating pattern of skylights and lighting fixtures. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The image appears to be captured with a standard camera, showing no signs of lens distortion or chromatic aberration. Photo type: Architectural
+- **ulrike6417**: In einem Festspielhaus! ([link](https://www.threads.com/@ulrike6417/post/DgbnxFBDBhr))
+  - _Replying to: Three rows of little lit squares glowing against the dark -…_
+- **danielreesart**:  ([link](https://www.threads.com/@danielreesart/post/Dga9xrLlT3S))
+  - Photo: Description: The image shows a close-up of a perforated surface with regularly spaced circular holes, likely made of concrete or a similar material, captured in monochrome. Photograph read: The composition is a tight, angled view of the repeating pattern. Lighting creates strong contrast between the bright edges of the holes and the dark interiors. The surface texture is visible, with minor imperfections and slight dust accumulation around some openings. The image is in focus on the central area, with gradual softness toward the edges. Photo type: Architectural texture
+- **varzari_felicia**:  ([link](https://www.threads.com/@varzari_felicia/post/Dga9jrCkcaz))
+  - Photo: Description: A dense arrangement of used basketballs is mounted against a plain white wall, displaying various brands, colors, and wear patterns. Photograph read: The image is composed in a tight grid of basketballs, with even, diffused lighting that minimizes shadows. The rendering is sharp enough to read most brand logos and text, though some balls show signs of wear and faded markings. Photo type: Still life
+  - Photo: Description: The image shows a wall composed of rectangular glass blocks set in a grid pattern with light-colored mortar joints. The glass blocks are translucent with swirling, cloudy internal patterns, and some exhibit darker, more opaque areas. Photograph read: The composition is a uniform grid of glass blocks with consistent spacing. Lighting is diffuse and even, casting minimal shadows, with no visible directional light source. The rendering is flat with no apparent depth-of-field variation; all blocks are in focus and equally sharp. Photo type: Still life
+  - Photo: Description: A modern building with a curved glass upper section and a lower facade of vertical, segmented panels, photographed against a plain, overcast sky. Photograph read: The image is in black and white, with high contrast between the dark vertical panels and the lighter sky. The composition is angled upward, emphasizing the building’s structure. Lighting is diffuse, with no harsh shadows or highlights. Photo type: Architectural
+  - Photo: Description: The photograph shows an empty, modern indoor space with circular tables and orange chairs arranged in rows, surrounded by tall, vertical white columns and large windows. Photograph read: The image is taken from a high angle, with even, diffused lighting casting soft shadows. The floor tiles and column shadows are visible, and the tables and chairs are uniformly spaced. The rendering is clean and sharp, with no visible distortion or chromatic aberration. Photo type: Architectural
+- **phototripaddict**: That’s the Fenchurch building (also known as the Walkie Talkie) in the City, London ([link](https://www.threads.com/@phototripaddict/post/DgbAA0yDeAD))
+  - Photo: Description: A low-angle view of a modern, curved skyscraper with a glass and metal facade, set against a cloudy sky. Photograph read: The image is in black and white, with strong contrast between the dark building and the lighter sky. The building’s architectural lines are emphasized by the angle and the monochrome rendering. The sky shows texture and variation in tone, but no distinct clouds or features are clearly defined. Photo type: Architectural
+  - _Replying to: Those pale ribs bending across the dark glass - the grid st…_
+- **katybchnk**: I took the picture before anyone went into the water. My kid attended swimming lessons there so there was no one in the pool but the kids and their teacher. ([link](https://www.threads.com/@katybchnk/post/DgbErkXCFjG))
+  - _Replying to: A row of chairs, and the pool doubling every one of them. I…_
+- **demidova_nadezda**: you can go inside from one side ([link](https://www.threads.com/@demidova_nadezda/post/DgbN3BkiEaG))
+  - _Replying to: Rust, sky, and grass, all framed in the same circles - each…_
+- **real_snapshot_**: First, I noticed the height, then the white, and finally the pattern. Thank you. ([link](https://www.threads.com/@real_snapshot_/post/DgbP-HymW7w))
+  - _Replying to: White boxes stacked to the sky, and the black behind them d…_
+- **shellyharry**: A swing and set of rings on a swing set in the backyard :) ([link](https://www.threads.com/@shellyharry/post/Dga_NOHEY3w))
+  - _Replying to: Three yellow chains, shining like they were polished for th…_
+- **shiawasemainichi5**: Thank you so much. It was a hot and humid day after the rain. There were lots of mosquitoes. My goal was to photograph various shades of green.🍃 ([link](https://www.threads.com/@shiawasemainichi5/post/DgbAphWk8ll))
+  - _Replying to: Moss on the bricks, leaves through the square holes - two w…_
+- **donbstevens**: I’ve known the street for many years. The sculpture is relatively new. ([link](https://www.threads.com/@donbstevens/post/DgbDJVHkdgE))
+  - _Replying to: Diamonds on Argyle Street - the mirrors caught the sky and …_
+- **sothisisfatboi**: Just came upon the scene 🥳 ([link](https://www.threads.com/@sothisisfatboi/post/DgbV8XUkdGY))
+  - _Replying to: A turtle paddling through a whole sea of ripples - the wate…_
+- **dustbunnyinvasion**: I just stood there in amazement! ([link](https://www.threads.com/@dustbunnyinvasion/post/DgbKikkCexb))
+  - _Replying to: A giant ball made of nothing but triangles - Epcot's golf b…_
+- **bumpy120**: This is the municipal building in Valletta Malta. ([link](https://www.threads.com/@bumpy120/post/DgbWfLclZwN))
+  - _Replying to: Stone carved into zigzags and teeth, with blue windows hidi…_
+- **kidsdrs**: One of the Temples in Holyland. ([link](https://www.threads.com/@kidsdrs/post/DgbGx9pGJSj))
+  - Photo: Description: Three people are in an indoor space with tiled floors and a central altar; an older woman stands centrally, flanked by two others, one of whom is taking a photo. Photograph read: The image is taken from a slightly elevated angle, with even, diffuse indoor lighting. The composition centers the older woman, while the others are positioned to her left and right. The floor has mosaic patterns, and the altar is draped with a cloth and flanked by pillars. No visible lens distortion or color aberration is present. Photo type: Documentary
+  - _Replying to: An ancient floor, and the knot just keeps looping - diamond…_
+- **bendlesmaid269**: No, it was part of a winter sculpture event, at a local Garden and Grounds near to where I live, called RHS Rosemoor It’s actually a fish pond ([link](https://www.threads.com/@bendlesmaid269/post/Dga_2TqEVBx))
+  - _Replying to: A drain cover turned into a mandala - rings and curls, set …_
+- **peteshone**: Only as a photograph ([link](https://www.threads.com/@peteshone/post/DgbGl1FCEhT))
+  - _Replying to: A rug from Bukhara, and every inch of it patterned - a meda…_
+- **onehat62**: It’s on Brighton Beach Uk ([link](https://www.threads.com/@onehat62/post/DgbXUOoCE12))
+  - _Replying to: A circle of posts, each one throwing a long shadow, and the…_
+- **friendlyvonne**:  ([link](https://www.threads.com/@friendlyvonne/post/DgbAyo7k0ne))
+  - Photo: Description: A pyramid of silver-colored ingots is displayed on a metallic base, with red-lit shelves of gold-colored ingots to the left and a carved stone panel behind the pyramid. Photograph read: The image is taken from a slightly low angle, with even indoor lighting. The pyramid and shelves are in focus, and the background wall and floor have clear texture. The red lighting on the shelves creates a strong contrast with the neutral tones of the pyramid and wall. Photo type: Commercial interior
+  - _Replying to: Silver ingots stacked like a wall of little smiles - row af…_
+- **pattykl**: Colegiata de Santa Juliana. Santillana del Mar. Spain. ([link](https://www.threads.com/@pattykl/post/DgbEB3fn8hA))
+  - _Replying to: Arch after arch, and the shadows striping the floor in betw…_
+- **photodosantos**: The last one was the one that held my attention the most. ([link](https://www.threads.com/@photodosantos/post/DgbIT-ijTTA))
+  - _Replying to: Three patterns in one post - light slits, striped shadows, …_
+- **seaver2000**: No counting just enjoyment. ([link](https://www.threads.com/@seaver2000/post/DgbBD2uEeiv))
+  - _Replying to: Window after window, green and grey, and not two alike. I t…_
+- **floresgeo_t**: Hey, yes is one of my terrace chairs. It was just spontaneous impulse to take a picture, and that’s the result. 🙌🏼☺️ ([link](https://www.threads.com/@floresgeo_t/post/DgbJEtfn-gv))
+  - _Replying to: A chair back made of diamonds and curls, with the whole gar…_
+- **mapletreephotography_wpm**: Slow shutter, moving my canon R6 Mar II from right to left with an orbit… ([link](https://www.threads.com/@mapletreephotography_wpm/post/DgbAPmeEVfY))
+  - _Replying to: Blinds bending and streaking across the frame, with a ribbo…_
+- **natazlody**: 😁 i saw only 1 building like this... felt like being back to school for Geometry class... 🤣 ([link](https://www.threads.com/@natazlody/post/Dga_ixIDFhf))
+  - _Replying to: Round windows, square windows, white balconies marching dow…_
+- **aryn.fritz**: This pattern takes up the entire wall of a local subway station ([link](https://www.threads.com/@aryn.fritz/post/Dga_5Y9IDKw))
+  - _Replying to: Scales on scales, teal and red, behind a dark grid - a whol…_
+- **tallymountain**: I think it came from Turkey. ([link](https://www.threads.com/@tallymountain/post/DgbKSvfkhhZ))
+  - _Replying to: A spiral of frilly little sutures, polished to a shine and …_
+- **kimspettel**: Hamilton ohio YMCA 1914 ([link](https://www.threads.com/@kimspettel/post/DgaoISkGYg3))
+  - _Replying to: (photo reply, no text)_
+- **cordazone**: This was in Little Italy in San Diego, Ca. A little fish restaurant in that area. ([link](https://www.threads.com/@cordazone/post/DgbBK5Ckk54))
+  - _Replying to: A whole wall of little grins, row after row. Where did you …_
+- **globetoppers**: Thanks for your commitment to photography & all your support & encouragement. ([link](https://www.threads.com/@globetoppers/post/Dgb2q_qFmCh))
+  - _Replying to: Every day paid off. Thanks for sharing it._
+- **glendagh25**: They were not planted by me. I don't know if the previous owners of my house or the birds planted them, but they are perennials. ([link](https://www.threads.com/@glendagh25/post/DgbAh8Pjy89))
+  - _Replying to: A chain-link fence doing its diamond thing, with morning gl…_
+- **bojonvelvet2.0**: Yup. It’s near the Lincoln Park Zoo in Chicago. ([link](https://www.threads.com/@bojonvelvet2.0/post/DgbHYLlAGMU))
+  - Photo: Description: A pond with two geese standing on a submerged log, foregrounded by lush green vegetation and a wooden walkway. Behind them, a large, curved, ribbed architectural structure with a light-colored, segmented roof is partially obscured by trees, with urban buildings visible in the distant background. Photograph read: The image is taken in bright daylight with clear visibility of the pond surface, birds, and foreground vegetation. The architectural structure is well-lit and discernible, though partially veiled by foliage. The composition layers the pond, walkway, and structure, with no apparent motion blur or focus issues. Photo type: Documentary
+  - _Replying to: Wood woven into diamonds, glowing in the sun like a lantern…_
+- **dianelynnturnbull**: Once again...no idea. ([link](https://www.threads.com/@dianelynnturnbull/post/Dga_xVlEleu))
+  - _Replying to: Wet, dark, and hanging in a neat little row - nature's own …_
+- **mousetriptravel**: I stopped to stare…and eat. ([link](https://www.threads.com/@mousetriptravel/post/Dga_uTKm5Xn))
+  - _Replying to: A curving wall of iridescent tiles and oval windows, changi…_
+- **ramh62**: Hello, this is the restaurant of a small and very nice boutique hotel in the walled old city of Cartagena, Colombia. ([link](https://www.threads.com/@ramh62/post/DgbJ55KEc8r))
+  - _Replying to: Table after table, chair after chair, all the way down to t…_
+- **wrj_arts**:  ([link](https://www.threads.com/@wrj_arts/post/DgafbpckQ6W))
+  - Photo: Description: The photograph shows the entrance to a large industrial-style building at night, featuring exposed metal beams, hanging lights, and a chain-link gate. A banner for the “Mall City Museum” is visible suspended from the ceiling. Photograph read: The image is illuminated by artificial lights, including overhead fixtures and string lights, creating a warm, low-contrast scene. The composition is symmetrical, centered on the gate leading into the building. The rendering is clear enough to discern structural details and signage, though some areas are dimly lit. Photo type: Industrial interior
+- **perrywlamarche**: It’s filled with great art - Museo Soumaya in Mexico City. ([link](https://www.threads.com/@perrywlamarche/post/DgbXTTwG0Ph))
+  - _Replying to: A whole building dressed in honeycomb, and the curve bends …_
+- **londonlightcreative**: I lined up the frame and hoped someone wearing something striped would come by and then they did! Paul ([link](https://www.threads.com/@londonlightcreative/post/DgbIWsNAE_x))
+  - _Replying to: I think the stripes found each other - her sweater, the pla…_
+- **chinlibam**:  ([link](https://www.threads.com/@chinlibam/post/Dga3KrXkXFZ))
+  - Photo: Description: The image shows a narrow, stone-lined passageway with repeating arched openings receding into the distance, leading to a bright, overexposed exit. Photograph read: The composition is a linear perspective shot through a series of arches, with strong contrast between the dark, textured stone and the bright, washed-out background. Lighting is direct and harsh, creating sharp shadows on the floor and walls. The rendering is clear in the foreground and midground, with visible stone texture and tile patterns, but the far end is completely overexposed. Photo type: Architectural
+    - Watch-outs: - The distant exit is overexposed, rendering details indiscernible. - The far end of the passageway is completely white, obscuring any structural or environmental features beyond.
+  - _Replying to: (photo reply, no text)_
+- **adam.allgood.1**:  ([link](https://www.threads.com/@adam.allgood.1/post/DgalH70GZ_l))
+  - Photo: Description: A black-and-white photograph captures a spiral staircase from a low-angle, downward perspective, with visible railings, steps, and central lighting fixtures. Photograph read: The composition is symmetrical and radial, with strong contrast between light and shadow. The staircase spirals inward, converging toward a central point. Lighting is provided by cylindrical fixtures with circular heads, casting bright spots. The rendering is sharp, with clear edges and defined textures on the staircase surfaces. Photo type: Architectural
+  - _Replying to: (photo reply, no text)_
+- **medium.gords7**: Sure, here are a few more photos of the bathhouse: ceiling of the same room as the flooring above, tub and shower; stained glass window in the hallway; the gymnasium. It’s a fascinating place! Well worth a visit. ￼ ([link](https://www.threads.com/@medium.gords7/post/DgazjYCkkvF))
+  - Photo: Description: The photograph shows a stained-glass ceiling with a geometric grid pattern, featuring decorative floral and classical motifs at the corners and along the edges, viewed from below. Photograph read: The composition is centered on the ceiling, with even illumination from the glass. The rendering is clear, showing the grid lines and colored glass segments distinctly. The edges of the ceiling are framed by architectural molding. Photo type: Architectural
+  - Photo: Description: The photograph shows a large, curved, tiled bathtub with green and white mosaic patterns, situated in a tiled room with windows and industrial plumbing fixtures. A towel with "FORDYCE BATH" printed in orange hangs on the tub’s edge, and a sign nearby describes the tub’s historical context. Photograph read: The image is evenly lit by natural light from windows, with no visible signs of underexposure or overexposure. The composition is straightforward, capturing the tub and its surroundings without distortion or motion blur. The rendering preserves fine details of the tilework and fixtures. Photo type: Documentary
+  - Photo: Description: The photograph shows a vintage-style shower enclosure with multiple chrome showerheads and pipes mounted on a curved metal frame, set against tiled walls and a hexagonal-tiled floor. Photograph read: The image is taken from a slightly angled perspective inside the shower, with even, diffuse indoor lighting. The composition is straightforward, capturing the shower’s structure and surrounding tiles without visible distortion or motion blur. Photo type: Documentary
+  - Photo: Description: A pair of tall, narrow stained-glass doors with a landscape scene depicting trees, hills, and flowers, set within a light-colored frame against a plain wall. Photograph read: The image is evenly lit, with the stained glass appearing bright and colorful. The composition is vertical, with the doors occupying most of the frame. The glass panels are divided by dark lead lines, and the scene is rendered in segmented, colorful panels. Photo type: Artistic
+  - Photo: Description: The photograph shows an empty, historic gymnasium with high wooden-beamed ceilings, hanging gymnastic rings, ropes, and vintage exercise equipment on a polished wooden floor, with large windows along the walls. Photograph read: The image is taken from a central viewpoint, capturing the room’s symmetry and height. Natural light enters through windows on both sides, illuminating the space evenly. The rendering is clear, with visible textures on wood, metal, and rope, and no apparent distortion or color aberration. Photo type: Archival documentation
+  - _Replying to: A bathhouse with a second life, and a floor worth the visit…_
+- **patteeshelia**: They were all several years apart ([link](https://www.threads.com/@patteeshelia/post/DgaklyIEbvU))
+  - _Replying to: The semi_
+- **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/DgahGzfnWKu))
+  - Photo: Description: The photograph shows two modern high-rise buildings with reflective glass facades against a clear blue sky, with a single white cloud visible. The left building has a diagonal pattern of reflections, while the right building features a grid of windows with alternating white and blue-tinted panes. Photograph read: The composition is framed vertically, with the buildings occupying the left and right sides, leaving a narrow central gap of sky. Lighting is bright and direct, casting sharp reflections and highlights on the glass surfaces. The rendering is crisp, with no visible motion blur or chromatic aberration. Photo type: Architectural
+  - _Replying to: Two buildings, one wearing the other's reflection - where d…_
 
 ### Left Behind Friday favorites 🏆 5 left-behinds that stopped … ([thread](https://www.threads.com/@saars.foto/post/DgRxb2aHEB4))
 - **fabienne_journey**: Congrats everyone, I will definitely try to do better. ([link](https://www.threads.com/@fabienne_journey/post/DgR7MpQDr_7))
 - **2killamockingbird**: Fantastic collection ,great choice Saars.... ([link](https://www.threads.com/@2killamockingbird/post/DgR0uc1gAva))
-
-### Left Behind Friday 🧤 Today's prompt is the things we leave … ([thread](https://www.threads.com/@saars.foto/post/DgP8qvEFPRT))
-- **formerly_geemanp**:  ([link](https://www.threads.com/@formerly_geemanp/post/DgSj_2AkVNt))
-  - Photo: Description: A pair of eyeglasses with water droplets on the lenses rests on a dark wooden surface, with a blurred background of autumnal foliage and a path. Photograph read: The image has a shallow depth of field, with the glasses in focus and the background heavily blurred. Lighting is even and diffused, suggesting overcast conditions. The rendering preserves texture on the wood and lens droplets, but lacks sharpness in the background. Photo type: Still life
-- **sherriebcrow**: Doll’s Head Trail, Constitution Lakes, Atlanta. ([link](https://www.threads.com/@sherriebcrow/post/DgSgnYGIWnK))
-  - Photo: Description: A weathered doll with matted hair and an orange ribbon around its neck leans against a tree trunk, with a pink plastic toy phone resting on a fallen log nearby; the background consists of dense green foliage and tree trunks. Photograph read: The image is taken in natural daylight with visible texture in the tree bark and foliage. The doll and phone are in focus, though the image has a slightly soft resolution. Lighting is even, with no obvious shadows or overexposure. Photo type: Documentary
-- **favourite_pics_by_katie**: This was taken at Herculaneum, Italy. One of many victims of the eruption of Vesuvius in 79BCE. ([link](https://www.threads.com/@favourite_pics_by_katie/post/DgShUHtjquE))
-  - _Replying to: That grin has waited a long time to be found. Was this an e…_
-- **vernspics**: Great shot.. As usual ([link](https://www.threads.com/@vernspics/post/DgU_r46m4Ql))
-  - _Replying to: (photo reply, no text)_
-- **ulrike6417**: Ich denke, ein Baby hat es verloren, und jemand hat es dort hingehängt! ([link](https://www.threads.com/@ulrike6417/post/DgRl-NHAKU7))
-  - _Replying to: Hung on the branch like a tiny trophy - was it left there o…_
-- **hummingbird411**: Anytime! I appreciate the prompts. They not only remind me of photos I already have, but inspire me for future shots! ([link](https://www.threads.com/@hummingbird411/post/DgShmYwG4mY))
-  - _Replying to: Oddities are the best kind of find. Thanks for sharing this…_
-- **moshicamera**: a huji date stamp on two lonely drinks is peak time capsule 📸 do you shoot everything on huji or just the chill moments? ([link](https://www.threads.com/@moshicamera/post/DgSoEtNJRR5))
-  - _Replying to: (photo reply, no text)_
-- **krsamae**: I use it often, mostly in chill moments. ([link](https://www.threads.com/@krsamae/post/DgSq_6rEUKI))
-  - Photo: Description: A round, golden-brown tart with layered, caramelized apple slices sits on a white plate. In the background, multiple glassware items, including water glasses and wine glasses, are arranged on a table with a patterned tablecloth. Photograph read: The image is taken from a slightly elevated angle, with strong directional lighting casting highlights and shadows across the tart and tableware. The plate has a faint red monogram and a vertical date stamp on its left edge. The image exhibits a noticeable color cast, particularly in the background, and some lens flare or chromatic aberration is visible around the glass rims. Photo type: Candid restaurant food photography
-    - Watch-outs: - The plate’s edge and the date stamp are partially obscured by glare and overexposure, reducing legibility. - Background glassware is slightly out of focus, reducing sharpness and detail compared to the main subject.
-  - Photo: Description: A circular, fringed lampshade made of light-brown, fibrous material hangs from a ceiling, with a central bulb emitting light. The background shows a blurred ceiling surface and a vertical color gradient on the left. Photograph read: The image is taken from a low angle looking upward, with the lampshade centered. Lighting is warm and directional, casting highlights on the fringes. The image exhibits a noticeable motion blur or soft focus, particularly in the background and fringes. A vertical color gradient with red, orange, and yellow tones is visible on the left edge. Photo type: Artistic
-    - Watch-outs: Motion blur affects the fringes and background, reducing fine detail. The vertical gradient on the left obscures the left edge of the lampshade and adjacent area, making it difficult to discern texture or context.
-  - Photo: Description: A tree with white blossoms fills the lower-left to center of the frame, set against a sky that transitions from deep blue to magenta at the top. Photograph read: The blossoms are in sharp focus relative to the background, which includes a gradient sky and faint wisps of cloud. The image exhibits a noticeable chromatic aberration artifact, particularly along the edges of the blossoms and branches, with color fringing visible. The overall rendering has a stylized, saturated color palette. Photo type: Stylized
-    - Watch-outs: Chromatic fringing is visible along the edges of the blossoms and branches, affecting clarity. The upper sky area shows a smooth gradient with no discernible texture or detail.
-  - Photo: Description: A hanging lantern emits light against a dark night sky, surrounded by tree branches and leaves. Below, blurred lights suggest a distant structure or pathway. Photograph read: The lantern is the primary illuminated subject, casting a warm glow on surrounding foliage. The background contains indistinct, colorful lights. A digital timestamp is visible in the lower right corner. The image exhibits motion blur and a noticeable chromatic aberration artifact. Photo type: Night photography with motion blur
-    - Watch-outs: Motion blur affects the entire image, obscuring fine detail in the lantern and foliage. Chromatic aberration is visible as a purple fringing artifact near the lantern’s light source.
-  - _Replying to: a huji date stamp on two lonely drinks is peak time capsule…_
-- **ben.bennion**:  ([link](https://www.threads.com/@ben.bennion/post/DgQrz1wAshp))
-  - Photo: Description: An elderly woman with short, light-colored hair stands on a pebble beach, holding two smooth, rounded stones, with the sea and a cloudy sky in the background. Photograph read: The image is evenly lit under an overcast sky, with no visible shadows or high-contrast areas. The subject is in focus, and the background shows a shallow depth of field, blurring the distant shoreline and sea. The rendering is clean, with no visible digital artifacts or motion blur. Photo type: Portrait
-  - _Replying to: I photographed my mother holding one and made her put it ba…_
-- **anto_acz**:  ([link](https://www.threads.com/@anto_acz/post/DgQRf3sEZId))
-  - Photo: Description: A small pink crocheted toy, resembling a pig or rabbit, sits on the slats of a green park bench. The bench has a metal armrest and is positioned on grass with some scattered weeds and dirt at the base. Photograph read: The image is taken from a low angle, focusing on the bench and toy. Lighting is even and natural, suggesting daylight. The composition uses diagonal lines from the bench slats, with the toy as a central point of interest. The background grass is in focus but less detailed than the bench. Photo type: Documentary
-  - Photo: Description: A photograph of a young child with light hair and a red garment is wedged in a narrow crevice between large, rough-textured rocks. Small green plants are visible near the photo. Photograph read: The image is taken from a slightly elevated angle, with bright, direct sunlight casting strong shadows in the crevice. The photo’s edges are slightly curled and partially obscured by rock and vegetation. The rendering is flat, with no visible lens distortion or chromatic aberration. Photo type: Documentary
-    - Watch-outs: The photo is partially obscured by rock and vegetation, limiting visibility of the child’s facial features. The crevice’s shadows and the photo’s position cause partial loss of detail on the child’s face and clothing.
-- **susanrutledge**:  ([link](https://www.threads.com/@susanrutledge/post/DgQG36UGn8d))
-  - Photo: Description: Two green propane tanks with black caps sit on concrete pads outdoors, adjacent to a dark brown building wall and bare-branched shrubs, under bright daylight. Photograph read: The image is taken in direct sunlight, casting sharp shadows. The tanks and surrounding gravel are in clear focus, with no visible motion blur or focus falloff. The composition is straightforward, with the tanks centered in the frame and the building and shrubs forming a simple backdrop. Photo type: Documentary
-- **hilkatze**:  ([link](https://www.threads.com/@hilkatze/post/DgQEN9KkSIv))
-  - Photo: Description: A skier in a bright orange jacket and helmet navigates a slalom course marked by blue and red poles on a snowy slope, with dense evergreen forests and a mountain range in the background under clear blue skies. Photograph read: The image is taken from a slightly elevated angle, capturing the skier mid-turn. Lighting is bright and direct, casting clear shadows. The snow surface shows tracks and some texture, while the background is sharply defined. The skier’s motion is evident from the slight blur of poles and skis. Photo type: Action sports
-- **eleanorangelaholohan**: When in Pizzo, I pass it on my walk down to the Piazza ([link](https://www.threads.com/@eleanorangelaholohan/post/DgQJRu1gkch))
-  - _Replying to: A whole house, left at the end of a narrow alley with its s…_
-- **debbiedunlap79**: Thank you Saar for liking it 😁 ([link](https://www.threads.com/@debbiedunlap79/post/DgQXKznFY7V))
-  - _Replying to: A happy accident, and a keeper. Thanks for telling the stor…_
-- **grantpickup62**: You are welcome 😁 ([link](https://www.threads.com/@grantpickup62/post/DgQJ8nHDivT))
-  - _Replying to: That little story stays with the photo now. Thanks for shar…_
-- **judyparsons7**:  ([link](https://www.threads.com/@judyparsons7/post/DgP9XJGlr0T))
-  - Photo: Description: The image shows a close-up of tangled, pale, fibrous plant material, with a small, round, brownish object partially obscured among the strands. Some darker green leaves and stems are visible in the background. Photograph read: The composition is dense with overlapping strands, creating a cluttered visual field. Lighting is uneven, with some areas brightly illuminated and others in shadow, suggesting an outdoor or ambient light source. The image lacks sharpness, with no discernible focal plane. Photo type: Unclear
-    - Watch-outs: - The main subject (the round object) is partially obscured by the fibrous material, making its features indistinct. - The overall image exhibits soft focus, reducing the visibility of fine texture and detail across the entire frame.
-- **2killamockingbird**: It's my pleasure ([link](https://www.threads.com/@2killamockingbird/post/DgQBnZqANDj))
-  - _Replying to: For someone, then - a chair with a job still ahead of it. T…_
-
-### Gathered Thursday favorites 🏆 5 gatherings that stopped my … ([thread](https://www.threads.com/@saars.foto/post/DgPKcU6G8zB))
-- **2killamockingbird**: My pleasure Saars 🙏 ([link](https://www.threads.com/@2killamockingbird/post/DgQIFtFAE-P))
-  - _Replying to: Thank you Dee!_
 
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (5)
+## Needs Like (10)
 
-### Left Behind Friday 🧤 Today's prompt is the things we leave … ([thread](https://www.threads.com/@saars.foto/post/DgP8qvEFPRT))
-- karen_osato_photography: Thanks Vern ([link](https://www.threads.com/@karen_osato_photography/post/DgVDyjJmy9d))
-- scott6666a: Thank you ([link](https://www.threads.com/@scott6666a/post/DgRG5Aqmq86))
-- tiffany.art2020: Nature’s microcosm! ([link](https://www.threads.com/@tiffany.art2020/post/DgQULbeG6vG))
-- kidsdrs: From visit. ([link](https://www.threads.com/@kidsdrs/post/DgQQ6B5mHkI))
-
-### Gathered Thursday favorites 🏆 5 gatherings that stopped my … ([thread](https://www.threads.com/@saars.foto/post/DgPKcU6G8zB))
-- wj.fox: Thank you ([link](https://www.threads.com/@wj.fox/post/DgPvRfMHLyN))
+### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- micoias:  ([link](https://www.threads.com/@micoias/post/Dga_K9wDQaj))
+- ladyelyza: Wow! ([link](https://www.threads.com/@ladyelyza/post/Dgav3XmkXeh))
+- globetoppers: (fibonacci sequence) ([link](https://www.threads.com/@globetoppers/post/DgbN4V-ABdl))
+- dustbunnyinvasion: I love this!! ([link](https://www.threads.com/@dustbunnyinvasion/post/Dga0mLYCc5d))
+- nitisharma2086: Wow! ([link](https://www.threads.com/@nitisharma2086/post/DgbeIm4IxLl))
+- patteeshelia: Thank you ([link](https://www.threads.com/@patteeshelia/post/DgbLvTgEYji))
+- pattykl: 🫶🏻🫶🏻🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatmA4kmsW))
+- steve.cozort: Jacksonville Florida ([link](https://www.threads.com/@steve.cozort/post/DgaiA2Vneyk))
+- pattykl: 😳😳😳😳😳🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatkDAEh00))
+- kes_ward: 😊😊😊🙏🙏🙏 ([link](https://www.threads.com/@kes_ward/post/DgayPgHjRAq))
 
