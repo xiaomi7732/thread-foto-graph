@@ -2,7 +2,7 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, description
+## Topic: photograph, photo, read, type
 
 - **Thread** [18020059412973397](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle’s engraved text and surface texture are legible. Photo type: Macro
@@ -197,6 +197,10 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Photo: Description: A lone figure walks down a long, symmetrical corridor with a highly geometric, angular ceiling and walls, rendered in black and white. Photograph read: The composition is linear, with strong leading lines converging toward a distant doorway. Lighting is high-contrast, with bright reflections on the glossy floor and deep shadows in the recesses. The rendering is sharp in the structural elements, but the figure is a silhouette with no discernible facial or clothing detail. Photo type: Architectural
     - Reply by saars.foto: That ceiling does all the work - louvers fanning out in every direction, and one lone figure walking the line. Did you catch him mid-stride, or did he just belong there? ([link](https://www.threads.com/@saars.foto/post/DgcyorzFAnY))
       - **[NEEDS REPLY]** Reply by florian.tuffskull: No he was just walking infront of us… just luck for me ([link](https://www.threads.com/@florian.tuffskull/post/DgcyugaB7-j))
+  - Reply by clarygrace1:  ([link](https://www.threads.com/@clarygrace1/post/Dgb8x7sJT_p))
+    - Photo: Description: The photograph shows the interior of a large circular dome, featuring a central oculus and concentric geometric patterns of recessed panels. A bright circular light source is visible through the oculus, and a second, warmer light fixture hangs below it. Photograph read: The image is taken from a low angle looking upward, emphasizing the dome’s radial symmetry. Lighting is dominated by the bright oculus and the hanging light, creating strong contrast and casting shadows within the paneling. The dome’s surface shows clear texture and depth, with no visible signs of motion blur or focus issues. Photo type: Architectural
+    - Reply by saars.foto: All those coffers circling down to one bright eye, and the sun dropping straight through it. Did you time it for the light, or just get lucky? ([link](https://www.threads.com/@saars.foto/post/DgcymSVkTEa))
+      - **[NEEDS REPLY]** Reply by clarygrace1: Just a lucky lady… ([link](https://www.threads.com/@clarygrace1/post/DgdO26Wo-e9))
   - Reply by thomasjbroich:  ([link](https://www.threads.com/@thomasjbroich/post/Dgb0zGWEVvo))
     - Photo: Description: A framed artwork composed of a grid of colored circles on a teal background, enclosed by a bright yellow frame and mounted on a plain wall. Photograph read: The image is evenly lit with no visible shadows or highlights indicating directional light. The composition is centered, with the frame and artwork occupying most of the frame. The rendering is clear enough to distinguish individual circles and grid lines, though some circles are small and closely spaced. Photo type: Still life
     - Reply by saars.foto: A grid of colored dots on teal, each one a different size - and that yellow frame is doing half the work. Did you make this one, or find it hanging somewhere? ([link](https://www.threads.com/@saars.foto/post/Dgb6cirkXpQ))
@@ -451,4 +455,4 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     _(+3 more replies already answered under this, see archive)_
     - **[NEEDS LIKE]** Reply by pattykl: 😳😳😳😳😳🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatkDAEh00))
       - **[NEEDS LIKE]** Reply by kes_ward: 😊😊😊🙏🙏🙏 ([link](https://www.threads.com/@kes_ward/post/DgayPgHjRAq))
-  _(+306 more replies elsewhere in this thread already answered, see [full thread](threads/18347169409276680.md))_
+  _(+304 more replies elsewhere in this thread already answered, see [full thread](threads/18347169409276680.md))_
