@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (67)
+## Needs Reply (68)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -18,6 +18,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **kristinakeilig**:  ([link](https://www.threads.com/@kristinakeilig/post/DgchttfAF2m))
+  - Photo: Description: The photograph shows a close-up of a uniformly woven, deep red material with a consistent grid pattern, likely synthetic or plastic, set against a blurred, indistinct background. Photograph read: The image is a tightly framed macro shot with even, diffuse lighting that highlights the texture and repeating pattern of the weave. The background is out of focus, showing muted tones of beige and light blue, suggesting a shallow depth of field. The surface appears smooth and uniformly colored without visible scratches or irregularities. Photo type: Macro texture
+  - Photo: Description: The image shows a view through a dark, grid-like mesh, revealing glimpses of red fabric with white trim and a wooden floor with light-colored planks and thin lines. Photograph read: The composition is framed by the mesh, creating a pattern of circular and square apertures. Lighting is diffuse and even, with no strong directional highlights or shadows. The rendering is soft, with some areas slightly out of focus, particularly in the foreground mesh. Photo type: Close-up
+    - Watch-outs: The foreground mesh obscures the entire field of view, preventing clear identification of the subject beyond the visible apertures. The mesh’s dark, uniform texture reduces contrast and detail in the foreground, making it difficult to discern the mesh’s structure or the depth of the scene.
 - **wandering_wikitraveller**:  ([link](https://www.threads.com/@wandering_wikitraveller/post/DgcgLiAiMc7))
   - Photo: Description: The photograph shows a long, arched corridor with a complex, vaulted ceiling composed of intersecting stone ribs and brickwork, supported by ornate columns; the floor is tiled and reflects some light. Photograph read: The image is in black and white, with strong contrast between deep shadows and bright highlights. The perspective is low-angle, emphasizing the vaulted ceiling and receding columns. The ceiling’s geometric patterns are visible, but the image lacks fine detail in the darker areas. The floor shows reflections, suggesting a polished surface. Photo type: Architectural
     - Watch-outs: - The ceiling’s structural ribs and joints are partially obscured by shadow, reducing visibility of their precise geometry in the upper half of the frame. - The left wall features dark, indistinct panels and a window with a textured surface, making fine details unreadable.
