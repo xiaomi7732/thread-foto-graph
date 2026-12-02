@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (60)
+## Needs Reply (61)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -18,6 +18,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **jpkittycat**:  ([link](https://www.threads.com/@jpkittycat/post/DgcXdjkE3jc))
+  - Photo: Description: The photograph shows the stone facade of a building with traditional wooden-framed windows, including one with a visible "民宿" (homestay) sign. A staircase is visible to the right, and greenery is in the background under a partly cloudy sky. Photograph read: The image is taken at eye level, with even, natural daylight illuminating the scene. The stone texture and window frames are clearly visible, and the sign is legible. The composition is straightforward, with no visible distortion or motion blur. Photo type: Documentary
+  - Photo: Description: A black-and-white photograph shows a traditional Japanese-style storefront with a curved eave, displaying merchandise through a glass window, with pedestrians walking along a paved street in the background. Photograph read: The image is rendered in monochrome with high contrast between light and shadow. The composition is angled upward, emphasizing the building’s architecture. Lighting appears to be natural daylight, casting distinct shadows on the pavement and building facade. Visible details include overhead wires, a security camera, and signage with Japanese characters. Photo type: Architectural
 - **harriontheroad**: Old oil storage tank Helsinki 🇫🇮 ([link](https://www.threads.com/@harriontheroad/post/DgcSeLACOJV))
   - Photo: Description: The image shows an interior space with a curved, dark wall covered in rows of glowing lights, and several indistinct human figures standing in the foreground. Photograph read: The scene is dimly lit, with the primary illumination coming from the wall-mounted lights. The composition is dominated by the curved wall and the lights, while the foreground figures are silhouetted. The image exhibits low contrast and visible grain. Photo type: Low-light indoor
     - Watch-outs: The foreground figures are indistinct silhouettes with no discernible features. The wall’s surface, while illuminated, lacks sharp detail due to the overall low-light conditions and grain.
