@@ -4,16 +4,18 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (60)
+## Needs Reply (62)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **dustbunnyinvasion**:  ([link](https://www.threads.com/@dustbunnyinvasion/post/Dgc5_51ka1v))
+  - Photo: Description: The image shows numerous water droplets on a transparent surface, viewed from the inside, with a blue sky and clouds visible through the droplets. Photograph read: The droplets are distributed across the frame, varying in size and shape, with some merging or elongated. The background sky is visible through the droplets, showing a gradient from lighter to deeper blue. The lighting appears diffuse, with no harsh shadows or highlights on the droplets themselves. Photo type: Macro
+- **mannydr**:  ([link](https://www.threads.com/@mannydr/post/Dgc5hDGE9Ju))
+  - Photo: Description: The image shows a rainy urban street at night, viewed through a wet surface, with blurred foreground droplets and silhouettes of pedestrians holding umbrellas, illuminated by streetlights and vehicle lights. Photograph read: The composition is dominated by bokeh from raindrops in the foreground, with midground subjects rendered as indistinct silhouettes. Lighting is artificial and diffused, creating reflections on wet pavement. Rendering is characterized by soft focus and low contrast in the main subject area. Photo type: Urban night scene with foreground bokeh
+    - Watch-outs: Foreground raindrops obscure the entire image, reducing visibility of the street and subjects. Silhouettes of pedestrians are indistinct due to lack of detail and low contrast.
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/Dgc5WPMAIcA))
   - Photo: Description: A dark purple, bell-shaped flower, likely a campanula, is shown against a plain, light gray background, with water droplets clinging to its surface and stem. Photograph read: The subject is centered and in focus, with even, diffused lighting that minimizes shadows. The water droplets are visible as distinct, rounded shapes on the petals and stem. The background is uniformly out of focus, creating a soft, non-distracting backdrop. Photo type: Macro
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgc5UcLG2SM))
   - Photo: Description: A close-up view of a spiderweb strung across a patch of earth and debris, with numerous dewdrops clinging to the threads; the background consists of soil, twigs, and organic matter. Photograph read: The image is a macro shot with shallow depth of field, focusing on the web and droplets; lighting is diffuse and even, with no harsh shadows or highlights; the rendering preserves the web’s fine threads and the spherical shapes of the droplets, though some background elements are out of focus. Photo type: Macro
-- **clmharper**: You choose . Who is wetter, fish or man? ([link](https://www.threads.com/@clmharper/post/Dgc4X85G9jl))
-  - Photo: Description: A man with tattoos and sunglasses stands in shallow, clear water, gesturing toward a dolphin swimming beside him; a child is partially visible in the background. Photograph read: The image is taken in bright daylight with natural water surface reflections; the dolphin and man are in focus, though the water’s surface ripples create motion blur. The child is out of focus and partially submerged. Photo type: Natural
-    - Watch-outs: - The child in the background is partially submerged and out of focus, obscuring identifiable features. - Surface ripples and reflections in the water reduce clarity of the dolphin’s skin texture and the man’s facial features.
 - **silmarillioncollector**: Thanks! It was still raining very lightly. ([link](https://www.threads.com/@silmarillioncollector/post/Dgc5CuPCHk_))
   - _Replying to: I think getting that close was the right call - every vein …_
 - **2killamockingbird**: It's my pleasure and thank you 😊 ([link](https://www.threads.com/@2killamockingbird/post/Dgc4sWjgPNF))
@@ -56,6 +58,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The railing shadows stripe the whole deck, straight down to…_
 - **ulrike6417**: In einem Festspielhaus! ([link](https://www.threads.com/@ulrike6417/post/DgbnxFBDBhr))
   - _Replying to: Three rows of little lit squares glowing against the dark -…_
+- **cherylmorgan55**: In Florence Italy. The Laurentian Library. Michelangelo designed the foyer, this is the adjoining reading room . The floor is terracotta tiles. ([link](https://www.threads.com/@cherylmorgan55/post/Dgc5r84m6vE))
+  - _Replying to: Red and cream, knot after knot, all the way down the hall -…_
 - **phototripaddict**: That’s the Fenchurch building (also known as the Walkie Talkie) in the City, London ([link](https://www.threads.com/@phototripaddict/post/DgbAA0yDeAD))
   - Photo: Description: A low-angle view of a modern, curved skyscraper with a glass and metal facade, set against a cloudy sky. Photograph read: The image is in black and white, with strong contrast between the dark building and the lighter sky. The building’s architectural lines are emphasized by the angle and the monochrome rendering. The sky shows texture and variation in tone, but no distinct clouds or features are clearly defined. Photo type: Architectural
   - _Replying to: Those pale ribs bending across the dark glass - the grid st…_

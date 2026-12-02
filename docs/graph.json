@@ -10,8 +10,35 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 62,
+      "reply_count": 66,
       "replies": [
+        {
+          "username": "dustbunnyinvasion",
+          "text": "",
+          "permalink": "https://www.threads.com/@dustbunnyinvasion/post/Dgc5_51ka1v",
+          "photos": [
+            "Description: The image shows numerous water droplets on a transparent surface, viewed from the inside, with a blue sky and clouds visible through the droplets. Photograph read: The droplets are distributed across the frame, varying in size and shape, with some merging or elongated. The background sky is visible through the droplets, showing a gradient from lighter to deeper blue. The lighting appears diffuse, with no harsh shadows or highlights on the droplets themselves. Photo type: Macro"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "mannydr",
+          "text": "",
+          "permalink": "https://www.threads.com/@mannydr/post/Dgc5hDGE9Ju",
+          "photos": [
+            "Description: The image shows a rainy urban street at night, viewed through a wet surface, with blurred foreground droplets and silhouettes of pedestrians holding umbrellas, illuminated by streetlights and vehicle lights. Photograph read: The composition is dominated by bokeh from raindrops in the foreground, with midground subjects rendered as indistinct silhouettes. Lighting is artificial and diffused, creating reflections on wet pavement. Rendering is characterized by soft focus and low contrast in the main subject area. Photo type: Urban night scene with foreground bokeh"
+          ],
+          "watch_outs": [
+            "Foreground raindrops obscure the entire image, reducing visibility of the street and subjects. Silhouettes of pedestrians are indistinct due to lack of detail and low contrast."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "hannele.heikkinen",
           "text": "",
@@ -98,10 +125,21 @@
           "watch_outs": [
             "- The child in the background is partially submerged and out of focus, obscuring identifiable features. - Surface ripples and reflections in the water reduce clarity of the dolphin\u2019s skin texture and the man\u2019s facial features."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The man, no contest - the dolphin is wet for a living. That easy hand resting on its back as it glides past makes it look like an old routine. Where was this?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgc51T1lV9s",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "travel.marvin",
@@ -461,7 +499,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "d1xshooter",
+                          "text": "Truth",
+                          "permalink": "https://www.threads.com/@d1xshooter/post/Dgc5kaDlVqB",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "like",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -908,7 +957,7 @@
       "photos": [
         "Description: A close-up view of a light green perforated surface with numerous circular holes, covered in small water droplets, through which blurred outdoor elements are visible. Photograph read: The image is composed of a uniform grid of circular apertures. Lighting is even and diffused, with no harsh shadows or highlights. The surface texture and water droplets are visible, but the background seen through the holes is out of focus and indistinct. Photo type: Macro"
       ],
-      "reply_count": 524,
+      "reply_count": 525,
       "replies": [
         {
           "username": "mataherry",
@@ -2676,7 +2725,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "cherylmorgan55",
+                  "text": "In Florence Italy. The Laurentian Library. Michelangelo designed the foyer, this is the adjoining reading room . The floor is terracotta tiles.",
+                  "permalink": "https://www.threads.com/@cherylmorgan55/post/Dgc5r84m6vE",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
