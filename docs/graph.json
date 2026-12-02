@@ -10,7 +10,7 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 228,
+      "reply_count": 229,
       "replies": [
         {
           "username": "shellyharry",
@@ -899,7 +899,20 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "kaarinanlangat",
+                  "text": "She forgave me as soon as she felt dry enough to come sleep on my lap. She\u2019s a sweetheart \u2764\ufe0f. I\u2019m taking her to a cat show next Sunday and we needed to get ready \ud83d\ude0a.",
+                  "permalink": "https://www.threads.com/@kaarinanlangat/post/DgdeZ5EjZ1w",
+                  "photos": [
+                    "Description: An orange cat is viewed from behind, sitting on a textured white blanket, facing a television that displays a video player interface. Photograph read: The image is taken from a slightly elevated angle, with the cat centered in the frame. Lighting is even and ambient, likely from indoor sources, with no visible shadows or highlights indicating specific camera exposure. The television screen and surrounding furniture are in focus, but the cat\u2019s fur shows no signs of motion blur or focus issues. Photo type: Portrait"
+                  ],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -2907,8 +2920,20 @@
       "photos": [
         "Description: A close-up view of a light green perforated surface with numerous circular holes, covered in small water droplets, through which blurred outdoor elements are visible. Photograph read: The image is composed of a uniform grid of circular apertures. Lighting is even and diffused, with no harsh shadows or highlights. The surface texture and water droplets are visible, but the background seen through the holes is out of focus and indistinct. Photo type: Macro"
       ],
-      "reply_count": 533,
+      "reply_count": 534,
       "replies": [
+        {
+          "username": "meijering.jan",
+          "text": "Mirror, mirror on the wall",
+          "permalink": "https://www.threads.com/@meijering.jan/post/DgdeT9YCA4_",
+          "photos": [
+            "Description: The photograph shows a wall of circular, convex mirrors arranged in a grid, reflecting a person and surrounding architecture. The reflections are distorted due to the curved surfaces, and the scene appears to be indoors with a white wall and dark flooring. Photograph read: The composition is a close-up of a repeating pattern of mirrors. Lighting is even and diffuse, with no strong directional shadows. Reflections show clear, though warped, views of the room and exterior. The rendering is sharp within the mirror surfaces, with no visible motion blur or chromatic aberration. Photo type: Art installation"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "ingycarolustalbot",
           "text": "",

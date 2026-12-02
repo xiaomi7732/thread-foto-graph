@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (105)
+## Needs Reply (107)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **shellyharry**:  ([link](https://www.threads.com/@shellyharry/post/Dgdd7r8FYJX))
@@ -82,6 +82,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A feather on the wet ground, every barb holding its own dro…_
 - **bumpy120**: I took this whole sitting at a red light. The rain has stopped about 20 minutes before. ([link](https://www.threads.com/@bumpy120/post/DgdOXdlH_bv))
   - _Replying to: The fat drop at the end of that one stem is doing all the w…_
+- **kaarinanlangat**: She forgave me as soon as she felt dry enough to come sleep on my lap. She’s a sweetheart ❤️. I’m taking her to a cat show next Sunday and we needed to get ready 😊. ([link](https://www.threads.com/@kaarinanlangat/post/DgdeZ5EjZ1w))
+  - Photo: Description: An orange cat is viewed from behind, sitting on a textured white blanket, facing a television that displays a video player interface. Photograph read: The image is taken from a slightly elevated angle, with the cat centered in the frame. Lighting is even and ambient, likely from indoor sources, with no visible shadows or highlights indicating specific camera exposure. The television screen and surrounding furniture are in focus, but the cat’s fur shows no signs of motion blur or focus issues. Photo type: Portrait
+  - _Replying to: That look says the bath was not her idea. Is she forgiving …_
 - **soflokittykat**: As I was drinking my coffee....I used to watch the sunrise every single morning, but now I don't Because my heart is broken and I live in mourning. Those 2 words, they sound alike, but what you didn't know. The first one makes you feel like life and the second one makes you want to go. And you know where I wanna go, because my heart is hurt. But we don't make the choice when our body goes to dirt. ([link](https://www.threads.com/@soflokittykat/post/DgdJET_pVqz))
   - _Replying to: A whole chandelier strung under the camper, and every bead …_
 - **achtung_wildwechsel**: With pleasure❣️ ([link](https://www.threads.com/@achtung_wildwechsel/post/DgdH2VmiEnh))
@@ -120,6 +123,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **meijering.jan**: Mirror, mirror on the wall ([link](https://www.threads.com/@meijering.jan/post/DgdeT9YCA4_))
+  - Photo: Description: The photograph shows a wall of circular, convex mirrors arranged in a grid, reflecting a person and surrounding architecture. The reflections are distorted due to the curved surfaces, and the scene appears to be indoors with a white wall and dark flooring. Photograph read: The composition is a close-up of a repeating pattern of mirrors. Lighting is even and diffuse, with no strong directional shadows. Reflections show clear, though warped, views of the room and exterior. The rendering is sharp within the mirror surfaces, with no visible motion blur or chromatic aberration. Photo type: Art installation
 - **ingycarolustalbot**:  ([link](https://www.threads.com/@ingycarolustalbot/post/DgdFhFkiGKT))
   - Photo: Description: A railway bridge with a lattice steel superstructure spans a river, supported by stone piers, under a clear blue sky with scattered clouds; green foliage frames the foreground and riverbank. Photograph read: The image is taken from a low angle under the bridge, with natural daylight illuminating the scene. The bridge’s metalwork and stone piers are visible, and the river and distant hills are in the mid-ground. The composition is framed by foreground vegetation, with no apparent distortion or color aberration. Photo type: Documentary
 - **virginie.v.d**:  ([link](https://www.threads.com/@virginie.v.d/post/DgdCFHCiKSp))
