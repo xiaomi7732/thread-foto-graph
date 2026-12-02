@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (70)
+## Needs Reply (71)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -68,6 +68,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That spiral center is the whole show - white petals all aro…_
 - **rawelementproductions**: Honestly I didn’t. The repeating arches caught my attention. I was on an open top bus tour and just had to snap as quickly as possible ([link](https://www.threads.com/@rawelementproductions/post/DgcfPSSFXKf))
   - _Replying to: A gold seal hanging in an arcade of arches, with a second o…_
+- **pamelataylor6560**: It's a rink, at golden hour. I was walking alongside it and the light caught my eye. ([link](https://www.threads.com/@pamelataylor6560/post/Dgcojm1Gxp9))
+  - _Replying to: Golden posts, black panels, and the ice doing mirrors under…_
 - **ken.price.904**:  ([link](https://www.threads.com/@ken.price.904/post/DgbaZ2OEZvr))
   - Photo: Description: The photograph shows a modern building with a large glass facade reflecting abstract green and blue patterns, adjacent to a dark brick structure with vertical glass panels. A portion of another building is visible to the right. Photograph read: The composition is dominated by the reflective glass surface, which displays distorted, swirling patterns. Lighting appears to be natural daylight, with a clear sky visible to the right. The rendering is sharp enough to discern window grids and surface reflections, but lacks visible depth of field or motion blur. Photo type: Architectural
 - **fotogirlheather**:  ([link](https://www.threads.com/@fotogirlheather/post/DgbZVvbEVz8))
