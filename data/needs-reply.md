@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (74)
+## Needs Reply (75)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -76,6 +76,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Golden posts, black panels, and the ice doing mirrors under…_
 - **loramere**: We came for the books and got to see the world 🌎 ([link](https://www.threads.com/@loramere/post/DgcqXa0lcbp))
   - _Replying to: A whole Earth hanging under those arches, with busts standi…_
+- **soph_everafter**: It was actually at night and it was the lights from the building in front 😜 Funny story, the pattern disappeared after a while but came back a few times after that and the year after. I am wondering if it’s going to happen again this year 🤷‍♀️ ([link](https://www.threads.com/@soph_everafter/post/DgcqvO9m4YS))
+  - _Replying to: Frost ferns, branching out from one center like a firework …_
 - **ken.price.904**:  ([link](https://www.threads.com/@ken.price.904/post/DgbaZ2OEZvr))
   - Photo: Description: The photograph shows a modern building with a large glass facade reflecting abstract green and blue patterns, adjacent to a dark brick structure with vertical glass panels. A portion of another building is visible to the right. Photograph read: The composition is dominated by the reflective glass surface, which displays distorted, swirling patterns. Lighting appears to be natural daylight, with a clear sky visible to the right. The rendering is sharp enough to discern window grids and surface reflections, but lacks visible depth of field or motion blur. Photo type: Architectural
 - **fotogirlheather**:  ([link](https://www.threads.com/@fotogirlheather/post/DgbZVvbEVz8))
