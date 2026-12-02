@@ -2,7 +2,7 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, description
+## Topic: photograph, photo, read, type
 
 - **Thread** [18020059412973397](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle’s engraved text and surface texture are legible. Photo type: Macro
@@ -277,6 +277,10 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Reply by saars.foto: White boxes stacked to the sky, and the black behind them doing all the drama. I think the grid is the whole building here - what caught your eye first, the pattern or the contrast? ([link](https://www.threads.com/@saars.foto/post/Dga-kFpoA5Y))
       _(+1 more reply already answered under this, see archive)_
       - **[NEEDS REPLY]** Reply by real_snapshot_: First, I noticed the height, then the white, and finally the pattern. Thank you. ([link](https://www.threads.com/@real_snapshot_/post/DgbP-HymW7w))
+  - Reply by annes_garden_flowers: Poinsettia ([link](https://www.threads.com/@annes_garden_flowers/post/Dga3tCLE7zB))
+    - Photo: Description: The image shows a close-up view of a poinsettia plant, with large, deep red bracts framing a central cluster of small, green and yellow flower buds. Photograph read: The composition is centered on the plant’s core, with the red bracts forming a natural frame. Lighting is subdued, casting shadows in the center and highlighting the texture of the bracts. The rendering is soft, with no sharp focus on specific elements. Photo type: Macro
+    - Reply by saars.foto: All that red, and the little yellow-green heart right in the middle. Seasonal and showing off - is this one from your own garden? ([link](https://www.threads.com/@saars.foto/post/Dga-mgyHZAI))
+      - **[NEEDS REPLY]** Reply by annes_garden_flowers: No this is from a four pack of poinsettias I bought from Costco. It would be a pretty Christmas card though! ([link](https://www.threads.com/@annes_garden_flowers/post/DgdW9xDkj2U))
   - Reply by shellyharry:  ([link](https://www.threads.com/@shellyharry/post/Dga3SrokmJE))
     - Photo: Description: The photograph shows a close-up of bright yellow, glossy chains hanging vertically, with a blurred background of reddish-brown vertical elements and green foliage. Photograph read: The image is a shallow depth-of-field shot with the central chain in focus, while adjacent chains and the background are out of focus. Bright specular highlights are visible on the chain surfaces due to direct lighting. The background is softly blurred with bokeh from vertical structures and foliage. Photo type: Macro
     - Reply by saars.foto: Three yellow chains, shining like they were polished for the photo. What are they holding up? ([link](https://www.threads.com/@saars.foto/post/Dga-nrlm0nX))
@@ -480,4 +484,4 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     _(+3 more replies already answered under this, see archive)_
     - **[NEEDS LIKE]** Reply by pattykl: 😳😳😳😳😳🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatkDAEh00))
       - **[NEEDS LIKE]** Reply by kes_ward: 😊😊😊🙏🙏🙏 ([link](https://www.threads.com/@kes_ward/post/DgayPgHjRAq))
-  _(+302 more replies elsewhere in this thread already answered, see [full thread](threads/18347169409276680.md))_
+  _(+300 more replies elsewhere in this thread already answered, see [full thread](threads/18347169409276680.md))_

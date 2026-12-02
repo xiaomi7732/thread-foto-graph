@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (98)
+## Needs Reply (99)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **raijapoignand**:  ([link](https://www.threads.com/@raijapoignand/post/DgdUjYmkhdx))
@@ -156,6 +156,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rust, sky, and grass, all framed in the same circles - each…_
 - **real_snapshot_**: First, I noticed the height, then the white, and finally the pattern. Thank you. ([link](https://www.threads.com/@real_snapshot_/post/DgbP-HymW7w))
   - _Replying to: White boxes stacked to the sky, and the black behind them d…_
+- **annes_garden_flowers**: No this is from a four pack of poinsettias I bought from Costco. It would be a pretty Christmas card though! ([link](https://www.threads.com/@annes_garden_flowers/post/DgdW9xDkj2U))
+  - _Replying to: All that red, and the little yellow-green heart right in th…_
 - **shellyharry**: A swing and set of rings on a swing set in the backyard :) ([link](https://www.threads.com/@shellyharry/post/Dga_NOHEY3w))
   - _Replying to: Three yellow chains, shining like they were polished for th…_
 - **shiawasemainichi5**: Thank you so much. It was a hot and humid day after the rain. There were lots of mosquitoes. My goal was to photograph various shades of green.🍃 ([link](https://www.threads.com/@shiawasemainichi5/post/DgbAphWk8ll))
