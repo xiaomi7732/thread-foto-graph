@@ -10,8 +10,23 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 160,
+      "reply_count": 193,
       "replies": [
+        {
+          "username": "im_theresa_too",
+          "text": "",
+          "permalink": "https://www.threads.com/@im_theresa_too/post/DgdHrvXGm7F",
+          "photos": [
+            "Description: A flooded street with multiple submerged vehicles, including a white car and a dark SUV, partially visible above the waterline. A stop sign and street sign for \u201cNewbury St\u201d are standing in the water, with trees and floodwaters extending into the background. Photograph read: The image is captured under diffuse, overcast lighting, with muted tones and low contrast. The water surface reflects ambient light, and the scene is rendered with a slightly soft focus, obscuring fine details. The composition centers on the submerged traffic signs and vehicles, with no visible lens distortion or motion blur. Photo type: Documentary"
+          ],
+          "watch_outs": [
+            "- The stop sign and street sign are partially submerged, with the water level obscuring the lower portions of the signs and making text legibility uncertain. - The vehicles\u2019 details are obscured by water and distance; the white car\u2019s rear and the dark SUV\u2019s roof are the only visible parts, with no discernible markings or damage details."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "visage159",
           "text": "",
@@ -22,10 +37,21 @@
           "watch_outs": [
             "Foreground railing is in focus; background lighthouse and sea are blurred and indistinct due to atmospheric haze and shallow depth of field."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The railing beaded all over, and the sea gone soft and grey behind it. Was the mist lifting when you shot this, or settling in?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHno6FT9J",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "michelpbeaudry",
@@ -60,10 +86,21 @@
           "watch_outs": [
             "- Raindrops on the window surface obscure and distort the view, affecting clarity of the restaurant signage and menus. - Reflections and water streaks reduce legibility of text and fine details on the building facade and signage."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Istanbul through a wet bus window, and the yellow building still glowing through the drops. Did the bus keep moving, or did you get to sit with that view a while?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHTN0GCg5",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "tnakluck",
@@ -72,10 +109,21 @@
           "photos": [
             "Description: A white ibis with a long, curved beak and reddish legs stands in shallow water, creating a distinct reflection. The water surface shows ripples and scattered debris, with faint reflections of surrounding foliage. Photograph read: The image has a flat, muted color palette with low contrast. The subject is in relatively clear focus, but the overall rendering lacks sharpness and fine detail. Lighting appears diffuse, with no strong directional highlights or shadows. Photo type: Natural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That long beak and the perfect double of it in the water - the ibis looks like it is walking on its own reflection. Was it fishing, or just passing through?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHUISGAXK",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "madremyers",
@@ -84,10 +132,21 @@
           "photos": [
             "Description: The image shows a close-up of a green, flat surface covered with numerous water droplets of varying sizes, some merging into larger pools. Photograph read: The composition is a macro shot with even, diffuse lighting that highlights the texture and reflections on the water droplets. The surface appears smooth and uniform, with no discernible background elements. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A whole green field of rain, big pools and tiny beads side by side. I think the tight crop is what makes it - nothing but water on green.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHVThGnIT",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "whoissilver",
@@ -99,10 +158,32 @@
           "watch_outs": [
             "The background is completely out of focus, obscuring any contextual detail. The flower\u2019s petal edges are slightly soft, indicating limited sharpness beyond the main subject."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One orange poppy holding the rain like it was made for it, and the dark behind it doing all the framing. That one fat drop on the petal looks ready to go - did it fall while you were framing the shot?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHZrnmHxJ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": [
+                {
+                  "username": "whoissilver",
+                  "text": "No, it was like it after overnight rain.",
+                  "permalink": "https://www.threads.com/@whoissilver/post/DgdHnyokUOM",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
+            }
+          ]
         },
         {
           "username": "kelli_resende",
@@ -120,10 +201,21 @@
             "The entire image is obscured by a dense field of small, bright particles, reducing visibility of the subject\u2019s features and background. The subject\u2019s form is partially indistinct due to the overlay of particles, making facial or garment details unreadable.",
             ""
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The fountain leaves are my favorite of the four - all that orange floating on the spray. Was the park after the rain, or still in it?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHamQGBH9",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "tiffany.art2020",
@@ -135,10 +227,21 @@
           "watch_outs": [
             "The foreground table surface is wet and reflective, causing some areas to appear overexposed and losing texture detail. The background foliage is indistinct due to shallow depth of field, obscuring fine structure."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The rain coming down in sheets and the red table taking all of it. Were you under cover for this one, or out in it with the table?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHbqcmDR1",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "my_tiny_kingdom",
@@ -147,10 +250,21 @@
           "photos": [
             "Description: The image shows a close-up of green, spiky leaves, likely from a holly bush, overlaid with a fine spiderweb and numerous dew droplets. Photograph read: The composition is dense with overlapping foliage and webbing, rendered with natural lighting that highlights the glistening droplets. The rendering is sharp enough to discern individual droplets and leaf edges, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A whole jewel box strung between the holly leaves, and every bead catching the light. Did you spot the web first, or the drops?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHc4-mMhA",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "leeannee_bananee",
@@ -159,10 +273,21 @@
           "photos": [
             "Description: The image shows a close-up of green grass blades with water droplets resting on them, arranged in overlapping layers. Photograph read: The composition is dominated by intersecting grass blades, with droplets visible along one central blade. Lighting is even and diffused, illuminating the surface textures and droplets. Rendering is sharp on the foreground blade, with background blades slightly softer in focus. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A neat little row of drops, each one bigger than the last, lined up on a single blade. Did you find that one blade, or did it find you?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHeEEGNrj",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "fallriverpostman",
@@ -174,10 +299,21 @@
           "watch_outs": [
             "- The duck\u2019s eyes are small and dark, with minimal visible detail due to shallow depth of field and slight softness. - The droplet hanging from the beak is slightly overexposed, reducing contrast and obscuring fine surface texture."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Straight at the camera with a drop hanging off its beak - that stare is doing all the work. Was it coming toward you, or just drifting past?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHfFAmAqQ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "blackbeardxiii",
@@ -186,10 +322,21 @@
           "photos": [
             "Description: A bright orange, cup-shaped fungus with a glistening interior grows from the forest floor, surrounded by dry, brown leaves and moss. Photograph read: The image is taken from a slightly elevated angle, with natural, diffuse lighting. The mushroom is in focus, while the surrounding leaves and ground are softly blurred. The rendering preserves color contrast but lacks sharpness in the background. Photo type: Natural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "An orange cup, holding a whole little pool of rain right in the middle of the leaf litter. Did you notice the water in it first, or the color?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHgH2mDav",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "schemenme",
@@ -201,10 +348,21 @@
           "watch_outs": [
             "Water droplets obscure the screen\u2019s mesh in many areas, reducing visibility of the underlying grid. The background scene is indistinct, with no discernible features due to blur and low contrast."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Every square of the mesh holding its own drop, and the garden gone soft behind it all. Were you looking out, or looking at the screen itself?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHhFXibPc",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "steve.cozort",
@@ -216,10 +374,21 @@
           "watch_outs": [
             "- Reflections in puddles obscure and distort the appearance of street markings and signage, reducing readability. - The foreground curb and pavement show motion blur or soft focus, limiting sharpness of texture and detail."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The whole Paramount sign, standing twice - once in neon, once upside down in the puddle. Did you wait for the street to clear, or catch the gap between cars?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHiFIGvLg",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "embram",
@@ -228,10 +397,21 @@
           "photos": [
             "Description: A muddy, gravelly path with puddles runs through a grassy field, flanked by hedges on both sides, under an overcast sky with weak sunlight breaking through. Photograph read: The image is captured from a low angle along the path, with the horizon visible in the distance. Lighting is diffuse and muted, with a faint glow near the horizon. The path and puddles are in focus, but the background is less distinct. No visible signs of motion blur or focus issues. Photo type: Natural landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Three big puddles in a row, holding the grey sky all the way down the track. Did you walk the puddles, or around them?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHi_jlKFU",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "mousetriptravel",
@@ -240,10 +420,21 @@
           "photos": [
             "Description: A close-up photograph shows a large, green, deeply lobed leaf with water droplets scattered across its surface, growing from a plant with multiple stems and leaves in a garden bed next to a concrete edge. Photograph read: The image is in focus with even, diffused lighting, capturing surface texture and droplet reflections. The composition centers on the leaf, with background elements including soil, grass, and stems slightly out of focus. No visible signs of motion blur, overexposure, or underexposure. Photo type: Natural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The big leaf doing all the showing off, every lobe beaded and shining. How long after the rain did you find it?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHkLPFO70",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "grantpickup62",
@@ -252,10 +443,21 @@
           "photos": [
             "Description: A wet feather lies on a damp, textured surface, with water droplets clinging to its barbs and shaft; the background shows mottled wet ground with patches of dirt or moss. Photograph read: The image is a close-up with even, diffuse lighting, capturing surface textures and water droplets in sharp detail. The feather\u2019s structure and the droplets\u2019 reflections are clearly rendered, with no visible motion blur or chromatic aberration. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A feather on the wet ground, every barb holding its own drop - the rain turned it into something else entirely. Did you spot it by the shine, or nearly step on it?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHlSQFCrQ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "wakefieldalice",
@@ -265,10 +467,21 @@
             "Description: A shallow, clear pool of water reflects bare tree branches and a bright sky, surrounded by pebbles and larger rocks, with some fallen leaves scattered on the ground. Photograph read: The image is composed with the water surface as the central focus, bordered by textured rocks and gravel. Lighting is bright and even, suggesting daylight, with reflections clearly visible on the water. Rendering is sharp in the foreground and midground, with no apparent distortion or color aberration. Photo type: Natural landscape",
             "Description: The image shows a close-up of a green leaf surface with numerous water droplets, some large and spherical, others smaller and scattered, resting on the leaf\u2019s texture. Photograph read: The composition is a macro shot focusing on the leaf\u2019s surface, with visible veins and texture. Lighting is diffuse, creating soft reflections in the droplets. The rendering shows a shallow depth of field, with the foreground and background areas slightly out of focus. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Two quiet ones - a pool holding the bare branches upside down, and a leaf edge with drops hanging on by a thread. Which did you see first, the pool or the leaf?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHmQJoNfr",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "bumpy120",
@@ -344,10 +557,21 @@
                   "text": "Honestly Watkins Glen makes it too easy. I love going there to shoot, it becomes a different place depending on the time of year and weather and it is all magical.",
                   "permalink": "https://www.threads.com/@nicolasmacpherson/post/DgdCHVMFrZf",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Watkins Glen in the wet is hard to beat. Thanks for sharing the magic.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHo0SGvhM",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -487,10 +711,37 @@
                   "text": "No chance Heavy rain from all directions\ud83e\udd23",
                   "permalink": "https://www.threads.com/@achtung_wildwechsel/post/DgdBGQCiHEU",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Rain from every direction and you still got the shot. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHpo6HZBh",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": [
+                        {
+                          "username": "achtung_wildwechsel",
+                          "text": "With pleasure\u2763\ufe0f",
+                          "permalink": "https://www.threads.com/@achtung_wildwechsel/post/DgdH2VmiEnh",
+                          "photos": [
+                            "Description: A smiling person with light-colored hair and a dark quilted hat is photographed against a graffiti-covered wall, with strands of hair partially obscuring their face. Photograph read: The image is in black and white, with a shallow depth of field that renders the background graffiti and foreground subject somewhat out of focus. Lighting appears to be natural and frontal, casting soft shadows on the subject\u2019s face. The image has a grainy texture and moderate contrast. Photo type: Portrait"
+                          ],
+                          "watch_outs": [
+                            "The subject\u2019s face is partially obscured by hair, reducing facial detail visibility. The background graffiti is indistinct due to shallow depth of field and low contrast, limiting readability of text and markings."
+                          ],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -575,10 +826,21 @@
                   "text": "Exactly, you described them perfectly. The one on the right was first taken. \ud83d\ude4c\ud83c\udffc",
                   "permalink": "https://www.threads.com/@floresgeo_t/post/DgdBmRlG-Mm",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "The right one first, then - a good eye for which drop to keep. Thanks for telling me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHqoTmL8o",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -635,10 +897,21 @@
                   "text": "Watching....a storefront window in Boston's North End",
                   "permalink": "https://www.threads.com/@mix4tv/post/DgdCFyIGxyA",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A Boston storefront, watched through the streaks. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHrf5mGFj",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -695,10 +968,21 @@
                   "text": "After the shot I noticed it. Has wings so it may be a tiny flying insect.",
                   "permalink": "https://www.threads.com/@roger_brenzel/post/DgdDpVspZDt",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A tiny flying guest, found only after the shot. Lovely catch.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHskBmAjZ",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -726,7 +1010,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "dwordops",
+                  "text": "You did say anything the rain left shiny\u2026",
+                  "permalink": "https://www.threads.com/@dwordops/post/DgdHiYQmLkB",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -789,10 +1084,21 @@
                   "text": "We walked through Edinburgh in the rain to tour Holyrood Palace and the rain had stopped when we reached the attached abbey.",
                   "permalink": "https://www.threads.com/@smilingjeannie/post/DgdB1cyEfQD",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A rainy walk to Holyrood, and the abbey waiting in its puddle. Thanks for sharing the walk.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHtd8mJwZ",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -976,10 +1282,21 @@
                   "text": "Just stuck in traffic, noticed the window and out came the iPhone",
                   "permalink": "https://www.threads.com/@mannydr/post/DgdB5ERk2O5",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Traffic, rain, and the iPhone out - a good stop for a bad jam. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHuUymKjp",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1010,10 +1327,21 @@
                   "text": "Rain didn't stop, it lasted the entire hike.",
                   "permalink": "https://www.threads.com/@hannele.heikkinen/post/DgdD8O5gDjX",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A whole hike in the rain, and one purple bell holding on through it. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHvUMGAwy",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1144,10 +1472,21 @@
                   "text": "French Polynesia",
                   "permalink": "https://www.threads.com/@clmharper/post/DgdA1VDG1J8",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "like",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "French Polynesia - no wonder the water looks like that. Thanks for telling me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHz1ill_Q",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1275,10 +1614,21 @@
                   "text": "It was raining so hard I pulled over to the curb to wait it out. I took the picture to entertain myself. \ud83e\udd37\ud83c\udffb\u200d\u2642\ufe0f",
                   "permalink": "https://www.threads.com/@newblueday/post/DgdBSFwEbHg",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Pulled over for the rain and came away with the shot. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHweQlA10",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1457,10 +1807,21 @@
                   "text": "I took something like 60 shots this day and saved one.",
                   "permalink": "https://www.threads.com/@unmitigatedme/post/DgdDHIrG2N0",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Sixty shots for the one keeper - that one earned its place. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHyA7CYTL",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1650,10 +2011,21 @@
                   "text": "The chimney and the graffiti are really cool, a lot of the other graffiti changes but they have stayed the same for a long time. On this day it had rained so it gave a different look at the image.",
                   "permalink": "https://www.threads.com/@jh1962bike/post/DgdCQ55iNro",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Rain gave the old wall a whole new look, and you were there for it. Thanks for sharing both views.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgdHy3hltQZ",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
