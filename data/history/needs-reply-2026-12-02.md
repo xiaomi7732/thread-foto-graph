@@ -4,7 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (50)
+## Needs Reply (54)
+
+### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **silmarillioncollector**:  ([link](https://www.threads.com/@silmarillioncollector/post/Dgc1OzICLZ0))
+  - Photo: Description: A close-up shows a dry, brown leaf with visible veins and small water droplets resting on its surface, lying on a green, mossy ground. Photograph read: The image is a macro shot with shallow depth of field, focusing on the leaf’s surface; the background and parts of the leaf are out of focus. Lighting is even and diffused, illuminating the droplets and veins without harsh shadows or overexposure. Photo type: Macro
+    - Watch-outs: The leaf’s edges and the area beneath it are blurred, reducing definition. The leaf’s surface texture and fine vein details are partially obscured by shallow depth of field, limiting clarity in those regions.
+- **muppy007**:  ([link](https://www.threads.com/@muppy007/post/Dgc1KX6CBC6))
+  - Photo: Description: A close-up of a purple and white flower, likely a pansy, with water droplets on its petals and a yellow center. The background includes out-of-focus green leaves and a hint of a pink flower. Photograph read: The image is a close-up with shallow depth of field, focusing on the flower’s center. Lighting is even, illuminating the water droplets and petal texture. The rendering shows visible surface texture and droplet reflections, with no apparent distortion or color aberration. Photo type: Macro
+    - Watch-outs: Water droplets on the upper petal obscure partial petal texture. The central yellow area is slightly overexposed, reducing contrast and detail in the stigma region.
+- **2killamockingbird**:  ([link](https://www.threads.com/@2killamockingbird/post/Dgc05rlAP2c))
+  - Photo: Description: The photograph shows close-up red berries surrounded by green leaves, with water droplets visible on the foliage. Photograph read: The composition is a macro shot with shallow depth of field, focusing on the berries and surrounding leaves. Lighting is even and diffused, highlighting the glossy surface of the berries and the texture of the leaves. The rendering is sharp on the main subject, with some background foliage softly blurred. Photo type: Macro
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -30,6 +40,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That ceiling does all the work - louvers fanning out in eve…_
 - **thomasjbroich**: I made that a couple of years ago. It’s 12x13 inches Basically a paper collage. ([link](https://www.threads.com/@thomasjbroich/post/Dgcy7JzmwjL))
   - _Replying to: A grid of colored dots on teal, each one a different size -…_
+- **wisemangirl2**: I like to take pictures at twilight/ sunset, however the shadows tried to steal the show ([link](https://www.threads.com/@wisemangirl2/post/Dgc1TI2Ja47))
+  - _Replying to: The railing shadows stripe the whole deck, straight down to…_
 - **ulrike6417**: In einem Festspielhaus! ([link](https://www.threads.com/@ulrike6417/post/DgbnxFBDBhr))
   - _Replying to: Three rows of little lit squares glowing against the dark -…_
 - **phototripaddict**: That’s the Fenchurch building (also known as the Walkie Talkie) in the City, London ([link](https://www.threads.com/@phototripaddict/post/DgbAA0yDeAD))
