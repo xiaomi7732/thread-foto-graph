@@ -264,6 +264,10 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Photo: Description: The photograph shows a multi-story brick building with arched windows, decorative blue and white triangular motifs, and a red-tiled roof under a clear blue sky. A tree with autumn foliage is visible at the building’s base. Photograph read: The image is taken from an elevated angle, capturing the building’s facade and upper levels. Lighting is bright and direct, casting distinct shadows. The rendering is clear, with sharp architectural details visible, including window frames, balconies, and decorative elements. Photo type: Architectural
     _(+1 more reply already answered under this, see archive)_
     - **[NEEDS REPLY]** Reply by kimspettel: Hamilton ohio YMCA 1914 ([link](https://www.threads.com/@kimspettel/post/DgaoISkGYg3))
+  - Reply by mdalida378: A very long strand of crocheted Poppies draped on the Town Hall of Niagara on the Lake.Veterans’ Day. ([link](https://www.threads.com/@mdalida378/post/DgamiDOmEB1))
+    - Photo: Description: A woman stands on a paved walkway beside a stone building adorned with a large installation of red poppies draped over its entrance and stairs. A blue plaque is visible to the right, and the building features classical architectural elements including columns and arched windows. Photograph read: The image is taken in daylight with even, diffused lighting. The composition centers the woman and the poppy installation, with the building’s facade forming the background. The rendering is clear, with visible textures on the stone and fabric of the poppies. Photo type: Documentary
+    _(+1 more reply already answered under this, see archive)_
+    - **[NEEDS REPLY]** Reply by mdalida378: Made by volunteers, crocheted almost a year. ([link](https://www.threads.com/@mdalida378/post/Dgcw6quGyyC))
   - Reply by cordazone:  ([link](https://www.threads.com/@cordazone/post/Dgal1r_GEHs))
     - Photo: Description: The photograph shows a dense, repeating pattern of animal skulls, likely reptilian or predatory, arranged in tight, overlapping rows. The skulls are open-mouthed, displaying sharp teeth, and are rendered in monochrome. Photograph read: The image is composed of a tightly packed, geometrically repeating pattern of skulls. Lighting is even across the surface, with no strong directional shadows. The rendering is in black and white, with moderate contrast; textures and contours are visible but not sharply defined. Photo type: Still Life
     - Reply by saars.foto: A whole wall of little grins, row after row. Where did you find this one? ([link](https://www.threads.com/@saars.foto/post/Dga_XlhGi5T))
@@ -359,4 +363,4 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     _(+3 more replies already answered under this, see archive)_
     - **[NEEDS LIKE]** Reply by pattykl: 😳😳😳😳😳🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatkDAEh00))
       - **[NEEDS LIKE]** Reply by kes_ward: 😊😊😊🙏🙏🙏 ([link](https://www.threads.com/@kes_ward/post/DgayPgHjRAq))
-  _(+239 more replies elsewhere in this thread already answered, see [full thread](threads/18347169409276680.md))_
+  _(+237 more replies elsewhere in this thread already answered, see [full thread](threads/18347169409276680.md))_
