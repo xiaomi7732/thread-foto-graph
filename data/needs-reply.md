@@ -4,13 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (55)
+## Needs Reply (56)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **florian.tuffskull**: Thanks a lot. This is Frankfurt airport when we left to Maldives last summer. ([link](https://www.threads.com/@florian.tuffskull/post/DgcMRrsBVYM))
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **adventures.of.antaos**:  ([link](https://www.threads.com/@adventures.of.antaos/post/DgcPP2nDf2V))
+  - Photo: Description: A person in a bright blue jacket sits at the base of a large, textured rock formation composed of hexagonal basalt columns. The rock surface is rugged and uneven, with varying shades of gray, brown, and dark tones. Photograph read: The composition is dominated by the rock wall, with the person positioned in the lower right quadrant. Lighting appears natural and directional, casting shadows within the rock columns and highlighting their edges. The image has a high level of detail in the rock texture, with no visible signs of motion blur or focus issues. Photo type: Landscape
 - **rusty_station**:  ([link](https://www.threads.com/@rusty_station/post/DgcJ7L1GIfy))
   - Photo: Description: The photograph shows an ornate, gilded ceiling with intricate patterns, crosses, and heraldic emblems, viewed from below, with bright light entering through an arched window and a ceiling-mounted light fixture. Photograph read: The composition is dominated by the ceiling’s detailed ornamentation, with strong backlighting from the window and a vertical light source, creating glare and overexposed areas. The rendering is flat in some regions due to direct illumination, while shadows obscure parts of the ceiling’s design. Photo type: Architectural interior
     - Watch-outs: - Overexposure in the upper right corner from the ceiling light fixture, obscuring fine details in that area. - Bright backlighting through the arched window, causing loss of detail in the window’s lower frame and adjacent ceiling sections.
