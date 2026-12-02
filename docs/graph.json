@@ -10,8 +10,35 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 156,
+      "reply_count": 158,
       "replies": [
+        {
+          "username": "michelpbeaudry",
+          "text": "",
+          "permalink": "https://www.threads.com/@michelpbeaudry/post/DgdF8KYnRpx",
+          "photos": [
+            "Description: A shallow, muddy stream flows through a forest floor covered in fallen leaves and ferns, with raindrops creating concentric ripples on the water\u2019s surface. Photograph read: The image is taken from a high angle looking down the stream, with natural, diffused lighting. The water surface is the central focus, showing clear ripple patterns. Surrounding foliage and leaves are visible but not sharply defined. The composition is centered on the water, with the edges of the frame showing forest floor and ferns. Photo type: Natural landscape"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "glendagh25",
+          "text": "Out the bus window in Istanbul",
+          "permalink": "https://www.threads.com/@glendagh25/post/DgdFpKBD94e",
+          "photos": [
+            "Description: The image shows a street view through a rain-splattered window, featuring a yellow building with arched windows and a restaurant sign reading \"Family Garden Restaurant & Cafe,\" with menus displayed outside. Photograph read: The composition is vertical, with raindrops obscuring the view. Lighting is diffuse and even, suggesting overcast conditions. The rendering is not sharp, with visible water streaks and reflections on the glass surface. Photo type: Unclear"
+          ],
+          "watch_outs": [
+            "- Raindrops on the window surface obscure and distort the view, affecting clarity of the restaurant signage and menus. - Reflections and water streaks reduce legibility of text and fine details on the building facade and signage."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "tnakluck",
           "text": "",

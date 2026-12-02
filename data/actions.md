@@ -6,9 +6,14 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (90)
+## Needs Reply (92)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/DgdF8KYnRpx))
+  - Photo: Description: A shallow, muddy stream flows through a forest floor covered in fallen leaves and ferns, with raindrops creating concentric ripples on the water’s surface. Photograph read: The image is taken from a high angle looking down the stream, with natural, diffused lighting. The water surface is the central focus, showing clear ripple patterns. Surrounding foliage and leaves are visible but not sharply defined. The composition is centered on the water, with the edges of the frame showing forest floor and ferns. Photo type: Natural landscape
+- **glendagh25**: Out the bus window in Istanbul ([link](https://www.threads.com/@glendagh25/post/DgdFpKBD94e))
+  - Photo: Description: The image shows a street view through a rain-splattered window, featuring a yellow building with arched windows and a restaurant sign reading "Family Garden Restaurant & Cafe," with menus displayed outside. Photograph read: The composition is vertical, with raindrops obscuring the view. Lighting is diffuse and even, suggesting overcast conditions. The rendering is not sharp, with visible water streaks and reflections on the glass surface. Photo type: Unclear
+    - Watch-outs: - Raindrops on the window surface obscure and distort the view, affecting clarity of the restaurant signage and menus. - Reflections and water streaks reduce legibility of text and fine details on the building facade and signage.
 - **tnakluck**:  ([link](https://www.threads.com/@tnakluck/post/DgdFcvQnwqu))
   - Photo: Description: A white ibis with a long, curved beak and reddish legs stands in shallow water, creating a distinct reflection. The water surface shows ripples and scattered debris, with faint reflections of surrounding foliage. Photograph read: The image has a flat, muted color palette with low contrast. The subject is in relatively clear focus, but the overall rendering lacks sharpness and fine detail. Lighting appears diffuse, with no strong directional highlights or shadows. Photo type: Natural
 - **madremyers**:  ([link](https://www.threads.com/@madremyers/post/DgdEqMPnZlZ))
