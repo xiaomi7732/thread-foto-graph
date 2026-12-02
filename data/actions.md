@@ -6,9 +6,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (86)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **whoissilver**:  ([link](https://www.threads.com/@whoissilver/post/DgdDzKRkSf9))
+  - Photo: Description: A single yellow flower, likely a poppy, is in focus with water droplets on its petals, set against a dark, out-of-focus background with muted green tones. Photograph read: The subject is centrally positioned with shallow depth of field, isolating the flower. Lighting appears soft and directional, illuminating the petals and droplets. The background is uniformly blurred, with no discernible features. Photo type: Macro
+    - Watch-outs: The background is completely out of focus, obscuring any contextual detail. The flower’s petal edges are slightly soft, indicating limited sharpness beyond the main subject.
 - **kelli_resende**:  ([link](https://www.threads.com/@kelli_resende/post/DgdDKRSiH4Q))
   - Photo: Description: The photograph shows a park scene with autumnal trees, fallen leaves on grass, and a shallow water feature in the foreground reflecting the trees and sky. A bench and street elements are visible in the midground. Photograph read: The composition is framed with trees and water in the foreground, leading to a park path and distant buildings. Lighting is diffuse daylight, with even illumination across the scene. Reflections in the water are visible but slightly distorted by ripples. No signs of motion blur, focus issues, or color banding are apparent. Photo type: Urban landscape
   - Photo: Description: Wet, autumn leaves float on the surface of a fountain’s water, with blurred vertical columns and background trees visible in the distance. Photograph read: The foreground leaves are in focus, showing water ripples and leaf textures; the midground fountain and background are softly blurred, with diffuse, overcast lighting. Photo type: Urban landscape
@@ -51,6 +54,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two drops, two ways of holding on - one a thin thread, one …_
 - **mix4tv**: Watching....a storefront window in Boston's North End ([link](https://www.threads.com/@mix4tv/post/DgdCFyIGxyA))
   - _Replying to: The whole window turned to streaks and suds, and the world …_
+- **roger_brenzel**: After the shot I noticed it. Has wings so it may be a tiny flying insect. ([link](https://www.threads.com/@roger_brenzel/post/DgdDpVspZDt))
+  - _Replying to: The drops are doing all the shining, and then there is one …_
 - **smilingjeannie**: We walked through Edinburgh in the rain to tour Holyrood Palace and the rain had stopped when we reached the attached abbey. ([link](https://www.threads.com/@smilingjeannie/post/DgdB1cyEfQD))
   - _Replying to: The great window, standing in the puddle as well as in the …_
 - **mannydr**: Just stuck in traffic, noticed the window and out came the iPhone ([link](https://www.threads.com/@mannydr/post/DgdB5ERk2O5))
@@ -217,10 +222,11 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (17)
+## Needs Like (18)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - dan.farkas: Thanks very much. ([link](https://www.threads.com/@dan.farkas/post/DgdCl9xEZTx))
+- nimaalaa1: Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgdDt_0iGRD))
 - clmharper: French Polynesia ([link](https://www.threads.com/@clmharper/post/DgdA1VDG1J8))
 - d1xshooter: Truth ([link](https://www.threads.com/@d1xshooter/post/Dgc5kaDlVqB))
 - suchankovaza: Very Beautiful ([link](https://www.threads.com/@suchankovaza/post/Dgc77Y-jXvB))
