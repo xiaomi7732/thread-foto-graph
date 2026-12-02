@@ -4,9 +4,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (80)
+## Needs Reply (83)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **ali_through_the_looking_glass**: Cozy In a November Storm ([link](https://www.threads.com/@ali_through_the_looking_glass/post/DgdLXfTndMY))
+  - Photo: Description: The image shows a view through water, with submerged branches and leaves creating distorted, refracted patterns against a bright, out-of-focus background. Photograph read: The composition is dominated by abstract shapes and bokeh-like circles from light refraction. Lighting is high-contrast, with bright reflections and dark silhouettes of submerged objects. Rendering is characterized by motion blur and refraction artifacts, obscuring fine detail. Photo type: Abstract
+    - Watch-outs: - Refraction artifacts obscure the shapes of submerged branches and leaves, making their forms indistinct and distorted. - High-contrast areas, particularly the bright bokeh circles, reduce visibility of underlying detail and create visual noise.
 - **sue_wigs**: A very wet, rainy day on our local canal ([link](https://www.threads.com/@sue_wigs/post/DgdK_vbiLh4))
   - Photo: Description: A canal scene with several narrowboats moored along a grassy bank, under an overcast sky, with bare trees lining the waterway and a building visible in the distance. Photograph read: The image has a flat, diffuse lighting condition with muted tones. The canal water and path are wet, reflecting the grey sky. The foreground path is paved with wet stones and shows some puddles. The narrowboats are partially obscured by atmospheric haze, and the background building is indistinct. The image lacks sharpness across the entire frame. Photo type: Unclear
     - Watch-outs: - Atmospheric haze reduces contrast and sharpness, particularly affecting distant objects like the building and the background trees. - Wet surface reflections and low contrast obscure fine detail on the canal boats and the path, especially on the foreground stones and grass.
@@ -21,10 +24,14 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **im_theresa_too**:  ([link](https://www.threads.com/@im_theresa_too/post/DgdHrvXGm7F))
   - Photo: Description: A flooded street with multiple submerged vehicles, including a white car and a dark SUV, partially visible above the waterline. A stop sign and street sign for “Newbury St” are standing in the water, with trees and floodwaters extending into the background. Photograph read: The image is captured under diffuse, overcast lighting, with muted tones and low contrast. The water surface reflects ambient light, and the scene is rendered with a slightly soft focus, obscuring fine details. The composition centers on the submerged traffic signs and vehicles, with no visible lens distortion or motion blur. Photo type: Documentary
     - Watch-outs: - The stop sign and street sign are partially submerged, with the water level obscuring the lower portions of the signs and making text legibility uncertain. - The vehicles’ details are obscured by water and distance; the white car’s rear and the dark SUV’s roof are the only visible parts, with no discernible markings or damage details.
+- **michelpbeaudry**: Yes I did. It didn’t come out as perfectly as I wanted. But it came close 🤷‍♂️ ([link](https://www.threads.com/@michelpbeaudry/post/DgdLlULuWvX))
+  - _Replying to: Every ring overlapping the next, and the ferns leaning in t…_
 - **whoissilver**: No, it was like it after overnight rain. ([link](https://www.threads.com/@whoissilver/post/DgdHnyokUOM))
   - _Replying to: One orange poppy holding the rain like it was made for it, …_
 - **tiffany.art2020**: I was camping but took this from the van. I wouldn’t have wanted my camera drenched! Lol! ([link](https://www.threads.com/@tiffany.art2020/post/DgdJvJRGzSs))
   - _Replying to: The rain coming down in sheets and the red table taking all…_
+- **blackbeardxiii**: The color is what caught my eye ([link](https://www.threads.com/@blackbeardxiii/post/DgdLVnElXIJ))
+  - _Replying to: An orange cup, holding a whole little pool of rain right in…_
 - **steve.cozort**: Here’s another one ([link](https://www.threads.com/@steve.cozort/post/DgdIMQ3Hb72))
   - Photo: Description: A brightly painted street box featuring a stylized guitar with a heart at its center stands in the foreground, with a wet cobblestone street and illuminated theater signs, including “PARAMOUNT,” visible in the background at night. Photograph read: The image is composed with the painted box on the left and the street scene extending to the right. Lighting is artificial, with neon signs and street lamps casting reflections on the wet pavement. The rendering shows visible texture from paint application on the box and slight reflections on the wet surface. Photo type: Urban street photography
     - Watch-outs: - The painted box’s text “BY HOWIE GREEN” is partially legible but not fully clear due to paint texture and angle. - The wet pavement reflects neon signs, causing some areas to appear overexposed and losing detail in the reflections.
