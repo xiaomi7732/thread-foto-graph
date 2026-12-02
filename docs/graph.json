@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,47 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 72,
+      "reply_count": 76,
       "replies": [
+        {
+          "username": "nimaalaa1",
+          "text": "After the rain \ud83e\udd17\ud83d\udc95",
+          "permalink": "https://www.threads.com/@nimaalaa1/post/Dgc7hsuCAr9",
+          "photos": [
+            "Description: A close-up of a vertical, cylindrical surface covered in numerous water droplets, with a blurred background featuring indistinct shapes and muted colors. Photograph read: The image is a macro shot with shallow depth of field, focusing sharply on the droplets and surface texture. Lighting is even and diffused, illuminating the droplets\u2019 spherical shapes and surface reflections. Background elements are out of focus, with no discernible sharp features. Photo type: Macro"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "smilingjeannie",
+          "text": "The atmospheric ruins of Holyrood Abbey in Edinburgh, Scotland.",
+          "permalink": "https://www.threads.com/@smilingjeannie/post/Dgc7c8wETnM",
+          "photos": [
+            "Description: The photograph shows the interior of a ruined Gothic-style church or abbey, with exposed stone walls, arched openings, and a large, intact window. The ground is paved with gravel and contains puddles reflecting the window. Photograph read: The image is taken from a low angle looking into the nave, with the main window and central pillar dominating the frame. Lighting is diffuse, suggesting an overcast sky, and the scene is rendered with natural color saturation and contrast. Reflections in puddles are visible, but the image lacks sharpness in the foreground and midground. Photo type: Architectural"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "leahbogie",
+          "text": "",
+          "permalink": "https://www.threads.com/@leahbogie/post/Dgc7L83ERx6",
+          "photos": [
+            "Description: The image shows a mountainous landscape viewed through a rain-splattered window, with dense forested slopes and a partially visible body of water in the midground. Photograph read: The scene is captured with a diffuse, overcast sky and muted tones; the raindrops on the glass create a textured overlay across the entire frame, obscuring fine detail. The composition is layered, with foreground guardrail, midground forest, and background peaks, all softened by atmospheric conditions and surface imperfections. Photo type: Unclear"
+          ],
+          "watch_outs": [
+            "Raindrops on the glass obscure fine detail across the entire image, particularly on the forested slopes and mountain ridges. The overall low contrast and atmospheric haze reduce the sharpness and definition of the landscape features."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "mcoger55",
           "text": "",
@@ -168,7 +207,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "fabienne_journey",
+                  "text": "It\u2019s just catch my attention",
+                  "permalink": "https://www.threads.com/@fabienne_journey/post/Dgc7Y7qDRlM",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -900,7 +950,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -1028,7 +1078,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",

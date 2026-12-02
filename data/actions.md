@@ -6,9 +6,16 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (68)
+## Needs Reply (72)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **nimaalaa1**: After the rain 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/Dgc7hsuCAr9))
+  - Photo: Description: A close-up of a vertical, cylindrical surface covered in numerous water droplets, with a blurred background featuring indistinct shapes and muted colors. Photograph read: The image is a macro shot with shallow depth of field, focusing sharply on the droplets and surface texture. Lighting is even and diffused, illuminating the droplets’ spherical shapes and surface reflections. Background elements are out of focus, with no discernible sharp features. Photo type: Macro
+- **smilingjeannie**: The atmospheric ruins of Holyrood Abbey in Edinburgh, Scotland. ([link](https://www.threads.com/@smilingjeannie/post/Dgc7c8wETnM))
+  - Photo: Description: The photograph shows the interior of a ruined Gothic-style church or abbey, with exposed stone walls, arched openings, and a large, intact window. The ground is paved with gravel and contains puddles reflecting the window. Photograph read: The image is taken from a low angle looking into the nave, with the main window and central pillar dominating the frame. Lighting is diffuse, suggesting an overcast sky, and the scene is rendered with natural color saturation and contrast. Reflections in puddles are visible, but the image lacks sharpness in the foreground and midground. Photo type: Architectural
+- **leahbogie**:  ([link](https://www.threads.com/@leahbogie/post/Dgc7L83ERx6))
+  - Photo: Description: The image shows a mountainous landscape viewed through a rain-splattered window, with dense forested slopes and a partially visible body of water in the midground. Photograph read: The scene is captured with a diffuse, overcast sky and muted tones; the raindrops on the glass create a textured overlay across the entire frame, obscuring fine detail. The composition is layered, with foreground guardrail, midground forest, and background peaks, all softened by atmospheric conditions and surface imperfections. Photo type: Unclear
+    - Watch-outs: Raindrops on the glass obscure fine detail across the entire image, particularly on the forested slopes and mountain ridges. The overall low contrast and atmospheric haze reduce the sharpness and definition of the landscape features.
 - **mcoger55**:  ([link](https://www.threads.com/@mcoger55/post/Dgc64Oflrbx))
   - Photo: Description: A deep red calla lily is centered among large, broad green leaves with white speckles, all covered in water droplets. Photograph read: The image is in natural daylight with even illumination; the calla lily and surrounding leaves are in focus, showing surface texture and water droplets. The composition is tight, with the flower as the central subject. Photo type: Botanical
 - **artfor4me**:  ([link](https://www.threads.com/@artfor4me/post/Dgc6sSdG4g7))
@@ -29,6 +36,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A dark purple, bell-shaped flower, likely a campanula, is shown against a plain, light gray background, with water droplets clinging to its surface and stem. Photograph read: The subject is centered and in focus, with even, diffused lighting that minimizes shadows. The water droplets are visible as distinct, rounded shapes on the petals and stem. The background is uniformly out of focus, creating a soft, non-distracting backdrop. Photo type: Macro
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgc5UcLG2SM))
   - Photo: Description: A close-up view of a spiderweb strung across a patch of earth and debris, with numerous dewdrops clinging to the threads; the background consists of soil, twigs, and organic matter. Photograph read: The image is a macro shot with shallow depth of field, focusing on the web and droplets; lighting is diffuse and even, with no harsh shadows or highlights; the rendering preserves the web’s fine threads and the spherical shapes of the droplets, though some background elements are out of focus. Photo type: Macro
+- **fabienne_journey**: It’s just catch my attention ([link](https://www.threads.com/@fabienne_journey/post/Dgc7Y7qDRlM))
+  - _Replying to: Were you waiting for the rain, or did it catch you? The str…_
 - **artiekay2**: Yes. Not hard to do here in Florida ([link](https://www.threads.com/@artiekay2/post/Dgc6NAOETIl))
   - _Replying to: The orange petals are still beaded with rain, and that blue…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
