@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (68)
+## Needs Reply (69)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -16,6 +16,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **kaarinanlangat**:  ([link](https://www.threads.com/@kaarinanlangat/post/DgclbDmCIsX))
+  - Photo: Description: Two small cats are curled together on a patterned rug, with one cat resting its head on the other. A pair of feet in light-colored socks is visible at the bottom edge of the frame. Photograph read: The image is taken from a high angle, looking down at the subjects. The rug features a repeating geometric pattern in yellow, white, and blue-gray tones. Lighting is even and diffuse, with no visible shadows or highlights indicating a specific light source. The image has a uniform resolution and no visible distortion. Photo type: Still life
 - **kristinakeilig**:  ([link](https://www.threads.com/@kristinakeilig/post/DgchttfAF2m))
   - Photo: Description: The photograph shows a close-up of a uniformly woven, deep red material with a consistent grid pattern, likely synthetic or plastic, set against a blurred, indistinct background. Photograph read: The image is a tightly framed macro shot with even, diffuse lighting that highlights the texture and repeating pattern of the weave. The background is out of focus, showing muted tones of beige and light blue, suggesting a shallow depth of field. The surface appears smooth and uniformly colored without visible scratches or irregularities. Photo type: Macro texture
   - Photo: Description: The image shows a view through a dark, grid-like mesh, revealing glimpses of red fabric with white trim and a wooden floor with light-colored planks and thin lines. Photograph read: The composition is framed by the mesh, creating a pattern of circular and square apertures. Lighting is diffuse and even, with no strong directional highlights or shadows. The rendering is soft, with some areas slightly out of focus, particularly in the foreground mesh. Photo type: Close-up
