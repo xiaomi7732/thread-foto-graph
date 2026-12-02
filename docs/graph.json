@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,77 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 97,
+      "reply_count": 123,
       "replies": [
+        {
+          "username": "fallriverpostman",
+          "text": "",
+          "permalink": "https://www.threads.com/@fallriverpostman/post/DgdA6yokQv4",
+          "photos": [
+            "Description: A duck\u2019s head and upper neck emerge from rippling water, with a single droplet hanging from its beak and small bubbles visible around its neck. Photograph read: The image is a close-up with shallow depth of field, focusing on the duck\u2019s face; the water surface and background are blurred. Lighting appears natural and diffused, with no harsh shadows or overexposure. The rendering shows visible water droplets and ripples, with some texture detail on the duck\u2019s feathers and beak. Photo type: Portrait"
+          ],
+          "watch_outs": [
+            "- The duck\u2019s eyes are small and dark, with minimal visible detail due to shallow depth of field and slight softness. - The droplet hanging from the beak is slightly overexposed, reducing contrast and obscuring fine surface texture."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "blackbeardxiii",
+          "text": "",
+          "permalink": "https://www.threads.com/@blackbeardxiii/post/DgdA19GlT9R",
+          "photos": [
+            "Description: A bright orange, cup-shaped fungus with a glistening interior grows from the forest floor, surrounded by dry, brown leaves and moss. Photograph read: The image is taken from a slightly elevated angle, with natural, diffuse lighting. The mushroom is in focus, while the surrounding leaves and ground are softly blurred. The rendering preserves color contrast but lacks sharpness in the background. Photo type: Natural"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "schemenme",
+          "text": "",
+          "permalink": "https://www.threads.com/@schemenme/post/DgdA1zXG1xZ",
+          "photos": [
+            "Description: The image shows a close-up view through a window screen, with numerous water droplets scattered across the mesh. Beyond the screen, a blurred outdoor scene with greenery and indistinct shapes is visible. Photograph read: The composition is dominated by the grid pattern of the screen and the irregular distribution of water droplets. Lighting appears diffuse, with no strong directional highlights or shadows. The rendering is uniform across the frame, with no visible lens distortion or chromatic aberration. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "Water droplets obscure the screen\u2019s mesh in many areas, reducing visibility of the underlying grid. The background scene is indistinct, with no discernible features due to blur and low contrast."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "steve.cozort",
+          "text": "Boston after the rain",
+          "permalink": "https://www.threads.com/@steve.cozort/post/DgdAhlDESdS",
+          "photos": [
+            "Description: A wet urban street at night, featuring a prominent red neon \"PARAMOUNT\" sign on a building, with reflections of lights in puddles on the pavement and a few pedestrians visible in the distance. Photograph read: The image is taken from a low angle, with wet pavement reflecting neon signs and streetlights. The main subject, the Paramount theater sign, is brightly lit and vertically oriented. The composition includes a curb, a street corner, and adjacent buildings with varied lighting. The image has a shallow depth of field, with foreground elements slightly out of focus. Photo type: Urban night photography"
+          ],
+          "watch_outs": [
+            "- Reflections in puddles obscure and distort the appearance of street markings and signage, reducing readability. - The foreground curb and pavement show motion blur or soft focus, limiting sharpness of texture and detail."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "embram",
+          "text": "",
+          "permalink": "https://www.threads.com/@embram/post/DgdAXAWiMoZ",
+          "photos": [
+            "Description: A muddy, gravelly path with puddles runs through a grassy field, flanked by hedges on both sides, under an overcast sky with weak sunlight breaking through. Photograph read: The image is captured from a low angle along the path, with the horizon visible in the distance. Lighting is diffuse and muted, with a faint glow near the horizon. The path and puddles are in focus, but the background is less distinct. No visible signs of motion blur or focus issues. Photo type: Natural landscape"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "mousetriptravel",
           "text": "",
@@ -56,10 +125,21 @@
           "photos": [
             "Description: The photograph shows thin, dry grass stems and leaves with numerous small water droplets clinging to them, set against a background of fallen leaves and some green foliage. Photograph read: The image has a shallow depth of field, with the foreground stems and droplets in relative focus while the background is softly blurred. Lighting appears diffuse, with no harsh shadows or highlights. The rendering is naturalistic, with no visible signs of digital artifacts or distortion. Photo type: Naturalistic"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The fat drop at the end of that one stem is doing all the work. How long did they hang on after the rain stopped?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdAn2yG1Fj",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "kaarinanlangat",
@@ -68,10 +148,21 @@
           "photos": [
             "Description: A wet, orange tabby cat stands on a tiled floor near a doorway, looking downward with a tense posture, positioned beside a colorful woven rug and a light blue cylindrical object. Photograph read: The image is taken from a slightly low angle, with even indoor lighting. The cat is in focus, but the background and foreground elements are not sharply detailed. The rug\u2019s woven texture is visible, and the tiles show clear grout lines. No motion blur or lens distortion is apparent. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That look says the bath was not her idea. Is she forgiving you yet, or still giving you the stare?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdAo5bGob1",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "nicolasmacpherson",
@@ -83,10 +174,21 @@
           "watch_outs": [
             "The waterfall droplets are rendered as distinct, bright points, which may obscure the actual flow and texture of the water. The background foliage is softly blurred, reducing detail in the autumn leaves and trees."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "How long did you wait for the light to catch the spray like that? The whole gorge glows behind it.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdAp3KIUjj",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "kidsdrs",
@@ -98,10 +200,21 @@
           "watch_outs": [
             "The mist plume is indistinct, lacking sharp edges or internal structure, making it difficult to discern specific features. The entire image exhibits a soft focus, reducing the visibility of fine surface details on the water."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "It counts, and then some - a whole whale, announced by one puff of spray. How close were you when it surfaced?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdAuJqoCkP",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "soflokittykat",
@@ -110,10 +223,21 @@
           "photos": [
             "Description: A large, intricate spiderweb, glistening with dew, stretches across a grassy area beneath a vehicle, with mechanical components and a paved surface visible in the background. Photograph read: The image is taken from a low angle under a vehicle, with natural daylight illuminating the web and foreground. The composition is dominated by the web, with background elements slightly out of focus. The rendering preserves texture and detail in the web and grass, though some areas are less sharp. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A whole chandelier strung under the camper, and every bead holding the morning. Did you spot it before your first coffee, or after?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdAvLvFq4i",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "dan.farkas",
@@ -122,10 +246,21 @@
           "photos": [
             "Description: Raindrops create concentric ripples on a wet, square-tiled pavement, with some tiles showing moss or algae in the grout lines and a single dry leaf resting on the surface. Photograph read: The image is a close-up, eye-level shot with even, diffused lighting that highlights water ripples and tile textures. The composition is grid-like, emphasizing the repeating pattern of tiles and grout. Rendering is clear enough to discern surface details and water patterns, though some areas are slightly overexposed due to reflected light. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Every drop drawing its own circle on the tiles - the rain did the pattern work for you.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdAwHxlrzy",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "bevz123",
@@ -134,10 +269,21 @@
           "photos": [
             "Description: A cluster of bright pink, cup-shaped flowers with golden centers, emerging from green stems and leaves, with some water droplets visible on the foliage. Photograph read: The image is a close-up with shallow depth of field, focusing on the flowers; lighting is even and natural, with no visible signs of overexposure or underexposure. The rendering preserves surface texture and color saturation without apparent distortion or compression artifacts. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Each little cup holding its own pool of rain, gold at the bottom. I think the tight crop is what makes it - nothing but pink and water.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdAxFpmx0R",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "achtung_wildwechsel",
@@ -149,10 +295,21 @@
           "watch_outs": [
             "- The tabletop surface is covered in water droplets and pooling water, obscuring fine texture and detail. - The background advertisement is partially visible and out of focus, limiting readable text or imagery."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The black tabletop turned into a little black lake, and the orange chairs are the only dry-looking thing in the frame. Was anyone brave enough to sit down after the rain?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdAyCPEQtc",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "bonfires_and_birdsong",
@@ -161,10 +318,21 @@
           "photos": [
             "Description: A single white, dew-covered flower bud on a slender stem, with green leaves at its base, is in focus against a blurred forest floor and background of trees and fallen leaves. Photograph read: The foreground subject is sharply rendered, while the background is softly out of focus. Lighting is diffuse, likely from an overcast sky, casting even illumination without harsh shadows. The image has a shallow depth of field, emphasizing the flower. Photo type: Nature macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One white bud, beaded all over, standing up out of the leaf litter like it owns the woods. Did you find it by luck, or were you out hunting for the first buds?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdAzJNIDzW",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "hardhatwindchimes",
@@ -176,10 +344,21 @@
           "watch_outs": [
             "Whole-image blur obscures fine detail within the circular elements and dot patterns. The texture\u2019s surface irregularities are not resolvable due to the blur, affecting clarity of the subject\u2019s structure."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "What is on the other side of the glass? From here it is all big drops and little drops holding the light.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA0LRleeX",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "floresgeo_t",
@@ -193,10 +372,21 @@
             "",
             "- The droplet\u2019s surface is partially obscured by a vertical shadow or mark on the surface above it, reducing visible detail. - The background and foreground are blurred, limiting context and depth perception."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Two drops, two ways of holding on - one a thin thread, one fat and ready to fall. Which one let go first?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA1W9Fv16",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "lauren.not.lauren",
@@ -205,10 +395,21 @@
           "photos": [
             "Description: A close-up of a vibrant pink flower with water droplets on its petals, set against a blurred green and brown background with visible leaves and buds. Photograph read: The flower is in focus with visible petal texture and droplets; background is softly blurred. Lighting is even, without harsh shadows or overexposure. Rendering preserves color saturation and detail on the subject. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That orange middle against the pink is doing all the talking, and the rain just polished it. What caught your eye first - the color, or the drops?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA3B6m1zW",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "mix4tv",
@@ -220,10 +421,21 @@
           "watch_outs": [
             "- The entire image is obscured by a dense pattern of suds and water droplets, preventing clear identification of facial features or background details. - The subject\u2019s face and upper body are partially visible but are heavily distorted and indistinct due to the wet, soapy surface."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The whole window turned to streaks and suds, and the world on the other side went soft. Were you the one washing, or the one watching?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA4ZIIPR6",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "abnerabel125",
@@ -235,10 +447,21 @@
           "watch_outs": [
             "- Central subject is blurred, obscuring fine details and structure. - Background bokeh is out of focus, limiting context and depth perception."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "How did the water hold that purple? The fountain, the Christmas lights melting into bokeh - the whole frame glows.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA5jxIGK0",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "roger_brenzel",
@@ -247,10 +470,21 @@
           "photos": [
             "Description: A close-up of a yellow flower petal covered in water droplets, with a small insect visible on the surface; blurred background elements suggest other flowers and greenery. Photograph read: The image is a macro shot with shallow depth of field, focusing on the foreground petal. Bright, direct lighting creates specular highlights on the droplets and emphasizes petal texture. Background elements are out of focus. The rendering is sharp on the main subject, with no visible signs of motion blur or chromatic aberration. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The drops are doing all the shining, and then there is one tiny ant walking through the middle of it. Did you notice the ant when you shot it, or only after?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA6jHFMhT",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "dwordops",
@@ -262,10 +496,21 @@
           "watch_outs": [
             "The background is indistinct, obscuring context and depth. The ice\u2019s surface shows minor surface imperfections and slight internal inclusions, but no significant detail is lost due to lighting or focus."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One twig, one perfect icicle, and a whole frosted wood behind it.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA7aemm9Y",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "nimaalaa1",
@@ -274,10 +519,21 @@
           "photos": [
             "Description: A close-up of a vertical, cylindrical surface covered in numerous water droplets, with a blurred background featuring indistinct shapes and muted colors. Photograph read: The image is a macro shot with shallow depth of field, focusing sharply on the droplets and surface texture. Lighting is even and diffused, illuminating the droplets\u2019 spherical shapes and surface reflections. Background elements are out of focus, with no discernible sharp features. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A whole column of rain, bead after bead, and not one of them sliding off yet.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA8XpIKaO",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "smilingjeannie",
@@ -286,10 +542,21 @@
           "photos": [
             "Description: The photograph shows the interior of a ruined Gothic-style church or abbey, with exposed stone walls, arched openings, and a large, intact window. The ground is paved with gravel and contains puddles reflecting the window. Photograph read: The image is taken from a low angle looking into the nave, with the main window and central pillar dominating the frame. Lighting is diffuse, suggesting an overcast sky, and the scene is rendered with natural color saturation and contrast. Reflections in puddles are visible, but the image lacks sharpness in the foreground and midground. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The great window, standing in the puddle as well as in the stone. Did you wait for the rain to settle, or was the puddle already there when you arrived?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA9YTFGti",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "leahbogie",
@@ -301,10 +568,21 @@
           "watch_outs": [
             "Raindrops on the glass obscure fine detail across the entire image, particularly on the forested slopes and mountain ridges. The overall low contrast and atmospheric haze reduce the sharpness and definition of the landscape features."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Were you watching the storm, or the mountains through it? The rain on the glass turned the whole view into a watercolor.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA-U3INw_",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "mcoger55",
@@ -313,10 +591,21 @@
           "photos": [
             "Description: A deep red calla lily is centered among large, broad green leaves with white speckles, all covered in water droplets. Photograph read: The image is in natural daylight with even illumination; the calla lily and surrounding leaves are in focus, showing surface texture and water droplets. The composition is tight, with the flower as the central subject. Photo type: Botanical"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That deep red bloom in the middle of all that wet green is hard to walk past. Did the rain bring out the color, or was it always that bold?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdA_fWoGWu",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "artfor4me",
@@ -499,7 +788,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "clmharper",
+                  "text": "French Polynesia",
+                  "permalink": "https://www.threads.com/@clmharper/post/DgdA1VDG1J8",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -1226,7 +1526,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -1354,7 +1654,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
