@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (58)
+## Needs Reply (59)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -18,6 +18,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **harriontheroad**: Old oil storage tank Helsinki 🇫🇮 ([link](https://www.threads.com/@harriontheroad/post/DgcSeLACOJV))
+  - Photo: Description: The image shows an interior space with a curved, dark wall covered in rows of glowing lights, and several indistinct human figures standing in the foreground. Photograph read: The scene is dimly lit, with the primary illumination coming from the wall-mounted lights. The composition is dominated by the curved wall and the lights, while the foreground figures are silhouetted. The image exhibits low contrast and visible grain. Photo type: Low-light indoor
+    - Watch-outs: The foreground figures are indistinct silhouettes with no discernible features. The wall’s surface, while illuminated, lacks sharp detail due to the overall low-light conditions and grain.
 - **michel.c1958**:  ([link](https://www.threads.com/@michel.c1958/post/DgcQhBzAH_F))
   - Photo: Description: The photograph shows the interior of a large greenhouse with rows of green and red lettuce plants under a transparent, geometrically structured roof, with a clear blue sky visible through the panels. Photograph read: The composition is symmetrical, with parallel rows of plants leading into the distance. Bright, direct sunlight illuminates the scene, casting strong shadows between the rows. The rendering is sharp, with clear definition of plant leaves, structural beams, and the sky’s texture. Photo type: Agricultural documentation
 - **adventures.of.antaos**:  ([link](https://www.threads.com/@adventures.of.antaos/post/DgcPP2nDf2V))
