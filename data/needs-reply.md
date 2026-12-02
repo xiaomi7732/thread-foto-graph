@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (77)
+## Needs Reply (78)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -16,6 +16,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **y_marjorie**:  ([link](https://www.threads.com/@y_marjorie/post/DgctRUmG_VI))
+  - Photo: Description: A mosaic depicting a building with a tower and multiple gabled roofs is embedded in a paved surface, surrounded by concrete pavers. Photograph read: The image is a close-up, top-down view of the mosaic, with even lighting and no visible lens distortion or motion blur. The mosaic’s tiles are distinct, though the surrounding pavers show speckled texture and minor stains. Photo type: Mosaic art
 - **mikepry**: Waikiki Beach Hotel ([link](https://www.threads.com/@mikepry/post/DgcsN37pczD))
   - Photo: Description: The photograph shows a close-up, vertical section of a modern high-rise building with repeating balconies and vertical window panels, rendered in muted gray tones. Photograph read: The composition is repetitive and structured, with uniform balconies and vertical elements. Lighting is even and diffuse, with a few warm lights visible on some balconies. Rendering is sharp and clear, with no visible motion blur or chromatic aberration. Photo type: Architectural
 - **mr.lubes**:  ([link](https://www.threads.com/@mr.lubes/post/DgcoyQMpaS0))
