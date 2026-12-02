@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (89)
+## Needs Reply (90)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **bumpy120**:  ([link](https://www.threads.com/@bumpy120/post/Dgc_rG5Fcem))
+  - Photo: Description: The photograph shows thin, dry grass stems and leaves with numerous small water droplets clinging to them, set against a background of fallen leaves and some green foliage. Photograph read: The image has a shallow depth of field, with the foreground stems and droplets in relative focus while the background is softly blurred. Lighting appears diffuse, with no harsh shadows or highlights. The rendering is naturalistic, with no visible signs of digital artifacts or distortion. Photo type: Naturalistic
 - **kaarinanlangat**: I give you a wet and thoroughly not pleased burmese ([link](https://www.threads.com/@kaarinanlangat/post/Dgc-4m3DQ-Q))
   - Photo: Description: A wet, orange tabby cat stands on a tiled floor near a doorway, looking downward with a tense posture, positioned beside a colorful woven rug and a light blue cylindrical object. Photograph read: The image is taken from a slightly low angle, with even indoor lighting. The cat is in focus, but the background and foreground elements are not sharply detailed. The rug’s woven texture is visible, and the tiles show clear grout lines. No motion blur or lens distortion is apparent. Photo type: Documentary
 - **nicolasmacpherson**:  ([link](https://www.threads.com/@nicolasmacpherson/post/Dgc-hivFstz))
