@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (89)
+## Needs Reply (90)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **dgriffin980**:  ([link](https://www.threads.com/@dgriffin980/post/DgdOUdrliU7))
@@ -97,6 +97,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a close-up of a modern building facade composed of interlocking, angular, brownish-gray panels that create a woven or lattice-like pattern, with dark windows visible between the elements. Photograph read: The image is taken at a low angle, capturing the repeating geometric pattern of the facade. Lighting is diffuse daylight, casting soft shadows within the recesses of the panels. The rendering is sharp enough to discern the texture and edges of the panels, with no visible motion blur or distortion. Photo type: Architectural
 - **maqi_mac**: It’s from very old water fountain ([link](https://www.threads.com/@maqi_mac/post/Dgc0lmiHcwC))
   - _Replying to: Little green rosettes, one after another, all the way to th…_
+- **y_marjorie**: Yes, I’ve passed it several times without noticing it in our little old town. lol Reminder: keep your eyes open for all! Plus I’ve no idea how old it is I intend to find out!!! ([link](https://www.threads.com/@y_marjorie/post/DgdPuXxj3x0))
+  - _Replying to: A whole little building tiled into the pavement - tower, ga…_
 - **documentingordinance**: Thanks! Honestly, no waiting — the sun was already in the right place when I got there. Pure luck. ([link](https://www.threads.com/@documentingordinance/post/DgdCDqsCG8M))
   - _Replying to: The pergola draws one grid above and the sun draws a second…_
 - **kaarinanlangat**: The kittens chose the spot themselves and actually it’s a kitchen light in this picture 😊. Funny place to sleep, in the middle of the floor but kittens are like that, they just doze off where ever they may be at the moment 🥰 ([link](https://www.threads.com/@kaarinanlangat/post/Dgc0SRsAlQq))
