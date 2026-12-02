@@ -6,9 +6,14 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (78)
+## Needs Reply (80)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **sue_wigs**: A very wet, rainy day on our local canal ([link](https://www.threads.com/@sue_wigs/post/DgdK_vbiLh4))
+  - Photo: Description: A canal scene with several narrowboats moored along a grassy bank, under an overcast sky, with bare trees lining the waterway and a building visible in the distance. Photograph read: The image has a flat, diffuse lighting condition with muted tones. The canal water and path are wet, reflecting the grey sky. The foreground path is paved with wet stones and shows some puddles. The narrowboats are partially obscured by atmospheric haze, and the background building is indistinct. The image lacks sharpness across the entire frame. Photo type: Unclear
+    - Watch-outs: - Atmospheric haze reduces contrast and sharpness, particularly affecting distant objects like the building and the background trees. - Wet surface reflections and low contrast obscure fine detail on the canal boats and the path, especially on the foreground stones and grass.
+- **shockneyghieeee**:  ([link](https://www.threads.com/@shockneyghieeee/post/DgdK0neiMkd))
+  - Photo: Description: A wet urban street scene under an overcast sky, featuring a “Sip Go” storefront with parked vehicles including a white Jeep and a dark sedan, with buildings visible in the background. Photograph read: The image exhibits a muted color palette with diffuse, even lighting due to cloud cover. The sky dominates the frame, and the ground appears wet, reflecting ambient light. The storefront signage is legible, but the overall image lacks sharpness and has a slightly soft focus. Photo type: Urban street photography
 - **travellady**: Rain soaked cars and road this AM. ([link](https://www.threads.com/@travellady/post/DgdI0HlGmI-))
   - Photo: Description: The image captures a commercial area at dusk, featuring a multi-story building on the left, a large shopping center with a glass facade, and a row of storefronts along a street with parking lots. A “shag CROSSROADS SENIOR LIVING” sign is visible in the foreground. The sky shows a gradient of orange and pink near the horizon, with dark clouds above. Photograph read: The composition is wide-angle, capturing a broad view of the commercial district and surrounding trees. Lighting is dim, with artificial lights from buildings and street lamps illuminating the scene. The sky’s colors are visible but not saturated, and the image lacks sharpness in the foreground and midground, particularly in the parking areas and signage. Photo type: Commercial landscape
 - **lindascates2012**:  ([link](https://www.threads.com/@lindascates2012/post/DgdIm9Rmp5X))

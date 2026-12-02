@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,35 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 204,
+      "reply_count": 206,
       "replies": [
+        {
+          "username": "sue_wigs",
+          "text": "A very wet, rainy day on our local canal",
+          "permalink": "https://www.threads.com/@sue_wigs/post/DgdK_vbiLh4",
+          "photos": [
+            "Description: A canal scene with several narrowboats moored along a grassy bank, under an overcast sky, with bare trees lining the waterway and a building visible in the distance. Photograph read: The image has a flat, diffuse lighting condition with muted tones. The canal water and path are wet, reflecting the grey sky. The foreground path is paved with wet stones and shows some puddles. The narrowboats are partially obscured by atmospheric haze, and the background building is indistinct. The image lacks sharpness across the entire frame. Photo type: Unclear"
+          ],
+          "watch_outs": [
+            "- Atmospheric haze reduces contrast and sharpness, particularly affecting distant objects like the building and the background trees. - Wet surface reflections and low contrast obscure fine detail on the canal boats and the path, especially on the foreground stones and grass."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "shockneyghieeee",
+          "text": "",
+          "permalink": "https://www.threads.com/@shockneyghieeee/post/DgdK0neiMkd",
+          "photos": [
+            "Description: A wet urban street scene under an overcast sky, featuring a \u201cSip Go\u201d storefront with parked vehicles including a white Jeep and a dark sedan, with buildings visible in the background. Photograph read: The image exhibits a muted color palette with diffuse, even lighting due to cloud cover. The sky dominates the frame, and the ground appears wet, reflecting ambient light. The storefront signage is legible, but the overall image lacks sharpness and has a slightly soft focus. Photo type: Urban street photography"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "travellady",
           "text": "Rain soaked cars and road this AM.",
@@ -2470,7 +2497,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -2598,7 +2625,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
