@@ -4,9 +4,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (94)
+## Needs Reply (95)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **annegie1**:  ([link](https://www.threads.com/@annegie1/post/DgdTX2jEUhD))
+  - Photo: Description: The image shows water droplets on a transparent surface, reflecting a pale blue sky with soft clouds. Photograph read: The droplets vary in size and shape, with some appearing as elongated or irregularly rounded forms. The reflections within the droplets are diffuse and muted, showing the sky as a uniform light blue with faint cloud texture. The image has a shallow depth of field, with droplets in the foreground appearing sharper than those further away. Lighting is even and diffused, with no harsh shadows or specular highlights. Photo type: Macro
+  - Photo: Description: The image shows numerous water droplets of varying sizes on a transparent surface, reflecting a pale blue sky with faint cloud formations. Photograph read: The composition is filled with droplets, with some merging into larger, irregular shapes. Lighting is diffuse, creating soft highlights on the droplets’ surfaces. The rendering is uniform, with no visible lens distortion or chromatic aberration. Photo type: Macro
 - **oznatureart**:  ([link](https://www.threads.com/@oznatureart/post/DgdSpAoE_AS))
   - Photo: Description: A close-up of a passionflower with pale green sepals, purple filaments, and a central cluster of green and yellow reproductive parts, all adorned with water droplets. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center. Lighting is even and diffused, illuminating the droplets and fine structures. The background is out of focus, with no discernible features. Photo type: Macro
 - **yarnprincess21**: Water droplets ([link](https://www.threads.com/@yarnprincess21/post/DgdP_m9FslO))
