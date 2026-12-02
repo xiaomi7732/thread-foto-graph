@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,20 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 282,
+      "reply_count": 283,
       "replies": [
+        {
+          "username": "newporton17",
+          "text": "Bob Hope",
+          "permalink": "https://www.threads.com/@newporton17/post/DgdtsekGc2F",
+          "photos": [
+            "Description: A geyser erupts vigorously, releasing a dense plume of white steam into a clear blue sky, with a barren, rocky, and wet ground surface in the foreground. Photograph read: The image is taken in bright daylight with high contrast between the white steam and the deep blue sky. The steam plume dominates the center, with visible texture and volume. The foreground terrain is detailed but appears slightly washed out in some areas. No signs of motion blur or focus issues are evident. Photo type: Natural landscape"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "photog84",
           "text": "Here\u2019s mine. iPhone 14 Pro Max. Droplet & Rain",
@@ -3375,7 +3387,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -3536,7 +3548,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -3544,7 +3556,7 @@
       "photos": [
         "Description: A close-up view of a light green perforated surface with numerous circular holes, covered in small water droplets, through which blurred outdoor elements are visible. Photograph read: The image is composed of a uniform grid of circular apertures. Lighting is even and diffused, with no harsh shadows or highlights. The surface texture and water droplets are visible, but the background seen through the holes is out of focus and indistinct. Photo type: Macro"
       ],
-      "reply_count": 535,
+      "reply_count": 537,
       "replies": [
         {
           "username": "meijering.jan",
@@ -3846,6 +3858,39 @@
           "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "kristinakeilig",
+              "text": "",
+              "permalink": "https://www.threads.com/@kristinakeilig/post/DgdtsZFAMuC",
+              "photos": [
+                "Description: The image displays a close-up of a uniformly woven, deep red material with a consistent, repeating grid pattern. Photograph read: The composition is a flat, uniform field of texture with no discernible depth, lighting direction, or focal plane variation. Rendering is even across the frame, with no visible noise, distortion, or color banding. Photo type: Texture",
+                "Description: The image shows a close-up of a red, mesh-textured surface, likely part of a chair or seating structure, with faint reflections and shadows visible through the weave. Photograph read: The composition is a tight close-up with no discernible background or context. Lighting is even and diffuse, casting subtle highlights through the mesh pattern. The rendering is uniform, with no visible signs of motion blur, lens distortion, or chromatic aberration. Photo type: Close-up",
+                "Description: The photograph shows a close-up of a uniformly woven, deep red material with a consistent grid pattern, likely synthetic or plastic, set against a blurred, indistinct background. Photograph read: The image is a tightly framed macro shot with even, diffuse lighting that highlights the texture and repeating pattern of the weave. The background is out of focus, showing muted tones of beige and pale blue, suggesting a shallow depth of field. No visible artifacts such as motion blur, chromatic aberration, or sensor noise are present. Photo type: Macro texture",
+                "Description: A red mesh lounge chair with a white frame is positioned on a wooden deck, with a person\u2019s legs and feet partially visible above the chair, holding a light blue strap. Photograph read: The image is taken from a high angle, focusing on the chair\u2019s back and seat. Lighting is even and natural, with no visible shadows or overexposure. The mesh texture is clearly visible, and the chair\u2019s frame is in focus. The background consists of wooden planks and a partial view of another chair. Photo type: Documentary",
+                "Description: The image shows a view through a dark, grid-like mesh, revealing glimpses of red fabric with white trim and a wooden floor with light-colored planks and blue laces hanging down. Photograph read: The composition is framed by a foreground mesh, creating circular apertures through which the scene is viewed. Lighting is diffuse and even, with no strong directional highlights or shadows. The rendering is soft, with no visible sharpness or defined edges in the visible portions. Photo type: Close-up"
+              ],
+              "watch_outs": [
+                "",
+                "",
+                "",
+                "",
+                "The foreground mesh obscures the entire field of view, limiting visibility of the subject through its grid pattern. The red fabric and wooden floor are visible only through the mesh apertures, with no direct detail discernible beyond the circular frames."
+              ],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            },
+            {
+              "username": "kristinakeilig",
+              "text": "Ich hatte mein Handy auf dem Balkonstuhl abgelegt und dabei wohl versehentlich ein Foto geschossen, das mit den Kugeln. Habe es erst sp\u00e4ter auf meinem Handy entdeckt und mich gewundert, was das wohl ist. Danach habe ich den Stuhl fotografiert.",
+              "permalink": "https://www.threads.com/@kristinakeilig/post/Dgdtj_0gJTB",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "saars.foto",
               "text": "Red weave up close, and then the same red peeking through the mesh like a second photo hiding inside the first. Two patterns for the price of one - which side did you shoot first?",
