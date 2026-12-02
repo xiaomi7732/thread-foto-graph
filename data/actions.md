@@ -6,9 +6,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (85)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **photosinnaturebynancy**: Christmas decoration after the rain ([link](https://www.threads.com/@photosinnaturebynancy/post/DgdOFYMGOgM))
+  - Photo: Description: A close-up of a Christmas reindeer decoration, featuring a red hat with white trim, a red nose, and a red-and-white striped scarf, covered in water droplets. Photograph read: The image is a direct close-up with focused lighting on the reindeer’s face, showing surface texture and water droplets. The background is dark and indistinct, with no visible depth of field blur or motion blur. Photo type: Holiday decoration
+    - Watch-outs: - Water droplets obscure fine surface texture on the reindeer’s face, especially around the nose and eyes. - The red nose is partially crumpled and reflects light unevenly, reducing clarity of its shape.
 - **deputysec**: ☺️🫶🏽 ([link](https://www.threads.com/@deputysec/post/DgdMsPvlVq9))
   - Photo: Description: A shallow puddle on a paved surface reflects a sky with clouds and tree silhouettes, including what appear to be palm fronds, against a muted blue-gray background. Photograph read: The composition is dominated by the reflection in the puddle, which occupies the upper half of the frame. Lighting is diffuse, with soft, warm tones on the clouds and cooler tones in the sky. The rendering is flat, with no visible depth of field or lens distortion. Photo type: Still life
 - **ali_through_the_looking_glass**: Cozy In a November Storm ([link](https://www.threads.com/@ali_through_the_looking_glass/post/DgdLXfTndMY))
