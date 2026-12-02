@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,38 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 66,
+      "reply_count": 70,
       "replies": [
+        {
+          "username": "medium.gords7",
+          "text": "",
+          "permalink": "https://www.threads.com/@medium.gords7/post/Dgc6XHYkQOb",
+          "photos": [
+            "Description: The image shows a close-up of two adjacent wooden planks with a visible gap between them, overlaid with soft, out-of-focus shadows that appear to be from tree branches. Photograph read: The composition is a diagonal split between the two planks, with the gap running from top-left to bottom-right. Lighting is diffuse, casting muted tones across the wood grain. The shadows are rendered as soft, indistinct silhouettes, and the surface texture of the wood is partially visible but not sharply defined. Photo type: Close-up"
+          ],
+          "watch_outs": [
+            "The gap between the planks is narrow and not clearly defined due to shallow depth of field; the edges of the planks are slightly blurred. The tree shadows are heavily blurred and lack discernible structure, obscuring any fine detail in the background."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "gayepietrocola",
+          "text": "The street in front of our house on Thanksgiving Day! \ud83d\ude2c",
+          "permalink": "https://www.threads.com/@gayepietrocola/post/Dgc6KTdFmoG",
+          "photos": [
+            "Description: The image shows a flooded street and parking area viewed through a screen, with submerged vehicles and residential buildings in the background under an overcast sky. Photograph read: The image is captured through a fine mesh screen, which creates a uniform grid pattern across the entire frame. Lighting is flat and diffuse, with no strong directional highlights or shadows. The image lacks sharpness, with all objects appearing soft and slightly blurred due to the screen\u2019s interference and possible motion or focus issues. Photo type: Unclear"
+          ],
+          "watch_outs": [
+            "- The entire image is obscured by a visible screen mesh pattern, which overlays all subjects and reduces perceived detail. - The screen\u2019s grid pattern is so prominent that it prevents clear identification of fine features on vehicles or buildings."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "dustbunnyinvasion",
           "text": "",
@@ -183,7 +213,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "artiekay2",
+                  "text": "Yes. Not hard to do here in Florida",
+                  "permalink": "https://www.threads.com/@artiekay2/post/Dgc6NAOETIl",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -451,7 +492,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "rickthomas742",
+                          "text": "You\u2019re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I\u2019ll find that elusive acorn. \ud83d\ude05\ud83d\ude09",
+                          "permalink": "https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -821,7 +873,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -949,7 +1001,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",

@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (62)
+## Needs Reply (66)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/Dgc6XHYkQOb))
+  - Photo: Description: The image shows a close-up of two adjacent wooden planks with a visible gap between them, overlaid with soft, out-of-focus shadows that appear to be from tree branches. Photograph read: The composition is a diagonal split between the two planks, with the gap running from top-left to bottom-right. Lighting is diffuse, casting muted tones across the wood grain. The shadows are rendered as soft, indistinct silhouettes, and the surface texture of the wood is partially visible but not sharply defined. Photo type: Close-up
+    - Watch-outs: The gap between the planks is narrow and not clearly defined due to shallow depth of field; the edges of the planks are slightly blurred. The tree shadows are heavily blurred and lack discernible structure, obscuring any fine detail in the background.
+- **gayepietrocola**: The street in front of our house on Thanksgiving Day! 😬 ([link](https://www.threads.com/@gayepietrocola/post/Dgc6KTdFmoG))
+  - Photo: Description: The image shows a flooded street and parking area viewed through a screen, with submerged vehicles and residential buildings in the background under an overcast sky. Photograph read: The image is captured through a fine mesh screen, which creates a uniform grid pattern across the entire frame. Lighting is flat and diffuse, with no strong directional highlights or shadows. The image lacks sharpness, with all objects appearing soft and slightly blurred due to the screen’s interference and possible motion or focus issues. Photo type: Unclear
+    - Watch-outs: - The entire image is obscured by a visible screen mesh pattern, which overlays all subjects and reduces perceived detail. - The screen’s grid pattern is so prominent that it prevents clear identification of fine features on vehicles or buildings.
 - **dustbunnyinvasion**:  ([link](https://www.threads.com/@dustbunnyinvasion/post/Dgc5_51ka1v))
   - Photo: Description: The image shows numerous water droplets on a transparent surface, viewed from the inside, with a blue sky and clouds visible through the droplets. Photograph read: The droplets are distributed across the frame, varying in size and shape, with some merging or elongated. The background sky is visible through the droplets, showing a gradient from lighter to deeper blue. The lighting appears diffuse, with no harsh shadows or highlights on the droplets themselves. Photo type: Macro
 - **mannydr**:  ([link](https://www.threads.com/@mannydr/post/Dgc5hDGE9Ju))
@@ -16,6 +22,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A dark purple, bell-shaped flower, likely a campanula, is shown against a plain, light gray background, with water droplets clinging to its surface and stem. Photograph read: The subject is centered and in focus, with even, diffused lighting that minimizes shadows. The water droplets are visible as distinct, rounded shapes on the petals and stem. The background is uniformly out of focus, creating a soft, non-distracting backdrop. Photo type: Macro
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgc5UcLG2SM))
   - Photo: Description: A close-up view of a spiderweb strung across a patch of earth and debris, with numerous dewdrops clinging to the threads; the background consists of soil, twigs, and organic matter. Photograph read: The image is a macro shot with shallow depth of field, focusing on the web and droplets; lighting is diffuse and even, with no harsh shadows or highlights; the rendering preserves the web’s fine threads and the spherical shapes of the droplets, though some background elements are out of focus. Photo type: Macro
+- **artiekay2**: Yes. Not hard to do here in Florida ([link](https://www.threads.com/@artiekay2/post/Dgc6NAOETIl))
+  - _Replying to: The orange petals are still beaded with rain, and that blue…_
+- **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
+  - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **silmarillioncollector**: Thanks! It was still raining very lightly. ([link](https://www.threads.com/@silmarillioncollector/post/Dgc5CuPCHk_))
   - _Replying to: I think getting that close was the right call - every vein …_
 - **2killamockingbird**: It's my pleasure and thank you 😊 ([link](https://www.threads.com/@2killamockingbird/post/Dgc4sWjgPNF))
