@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (88)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **newporton17**: Bob Hope ([link](https://www.threads.com/@newporton17/post/DgdtsekGc2F))
@@ -33,6 +33,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Out in the rain with the camera wrapped up and the hood up …_
 - **photosinnaturebynancy**: Only a couple of days so far ([link](https://www.threads.com/@photosinnaturebynancy/post/Dgdm_d4Eqob))
   - _Replying to: Even Rudolph is not staying dry - every drop beaded on his …_
+- **deputysec**: The flash of color caught my eye walking past ☺️🫶🏽 ([link](https://www.threads.com/@deputysec/post/DgdvjP9lVE_))
+  - _Replying to: The whole sunset, upside down in a puddle, palms and all. W…_
 - **im_theresa_too**: 28 miles north of me ([link](https://www.threads.com/@im_theresa_too/post/DgdkGaZEr-u))
   - _Replying to: The stop sign standing in the middle of the flood says it a…_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
@@ -224,7 +226,7 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (20)
+## Needs Like (21)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - tiffany.art2020: Exactly! ([link](https://www.threads.com/@tiffany.art2020/post/Dgdnq5fG1C0))
@@ -237,6 +239,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
 - poodletail: Yes. ([link](https://www.threads.com/@poodletail/post/Dgc1T7HO6Tw))
+- jpkittycat: 日本 ([link](https://www.threads.com/@jpkittycat/post/DgdwKM9E5qd))
 - abnerabel125: You’re welcome ([link](https://www.threads.com/@abnerabel125/post/Dgc8qF8G76i))
 - micoias:  ([link](https://www.threads.com/@micoias/post/Dga_K9wDQaj))
 - ladyelyza: Wow! ([link](https://www.threads.com/@ladyelyza/post/Dgav3XmkXeh))

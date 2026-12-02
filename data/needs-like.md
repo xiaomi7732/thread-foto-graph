@@ -4,7 +4,7 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (20)
+## Needs Like (21)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - tiffany.art2020: Exactly! ([link](https://www.threads.com/@tiffany.art2020/post/Dgdnq5fG1C0))
@@ -17,6 +17,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
 - poodletail: Yes. ([link](https://www.threads.com/@poodletail/post/Dgc1T7HO6Tw))
+- jpkittycat: 日本 ([link](https://www.threads.com/@jpkittycat/post/DgdwKM9E5qd))
 - abnerabel125: You’re welcome ([link](https://www.threads.com/@abnerabel125/post/Dgc8qF8G76i))
 - micoias:  ([link](https://www.threads.com/@micoias/post/Dga_K9wDQaj))
 - ladyelyza: Wow! ([link](https://www.threads.com/@ladyelyza/post/Dgav3XmkXeh))

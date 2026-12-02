@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (88)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **newporton17**: Bob Hope ([link](https://www.threads.com/@newporton17/post/DgdtsekGc2F))
@@ -31,6 +31,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Out in the rain with the camera wrapped up and the hood up …_
 - **photosinnaturebynancy**: Only a couple of days so far ([link](https://www.threads.com/@photosinnaturebynancy/post/Dgdm_d4Eqob))
   - _Replying to: Even Rudolph is not staying dry - every drop beaded on his …_
+- **deputysec**: The flash of color caught my eye walking past ☺️🫶🏽 ([link](https://www.threads.com/@deputysec/post/DgdvjP9lVE_))
+  - _Replying to: The whole sunset, upside down in a puddle, palms and all. W…_
 - **im_theresa_too**: 28 miles north of me ([link](https://www.threads.com/@im_theresa_too/post/DgdkGaZEr-u))
   - _Replying to: The stop sign standing in the middle of the flood says it a…_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
