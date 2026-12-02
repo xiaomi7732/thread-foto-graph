@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (92)
+## Needs Reply (93)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **yarnprincess21**: Water droplets ([link](https://www.threads.com/@yarnprincess21/post/DgdP_m9FslO))
@@ -71,6 +71,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: One twig, one perfect icicle, and a whole frosted wood behi…_
 - **medium.gords7**: I saw the reflection. ([link](https://www.threads.com/@medium.gords7/post/DgdJRP9Gx4J))
   - _Replying to: Did you see the reflection first, or the wood? The wet boar…_
+- **dianelynnturnbull**: The sun was at the perfect angle and the dew drops caught mu eye as I scanned the ground around me. It was one of those perfect moments. ([link](https://www.threads.com/@dianelynnturnbull/post/DgdRix-krIu))
+  - _Replying to: How close did you have to get to see it at all? A web strun…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))
