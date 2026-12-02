@@ -10,8 +10,58 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 24,
+      "reply_count": 35,
       "replies": [
+        {
+          "username": "travel.marvin",
+          "text": "",
+          "permalink": "https://www.threads.com/@travel.marvin/post/Dgc4HKxFmoE",
+          "photos": [
+            "Description: A row of graffiti-covered, upright vehicle-like structures stands partially submerged in calm water, with their reflections visible on the surface, under a clear blue sky. Photograph read: The image is taken from a low angle, with foreground vegetation in sharp focus. The main subjects are evenly lit by bright daylight, casting clear shadows on the ground. Reflections in the water are distinct but slightly distorted. The composition is wide, capturing the line of structures and their mirrored images. Photo type: Documentary"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "artiekay2",
+          "text": "",
+          "permalink": "https://www.threads.com/@artiekay2/post/Dgc340oEUdm",
+          "photos": [
+            "Description: A bird-of-paradise flower with orange and blue petals, covered in water droplets, is centered in the frame, surrounded by green foliage and gravel ground. Photograph read: The image is taken at a close range with natural daylight; the flower is in focus, while the background foliage and ground show shallow depth of field blur. Water droplets are visible on the petals and leaves. Photo type: Natural"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "fernandez_kirsten",
+          "text": "",
+          "permalink": "https://www.threads.com/@fernandez_kirsten/post/Dgc3whVDG0Y",
+          "photos": [
+            "Description: A vertical stream of water droplets hangs from the edge of a dark, textured surface, with several droplets suspended mid-fall against a uniformly light, out-of-focus background. Photograph read: The image features a shallow depth of field, with the uppermost droplet and the source edge in focus, while the rest of the droplet stream and the background are progressively blurred. Lighting is even and diffused, with no harsh shadows or highlights. The background is a flat, uniform light gray. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "The droplet stream below the main focus point is blurred and indistinct, making individual droplets unreadable. The background is uniformly out of focus, obscuring any contextual detail."
+          ],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One drop after another, all the way down the frame, and the big one still holding on at the top. Were you waiting for the next one to let go?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgc4MiFlBCD",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
+        },
         {
           "username": "newblueday",
           "text": "",
@@ -22,10 +72,21 @@
           "watch_outs": [
             "Raindrops obscure and distort the view of the background, making details indistinct. The background is uniformly out of focus, preventing identification of specific objects or features."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Rain all over the glass and one warm porch light glowing through it. What made you stop at this window?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgc4NiDlnyK",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "linda73linda",
@@ -41,10 +102,21 @@
             "",
             ""
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Three different ways for water to sit still - hanging off a twig, beading on a leaf, glittering on the grass. Which of the three did you spot first?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgc4OlTlMIv",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "paulsparks85",
@@ -56,10 +128,21 @@
           "watch_outs": [
             "The main subject is rendered as a silhouette with minimal visible detail due to backlighting and low contrast. The distant town and hills are indistinct, with features blurred and lacking definition."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One lone figure, waist-deep in the surf, casting under a sky full of weather. How long did he stay out there?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgc4PqLlgEo",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "maureenozerimages",
@@ -71,10 +154,21 @@
           "watch_outs": [
             "- The entire image is obscured by water droplets and surface distortion, preventing clear identification of any subject or background detail. - Reflections are heavily blurred and fragmented, making it impossible to discern any specific objects or structures beyond the abstract patterns of light."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Were you inside the car for this one? The red lights melting through the rain on the glass make the whole street look like it is dripping.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgc4Qs6kXxx",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "unmitigatedme",
@@ -83,10 +177,21 @@
           "photos": [
             "Description: A close-up of a bright yellow flower with five petals, covered in small water droplets, set against a blurred green background of foliage. Photograph read: The flower is in focus with even lighting, but the background is softly out of focus. The water droplets are visible as distinct spheres on the petals. No signs of motion blur, overexposure, or underexposure are present. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A yellow trumpet full of rain, still holding every drop. I think the close crop is what sells it - nothing but flower and water.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgc4RvLFFvS",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "aussky",
@@ -95,10 +200,21 @@
           "photos": [
             "Description: A rusted metal chain is wrapped around a weathered wooden post, with a single water droplet hanging from a link. The background is out of focus, showing muted green and brown tones. Photograph read: The chain and post are in sharp focus, with visible texture and rust. Lighting is even and diffused, without harsh shadows. The background is softly blurred, indicating a shallow depth of field. The image has no visible signs of motion blur, overexposure, or underexposure. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One drop, right at the end of the chain, like it is the last one left. How many did you watch fall before this one held?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgc4SnzleFZ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "rickthomas742",
@@ -182,7 +298,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "pappaga11a",
+                  "text": "There and under the eaves. Hard weather for the birds.",
+                  "permalink": "https://www.threads.com/@pappaga11a/post/Dgc4LMoEfkP",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -346,17 +473,28 @@
         "Description: A row of identical plastic chairs is positioned along a tiled floor beside a calm indoor pool, with their reflections visible in the water. Behind them, a large window with a repeating pattern of small golden fish is divided by dark frames. Photograph read: The composition is symmetrical, with the chairs and their reflections forming a horizontal axis. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is clear enough to discern the chairs\u2019 perforated backs and the window\u2019s pattern, though the water surface shows slight ripples. Photo type: Still life",
         "Description: A black-and-white photograph shows a long, symmetrical indoor walkway with a geometrically patterned ceiling and walls, featuring angular structural elements and reflective flooring. A single person walks away from the camera toward the far end of the corridor. Photograph read: The composition is symmetrical, with strong leading lines converging toward the center. Lighting is high-contrast, with bright reflections on the floor and deep shadows in the recesses. The rendering is monochrome, with sharp edges and clear patterns, but no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Architectural"
       ],
-      "reply_count": 9,
+      "reply_count": 10,
       "replies": [
         {
           "username": "pattykl",
           "text": "Beautiful selection !!",
           "permalink": "https://www.threads.com/@pattykl/post/Dgcs2YkHDaQ",
           "photos": [],
-          "needs_response": true,
-          "action": "like",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Thank you Patty \ud83d\ude42",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgc4Dq-G6qd",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "momentulist",
@@ -459,7 +597,7 @@
       "photos": [
         "Description: A close-up view of a light green perforated surface with numerous circular holes, covered in small water droplets, through which blurred outdoor elements are visible. Photograph read: The image is composed of a uniform grid of circular apertures. Lighting is even and diffused, with no harsh shadows or highlights. The surface texture and water droplets are visible, but the background seen through the holes is out of focus and indistinct. Photo type: Macro"
       ],
-      "reply_count": 523,
+      "reply_count": 524,
       "replies": [
         {
           "username": "mataherry",
@@ -821,7 +959,20 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "abstiefvater",
+                  "text": "Ganz eindeutig das da\ud83d\ude09",
+                  "permalink": "https://www.threads.com/@abstiefvater/post/Dgc4PH_Dcb3",
+                  "photos": [
+                    "Description: The photograph shows an immersive art installation featuring curved, polka-dotted surfaces with black backgrounds and yellow circular patterns, extending across walls, ceiling, and floor, creating a continuous, repeating visual field. Photograph read: The composition is dominated by repeating circular patterns that recede into perspective, with surfaces curving inward. Lighting is even and diffuse, illuminating the patterns uniformly without harsh shadows or highlights. The rendering is crisp, with clear edges and consistent pattern repetition across all surfaces. Photo type: Installation"
+                  ],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

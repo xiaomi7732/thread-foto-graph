@@ -6,27 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (67)
+## Needs Reply (65)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
-- **newblueday**:  ([link](https://www.threads.com/@newblueday/post/Dgc3c-EEe_f))
-  - Photo: Description: The image shows a close-up view of raindrops on a transparent surface, with a blurred outdoor scene visible through the drops, including green foliage and indistinct structures. Photograph read: The composition is dominated by the raindrops, which are in focus and vary in size. Lighting appears diffuse, with a single warm, out-of-focus circular light source visible in the mid-ground. The background is uniformly out of focus, with no sharp edges or clear features. Photo type: Macro
-    - Watch-outs: Raindrops obscure and distort the view of the background, making details indistinct. The background is uniformly out of focus, preventing identification of specific objects or features.
-- **linda73linda**:  ([link](https://www.threads.com/@linda73linda/post/Dgc3HMqjVSK))
-  - Photo: Description: A close-up shows a tree trunk with rough, mottled bark, intersected by a thin branch bearing a small, pointed bud and two distinct water droplets. The background consists of blurred tree branches against a bright, overexposed sky. Photograph read: The image has a shallow depth of field, with the tree trunk and branch in focus while the background is heavily blurred. Lighting is diffuse, with the sky appearing overexposed, creating a high-contrast area. The rendering preserves surface texture on the trunk and the reflective quality of the droplets. Photo type: Macro
-    - Watch-outs: The sky area is overexposed, causing loss of detail in the background. The droplets, while in focus, show minimal surface texture due to the reflective nature of the water.
-  - Photo: Description: A close-up photograph shows a single leaf with visible veins and numerous water droplets resting on its surface, with other leaves and foliage partially visible in the background. Photograph read: The image is a macro shot with shallow depth of field, focusing on the leaf’s surface. Lighting is directional, creating highlights on the droplets and casting shadows along the veins. The leaf’s texture and vein structure are discernible, but the background is out of focus. Photo type: Macro
-  - Photo: Description: The image shows close-up dew droplets clinging to green plant stems and leaves, with some areas appearing frosted or crystalline. Photograph read: The composition is tightly framed on plant surfaces with dew; lighting creates bright specular highlights on the droplets. Rendering is detailed in the droplets and foliage, but some areas are darker and less defined. Photo type: Macro
-- **paulsparks85**:  ([link](https://www.threads.com/@paulsparks85/post/Dgc2rHriCCU))
-  - Photo: Description: A lone figure stands in shallow, choppy water, casting a fishing rod into the sea under a heavily clouded sky, with a coastal town and rolling hills visible across the water. Photograph read: The image is composed with the figure on the left, the sea filling the midground, and the landscape and sky forming the background. Lighting is diffuse, with no direct sunlight, and the sky is filled with dense, layered clouds. The water shows motion and texture, but lacks sharpness in detail. The distant town and hills are visible but not sharply defined. Photo type: Natural landscape
-    - Watch-outs: The main subject is rendered as a silhouette with minimal visible detail due to backlighting and low contrast. The distant town and hills are indistinct, with features blurred and lacking definition.
-- **maureenozerimages**:  ([link](https://www.threads.com/@maureenozerimages/post/Dgc2qubDSwa))
-  - Photo: Description: The image shows a view through a wet surface, likely a car window, with distorted reflections of red vehicle lights and other indistinct, blurred elements in the dark background. Photograph read: The composition is dominated by wet surface reflections, with red light sources appearing as smudged, elongated, and fragmented shapes. Lighting is low, with the reds being the primary visible illumination against a dark, indistinct background. Rendering is characterized by surface texture and distortion from water droplets and pooling, with no discernible sharp edges or clear subjects. Photo type: Abstract
-    - Watch-outs: - The entire image is obscured by water droplets and surface distortion, preventing clear identification of any subject or background detail. - Reflections are heavily blurred and fragmented, making it impossible to discern any specific objects or structures beyond the abstract patterns of light.
-- **unmitigatedme**:  ([link](https://www.threads.com/@unmitigatedme/post/Dgc2gc8kebk))
-  - Photo: Description: A close-up of a bright yellow flower with five petals, covered in small water droplets, set against a blurred green background of foliage. Photograph read: The flower is in focus with even lighting, but the background is softly out of focus. The water droplets are visible as distinct spheres on the petals. No signs of motion blur, overexposure, or underexposure are present. Photo type: Macro
-- **aussky**:  ([link](https://www.threads.com/@aussky/post/Dgc2cW6mN02))
-  - Photo: Description: A rusted metal chain is wrapped around a weathered wooden post, with a single water droplet hanging from a link. The background is out of focus, showing muted green and brown tones. Photograph read: The chain and post are in sharp focus, with visible texture and rust. Lighting is even and diffused, without harsh shadows. The background is softly blurred, indicating a shallow depth of field. The image has no visible signs of motion blur, overexposure, or underexposure. Photo type: Macro
+- **travel.marvin**:  ([link](https://www.threads.com/@travel.marvin/post/Dgc4HKxFmoE))
+  - Photo: Description: A row of graffiti-covered, upright vehicle-like structures stands partially submerged in calm water, with their reflections visible on the surface, under a clear blue sky. Photograph read: The image is taken from a low angle, with foreground vegetation in sharp focus. The main subjects are evenly lit by bright daylight, casting clear shadows on the ground. Reflections in the water are distinct but slightly distorted. The composition is wide, capturing the line of structures and their mirrored images. Photo type: Documentary
+- **artiekay2**:  ([link](https://www.threads.com/@artiekay2/post/Dgc340oEUdm))
+  - Photo: Description: A bird-of-paradise flower with orange and blue petals, covered in water droplets, is centered in the frame, surrounded by green foliage and gravel ground. Photograph read: The image is taken at a close range with natural daylight; the flower is in focus, while the background foliage and ground show shallow depth of field blur. Water droplets are visible on the petals and leaves. Photo type: Natural
 - **rickthomas742**: Mother Nature’s watering hole. Mr. Jax…cool drink from an old tire. - Dog Father Photography ([link](https://www.threads.com/@rickthomas742/post/Dgc2SIEHO1U))
   - Photo: Description: A black dog with wet fur is positioned near a large, hollowed-out tire, with thin, leafless branches in the foreground partially obscuring the view. The background includes a metal grid structure. Photograph read: The image is in black and white, with high contrast between the dark subject and bright branches. The branches appear as stark white outlines against the darker tones, suggesting a stylized or processed effect. The dog’s face and the tire’s tread are visible, but the image lacks fine detail in the dog’s fur and the tire’s surface texture. Photo type: Stylized
     - Watch-outs: - Foreground branches obscure parts of the dog’s face and body, reducing visibility of its features. - The dog’s wet fur and the tire’s surface show minimal texture detail, indicating limited resolution or compression.
@@ -39,6 +25,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/Dgc2DjBG6p4))
   - Photo: Description: The image shows a close-up of a plant stem with reddish-brown coloration, surrounded by green and yellow leaves, with numerous small water droplets clinging to the stem and nearby surfaces. Photograph read: The composition is centered on the stem, with shallow depth of field causing the foreground and background to be out of focus. Lighting is diffuse, illuminating the droplets and stem with soft highlights. The rendering preserves surface texture and water droplet reflections, though the background is indistinct. Photo type: Macro
     - Watch-outs: The foreground and background are significantly blurred, obscuring fine detail on the leaves and stem. The water droplets, while visible, are not sharply defined, and the surrounding foliage lacks discernible texture due to the shallow depth of field.
+- **pappaga11a**: There and under the eaves. Hard weather for the birds. ([link](https://www.threads.com/@pappaga11a/post/Dgc4LMoEfkP))
+  - _Replying to: That hunched little shape on the rail says it all. Did it r…_
 - **elobernstein**: I was looking for the reflection ([link](https://www.threads.com/@elobernstein/post/Dgc3GiCFqIl))
   - _Replying to: The puddle gets the whole wall twice - once straight, once …_
 - **muppy007**: The whole plant 🪴 ([link](https://www.threads.com/@muppy007/post/Dgc3FNAiGCY))
@@ -68,6 +56,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two cats curled into one warm spot, right in the middle of …_
 - **wandering_wikitraveller**: It's the old stock exchange in Antwerp:) this version is neogothic after the previous two burned down ([link](https://www.threads.com/@wandering_wikitraveller/post/DgczJRGNVRU))
   - _Replying to: Those ribs just keep branching, arch after arch, until the …_
+- **abstiefvater**: Ganz eindeutig das da😉 ([link](https://www.threads.com/@abstiefvater/post/Dgc4PH_Dcb3))
+  - Photo: Description: The photograph shows an immersive art installation featuring curved, polka-dotted surfaces with black backgrounds and yellow circular patterns, extending across walls, ceiling, and floor, creating a continuous, repeating visual field. Photograph read: The composition is dominated by repeating circular patterns that recede into perspective, with surfaces curving inward. Lighting is even and diffuse, illuminating the patterns uniformly without harsh shadows or highlights. The rendering is crisp, with clear edges and consistent pattern repetition across all surfaces. Photo type: Installation
+  - _Replying to: Five patterns in one post - yellow dots everywhere, a ribbe…_
 - **philwelch1961**: I shot it like this. Normally, I wouldn't shoot in black and white, but a photographer friend challenged me to shoot in monochrome for a week and this was by far my best effort. I agree, that's what makes it. ([link](https://www.threads.com/@philwelch1961/post/Dgc1b7QAMy7))
   - _Replying to: Arch after arch, lantern after lantern, and two tiny figure…_
 - **florian.tuffskull**: No he was just walking infront of us… just luck for me ([link](https://www.threads.com/@florian.tuffskull/post/DgcyugaB7-j))
@@ -179,10 +170,7 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (13)
-
-### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
-- pattykl: Beautiful selection !! ([link](https://www.threads.com/@pattykl/post/Dgcs2YkHDaQ))
+## Needs Like (12)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
 - poodletail: Yes. ([link](https://www.threads.com/@poodletail/post/Dgc1T7HO6Tw))
