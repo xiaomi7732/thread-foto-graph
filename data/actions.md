@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (74)
+## Needs Reply (76)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **travellady**: Rain soaked cars and road this AM. ([link](https://www.threads.com/@travellady/post/DgdI0HlGmI-))
@@ -28,12 +28,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
 - **grantpickup62**: It was on the patio and I saw it from the upstairs window, the sun was just creeping across and it looked like it was made of glass ([link](https://www.threads.com/@grantpickup62/post/DgdII7zo2qL))
   - _Replying to: A feather on the wet ground, every barb holding its own dro…_
+- **soflokittykat**: As I was drinking my coffee....I used to watch the sunrise every single morning, but now I don't Because my heart is broken and I live in mourning. Those 2 words, they sound alike, but what you didn't know. The first one makes you feel like life and the second one makes you want to go. And you know where I wanna go, because my heart is hurt. But we don't make the choice when our body goes to dirt. ([link](https://www.threads.com/@soflokittykat/post/DgdJET_pVqz))
+  - _Replying to: A whole chandelier strung under the camper, and every bead …_
 - **achtung_wildwechsel**: With pleasure❣️ ([link](https://www.threads.com/@achtung_wildwechsel/post/DgdH2VmiEnh))
   - Photo: Description: A smiling person with light-colored hair and a dark quilted hat is photographed against a graffiti-covered wall, with strands of hair partially obscuring their face. Photograph read: The image is in black and white, with a shallow depth of field that renders the background graffiti and foreground subject somewhat out of focus. Lighting appears to be natural and frontal, casting soft shadows on the subject’s face. The image has a grainy texture and moderate contrast. Photo type: Portrait
     - Watch-outs: The subject’s face is partially obscured by hair, reducing facial detail visibility. The background graffiti is indistinct due to shallow depth of field and low contrast, limiting readability of text and markings.
   - _Replying to: Rain from every direction and you still got the shot. Thank…_
 - **dwordops**: You did say anything the rain left shiny… ([link](https://www.threads.com/@dwordops/post/DgdHiYQmLkB))
   - _Replying to: One twig, one perfect icicle, and a whole frosted wood behi…_
+- **medium.gords7**: I saw the reflection. ([link](https://www.threads.com/@medium.gords7/post/DgdJRP9Gx4J))
+  - _Replying to: Did you see the reflection first, or the wood? The wet boar…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))
@@ -192,10 +196,11 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (17)
+## Needs Like (18)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - dan.farkas: Thanks very much. ([link](https://www.threads.com/@dan.farkas/post/DgdCl9xEZTx))
+- floresgeo_t: You’re welcome. ▓ ([link](https://www.threads.com/@floresgeo_t/post/DgdJI2Zn8nK))
 - nimaalaa1: Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgdDt_0iGRD))
 - d1xshooter: Truth ([link](https://www.threads.com/@d1xshooter/post/Dgc5kaDlVqB))
 - suchankovaza: Very Beautiful ([link](https://www.threads.com/@suchankovaza/post/Dgc77Y-jXvB))
