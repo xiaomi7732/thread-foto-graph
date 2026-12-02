@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (54)
+## Needs Reply (58)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **pappaga11a**: A sparrow seeks shelter during the Sri Lankan cyclone. ([link](https://www.threads.com/@pappaga11a/post/Dgc1-f8keqo))
+  - Photo: Description: A dark-feathered bird with an orange beak perches on a wet, black metal railing, with rain visibly falling and a blurred green background. A tree trunk is partially visible to the right. Photograph read: The image has a shallow depth of field, with the bird in focus and the background and foreground elements blurred. Lighting is diffuse, with no harsh shadows or highlights. The railing and bird are rendered in dark tones, and water droplets are visible on the railing. Photo type: Portrait
+    - Watch-outs: The bird’s head and upper body show slight feather texture, but fine details are not resolved. The background is uniformly blurred, obscuring environmental context.
+- **elobernstein**:  ([link](https://www.threads.com/@elobernstein/post/Dgc1vtdFuHw))
+  - Photo: Description: A large, colorful mural depicting abstract geometric and surreal forms, including a humanoid figure and a spiderweb pattern, is painted on a wall adjacent to a modern building. A shallow puddle in the foreground reflects the mural, with the foreground surface blurred. Photograph read: The composition is low-angle, with the puddle occupying the lower third of the frame. Lighting appears to be natural daylight, with some artificial lights visible on the mural wall. The mural is in focus, while the foreground puddle and its reflection are out of focus, creating a shallow depth of field. Reflections are visible but distorted. Photo type: Street photography
+    - Watch-outs: Foreground puddle and reflection are blurred, obscuring fine detail in the reflection. The reflection area is out of focus, reducing clarity of the mural’s depiction.
 - **silmarillioncollector**:  ([link](https://www.threads.com/@silmarillioncollector/post/Dgc1OzICLZ0))
   - Photo: Description: A close-up shows a dry, brown leaf with visible veins and small water droplets resting on its surface, lying on a green, mossy ground. Photograph read: The image is a macro shot with shallow depth of field, focusing on the leaf’s surface; the background and parts of the leaf are out of focus. Lighting is even and diffused, illuminating the droplets and veins without harsh shadows or overexposure. Photo type: Macro
     - Watch-outs: The leaf’s edges and the area beneath it are blurred, reducing definition. The leaf’s surface texture and fine vein details are partially obscured by shallow depth of field, limiting clarity in those regions.
@@ -22,6 +28,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: Whole-image blur obscures fine detail and texture. No identifiable subject or detail is visible due to the uniform streaking.
   - Photo: Description: The photograph shows a grid of interlocking, square-patterned floor tiles, with the top row in yellow and the rest in varying shades of teal and green, and small patches of green vegetation growing through openings. Photograph read: The image is composed of a uniform grid of repeating square tiles, with a color gradient from yellow to teal. Lighting is even across the surface, with no visible shadows or directional highlights. The rendering shows slight color saturation and contrast enhancement, with visible grain or texture in the tile surfaces. Photo type: Abstract
     - Watch-outs: Top row: Yellow tiles show visible green vegetation growing through openings, with some small white square objects embedded in the grid. Lower rows: Teal tiles exhibit faint, repeating embossed markings and minor surface imperfections, including small dark spots and slight discoloration.
+- **dustbunnyinvasion**: I it’s a 2024. Luxury 3 model Lyric. It is the full EV model ([link](https://www.threads.com/@dustbunnyinvasion/post/Dgc1xevkUs5))
+  - _Replying to: @dustbunnyinvasion The middle slide of the Pattern Tuesday …_
 - **florian.tuffskull**: Thanks a lot. This is Frankfurt airport when we left to Maldives last summer. ([link](https://www.threads.com/@florian.tuffskull/post/DgcMRrsBVYM))
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
@@ -36,6 +44,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two cats curled into one warm spot, right in the middle of …_
 - **wandering_wikitraveller**: It's the old stock exchange in Antwerp:) this version is neogothic after the previous two burned down ([link](https://www.threads.com/@wandering_wikitraveller/post/DgczJRGNVRU))
   - _Replying to: Those ribs just keep branching, arch after arch, until the …_
+- **philwelch1961**: I shot it like this. Normally, I wouldn't shoot in black and white, but a photographer friend challenged me to shoot in monochrome for a week and this was by far my best effort. I agree, that's what makes it. ([link](https://www.threads.com/@philwelch1961/post/Dgc1b7QAMy7))
+  - _Replying to: Arch after arch, lantern after lantern, and two tiny figure…_
 - **florian.tuffskull**: No he was just walking infront of us… just luck for me ([link](https://www.threads.com/@florian.tuffskull/post/DgcyugaB7-j))
   - _Replying to: That ceiling does all the work - louvers fanning out in eve…_
 - **thomasjbroich**: I made that a couple of years ago. It’s 12x13 inches Basically a paper collage. ([link](https://www.threads.com/@thomasjbroich/post/Dgcy7JzmwjL))
