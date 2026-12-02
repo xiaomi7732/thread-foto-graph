@@ -6,9 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (102)
+## Needs Reply (105)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **shellyharry**:  ([link](https://www.threads.com/@shellyharry/post/Dgdd7r8FYJX))
+  - Photo: Description: The image shows a close-up of water droplets resting on a textured, dark surface, with blurred background bokeh from out-of-focus light sources. Photograph read: The foreground features sharp droplets and surface texture, while the background is heavily blurred with circular bokeh highlights. Lighting creates specular reflections on the water and surface, with a cool, blueish color cast. The depth of field is shallow, isolating the droplets from the background. Photo type: Macro
+    - Watch-outs: - Background bokeh obscures context of the surface and surrounding environment. - Specular highlights on water droplets reduce contrast and detail in adjacent areas, making surface texture less discernible in some regions.
+- **reef_ausic**: Wet. Little droplet 🫢🫢 ([link](https://www.threads.com/@reef_ausic/post/DgddmfUE5JR))
+  - Photo: Description: A close-up view of a sunflower, showing its bright yellow petals and a dark, textured center composed of numerous small florets. Some water droplets are visible on the petals. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center and lower petals. Lighting is even and bright, illuminating the petals and droplets. The background is softly blurred, showing indistinct green foliage. Photo type: Macro
+- **meijering.jan**:  ([link](https://www.threads.com/@meijering.jan/post/Dgddb2MCHa5))
+  - Photo: Description: A wet, herringbone-paved street features a large puddle reflecting the sidewalk, buildings, and a pole, with scattered litter and distant pedestrians. Photograph read: The image is in monochrome, with high contrast between wet pavement and dry surfaces. Reflections in the puddle are sharp and detailed, while the surrounding pavement shows texture and minor debris. Lighting appears diffuse, likely from an overcast sky, with no direct light source visible. Photo type: Urban street photography
+    - Watch-outs: - Reflections in the puddle are clear, but the puddle’s edges and surrounding pavement show minor water stains and debris, reducing visual cleanliness. - The upper right corner shows a pole with stickers and a small patch of debris at its base, indicating surface wear and environmental neglect.
 - **nanceharder81**:  ([link](https://www.threads.com/@nanceharder81/post/Dgda7blmHi4))
   - Photo: Description: A wet, tiled pavement extends into the distance under an overpass or covered walkway, with evenly spaced pillars on the right and metal grates embedded in the left side. Photograph read: The image is composed with a low-angle perspective, showing repeating tile patterns and pillar bases. Lighting is diffuse and dim, with reflections on the wet surface suggesting ambient light. The rendering is flat with minimal contrast, and no visible depth of field or motion blur. Photo type: Architectural
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgdaJpPkiKO))
