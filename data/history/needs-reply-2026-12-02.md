@@ -4,9 +4,10 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (81)
+## Needs Reply (83)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **photog84**: Very creative and unique image!! Love the selective focus!📷 ([link](https://www.threads.com/@photog84/post/DgdsAFhl9ZM))
 - **seniorfitgal**:  ([link](https://www.threads.com/@seniorfitgal/post/DgdpilVn2Vn))
   - Photo: Description: A metal faucet with a Y-shaped spout is mounted on a weathered stone wall, from which water flows into a shallow pool below, surrounded by moss and mineral stains. Photograph read: The image is a close-up, with even lighting that highlights textures and water droplets. The faucet and stone surface are in focus, while the water flow and pool area show natural motion blur and reflections. Photo type: Documentary
 - **sproqitman**:  ([link](https://www.threads.com/@sproqitman/post/Dgdphk0EUgc))
@@ -34,6 +35,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A brightly painted street box featuring a stylized guitar with a heart at its center stands in the foreground, with a wet cobblestone street and illuminated theater signs, including “PARAMOUNT,” visible in the background at night. Photograph read: The image is composed with the painted box on the left and the street scene extending to the right. Lighting is artificial, with neon signs and street lamps casting reflections on the wet pavement. The rendering shows visible texture from paint application on the box and slight reflections on the wet surface. Photo type: Urban street photography
     - Watch-outs: - The painted box’s text “BY HOWIE GREEN” is partially legible but not fully clear due to paint texture and angle. - The wet pavement reflects neon signs, causing some areas to appear overexposed and losing detail in the reflections.
   - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
+- **wakefieldalice**: They're in 2 different places. The pool is near our home in southeastern Arizona and the leaf is in my garden in the central highlands of New Mexico. ([link](https://www.threads.com/@wakefieldalice/post/Dgdr7Pqo1NR))
+  - _Replying to: Two quiet ones - a pool holding the bare branches upside do…_
 - **achtung_wildwechsel**: With pleasure❣️ ([link](https://www.threads.com/@achtung_wildwechsel/post/DgdH2VmiEnh))
   - Photo: Description: A smiling person with light-colored hair and a dark quilted hat is photographed against a graffiti-covered wall, with strands of hair partially obscuring their face. Photograph read: The image is in black and white, with a shallow depth of field that renders the background graffiti and foreground subject somewhat out of focus. Lighting appears to be natural and frontal, casting soft shadows on the subject’s face. The image has a grainy texture and moderate contrast. Photo type: Portrait
     - Watch-outs: The subject’s face is partially obscured by hair, reducing facial detail visibility. The background graffiti is indistinct due to shallow depth of field and low contrast, limiting readability of text and markings.
