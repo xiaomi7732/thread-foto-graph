@@ -6,9 +6,14 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (56)
+## Needs Reply (57)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
+- **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
+  - Photo: Description: The image displays a close-up, abstract pattern of vertical streaks and blotches in muted tones of black, gray, white, and beige, with no discernible subject or setting. Photograph read: The composition is dominated by streaked textures with no clear focal point. Lighting appears flat and even, with no visible shadows or highlights. Rendering is uniform across the frame, with no evidence of depth or texture variation beyond the streaking. Photo type: Abstract
+    - Watch-outs: Whole-image blur obscures fine detail and texture. No identifiable subject or detail is visible due to the uniform streaking.
+  - Photo: Description: The photograph shows a grid of interlocking, square-patterned floor tiles, with the top row in yellow and the rest in varying shades of teal and green, and small patches of green vegetation growing through openings. Photograph read: The image is composed of a uniform grid of repeating square tiles, with a color gradient from yellow to teal. Lighting is even across the surface, with no visible shadows or directional highlights. The rendering shows slight color saturation and contrast enhancement, with visible grain or texture in the tile surfaces. Photo type: Abstract
+    - Watch-outs: Top row: Yellow tiles show visible green vegetation growing through openings, with some small white square objects embedded in the grid. Lower rows: Teal tiles exhibit faint, repeating embossed markings and minor surface imperfections, including small dark spots and slight discoloration.
 - **florian.tuffskull**: Thanks a lot. This is Frankfurt airport when we left to Maldives last summer. ([link](https://www.threads.com/@florian.tuffskull/post/DgcMRrsBVYM))
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
