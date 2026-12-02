@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (94)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **oznatureart**:  ([link](https://www.threads.com/@oznatureart/post/DgdSpAoE_AS))
+  - Photo: Description: A close-up of a passionflower with pale green sepals, purple filaments, and a central cluster of green and yellow reproductive parts, all adorned with water droplets. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center. Lighting is even and diffused, illuminating the droplets and fine structures. The background is out of focus, with no discernible features. Photo type: Macro
 - **yarnprincess21**: Water droplets ([link](https://www.threads.com/@yarnprincess21/post/DgdP_m9FslO))
   - Photo: Description: A single pink maple leaf with water droplets rests on a textured, gravelly pavement surface, with scattered small green blades and debris nearby. Photograph read: The image is a top-down view with even, diffuse lighting. The leaf is in focus, showing clear veins and droplets, while the background pavement has a granular texture. No visible lens distortion or chromatic aberration. Photo type: Documentary
   - Photo: Description: A four-leaf clover with water droplets rests on a textured, light-colored fabric surface. The background is out of focus, with indistinct objects partially visible at the top edge. Photograph read: The image is taken from a close-up perspective with shallow depth of field, resulting in the clover being in focus while the background is blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering preserves the leaf’s surface texture and water droplet details. Photo type: Macro
