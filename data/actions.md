@@ -6,9 +6,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (64)
+## Needs Reply (67)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **newblueday**:  ([link](https://www.threads.com/@newblueday/post/Dgc3c-EEe_f))
+  - Photo: Description: The image shows a close-up view of raindrops on a transparent surface, with a blurred outdoor scene visible through the drops, including green foliage and indistinct structures. Photograph read: The composition is dominated by the raindrops, which are in focus and vary in size. Lighting appears diffuse, with a single warm, out-of-focus circular light source visible in the mid-ground. The background is uniformly out of focus, with no sharp edges or clear features. Photo type: Macro
+    - Watch-outs: Raindrops obscure and distort the view of the background, making details indistinct. The background is uniformly out of focus, preventing identification of specific objects or features.
 - **linda73linda**:  ([link](https://www.threads.com/@linda73linda/post/Dgc3HMqjVSK))
   - Photo: Description: A close-up shows a tree trunk with rough, mottled bark, intersected by a thin branch bearing a small, pointed bud and two distinct water droplets. The background consists of blurred tree branches against a bright, overexposed sky. Photograph read: The image has a shallow depth of field, with the tree trunk and branch in focus while the background is heavily blurred. Lighting is diffuse, with the sky appearing overexposed, creating a high-contrast area. The rendering preserves surface texture on the trunk and the reflective quality of the droplets. Photo type: Macro
     - Watch-outs: The sky area is overexposed, causing loss of detail in the background. The droplets, while in focus, show minimal surface texture due to the reflective nature of the water.
@@ -40,6 +43,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The puddle gets the whole wall twice - once straight, once …_
 - **muppy007**: The whole plant 🪴 ([link](https://www.threads.com/@muppy007/post/Dgc3FNAiGCY))
   - _Replying to: The petals are holding the rain like little cups. Did the w…_
+- **2killamockingbird**: To be honest, I really can't remember, but I think it was after... ([link](https://www.threads.com/@2killamockingbird/post/Dgc3K8dgJBm))
+  - _Replying to: Four red berries, each one polished to a shine, and the lea…_
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -69,6 +74,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That ceiling does all the work - louvers fanning out in eve…_
 - **thomasjbroich**: I made that a couple of years ago. It’s 12x13 inches Basically a paper collage. ([link](https://www.threads.com/@thomasjbroich/post/Dgcy7JzmwjL))
   - _Replying to: A grid of colored dots on teal, each one a different size -…_
+- **eyeofgotham**: Thank for the chance to show it. 🙏🏼 ([link](https://www.threads.com/@eyeofgotham/post/Dgc3kaohYYw))
+  - _Replying to: Forty stories of grid, well kept. Thanks for sharing it._
 - **wisemangirl2**: I like to take pictures at twilight/ sunset, however the shadows tried to steal the show ([link](https://www.threads.com/@wisemangirl2/post/Dgc1TI2Ja47))
   - _Replying to: The railing shadows stripe the whole deck, straight down to…_
 - **ulrike6417**: In einem Festspielhaus! ([link](https://www.threads.com/@ulrike6417/post/DgbnxFBDBhr))
