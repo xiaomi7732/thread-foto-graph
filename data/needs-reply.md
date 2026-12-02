@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (99)
+## Needs Reply (101)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgdaJpPkiKO))
+  - Photo: Description: The photograph shows a gravel path with puddles reflecting the Golden Gate Bridge and sky, with pedestrians walking away from the camera toward the water. A white building labeled “WARMING HUT PARK STORE” is visible to the left, and the bridge’s red towers loom in the background against hills. Photograph read: The image has a moderate depth of field, with the foreground puddles and midground path in focus, while the bridge and distant figures are slightly softer. Lighting is diffuse, suggesting an overcast day, with no harsh shadows. Colors are muted and slightly desaturated, with no visible signs of overexposure or underexposure. Photo type: Natural
 - **raijapoignand**:  ([link](https://www.threads.com/@raijapoignand/post/DgdUjYmkhdx))
   - Photo: Description: The photograph shows close-up foliage with elongated, narrow green leaves and small brown stems, some bearing water droplets; the background is a uniformly blurred green. Photograph read: The image has a shallow depth of field, with the central leaves in focus and the background rendered as a smooth green blur. Lighting is even and diffused, illuminating the leaves’ surfaces with visible water droplets. Rendering preserves surface texture and droplet reflections without apparent distortion or color aberration. Photo type: Macro
 - **coldhollowfarm**:  ([link](https://www.threads.com/@coldhollowfarm/post/DgdTm5sFgwr))
@@ -82,6 +84,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Did you see the reflection first, or the wood? The wet boar…_
 - **dianelynnturnbull**: The sun was at the perfect angle and the dew drops caught mu eye as I scanned the ground around me. It was one of those perfect moments. ([link](https://www.threads.com/@dianelynnturnbull/post/DgdRix-krIu))
   - _Replying to: How close did you have to get to see it at all? A web strun…_
+- **fernandez_kirsten**: I was just snapping away and hoping I got anything good. That’s my go to strategy for all my pics 😁 ([link](https://www.threads.com/@fernandez_kirsten/post/DgdZD1xkc2I))
+  - _Replying to: One drop after another, all the way down the frame, and the…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))
