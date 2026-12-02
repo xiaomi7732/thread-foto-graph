@@ -6,9 +6,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (71)
+## Needs Reply (79)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **tiffany.art2020**:  ([link](https://www.threads.com/@tiffany.art2020/post/DgdBp72GwI8))
+  - Photo: Description: A red picnic table top is shown under heavy rain, with water droplets falling vertically and splashing upon its surface; the background consists of blurred green foliage. Photograph read: The image captures a close-up view of the table’s surface with raindrops in motion, rendered as streaks and splashes. Lighting is diffuse and even, with no harsh shadows or highlights. The background is out of focus, creating a soft bokeh effect. The table’s edges and support legs are partially visible but not sharply defined. Photo type: Action shot
+    - Watch-outs: The foreground table surface is wet and reflective, causing some areas to appear overexposed and losing texture detail. The background foliage is indistinct due to shallow depth of field, obscuring fine structure.
 - **my_tiny_kingdom**: Rain in a spiderweb on a holly bush. ([link](https://www.threads.com/@my_tiny_kingdom/post/DgdBYPqJW5s))
   - Photo: Description: The image shows a close-up of green, spiky leaves, likely from a holly bush, overlaid with a fine spiderweb and numerous dew droplets. Photograph read: The composition is dense with overlapping foliage and webbing, rendered with natural lighting that highlights the glistening droplets. The rendering is sharp enough to discern individual droplets and leaf edges, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro
 - **leeannee_bananee**:  ([link](https://www.threads.com/@leeannee_bananee/post/DgdBBgvkfIu))
@@ -33,8 +36,18 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **wakefieldalice**:  ([link](https://www.threads.com/@wakefieldalice/post/DgdAAn1G2KA))
   - Photo: Description: A shallow, clear pool of water reflects bare tree branches and a bright sky, surrounded by pebbles and larger rocks, with some fallen leaves scattered on the ground. Photograph read: The image is composed with the water surface as the central focus, bordered by textured rocks and gravel. Lighting is bright and even, suggesting daylight, with reflections clearly visible on the water. Rendering is sharp in the foreground and midground, with no apparent distortion or color aberration. Photo type: Natural landscape
   - Photo: Description: The image shows a close-up of a green leaf surface with numerous water droplets, some large and spherical, others smaller and scattered, resting on the leaf’s texture. Photograph read: The composition is a macro shot focusing on the leaf’s surface, with visible veins and texture. Lighting is diffuse, creating soft reflections in the droplets. The rendering shows a shallow depth of field, with the foreground and background areas slightly out of focus. Photo type: Macro
+- **nicolasmacpherson**: Honestly Watkins Glen makes it too easy. I love going there to shoot, it becomes a different place depending on the time of year and weather and it is all magical. ([link](https://www.threads.com/@nicolasmacpherson/post/DgdCHVMFrZf))
+  - _Replying to: How long did you wait for the light to catch the spray like…_
 - **achtung_wildwechsel**: No chance Heavy rain from all directions🤣 ([link](https://www.threads.com/@achtung_wildwechsel/post/DgdBGQCiHEU))
   - _Replying to: The black tabletop turned into a little black lake, and the…_
+- **floresgeo_t**: Exactly, you described them perfectly. The one on the right was first taken. 🙌🏼 ([link](https://www.threads.com/@floresgeo_t/post/DgdBmRlG-Mm))
+  - _Replying to: Two drops, two ways of holding on - one a thin thread, one …_
+- **mix4tv**: Watching....a storefront window in Boston's North End ([link](https://www.threads.com/@mix4tv/post/DgdCFyIGxyA))
+  - _Replying to: The whole window turned to streaks and suds, and the world …_
+- **smilingjeannie**: We walked through Edinburgh in the rain to tour Holyrood Palace and the rain had stopped when we reached the attached abbey. ([link](https://www.threads.com/@smilingjeannie/post/DgdB1cyEfQD))
+  - _Replying to: The great window, standing in the puddle as well as in the …_
+- **mannydr**: Just stuck in traffic, noticed the window and out came the iPhone ([link](https://www.threads.com/@mannydr/post/DgdB5ERk2O5))
+  - _Replying to: What made you stop at this corner? The umbrellas, the wet s…_
 - **newblueday**: It was raining so hard I pulled over to the curb to wait it out. I took the picture to entertain myself. 🤷🏻‍♂️ ([link](https://www.threads.com/@newblueday/post/DgdBSFwEbHg))
   - _Replying to: Rain all over the glass and one warm porch light glowing th…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
@@ -54,12 +67,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **virginie.v.d**:  ([link](https://www.threads.com/@virginie.v.d/post/DgdCFHCiKSp))
+  - Photo: Description: The image shows a close-up of textured, weathered wood, with a prominent vertical grain on the right and a more vertical, streaked surface on the left, possibly from moisture or decay. Photograph read: The composition is tightly framed on the wood’s surface, with strong contrast between warm, detailed tones on the right and cooler, darker, less defined areas on the left. Lighting appears directional, highlighting the ridges and grooves of the wood, but the image lacks uniform exposure across the frame. Photo type: Macro
 - **mataherry**: Simple Pattern in Serenity ([link](https://www.threads.com/@mataherry/post/DgczKoiEn_v))
   - Photo: Description: The image shows an interior corner with a wall composed of illuminated, grid-patterned panels, set against a plain, dark brown wall and a tiled floor. Photograph read: The composition is a corner view, with the illuminated panels occupying the right wall and the dark wall on the left. Lighting is even across the panels, casting soft shadows in the grid lines. The floor tiles are arranged in a grid, and the ceiling is uniformly dark. No visible motion blur, lens distortion, or chromatic aberration is present. Photo type: Interior architectural
 - **vac_sid_ek**:  ([link](https://www.threads.com/@vac_sid_ek/post/Dgcx_npk04I))
   - Photo: Description: The photograph shows a close-up of a modern building facade composed of interlocking, angular, brownish-gray panels that create a woven or lattice-like pattern, with dark windows visible between the elements. Photograph read: The image is taken at a low angle, capturing the repeating geometric pattern of the facade. Lighting is diffuse daylight, casting soft shadows within the recesses of the panels. The rendering is sharp enough to discern the texture and edges of the panels, with no visible motion blur or distortion. Photo type: Architectural
 - **maqi_mac**: It’s from very old water fountain ([link](https://www.threads.com/@maqi_mac/post/Dgc0lmiHcwC))
   - _Replying to: Little green rosettes, one after another, all the way to th…_
+- **documentingordinance**: Thanks! Honestly, no waiting — the sun was already in the right place when I got there. Pure luck. ([link](https://www.threads.com/@documentingordinance/post/DgdCDqsCG8M))
+  - _Replying to: The pergola draws one grid above and the sun draws a second…_
 - **kaarinanlangat**: The kittens chose the spot themselves and actually it’s a kitchen light in this picture 😊. Funny place to sleep, in the middle of the floor but kittens are like that, they just doze off where ever they may be at the moment 🥰 ([link](https://www.threads.com/@kaarinanlangat/post/Dgc0SRsAlQq))
   - _Replying to: Two cats curled into one warm spot, right in the middle of …_
 - **wandering_wikitraveller**: It's the old stock exchange in Antwerp:) this version is neogothic after the previous two burned down ([link](https://www.threads.com/@wandering_wikitraveller/post/DgczJRGNVRU))
