@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (78)
+## Needs Reply (81)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **seniorfitgal**:  ([link](https://www.threads.com/@seniorfitgal/post/DgdpilVn2Vn))
+  - Photo: Description: A metal faucet with a Y-shaped spout is mounted on a weathered stone wall, from which water flows into a shallow pool below, surrounded by moss and mineral stains. Photograph read: The image is a close-up, with even lighting that highlights textures and water droplets. The faucet and stone surface are in focus, while the water flow and pool area show natural motion blur and reflections. Photo type: Documentary
+- **sproqitman**:  ([link](https://www.threads.com/@sproqitman/post/Dgdphk0EUgc))
+  - Photo: Description: The photograph shows close-up, overlapping green leaves with numerous water droplets resting on their surfaces, set against a dark, indistinct background. Photograph read: The composition is tightly framed on the leaves, with shallow depth of field blurring the background. Lighting is even and diffused, highlighting the droplets and leaf textures without harsh shadows. Rendering preserves surface detail but lacks sharpness across the entire frame. Photo type: Macro
 - **longlook_photography**:  ([link](https://www.threads.com/@longlook_photography/post/Dgdm-o2IEjR))
   - Photo: Description: The photograph shows a close-up of a dry, brownish leaf with numerous water droplets resting on its surface, capturing light and revealing the leaf’s veins and texture. Photograph read: The image is composed with the leaf occupying the frame, lit by direct light that creates specular highlights on the droplets. The droplets vary in size and are distributed across the leaf’s surface, with some merging into larger beads. The leaf’s veins are visible but not sharply defined in all areas. The rendering is detailed in the droplets and leaf surface, but lacks uniform sharpness across the entire frame. Photo type: Macro
 - **citizenb**: Wet fur on alpacas grazing at Machu Picchu . ([link](https://www.threads.com/@citizenb/post/DgdmtzmkUss))
@@ -17,6 +21,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **yarnprincess21**: The maple leaf... then the clover. ([link](https://www.threads.com/@yarnprincess21/post/DgdkhfNliYW))
   - _Replying to: Two lucky finds in one post - a pink maple leaf beaded all …_
+- **dgriffin980**: About another two hours ([link](https://www.threads.com/@dgriffin980/post/DgdpfzBloI8))
+  - _Replying to: Out in the rain with the camera wrapped up and the hood up …_
 - **photosinnaturebynancy**: Only a couple of days so far ([link](https://www.threads.com/@photosinnaturebynancy/post/Dgdm_d4Eqob))
   - _Replying to: Even Rudolph is not staying dry - every drop beaded on his …_
 - **im_theresa_too**: 28 miles north of me ([link](https://www.threads.com/@im_theresa_too/post/DgdkGaZEr-u))
