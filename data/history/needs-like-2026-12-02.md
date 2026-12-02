@@ -4,7 +4,7 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (10)
+## Needs Like (11)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
 - micoias:  ([link](https://www.threads.com/@micoias/post/Dga_K9wDQaj))
@@ -12,6 +12,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - globetoppers: (fibonacci sequence) ([link](https://www.threads.com/@globetoppers/post/DgbN4V-ABdl))
 - dustbunnyinvasion: I love this!! ([link](https://www.threads.com/@dustbunnyinvasion/post/Dga0mLYCc5d))
 - nitisharma2086: Wow! ([link](https://www.threads.com/@nitisharma2086/post/DgbeIm4IxLl))
+- mazpaz46: Ty ([link](https://www.threads.com/@mazpaz46/post/DgcJ4uGiHp5))
 - patteeshelia: Thank you ([link](https://www.threads.com/@patteeshelia/post/DgbLvTgEYji))
 - pattykl: 🫶🏻🫶🏻🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatmA4kmsW))
 - steve.cozort: Jacksonville Florida ([link](https://www.threads.com/@steve.cozort/post/DgaiA2Vneyk))

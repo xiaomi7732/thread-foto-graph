@@ -10,8 +10,35 @@
       "photos": [
         "Description: A close-up view of a light green perforated surface with numerous circular holes, covered in small water droplets, through which blurred outdoor elements are visible. Photograph read: The image is composed of a uniform grid of circular apertures. Lighting is even and diffused, with no harsh shadows or highlights. The surface texture and water droplets are visible, but the background seen through the holes is out of focus and indistinct. Photo type: Macro"
       ],
-      "reply_count": 445,
+      "reply_count": 448,
       "replies": [
+        {
+          "username": "rusty_station",
+          "text": "",
+          "permalink": "https://www.threads.com/@rusty_station/post/DgcJ7L1GIfy",
+          "photos": [
+            "Description: The photograph shows an ornate, gilded ceiling with intricate patterns, crosses, and heraldic emblems, viewed from below, with bright light entering through an arched window and a ceiling-mounted light fixture. Photograph read: The composition is dominated by the ceiling\u2019s detailed ornamentation, with strong backlighting from the window and a vertical light source, creating glare and overexposed areas. The rendering is flat in some regions due to direct illumination, while shadows obscure parts of the ceiling\u2019s design. Photo type: Architectural interior"
+          ],
+          "watch_outs": [
+            "- Overexposure in the upper right corner from the ceiling light fixture, obscuring fine details in that area. - Bright backlighting through the arched window, causing loss of detail in the window\u2019s lower frame and adjacent ceiling sections."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "philwelch1961",
+          "text": "",
+          "permalink": "https://www.threads.com/@philwelch1961/post/DgcJaPJgHgI",
+          "photos": [
+            "Description: A black-and-white photograph shows a series of repeating arched passageways with hanging lanterns, leading toward a distant building entrance where two figures are visible. Photograph read: The image is composed with strong linear repetition and symmetry, using the arches to create depth. Lighting is even and diffused, with no harsh shadows or overexposed areas. The rendering is monochromatic, with clear contrast between the light-colored stone and darker pavement and fixtures. Photo type: Architectural"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "moma.i.like",
           "text": "",
@@ -4197,7 +4224,18 @@
               "needs_response": true,
               "action": "like",
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "mazpaz46",
+                  "text": "Ty",
+                  "permalink": "https://www.threads.com/@mazpaz46/post/DgcJ4uGiHp5",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "chinlibam",

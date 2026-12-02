@@ -4,9 +4,14 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (52)
+## Needs Reply (54)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **rusty_station**:  ([link](https://www.threads.com/@rusty_station/post/DgcJ7L1GIfy))
+  - Photo: Description: The photograph shows an ornate, gilded ceiling with intricate patterns, crosses, and heraldic emblems, viewed from below, with bright light entering through an arched window and a ceiling-mounted light fixture. Photograph read: The composition is dominated by the ceiling’s detailed ornamentation, with strong backlighting from the window and a vertical light source, creating glare and overexposed areas. The rendering is flat in some regions due to direct illumination, while shadows obscure parts of the ceiling’s design. Photo type: Architectural interior
+    - Watch-outs: - Overexposure in the upper right corner from the ceiling light fixture, obscuring fine details in that area. - Bright backlighting through the arched window, causing loss of detail in the window’s lower frame and adjacent ceiling sections.
+- **philwelch1961**:  ([link](https://www.threads.com/@philwelch1961/post/DgcJaPJgHgI))
+  - Photo: Description: A black-and-white photograph shows a series of repeating arched passageways with hanging lanterns, leading toward a distant building entrance where two figures are visible. Photograph read: The image is composed with strong linear repetition and symmetry, using the arches to create depth. Lighting is even and diffused, with no harsh shadows or overexposed areas. The rendering is monochromatic, with clear contrast between the light-colored stone and darker pavement and fixtures. Photo type: Architectural
 - **moma.i.like**:  ([link](https://www.threads.com/@moma.i.like/post/DgcDkLikhDV))
   - Photo: Description: The image shows a close-up view through a metallic, diamond-patterned security grille, with a dark interior space visible beyond it, including a reddish-brown wooden door frame and faint interior lighting. Photograph read: The composition is dominated by the repeating geometric pattern of the grille, with high contrast between the bright metal and deep shadows. Lighting appears to originate from within the interior, casting highlights on the grille’s edges and leaving the background largely in shadow. Photo type: Architectural detail
     - Watch-outs: - The interior scene is obscured by the grille’s pattern, limiting visibility of details beyond the frame. - The dark background reduces contrast and readability of any interior elements, making them indistinct.
