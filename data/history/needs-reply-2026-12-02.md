@@ -4,14 +4,24 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (68)
+## Needs Reply (72)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **ballwithme21**:  ([link](https://www.threads.com/@ballwithme21/post/DgdISNVmlNd))
+  - Photo: Description: A cluster of small, round berries—some green and others darkening to near-black—are attached to a plant with broad, veined leaves and a hairy stem. The leaves are wet with droplets, and a small, pale flower cluster is visible near the base. Photograph read: The image is a close-up shot with natural, diffused lighting. The focus is centered on the berries and stem, with moderate depth of field; background foliage is slightly out of focus. The rendering preserves surface texture and moisture detail on the leaves and berries. Photo type: Macro
 - **im_theresa_too**:  ([link](https://www.threads.com/@im_theresa_too/post/DgdHrvXGm7F))
   - Photo: Description: A flooded street with multiple submerged vehicles, including a white car and a dark SUV, partially visible above the waterline. A stop sign and street sign for “Newbury St” are standing in the water, with trees and floodwaters extending into the background. Photograph read: The image is captured under diffuse, overcast lighting, with muted tones and low contrast. The water surface reflects ambient light, and the scene is rendered with a slightly soft focus, obscuring fine details. The composition centers on the submerged traffic signs and vehicles, with no visible lens distortion or motion blur. Photo type: Documentary
     - Watch-outs: - The stop sign and street sign are partially submerged, with the water level obscuring the lower portions of the signs and making text legibility uncertain. - The vehicles’ details are obscured by water and distance; the white car’s rear and the dark SUV’s roof are the only visible parts, with no discernible markings or damage details.
 - **whoissilver**: No, it was like it after overnight rain. ([link](https://www.threads.com/@whoissilver/post/DgdHnyokUOM))
   - _Replying to: One orange poppy holding the rain like it was made for it, …_
+- **steve.cozort**: Here’s another one ([link](https://www.threads.com/@steve.cozort/post/DgdIMQ3Hb72))
+  - Photo: Description: A brightly painted street box featuring a stylized guitar with a heart at its center stands in the foreground, with a wet cobblestone street and illuminated theater signs, including “PARAMOUNT,” visible in the background at night. Photograph read: The image is composed with the painted box on the left and the street scene extending to the right. Lighting is artificial, with neon signs and street lamps casting reflections on the wet pavement. The rendering shows visible texture from paint application on the box and slight reflections on the wet surface. Photo type: Urban street photography
+    - Watch-outs: - The painted box’s text “BY HOWIE GREEN” is partially legible but not fully clear due to paint texture and angle. - The wet pavement reflects neon signs, causing some areas to appear overexposed and losing detail in the reflections.
+  - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
+- **steve.cozort**: Waited for the street to clear ([link](https://www.threads.com/@steve.cozort/post/DgdIHH8HewZ))
+  - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
+- **grantpickup62**: It was on the patio and I saw it from the upstairs window, the sun was just creeping across and it looked like it was made of glass ([link](https://www.threads.com/@grantpickup62/post/DgdII7zo2qL))
+  - _Replying to: A feather on the wet ground, every barb holding its own dro…_
 - **achtung_wildwechsel**: With pleasure❣️ ([link](https://www.threads.com/@achtung_wildwechsel/post/DgdH2VmiEnh))
   - Photo: Description: A smiling person with light-colored hair and a dark quilted hat is photographed against a graffiti-covered wall, with strands of hair partially obscuring their face. Photograph read: The image is in black and white, with a shallow depth of field that renders the background graffiti and foreground subject somewhat out of focus. Lighting appears to be natural and frontal, casting soft shadows on the subject’s face. The image has a grainy texture and moderate contrast. Photo type: Portrait
     - Watch-outs: The subject’s face is partially obscured by hair, reducing facial detail visibility. The background graffiti is indistinct due to shallow depth of field and low contrast, limiting readability of text and markings.

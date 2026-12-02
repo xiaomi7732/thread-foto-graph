@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,20 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 193,
+      "reply_count": 197,
       "replies": [
+        {
+          "username": "ballwithme21",
+          "text": "",
+          "permalink": "https://www.threads.com/@ballwithme21/post/DgdISNVmlNd",
+          "photos": [
+            "Description: A cluster of small, round berries\u2014some green and others darkening to near-black\u2014are attached to a plant with broad, veined leaves and a hairy stem. The leaves are wet with droplets, and a small, pale flower cluster is visible near the base. Photograph read: The image is a close-up shot with natural, diffused lighting. The focus is centered on the berries and stem, with moderate depth of field; background foliage is slightly out of focus. The rendering preserves surface texture and moisture detail on the leaves and berries. Photo type: Macro"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "im_theresa_too",
           "text": "",
@@ -386,7 +398,33 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "steve.cozort",
+                  "text": "Here\u2019s another one",
+                  "permalink": "https://www.threads.com/@steve.cozort/post/DgdIMQ3Hb72",
+                  "photos": [
+                    "Description: A brightly painted street box featuring a stylized guitar with a heart at its center stands in the foreground, with a wet cobblestone street and illuminated theater signs, including \u201cPARAMOUNT,\u201d visible in the background at night. Photograph read: The image is composed with the painted box on the left and the street scene extending to the right. Lighting is artificial, with neon signs and street lamps casting reflections on the wet pavement. The rendering shows visible texture from paint application on the box and slight reflections on the wet surface. Photo type: Urban street photography"
+                  ],
+                  "watch_outs": [
+                    "- The painted box\u2019s text \u201cBY HOWIE GREEN\u201d is partially legible but not fully clear due to paint texture and angle. - The wet pavement reflects neon signs, causing some areas to appear overexposed and losing detail in the reflections."
+                  ],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                },
+                {
+                  "username": "steve.cozort",
+                  "text": "Waited for the street to clear",
+                  "permalink": "https://www.threads.com/@steve.cozort/post/DgdIHH8HewZ",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -455,7 +493,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "grantpickup62",
+                  "text": "It was on the patio and I saw it from the upstairs window, the sun was just creeping across and it looked like it was made of glass",
+                  "permalink": "https://www.threads.com/@grantpickup62/post/DgdII7zo2qL",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -2342,7 +2391,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -2470,7 +2519,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
