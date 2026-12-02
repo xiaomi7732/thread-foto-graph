@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,45 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 94,
+      "reply_count": 97,
       "replies": [
+        {
+          "username": "mousetriptravel",
+          "text": "",
+          "permalink": "https://www.threads.com/@mousetriptravel/post/DgdAM8mpUuR",
+          "photos": [
+            "Description: A close-up photograph shows a large, green, deeply lobed leaf with water droplets scattered across its surface, growing from a plant with multiple stems and leaves in a garden bed next to a concrete edge. Photograph read: The image is in focus with even, diffused lighting, capturing surface texture and droplet reflections. The composition centers on the leaf, with background elements including soil, grass, and stems slightly out of focus. No visible signs of motion blur, overexposure, or underexposure. Photo type: Natural"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "grantpickup62",
+          "text": "",
+          "permalink": "https://www.threads.com/@grantpickup62/post/DgdACyDkbZ9",
+          "photos": [
+            "Description: A wet feather lies on a damp, textured surface, with water droplets clinging to its barbs and shaft; the background shows mottled wet ground with patches of dirt or moss. Photograph read: The image is a close-up with even, diffuse lighting, capturing surface textures and water droplets in sharp detail. The feather\u2019s structure and the droplets\u2019 reflections are clearly rendered, with no visible motion blur or chromatic aberration. Photo type: Macro"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "wakefieldalice",
+          "text": "",
+          "permalink": "https://www.threads.com/@wakefieldalice/post/DgdAAn1G2KA",
+          "photos": [
+            "Description: A shallow, clear pool of water reflects bare tree branches and a bright sky, surrounded by pebbles and larger rocks, with some fallen leaves scattered on the ground. Photograph read: The image is composed with the water surface as the central focus, bordered by textured rocks and gravel. Lighting is bright and even, suggesting daylight, with reflections clearly visible on the water. Rendering is sharp in the foreground and midground, with no apparent distortion or color aberration. Photo type: Natural landscape",
+            "Description: The image shows a close-up of a green leaf surface with numerous water droplets, some large and spherical, others smaller and scattered, resting on the leaf\u2019s texture. Photograph read: The composition is a macro shot focusing on the leaf\u2019s surface, with visible veins and texture. Lighting is diffuse, creating soft reflections in the droplets. The rendering shows a shallow depth of field, with the foreground and background areas slightly out of focus. Photo type: Macro"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "bumpy120",
           "text": "",
@@ -1189,7 +1226,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -1317,7 +1354,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
