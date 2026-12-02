@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (76)
+## Needs Reply (78)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **travellady**: Rain soaked cars and road this AM. ([link](https://www.threads.com/@travellady/post/DgdI0HlGmI-))
@@ -20,12 +20,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: - The stop sign and street sign are partially submerged, with the water level obscuring the lower portions of the signs and making text legibility uncertain. - The vehicles’ details are obscured by water and distance; the white car’s rear and the dark SUV’s roof are the only visible parts, with no discernible markings or damage details.
 - **whoissilver**: No, it was like it after overnight rain. ([link](https://www.threads.com/@whoissilver/post/DgdHnyokUOM))
   - _Replying to: One orange poppy holding the rain like it was made for it, …_
+- **tiffany.art2020**: I was camping but took this from the van. I wouldn’t have wanted my camera drenched! Lol! ([link](https://www.threads.com/@tiffany.art2020/post/DgdJvJRGzSs))
+  - _Replying to: The rain coming down in sheets and the red table taking all…_
 - **steve.cozort**: Here’s another one ([link](https://www.threads.com/@steve.cozort/post/DgdIMQ3Hb72))
   - Photo: Description: A brightly painted street box featuring a stylized guitar with a heart at its center stands in the foreground, with a wet cobblestone street and illuminated theater signs, including “PARAMOUNT,” visible in the background at night. Photograph read: The image is composed with the painted box on the left and the street scene extending to the right. Lighting is artificial, with neon signs and street lamps casting reflections on the wet pavement. The rendering shows visible texture from paint application on the box and slight reflections on the wet surface. Photo type: Urban street photography
     - Watch-outs: - The painted box’s text “BY HOWIE GREEN” is partially legible but not fully clear due to paint texture and angle. - The wet pavement reflects neon signs, causing some areas to appear overexposed and losing detail in the reflections.
   - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
 - **steve.cozort**: Waited for the street to clear ([link](https://www.threads.com/@steve.cozort/post/DgdIHH8HewZ))
   - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
+- **mousetriptravel**: I don’t know. I was at a hotel in California and walked out in the morning and there it was. The sidewalks were drying but the plants still had drops. ([link](https://www.threads.com/@mousetriptravel/post/DgdJuTKpRbI))
+  - _Replying to: The big leaf doing all the showing off, every lobe beaded a…_
 - **grantpickup62**: It was on the patio and I saw it from the upstairs window, the sun was just creeping across and it looked like it was made of glass ([link](https://www.threads.com/@grantpickup62/post/DgdII7zo2qL))
   - _Replying to: A feather on the wet ground, every barb holding its own dro…_
 - **soflokittykat**: As I was drinking my coffee....I used to watch the sunrise every single morning, but now I don't Because my heart is broken and I live in mourning. Those 2 words, they sound alike, but what you didn't know. The first one makes you feel like life and the second one makes you want to go. And you know where I wanna go, because my heart is hurt. But we don't make the choice when our body goes to dirt. ([link](https://www.threads.com/@soflokittykat/post/DgdJET_pVqz))
