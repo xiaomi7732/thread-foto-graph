@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (75)
+## Needs Reply (76)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -144,6 +144,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Blinds bending and streaking across the frame, with a ribbo…_
 - **natazlody**: 😁 i saw only 1 building like this... felt like being back to school for Geometry class... 🤣 ([link](https://www.threads.com/@natazlody/post/Dga_ixIDFhf))
   - _Replying to: Round windows, square windows, white balconies marching dow…_
+- **princessp22192**: It makes beautiful turns! ([link](https://www.threads.com/@princessp22192/post/DgcrnYzkZZC))
+  - _Replying to: A spiral of metal wings spinning up into the blue, over a r…_
 - **aryn.fritz**: This pattern takes up the entire wall of a local subway station ([link](https://www.threads.com/@aryn.fritz/post/Dga_5Y9IDKw))
   - _Replying to: Scales on scales, teal and red, behind a dark grid - a whol…_
 - **tallymountain**: I think it came from Turkey. ([link](https://www.threads.com/@tallymountain/post/DgbKSvfkhhZ))

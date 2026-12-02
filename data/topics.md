@@ -232,6 +232,10 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Reply by saars.foto: Round windows, square windows, white balconies marching down the red brick - a whole facade of shapes. Is this one building, or a whole street of them? ([link](https://www.threads.com/@saars.foto/post/Dga_Mq8j3v_))
       _(+1 more reply already answered under this, see archive)_
       - **[NEEDS REPLY]** Reply by natazlody: 😁 i saw only 1 building like this... felt like being back to school for Geometry class... 🤣 ([link](https://www.threads.com/@natazlody/post/Dga_ixIDFhf))
+  - Reply by princessp22192:  ([link](https://www.threads.com/@princessp22192/post/Dgaqji5m5PR))
+    - Photo: Description: A tall utility pole with multiple curved, dark metal components and transformers is positioned in the foreground, with a beige building featuring a red roof and white trim visible behind it, surrounded by palm trees under a clear blue sky. Photograph read: The image is taken from a low angle, with the utility pole dominating the left side. Lighting is bright and direct, casting clear shadows. The sky is a uniform blue with a few white clouds. The building and trees are in sharp focus, with no visible motion blur or chromatic aberration. Photo type: Documentary
+    - Reply by saars.foto: A spiral of metal wings spinning up into the blue, over a red roof and palm trees. Does it turn in the wind, or just stand there looking clever? ([link](https://www.threads.com/@saars.foto/post/Dga_PJJoFsX))
+      - **[NEEDS REPLY]** Reply by princessp22192: It makes beautiful turns! ([link](https://www.threads.com/@princessp22192/post/DgcrnYzkZZC))
   - Reply by aryn.fritz:  ([link](https://www.threads.com/@aryn.fritz/post/DgapClWIFcP))
     - Photo: Description: The image shows a patterned surface composed of repeating, rounded, scale-like shapes arranged in rows, divided by vertical and horizontal grid lines. The colors transition from pale blue-green to yellow-green with reddish-orange highlights along the edges of the shapes. Photograph read: The composition is uniform and repetitive, with consistent lighting across the surface. The rendering appears flat, with no visible depth or texture beyond the pattern. The grid lines are straight and evenly spaced, suggesting a structured, possibly manufactured surface. Photo type: Patterned
     - Reply by saars.foto: Scales on scales, teal and red, behind a dark grid - a whole wall of fish that never swims. What is this a wall of? ([link](https://www.threads.com/@saars.foto/post/Dga_QFVlpCP))
@@ -341,4 +345,4 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     _(+3 more replies already answered under this, see archive)_
     - **[NEEDS LIKE]** Reply by pattykl: 😳😳😳😳😳🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatkDAEh00))
       - **[NEEDS LIKE]** Reply by kes_ward: 😊😊😊🙏🙏🙏 ([link](https://www.threads.com/@kes_ward/post/DgayPgHjRAq))
-  _(+243 more replies elsewhere in this thread already answered, see [full thread](threads/18347169409276680.md))_
+  _(+241 more replies elsewhere in this thread already answered, see [full thread](threads/18347169409276680.md))_
