@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (78)
+## Needs Reply (80)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -18,6 +18,13 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **poodletail**:  ([link](https://www.threads.com/@poodletail/post/DgctyAckbzu))
+  - Photo: Description: The photograph shows a close-up of a textured, mustard-yellow knitted fabric with prominent cable patterns running vertically. Photograph read: The image is in sharp focus, with even lighting that highlights the yarn’s texture and the interlacing stitches. The composition is tightly framed on the fabric’s surface, with no discernible background or environmental context. Photo type: Macro
+  - Photo: Description: The image shows a close-up of a knitted or woven textile with a geometric pattern composed of red, blue, and green threads against a dark background. Photograph read: The composition is dominated by diagonal bands and intersecting lines of color. Lighting is even across the surface, with no visible shadows or highlights. The rendering is uniform, with no apparent lens distortion or chromatic aberration. Photo type: Macro
+    - Watch-outs: Whole-image blur obscures fine texture and individual yarn strands. The pattern’s geometric structure is indistinct due to shallow depth of field, with only a narrow plane in focus.
+- **maqi_mac**:  ([link](https://www.threads.com/@maqi_mac/post/DgctnVYnWzK))
+  - Photo: Description: The photograph shows a dense patch of floating green aquatic plants, likely duckweed or a similar species, with water droplets visible on their surfaces, set against a dark, out-of-focus background. Photograph read: The image has a shallow depth of field, with the foreground plants in focus while the background and immediate foreground are blurred. Lighting appears diffused, illuminating the plants evenly without harsh shadows or highlights. The rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Macro
+    - Watch-outs: The background is uniformly dark and indistinct, obscuring any contextual information. The foreground edge of the image is also blurred, reducing the clarity of the plant’s immediate surroundings.
 - **y_marjorie**:  ([link](https://www.threads.com/@y_marjorie/post/DgctRUmG_VI))
   - Photo: Description: A mosaic depicting a building with a tower and multiple gabled roofs is embedded in a paved surface, surrounded by concrete pavers. Photograph read: The image is a close-up, top-down view of the mosaic, with even lighting and no visible lens distortion or motion blur. The mosaic’s tiles are distinct, though the surrounding pavers show speckled texture and minor stains. Photo type: Mosaic art
 - **mikepry**: Waikiki Beach Hotel ([link](https://www.threads.com/@mikepry/post/DgcsN37pczD))
