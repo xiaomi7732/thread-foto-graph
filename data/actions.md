@@ -6,9 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (74)
+## Needs Reply (77)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **achtung_wildwechsel**:  ([link](https://www.threads.com/@achtung_wildwechsel/post/Dgc9YBeiOTt))
+  - Photo: Description: A shallow stream flows through a forested area, with moss-covered rocks and fallen logs lining the banks. Sunlight filters through the canopy, illuminating patches of green water and vegetation. Photograph read: The composition is a straight-on view of the stream, with light and shadow creating contrast. Reflections of foliage ripple across the water’s surface. The image appears to be captured with a standard camera, showing natural depth of field and no visible distortion. Photo type: Natural landscape
+- **mix4tv**:  ([link](https://www.threads.com/@mix4tv/post/Dgc9DRJkeql))
+  - Photo: Description: A person is seen through a window covered in soap suds and water droplets, with blurred background elements including lights and possibly outdoor structures. Photograph read: The image is dominated by a textured surface of suds and water streaks, obscuring the subject and background. Lighting appears to be artificial, with bright, diffuse sources visible through the window. The composition is frontal, with the subject centered but heavily obscured. Photo type: Unclear
+    - Watch-outs: - The entire image is obscured by a dense pattern of suds and water droplets, preventing clear identification of facial features or background details. - The subject’s face and upper body are partially visible but are heavily distorted and indistinct due to the wet, soapy surface.
+- **abnerabel125**: Mine’s a water fountain with the reflection of Christmas lights. ([link](https://www.threads.com/@abnerabel125/post/Dgc9CgxG3_d))
+  - Photo: Description: A central, blurred, butterfly-like shape with purple and orange hues is visible against a dark, uniformly lit background, with out-of-focus circular light bokeh elements scattered around the frame. Photograph read: The image exhibits motion blur or soft focus on the central subject, with a dominant purple ambient light and scattered circular bokeh in the background. The subject’s form is indistinct, and the background lacks sharp detail. Photo type: Unclear
+    - Watch-outs: - Central subject is blurred, obscuring fine details and structure. - Background bokeh is out of focus, limiting context and depth perception.
 - **roger_brenzel**:  ([link](https://www.threads.com/@roger_brenzel/post/Dgc8PA1EUD2))
   - Photo: Description: A close-up of a yellow flower petal covered in water droplets, with a small insect visible on the surface; blurred background elements suggest other flowers and greenery. Photograph read: The image is a macro shot with shallow depth of field, focusing on the foreground petal. Bright, direct lighting creates specular highlights on the droplets and emphasizes petal texture. Background elements are out of focus. The rendering is sharp on the main subject, with no visible signs of motion blur or chromatic aberration. Photo type: Macro
 - **dwordops**:  ([link](https://www.threads.com/@dwordops/post/Dgc72uCkaYW))

@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,50 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 79,
+      "reply_count": 82,
       "replies": [
+        {
+          "username": "achtung_wildwechsel",
+          "text": "",
+          "permalink": "https://www.threads.com/@achtung_wildwechsel/post/Dgc9YBeiOTt",
+          "photos": [
+            "Description: A shallow stream flows through a forested area, with moss-covered rocks and fallen logs lining the banks. Sunlight filters through the canopy, illuminating patches of green water and vegetation. Photograph read: The composition is a straight-on view of the stream, with light and shadow creating contrast. Reflections of foliage ripple across the water\u2019s surface. The image appears to be captured with a standard camera, showing natural depth of field and no visible distortion. Photo type: Natural landscape"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "mix4tv",
+          "text": "",
+          "permalink": "https://www.threads.com/@mix4tv/post/Dgc9DRJkeql",
+          "photos": [
+            "Description: A person is seen through a window covered in soap suds and water droplets, with blurred background elements including lights and possibly outdoor structures. Photograph read: The image is dominated by a textured surface of suds and water streaks, obscuring the subject and background. Lighting appears to be artificial, with bright, diffuse sources visible through the window. The composition is frontal, with the subject centered but heavily obscured. Photo type: Unclear"
+          ],
+          "watch_outs": [
+            "- The entire image is obscured by a dense pattern of suds and water droplets, preventing clear identification of facial features or background details. - The subject\u2019s face and upper body are partially visible but are heavily distorted and indistinct due to the wet, soapy surface."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "abnerabel125",
+          "text": "Mine\u2019s a water fountain with the reflection of Christmas lights.",
+          "permalink": "https://www.threads.com/@abnerabel125/post/Dgc9CgxG3_d",
+          "photos": [
+            "Description: A central, blurred, butterfly-like shape with purple and orange hues is visible against a dark, uniformly lit background, with out-of-focus circular light bokeh elements scattered around the frame. Photograph read: The image exhibits motion blur or soft focus on the central subject, with a dominant purple ambient light and scattered circular bokeh in the background. The subject\u2019s form is indistinct, and the background lacks sharp detail. Photo type: Unclear"
+          ],
+          "watch_outs": [
+            "- Central subject is blurred, obscuring fine details and structure. - Background bokeh is out of focus, limiting context and depth perception."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "roger_brenzel",
           "text": "",
@@ -987,7 +1029,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -1115,7 +1157,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, read, description",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
