@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (101)
+## Needs Reply (102)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **nanceharder81**:  ([link](https://www.threads.com/@nanceharder81/post/Dgda7blmHi4))
+  - Photo: Description: A wet, tiled pavement extends into the distance under an overpass or covered walkway, with evenly spaced pillars on the right and metal grates embedded in the left side. Photograph read: The image is composed with a low-angle perspective, showing repeating tile patterns and pillar bases. Lighting is diffuse and dim, with reflections on the wet surface suggesting ambient light. The rendering is flat with minimal contrast, and no visible depth of field or motion blur. Photo type: Architectural
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgdaJpPkiKO))
   - Photo: Description: The photograph shows a gravel path with puddles reflecting the Golden Gate Bridge and sky, with pedestrians walking away from the camera toward the water. A white building labeled “WARMING HUT PARK STORE” is visible to the left, and the bridge’s red towers loom in the background against hills. Photograph read: The image has a moderate depth of field, with the foreground puddles and midground path in focus, while the bridge and distant figures are slightly softer. Lighting is diffuse, suggesting an overcast day, with no harsh shadows. Colors are muted and slightly desaturated, with no visible signs of overexposure or underexposure. Photo type: Natural
 - **raijapoignand**:  ([link](https://www.threads.com/@raijapoignand/post/DgdUjYmkhdx))
