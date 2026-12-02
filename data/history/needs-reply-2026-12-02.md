@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (88)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **madremyers**:  ([link](https://www.threads.com/@madremyers/post/DgdEqMPnZlZ))
+  - Photo: Description: The image shows a close-up of a green, flat surface covered with numerous water droplets of varying sizes, some merging into larger pools. Photograph read: The composition is a macro shot with even, diffuse lighting that highlights the texture and reflections on the water droplets. The surface appears smooth and uniform, with no discernible background elements. Photo type: Macro
 - **whoissilver**:  ([link](https://www.threads.com/@whoissilver/post/DgdDzKRkSf9))
   - Photo: Description: A single yellow flower, likely a poppy, is in focus with water droplets on its petals, set against a dark, out-of-focus background with muted green tones. Photograph read: The subject is centrally positioned with shallow depth of field, isolating the flower. Lighting appears soft and directional, illuminating the petals and droplets. The background is uniformly blurred, with no discernible features. Photo type: Macro
     - Watch-outs: The background is completely out of focus, obscuring any contextual detail. The flower’s petal edges are slightly soft, indicating limited sharpness beyond the main subject.
