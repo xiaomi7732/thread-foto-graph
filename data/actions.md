@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (86)
+## Needs Reply (87)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **whoissilver**:  ([link](https://www.threads.com/@whoissilver/post/DgdDzKRkSf9))
@@ -60,6 +60,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The great window, standing in the puddle as well as in the …_
 - **mannydr**: Just stuck in traffic, noticed the window and out came the iPhone ([link](https://www.threads.com/@mannydr/post/DgdB5ERk2O5))
   - _Replying to: What made you stop at this corner? The umbrellas, the wet s…_
+- **hannele.heikkinen**: Rain didn't stop, it lasted the entire hike. ([link](https://www.threads.com/@hannele.heikkinen/post/DgdD8O5gDjX))
+  - _Replying to: Did the rain just stop when you found it? One purple bell a…_
 - **newblueday**: It was raining so hard I pulled over to the curb to wait it out. I took the picture to entertain myself. 🤷🏻‍♂️ ([link](https://www.threads.com/@newblueday/post/DgdBSFwEbHg))
   - _Replying to: Rain all over the glass and one warm porch light glowing th…_
 - **unmitigatedme**: I took something like 60 shots this day and saved one. ([link](https://www.threads.com/@unmitigatedme/post/DgdDHIrG2N0))
