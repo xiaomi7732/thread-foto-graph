@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,29 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 148,
+      "reply_count": 150,
       "replies": [
+        {
+          "username": "kelli_resende",
+          "text": "",
+          "permalink": "https://www.threads.com/@kelli_resende/post/DgdDKRSiH4Q",
+          "photos": [
+            "Description: The photograph shows a park scene with autumnal trees, fallen leaves on grass, and a shallow water feature in the foreground reflecting the trees and sky. A bench and street elements are visible in the midground. Photograph read: The composition is framed with trees and water in the foreground, leading to a park path and distant buildings. Lighting is diffuse daylight, with even illumination across the scene. Reflections in the water are visible but slightly distorted by ripples. No signs of motion blur, focus issues, or color banding are apparent. Photo type: Urban landscape",
+            "Description: Wet, autumn leaves float on the surface of a fountain\u2019s water, with blurred vertical columns and background trees visible in the distance. Photograph read: The foreground leaves are in focus, showing water ripples and leaf textures; the midground fountain and background are softly blurred, with diffuse, overcast lighting. Photo type: Urban landscape",
+            "Description: A person wearing a bright blue head covering and a magenta garment is seen from the back, with numerous small, bright, scattered particles visible across the image, obscuring the subject and background. Photograph read: The subject is partially obscured by a dense field of small, reflective particles that appear to be scattered throughout the frame. The background is dark and indistinct, with no discernible features. Lighting is diffuse, with no strong directional source visible. Photo type: Unclear",
+            "Description: A close-up shows a single leaf with water droplets on its surface, attached to a stem, with blurred foliage in the background. Photograph read: The leaf is in focus with visible veins and droplets, but the background is out of focus. Lighting is directional, creating contrast between illuminated and shadowed areas on the leaf. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "",
+            "- Foreground leaves are partially obscured by water ripples and overlapping leaves, reducing edge definition. - Background elements, including fountain columns and distant trees, are indistinct due to shallow depth of field and atmospheric haze.",
+            "The entire image is obscured by a dense field of small, bright particles, reducing visibility of the subject\u2019s features and background. The subject\u2019s form is partially indistinct due to the overlay of particles, making facial or garment details unreadable.",
+            ""
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "tiffany.art2020",
           "text": "",
@@ -1305,7 +1326,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "unmitigatedme",
+                  "text": "I took something like 60 shots this day and saved one.",
+                  "permalink": "https://www.threads.com/@unmitigatedme/post/DgdDHIrG2N0",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -1813,7 +1845,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -1941,7 +1973,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",

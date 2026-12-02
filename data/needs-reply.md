@@ -4,9 +4,16 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (82)
+## Needs Reply (84)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **kelli_resende**:  ([link](https://www.threads.com/@kelli_resende/post/DgdDKRSiH4Q))
+  - Photo: Description: The photograph shows a park scene with autumnal trees, fallen leaves on grass, and a shallow water feature in the foreground reflecting the trees and sky. A bench and street elements are visible in the midground. Photograph read: The composition is framed with trees and water in the foreground, leading to a park path and distant buildings. Lighting is diffuse daylight, with even illumination across the scene. Reflections in the water are visible but slightly distorted by ripples. No signs of motion blur, focus issues, or color banding are apparent. Photo type: Urban landscape
+  - Photo: Description: Wet, autumn leaves float on the surface of a fountain’s water, with blurred vertical columns and background trees visible in the distance. Photograph read: The foreground leaves are in focus, showing water ripples and leaf textures; the midground fountain and background are softly blurred, with diffuse, overcast lighting. Photo type: Urban landscape
+    - Watch-outs: - Foreground leaves are partially obscured by water ripples and overlapping leaves, reducing edge definition. - Background elements, including fountain columns and distant trees, are indistinct due to shallow depth of field and atmospheric haze.
+  - Photo: Description: A person wearing a bright blue head covering and a magenta garment is seen from the back, with numerous small, bright, scattered particles visible across the image, obscuring the subject and background. Photograph read: The subject is partially obscured by a dense field of small, reflective particles that appear to be scattered throughout the frame. The background is dark and indistinct, with no discernible features. Lighting is diffuse, with no strong directional source visible. Photo type: Unclear
+    - Watch-outs: The entire image is obscured by a dense field of small, bright particles, reducing visibility of the subject’s features and background. The subject’s form is partially indistinct due to the overlay of particles, making facial or garment details unreadable.
+  - Photo: Description: A close-up shows a single leaf with water droplets on its surface, attached to a stem, with blurred foliage in the background. Photograph read: The leaf is in focus with visible veins and droplets, but the background is out of focus. Lighting is directional, creating contrast between illuminated and shadowed areas on the leaf. Photo type: Macro
 - **tiffany.art2020**:  ([link](https://www.threads.com/@tiffany.art2020/post/DgdBp72GwI8))
   - Photo: Description: A red picnic table top is shown under heavy rain, with water droplets falling vertically and splashing upon its surface; the background consists of blurred green foliage. Photograph read: The image captures a close-up view of the table’s surface with raindrops in motion, rendered as streaks and splashes. Lighting is diffuse and even, with no harsh shadows or highlights. The background is out of focus, creating a soft bokeh effect. The table’s edges and support legs are partially visible but not sharply defined. Photo type: Action shot
     - Watch-outs: The foreground table surface is wet and reflective, causing some areas to appear overexposed and losing texture detail. The background foliage is indistinct due to shallow depth of field, obscuring fine structure.
@@ -48,6 +55,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: What made you stop at this corner? The umbrellas, the wet s…_
 - **newblueday**: It was raining so hard I pulled over to the curb to wait it out. I took the picture to entertain myself. 🤷🏻‍♂️ ([link](https://www.threads.com/@newblueday/post/DgdBSFwEbHg))
   - _Replying to: Rain all over the glass and one warm porch light glowing th…_
+- **unmitigatedme**: I took something like 60 shots this day and saved one. ([link](https://www.threads.com/@unmitigatedme/post/DgdDHIrG2N0))
+  - _Replying to: A yellow trumpet full of rain, still holding every drop. I …_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))
