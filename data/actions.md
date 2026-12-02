@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (82)
+## Needs Reply (83)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -18,6 +18,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **vac_sid_ek**:  ([link](https://www.threads.com/@vac_sid_ek/post/Dgcx_npk04I))
+  - Photo: Description: The photograph shows a close-up of a modern building facade composed of interlocking, angular, brownish-gray panels that create a woven or lattice-like pattern, with dark windows visible between the elements. Photograph read: The image is taken at a low angle, capturing the repeating geometric pattern of the facade. Lighting is diffuse daylight, casting soft shadows within the recesses of the panels. The rendering is sharp enough to discern the texture and edges of the panels, with no visible motion blur or distortion. Photo type: Architectural
 - **poodletail**:  ([link](https://www.threads.com/@poodletail/post/DgctyAckbzu))
   - Photo: Description: The photograph shows a close-up of a textured, mustard-yellow knitted fabric with prominent cable patterns running vertically. Photograph read: The image is in sharp focus, with even lighting that highlights the yarn’s texture and the interlacing stitches. The composition is tightly framed on the fabric’s surface, with no discernible background or environmental context. Photo type: Macro
   - Photo: Description: The image shows a close-up of a knitted or woven textile with a geometric pattern composed of red, blue, and green threads against a dark background. Photograph read: The composition is dominated by diagonal bands and intersecting lines of color. Lighting is even across the surface, with no visible shadows or highlights. The rendering is uniform, with no apparent lens distortion or chromatic aberration. Photo type: Macro
