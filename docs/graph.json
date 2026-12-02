@@ -10,8 +10,23 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 158,
+      "reply_count": 160,
       "replies": [
+        {
+          "username": "visage159",
+          "text": "",
+          "permalink": "https://www.threads.com/@visage159/post/DgdGvNFCI_e",
+          "photos": [
+            "Description: A close-up of a wet railing with water droplets dominates the foreground, with a distant, hazy lighthouse and sea visible in the background under overcast skies. Photograph read: The foreground railing is in focus, showing droplets clearly, while the background is significantly blurred and indistinct. Lighting is flat and diffuse, with no strong directional light or contrast. The image lacks sharpness in the background due to depth of field and atmospheric haze. Photo type: Portrait"
+          ],
+          "watch_outs": [
+            "Foreground railing is in focus; background lighthouse and sea are blurred and indistinct due to atmospheric haze and shallow depth of field."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "michelpbeaudry",
           "text": "",
@@ -19,10 +34,21 @@
           "photos": [
             "Description: A shallow, muddy stream flows through a forest floor covered in fallen leaves and ferns, with raindrops creating concentric ripples on the water\u2019s surface. Photograph read: The image is taken from a high angle looking down the stream, with natural, diffused lighting. The water surface is the central focus, showing clear ripple patterns. Surrounding foliage and leaves are visible but not sharply defined. The composition is centered on the water, with the edges of the frame showing forest floor and ferns. Photo type: Natural landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Every ring overlapping the next, and the ferns leaning in to watch. Did you stand there long enough for the rain to start again?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgdHSM_nQbC",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "glendagh25",
