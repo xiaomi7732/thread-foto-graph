@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (48)
+## Needs Reply (50)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -20,6 +20,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The image shows an interior corner with a wall composed of illuminated, grid-patterned panels, set against a plain, dark brown wall and a tiled floor. Photograph read: The composition is a corner view, with the illuminated panels occupying the right wall and the dark wall on the left. Lighting is even across the panels, casting soft shadows in the grid lines. The floor tiles are arranged in a grid, and the ceiling is uniformly dark. No visible motion blur, lens distortion, or chromatic aberration is present. Photo type: Interior architectural
 - **vac_sid_ek**:  ([link](https://www.threads.com/@vac_sid_ek/post/Dgcx_npk04I))
   - Photo: Description: The photograph shows a close-up of a modern building facade composed of interlocking, angular, brownish-gray panels that create a woven or lattice-like pattern, with dark windows visible between the elements. Photograph read: The image is taken at a low angle, capturing the repeating geometric pattern of the facade. Lighting is diffuse daylight, casting soft shadows within the recesses of the panels. The rendering is sharp enough to discern the texture and edges of the panels, with no visible motion blur or distortion. Photo type: Architectural
+- **maqi_mac**: It’s from very old water fountain ([link](https://www.threads.com/@maqi_mac/post/Dgc0lmiHcwC))
+  - _Replying to: Little green rosettes, one after another, all the way to th…_
+- **kaarinanlangat**: The kittens chose the spot themselves and actually it’s a kitchen light in this picture 😊. Funny place to sleep, in the middle of the floor but kittens are like that, they just doze off where ever they may be at the moment 🥰 ([link](https://www.threads.com/@kaarinanlangat/post/Dgc0SRsAlQq))
+  - _Replying to: Two cats curled into one warm spot, right in the middle of …_
 - **wandering_wikitraveller**: It's the old stock exchange in Antwerp:) this version is neogothic after the previous two burned down ([link](https://www.threads.com/@wandering_wikitraveller/post/DgczJRGNVRU))
   - _Replying to: Those ribs just keep branching, arch after arch, until the …_
 - **florian.tuffskull**: No he was just walking infront of us… just luck for me ([link](https://www.threads.com/@florian.tuffskull/post/DgcyugaB7-j))
