@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (90)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **tnakluck**:  ([link](https://www.threads.com/@tnakluck/post/DgdFcvQnwqu))
+  - Photo: Description: A white ibis with a long, curved beak and reddish legs stands in shallow water, creating a distinct reflection. The water surface shows ripples and scattered debris, with faint reflections of surrounding foliage. Photograph read: The image has a flat, muted color palette with low contrast. The subject is in relatively clear focus, but the overall rendering lacks sharpness and fine detail. Lighting appears diffuse, with no strong directional highlights or shadows. Photo type: Natural
 - **madremyers**:  ([link](https://www.threads.com/@madremyers/post/DgdEqMPnZlZ))
   - Photo: Description: The image shows a close-up of a green, flat surface covered with numerous water droplets of varying sizes, some merging into larger pools. Photograph read: The composition is a macro shot with even, diffuse lighting that highlights the texture and reflections on the water droplets. The surface appears smooth and uniform, with no discernible background elements. Photo type: Macro
 - **whoissilver**:  ([link](https://www.threads.com/@whoissilver/post/DgdDzKRkSf9))
@@ -94,6 +96,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **ingycarolustalbot**:  ([link](https://www.threads.com/@ingycarolustalbot/post/DgdFhFkiGKT))
+  - Photo: Description: A railway bridge with a lattice steel superstructure spans a river, supported by stone piers, under a clear blue sky with scattered clouds; green foliage frames the foreground and riverbank. Photograph read: The image is taken from a low angle under the bridge, with natural daylight illuminating the scene. The bridge’s metalwork and stone piers are visible, and the river and distant hills are in the mid-ground. The composition is framed by foreground vegetation, with no apparent distortion or color aberration. Photo type: Documentary
 - **virginie.v.d**:  ([link](https://www.threads.com/@virginie.v.d/post/DgdCFHCiKSp))
   - Photo: Description: The image shows a close-up of textured, weathered wood, with a prominent vertical grain on the right and a more vertical, streaked surface on the left, possibly from moisture or decay. Photograph read: The composition is tightly framed on the wood’s surface, with strong contrast between warm, detailed tones on the right and cooler, darker, less defined areas on the left. Lighting appears directional, highlighting the ridges and grooves of the wood, but the image lacks uniform exposure across the frame. Photo type: Macro
 - **mataherry**: Simple Pattern in Serenity ([link](https://www.threads.com/@mataherry/post/DgczKoiEn_v))
