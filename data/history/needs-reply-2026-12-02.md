@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (66)
+## Needs Reply (67)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -16,6 +16,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **wandering_wikitraveller**:  ([link](https://www.threads.com/@wandering_wikitraveller/post/DgcgLiAiMc7))
+  - Photo: Description: The photograph shows a long, arched corridor with a complex, vaulted ceiling composed of intersecting stone ribs and brickwork, supported by ornate columns; the floor is tiled and reflects some light. Photograph read: The image is in black and white, with strong contrast between deep shadows and bright highlights. The perspective is low-angle, emphasizing the vaulted ceiling and receding columns. The ceiling’s geometric patterns are visible, but the image lacks fine detail in the darker areas. The floor shows reflections, suggesting a polished surface. Photo type: Architectural
+    - Watch-outs: - The ceiling’s structural ribs and joints are partially obscured by shadow, reducing visibility of their precise geometry in the upper half of the frame. - The left wall features dark, indistinct panels and a window with a textured surface, making fine details unreadable.
 - **panjiputerabakti**: Is it considered pattern? ([link](https://www.threads.com/@panjiputerabakti/post/DgccPGoI5MF))
   - Photo: Description: A black-and-white photograph shows a curved, concrete-lined tunnel or underpass with parallel horizontal beams overhead. A single motorcyclist is visible in the distance, riding along the road. Photograph read: The image is composed with strong linear perspective, emphasizing the repeating structure of the tunnel. Lighting is flat and diffuse, with no discernible shadows or highlights. The rendering is monochromatic, with high contrast between the dark concrete and bright sky visible through the beams. Photo type: Architectural
 - **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/DgccAjjmD3J))
