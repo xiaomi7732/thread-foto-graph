@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (90)
+## Needs Reply (92)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **yarnprincess21**: Water droplets ([link](https://www.threads.com/@yarnprincess21/post/DgdP_m9FslO))
+  - Photo: Description: A single pink maple leaf with water droplets rests on a textured, gravelly pavement surface, with scattered small green blades and debris nearby. Photograph read: The image is a top-down view with even, diffuse lighting. The leaf is in focus, showing clear veins and droplets, while the background pavement has a granular texture. No visible lens distortion or chromatic aberration. Photo type: Documentary
+  - Photo: Description: A four-leaf clover with water droplets rests on a textured, light-colored fabric surface. The background is out of focus, with indistinct objects partially visible at the top edge. Photograph read: The image is taken from a close-up perspective with shallow depth of field, resulting in the clover being in focus while the background is blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering preserves the leaf’s surface texture and water droplet details. Photo type: Macro
+    - Watch-outs: The background is blurred, obscuring context and depth. The clover’s leaves and water droplets are in focus but lack sharpness in fine texture detail due to the image’s resolution and compression artifacts.
 - **dgriffin980**:  ([link](https://www.threads.com/@dgriffin980/post/DgdOUdrliU7))
   - Photo: Description: A man in a blue hooded rain jacket stands in the rain, holding a black umbrella with the word "think" visible on its canopy. He is looking toward the camera with a neutral expression, and raindrops are visible on his face and clothing. Photograph read: The image is captured with a shallow depth of field, keeping the man in focus while the background is blurred. Lighting appears diffused, likely from an overcast sky, and the rain is visible as droplets across the frame. The image has a natural color tone and no obvious signs of digital artifacting or exposure error. Photo type: Portrait
 - **photosinnaturebynancy**: Christmas decoration after the rain ([link](https://www.threads.com/@photosinnaturebynancy/post/DgdOFYMGOgM))
@@ -41,6 +45,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: One orange poppy holding the rain like it was made for it, …_
 - **tiffany.art2020**: I was camping but took this from the van. I wouldn’t have wanted my camera drenched! Lol! ([link](https://www.threads.com/@tiffany.art2020/post/DgdJvJRGzSs))
   - _Replying to: The rain coming down in sheets and the red table taking all…_
+- **leeannee_bananee**: It found me! Nature is wonderful. ([link](https://www.threads.com/@leeannee_bananee/post/DgdQSzimQnB))
+  - _Replying to: A neat little row of drops, each one bigger than the last, …_
 - **blackbeardxiii**: The color is what caught my eye ([link](https://www.threads.com/@blackbeardxiii/post/DgdLVnElXIJ))
   - _Replying to: An orange cup, holding a whole little pool of rain right in…_
 - **steve.cozort**: Here’s another one ([link](https://www.threads.com/@steve.cozort/post/DgdIMQ3Hb72))
