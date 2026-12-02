@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (79)
+## Needs Reply (82)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **tiffany.art2020**:  ([link](https://www.threads.com/@tiffany.art2020/post/DgdBp72GwI8))
@@ -50,6 +50,15 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rain all over the glass and one warm porch light glowing th…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
+- **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))
+  - Photo: Description: A large mural of a woman’s face in profile dominates a brick wall, with a tall, weathered industrial chimney rising behind it against a blue sky with scattered clouds. To the left, a portion of another painted wall and a green-painted brick structure are visible. Photograph read: The image is taken from a low angle, emphasizing the verticality of the chimney and mural. Lighting is bright daylight, casting clear shadows and highlighting textures. The mural’s paint shows some wear and dripping effects, and the chimney has faded, partially obscured lettering. The composition is framed by the sky and the building’s structure. Photo type: Street photography
+    - Watch-outs: - The mural’s facial features, particularly the eyes and lips, are partially obscured by the shadow cast by a nearby tree branch, reducing definition. - The chimney’s lettering is faded and partially illegible due to weathering and paint degradation, limiting readability of the text.
+  - _Replying to: The chimney and the graffiti both living upside down in the…_
+- **jh1962bike**: The chimney and the graffiti are really cool, a lot of the other graffiti changes but they have stayed the same for a long time. On this day it had rained so it gave a different look at the image. ([link](https://www.threads.com/@jh1962bike/post/DgdCQ55iNro))
+  - _Replying to: The chimney and the graffiti both living upside down in the…_
+- **muppy007**:  ([link](https://www.threads.com/@muppy007/post/DgdCY-liE1S))
+  - Photo: Description: A close-up of a light purple and white pansy with a yellow center, covered in water droplets, surrounded by green foliage and out-of-focus magenta flowers in the background. Photograph read: The main subject is in focus with visible petal texture and water droplets; background elements are softly blurred. Lighting is even and diffused, with no harsh shadows or overexposed areas. Rendering preserves surface detail without apparent compression or noise. Photo type: Natural
+  - _Replying to: The whole plant dressed for the rain, then. Thanks for show…_
 - **2killamockingbird**: It's my pleasure and thank you 😊 ([link](https://www.threads.com/@2killamockingbird/post/Dgc4sWjgPNF))
   - _Replying to: Either way, the shine on those berries tells the story. Tha…_
 
