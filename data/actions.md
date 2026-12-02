@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (50)
+## Needs Reply (52)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **moma.i.like**:  ([link](https://www.threads.com/@moma.i.like/post/DgcDkLikhDV))
+  - Photo: Description: The image shows a close-up view through a metallic, diamond-patterned security grille, with a dark interior space visible beyond it, including a reddish-brown wooden door frame and faint interior lighting. Photograph read: The composition is dominated by the repeating geometric pattern of the grille, with high contrast between the bright metal and deep shadows. Lighting appears to originate from within the interior, casting highlights on the grille’s edges and leaving the background largely in shadow. Photo type: Architectural detail
+    - Watch-outs: - The interior scene is obscured by the grille’s pattern, limiting visibility of details beyond the frame. - The dark background reduces contrast and readability of any interior elements, making them indistinct.
+- **florian.tuffskull**:  ([link](https://www.threads.com/@florian.tuffskull/post/DgcCbs9iHmZ))
+  - Photo: Description: A lone figure walks down a long, symmetrical corridor with a highly geometric, angular ceiling and walls, rendered in black and white. Photograph read: The composition is linear, with strong leading lines converging toward a distant doorway. Lighting is high-contrast, with bright reflections on the glossy floor and deep shadows in the recesses. The rendering is sharp in the structural elements, but the figure is a silhouette with no discernible facial or clothing detail. Photo type: Architectural
+    - Watch-outs: The figure’s silhouette is indistinct, lacking visible detail or texture. The glossy floor reflects overhead structures, obscuring the ground plane’s texture and making depth perception partially dependent on reflections.
 - **mom_lady**:  ([link](https://www.threads.com/@mom_lady/post/Dgb-0oEm_5A))
   - Photo: Description: A long, covered pedestrian walkway with a geometrically reinforced white steel frame, glass windows along both sides, and a patterned floor, extending into the distance under artificial lighting. Photograph read: The image is taken from a central perspective looking down the length of the walkway, with repeating structural elements creating a strong linear composition. Lighting is even and artificial, with overhead fixtures casting reflections on the polished floor. The floor pattern and structural beams are clearly visible, and the walkway appears clean and uncluttered. Photo type: Architectural
 - **clarygrace1**:  ([link](https://www.threads.com/@clarygrace1/post/Dgb8x7sJT_p))
@@ -23,6 +29,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a high-angle view of a modern architectural ceiling featuring a grid of square skylights with geometric metal framing, interspersed with recessed circular lights. A few people are visible at the bottom edge, standing on a balcony or walkway. Photograph read: The composition is dominated by the repeating pattern of skylights and lighting fixtures. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The image appears to be captured with a standard camera, showing no signs of lens distortion or chromatic aberration. Photo type: Architectural
 - **ulrike6417**: In einem Festspielhaus! ([link](https://www.threads.com/@ulrike6417/post/DgbnxFBDBhr))
   - _Replying to: Three rows of little lit squares glowing against the dark -…_
+- **farrowste**: Both. I was on my way to a concert. (It's the Tokyo International Forum. The main concert hall - Hall A - is right above where I was standing, and there are several more large exhibition spaces, both upstairs and underground.) ([link](https://www.threads.com/@farrowste/post/DgcEov7iJiU))
+  - Photo: Description: A modern multi-level building at night, featuring a brightly lit grid-patterned walkway leading toward its entrance, with bare trees and visible people on upper walkways. Photograph read: The image is taken at night with artificial lighting illuminating the walkway and building interiors. The walkway’s grid pattern is clearly visible, while the building’s upper floors show interior lights and silhouettes of people. The composition leads the eye along the walkway toward the entrance, with some architectural elements in shadow. Photo type: Architectural
+  - Photo: Description: The photograph shows the interior of a modern, high-ceilinged building with a prominent central pillar, escalators, and a staircase leading upward against a warm-toned, vertically ribbed wall. Glass-walled structures are visible to the left, and signage for the “相田みつを美術館” is partially visible at the base. Photograph read: The composition is dominated by strong diagonal lines from the ceiling and walls, with artificial lighting from recessed ceiling fixtures and wall-mounted spotlights. The lighting creates contrast between the cool-toned glass and steel structures and the warm, illuminated wooden wall. The image is in focus, with clear architectural details visible. Photo type: Architectural
+  - _Replying to: A floor made of light, the grid running all the way to the …_
 - **danielreesart**:  ([link](https://www.threads.com/@danielreesart/post/Dga9xrLlT3S))
   - Photo: Description: The image shows a close-up of a perforated surface with regularly spaced circular holes, likely made of concrete or a similar material, captured in monochrome. Photograph read: The composition is a tight, angled view of the repeating pattern. Lighting creates strong contrast between the bright edges of the holes and the dark interiors. The surface texture is visible, with minor imperfections and slight dust accumulation around some openings. The image is in focus on the central area, with gradual softness toward the edges. Photo type: Architectural texture
 - **varzari_felicia**:  ([link](https://www.threads.com/@varzari_felicia/post/Dga9jrCkcaz))
@@ -102,6 +112,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A whole building dressed in honeycomb, and the curve bends …_
 - **londonlightcreative**: I lined up the frame and hoped someone wearing something striped would come by and then they did! Paul ([link](https://www.threads.com/@londonlightcreative/post/DgbIWsNAE_x))
   - _Replying to: I think the stripes found each other - her sweater, the pla…_
+- **meganstar399**: Hi,this photos main concern is it colour，light, ? Try to tell what kind of story? Or ?? ([link](https://www.threads.com/@meganstar399/post/DgcF9rXzdfy))
+  - _Replying to: (photo reply, no text)_
 - **chinlibam**:  ([link](https://www.threads.com/@chinlibam/post/Dga3KrXkXFZ))
   - Photo: Description: The image shows a narrow, stone-lined passageway with repeating arched openings receding into the distance, leading to a bright, overexposed exit. Photograph read: The composition is a linear perspective shot through a series of arches, with strong contrast between the dark, textured stone and the bright, washed-out background. Lighting is direct and harsh, creating sharp shadows on the floor and walls. The rendering is clear in the foreground and midground, with visible stone texture and tile patterns, but the far end is completely overexposed. Photo type: Architectural
     - Watch-outs: - The distant exit is overexposed, rendering details indiscernible. - The far end of the passageway is completely white, obscuring any structural or environmental features beyond.
@@ -121,10 +133,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/DgahGzfnWKu))
   - Photo: Description: The photograph shows two modern high-rise buildings with reflective glass facades against a clear blue sky, with a single white cloud visible. The left building has a diagonal pattern of reflections, while the right building features a grid of windows with alternating white and blue-tinted panes. Photograph read: The composition is framed vertically, with the buildings occupying the left and right sides, leaving a narrow central gap of sky. Lighting is bright and direct, casting sharp reflections and highlights on the glass surfaces. The rendering is crisp, with no visible motion blur or chromatic aberration. Photo type: Architectural
   - _Replying to: Two buildings, one wearing the other's reflection - where d…_
-
-### Left Behind Friday favorites 🏆 5 left-behinds that stopped … ([thread](https://www.threads.com/@saars.foto/post/DgRxb2aHEB4))
-- **fabienne_journey**: Congrats everyone, I will definitely try to do better. ([link](https://www.threads.com/@fabienne_journey/post/DgR7MpQDr_7))
-- **2killamockingbird**: Fantastic collection ,great choice Saars.... ([link](https://www.threads.com/@2killamockingbird/post/DgR0uc1gAva))
 
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
