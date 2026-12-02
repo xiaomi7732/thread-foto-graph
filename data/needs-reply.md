@@ -4,17 +4,26 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (73)
+## Needs Reply (78)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **longlook_photography**:  ([link](https://www.threads.com/@longlook_photography/post/Dgdm-o2IEjR))
+  - Photo: Description: The photograph shows a close-up of a dry, brownish leaf with numerous water droplets resting on its surface, capturing light and revealing the leaf’s veins and texture. Photograph read: The image is composed with the leaf occupying the frame, lit by direct light that creates specular highlights on the droplets. The droplets vary in size and are distributed across the leaf’s surface, with some merging into larger beads. The leaf’s veins are visible but not sharply defined in all areas. The rendering is detailed in the droplets and leaf surface, but lacks uniform sharpness across the entire frame. Photo type: Macro
+- **citizenb**: Wet fur on alpacas grazing at Machu Picchu . ([link](https://www.threads.com/@citizenb/post/DgdmtzmkUss))
+  - Photo: Description: Two alpacas with thick, curly fleece are positioned close together, their heads lowered toward dry grass on the ground, with a rocky background behind them. Photograph read: The image is a close-up shot with natural, even lighting. The alpacas’ faces and fleece are in focus, though the background rocks are slightly out of focus. The rendering preserves texture and detail in the fleece and facial features. Photo type: Portrait
 - **bojonvelvet2.0**: Nah a friend was in town we were just down there walking the dog. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dgdkg71kv2v))
   - _Replying to: Did you go looking for the reflections, or did the puddles …_
 - **annegie1**: We had bougt a new car and on its roof was a window. It started to rain! ([link](https://www.threads.com/@annegie1/post/DgdTp4Ekft0))
   - _Replying to: (photo reply, no text)_
 - **yarnprincess21**: The maple leaf... then the clover. ([link](https://www.threads.com/@yarnprincess21/post/DgdkhfNliYW))
   - _Replying to: Two lucky finds in one post - a pink maple leaf beaded all …_
+- **photosinnaturebynancy**: Only a couple of days so far ([link](https://www.threads.com/@photosinnaturebynancy/post/Dgdm_d4Eqob))
+  - _Replying to: Even Rudolph is not staying dry - every drop beaded on his …_
 - **im_theresa_too**: 28 miles north of me ([link](https://www.threads.com/@im_theresa_too/post/DgdkGaZEr-u))
   - _Replying to: The stop sign standing in the middle of the flood says it a…_
+- **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
+  - Photo: Description: Two orange-capped, trumpet-shaped fungi emerge from a mossy patch and leaf litter on forest floor ground, with one mushroom partially obscured by a leaf. Photograph read: The image is taken from a high angle, with natural, diffuse lighting. The fungi are in focus relative to the background, but the surrounding leaf litter and moss show some softness. No visible lens distortion or chromatic aberration is present. Photo type: Natural
+  - _Replying to: The color does all the work there - hard to walk past. Than…_
 - **steve.cozort**: Here’s another one ([link](https://www.threads.com/@steve.cozort/post/DgdIMQ3Hb72))
   - Photo: Description: A brightly painted street box featuring a stylized guitar with a heart at its center stands in the foreground, with a wet cobblestone street and illuminated theater signs, including “PARAMOUNT,” visible in the background at night. Photograph read: The image is composed with the painted box on the left and the street scene extending to the right. Lighting is artificial, with neon signs and street lamps casting reflections on the wet pavement. The rendering shows visible texture from paint application on the box and slight reflections on the wet surface. Photo type: Urban street photography
     - Watch-outs: - The painted box’s text “BY HOWIE GREEN” is partially legible but not fully clear due to paint texture and angle. - The wet pavement reflects neon signs, causing some areas to appear overexposed and losing detail in the reflections.
@@ -41,6 +50,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: Whole-image blur obscures fine detail and texture. No identifiable subject or detail is visible due to the uniform streaking.
   - Photo: Description: The photograph shows a grid of interlocking, square-patterned floor tiles, with the top row in yellow and the rest in varying shades of teal and green, and small patches of green vegetation growing through openings. Photograph read: The image is composed of a uniform grid of repeating square tiles, with a color gradient from yellow to teal. Lighting is even across the surface, with no visible shadows or directional highlights. The rendering shows slight color saturation and contrast enhancement, with visible grain or texture in the tile surfaces. Photo type: Abstract
     - Watch-outs: Top row: Yellow tiles show visible green vegetation growing through openings, with some small white square objects embedded in the grid. Lower rows: Teal tiles exhibit faint, repeating embossed markings and minor surface imperfections, including small dark spots and slight discoloration.
+- **longlook_photography**: A flower at Holden Arboretum. Love macro work and pattern study! ([link](https://www.threads.com/@longlook_photography/post/DgdmXLGoPGr))
+  - _Replying to: @longlook_photography Your coneflower opens the Pattern Tue…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
 - **meijering.jan**: Mirror, mirror on the wall ([link](https://www.threads.com/@meijering.jan/post/DgdeT9YCA4_))
