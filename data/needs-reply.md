@@ -4,33 +4,30 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (65)
+## Needs Reply (64)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **paul.moorman91**:  ([link](https://www.threads.com/@paul.moorman91/post/Dgc43m2G0f-))
+  - Photo: Description: A close-up view of water cascading from a stone fountain structure with twisted, rope-like columns, with a blurred background suggesting an outdoor setting with trees and water. Photograph read: The image is a close-up shot with shallow depth of field, focusing on the water and stone texture. Lighting is even and diffused, likely natural daylight. The water droplets and splashes are visible in motion, with some motion blur. Background elements are out of focus. Photo type: Macro
+    - Watch-outs: Water droplets and splashes obscure fine texture on the stone surface in the foreground. Background elements are indistinct due to shallow depth of field, limiting context and detail.
+- **fabienne_journey**:  ([link](https://www.threads.com/@fabienne_journey/post/Dgc4YqIDe15))
+  - Photo: Description: The image shows a wet, paved backyard or patio area with potted plants, a wooden bench, and a wooden shed, viewed from an elevated position through a window with condensation or raindrops. Photograph read: The image is taken from a high angle, with visible motion blur and condensation streaks across the foreground. Lighting is diffuse and subdued, casting soft shadows. The rendering is grainy and slightly out of focus, with wet surfaces reflecting ambient light. Photo type: Unclear
+    - Watch-outs: - Foreground: Condensation streaks obscure the lower portion of the image, reducing clarity of the immediate surroundings. - Midground: Motion blur affects the bench and surrounding plants, making fine details indistinct.
+- **clmharper**: You choose . Who is wetter, fish or man? ([link](https://www.threads.com/@clmharper/post/Dgc4X85G9jl))
+  - Photo: Description: A man with tattoos and sunglasses stands in shallow, clear water, gesturing toward a dolphin swimming beside him; a child is partially visible in the background. Photograph read: The image is taken in bright daylight with natural water surface reflections; the dolphin and man are in focus, though the water’s surface ripples create motion blur. The child is out of focus and partially submerged. Photo type: Natural
+    - Watch-outs: - The child in the background is partially submerged and out of focus, obscuring identifiable features. - Surface ripples and reflections in the water reduce clarity of the dolphin’s skin texture and the man’s facial features.
 - **travel.marvin**:  ([link](https://www.threads.com/@travel.marvin/post/Dgc4HKxFmoE))
   - Photo: Description: A row of graffiti-covered, upright vehicle-like structures stands partially submerged in calm water, with their reflections visible on the surface, under a clear blue sky. Photograph read: The image is taken from a low angle, with foreground vegetation in sharp focus. The main subjects are evenly lit by bright daylight, casting clear shadows on the ground. Reflections in the water are distinct but slightly distorted. The composition is wide, capturing the line of structures and their mirrored images. Photo type: Documentary
 - **artiekay2**:  ([link](https://www.threads.com/@artiekay2/post/Dgc340oEUdm))
   - Photo: Description: A bird-of-paradise flower with orange and blue petals, covered in water droplets, is centered in the frame, surrounded by green foliage and gravel ground. Photograph read: The image is taken at a close range with natural daylight; the flower is in focus, while the background foliage and ground show shallow depth of field blur. Water droplets are visible on the petals and leaves. Photo type: Natural
-- **rickthomas742**: Mother Nature’s watering hole. Mr. Jax…cool drink from an old tire. - Dog Father Photography ([link](https://www.threads.com/@rickthomas742/post/Dgc2SIEHO1U))
-  - Photo: Description: A black dog with wet fur is positioned near a large, hollowed-out tire, with thin, leafless branches in the foreground partially obscuring the view. The background includes a metal grid structure. Photograph read: The image is in black and white, with high contrast between the dark subject and bright branches. The branches appear as stark white outlines against the darker tones, suggesting a stylized or processed effect. The dog’s face and the tire’s tread are visible, but the image lacks fine detail in the dog’s fur and the tire’s surface texture. Photo type: Stylized
-    - Watch-outs: - Foreground branches obscure parts of the dog’s face and body, reducing visibility of its features. - The dog’s wet fur and the tire’s surface show minimal texture detail, indicating limited resolution or compression.
-- **d1xshooter**: 6118 drafting H2O from Silver Lake. Nikon D7500, Nikkor 28-70 F11,1/500 ([link](https://www.threads.com/@d1xshooter/post/Dgc2PznFfT5))
-  - Photo: Description: A fire engine’s pump compartment is shown with water forcefully ejected from a chrome nozzle, spraying toward the right side of the frame; the compartment features diamond-plate metal surfaces and a red pump housing. Photograph read: The image is captured with direct, bright illumination, highlighting the spray’s texture and the metallic sheen of the nozzle. The water spray dominates the frame, partially obscuring the pump and surrounding components. The composition is tightly framed, focusing on the nozzle and spray. Photo type: Action shot
-    - Watch-outs: The water spray is so voluminous and fast-moving that it obscures fine details of the pump housing and surrounding equipment. The spray’s motion and brightness cause overexposure in the spray’s core, reducing contrast and detail in the affected area.
-- **jh1962bike**:  ([link](https://www.threads.com/@jh1962bike/post/Dgc2L1ICFxi))
-  - Photo: Description: The image captures multiple reflections in puddles on a paved surface, showing a tall, weathered brick chimney, graffiti-covered walls, and parts of buildings, all inverted and fragmented by the water’s surface. Photograph read: The composition is layered with horizontal bands of wet pavement and reflections. Lighting appears diffuse, with no strong directional shadows. Reflections are distorted and broken by the uneven edges of the puddles. Rendering is flat with minimal texture detail visible in the pavement or reflections. Photo type: Urban reflection
-    - Watch-outs: - Reflections in the upper puddle are partially obscured by ripples and debris, reducing clarity of the chimney’s vertical form. - Lower reflections show graffiti and building facades, but are warped and fragmented, making details indistinct.
-- **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/Dgc2DjBG6p4))
-  - Photo: Description: The image shows a close-up of a plant stem with reddish-brown coloration, surrounded by green and yellow leaves, with numerous small water droplets clinging to the stem and nearby surfaces. Photograph read: The composition is centered on the stem, with shallow depth of field causing the foreground and background to be out of focus. Lighting is diffuse, illuminating the droplets and stem with soft highlights. The rendering preserves surface texture and water droplet reflections, though the background is indistinct. Photo type: Macro
-    - Watch-outs: The foreground and background are significantly blurred, obscuring fine detail on the leaves and stem. The water droplets, while visible, are not sharply defined, and the surrounding foliage lacks discernible texture due to the shallow depth of field.
+- **paulsparks85**: Determined chap, he stayed there for time aplenty. ([link](https://www.threads.com/@paulsparks85/post/Dgc4vzSCEKb))
+  - _Replying to: One lone figure, waist-deep in the surf, casting under a sk…_
+- **d1xshooter**: 1000 GPM is something awesome to experience. Yup my Bunkers were soaked after training that day ([link](https://www.threads.com/@d1xshooter/post/Dgc4tkKlUXz))
+  - _Replying to: Did you feel that spray from where you stood? The whole fra…_
 - **pappaga11a**: There and under the eaves. Hard weather for the birds. ([link](https://www.threads.com/@pappaga11a/post/Dgc4LMoEfkP))
   - _Replying to: That hunched little shape on the rail says it all. Did it r…_
-- **elobernstein**: I was looking for the reflection ([link](https://www.threads.com/@elobernstein/post/Dgc3GiCFqIl))
-  - _Replying to: The puddle gets the whole wall twice - once straight, once …_
-- **muppy007**: The whole plant 🪴 ([link](https://www.threads.com/@muppy007/post/Dgc3FNAiGCY))
-  - _Replying to: The petals are holding the rain like little cups. Did the w…_
-- **2killamockingbird**: To be honest, I really can't remember, but I think it was after... ([link](https://www.threads.com/@2killamockingbird/post/Dgc3K8dgJBm))
-  - _Replying to: Four red berries, each one polished to a shine, and the lea…_
+- **2killamockingbird**: It's my pleasure and thank you 😊 ([link](https://www.threads.com/@2killamockingbird/post/Dgc4sWjgPNF))
+  - _Replying to: Either way, the shine on those berries tells the story. Tha…_
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
