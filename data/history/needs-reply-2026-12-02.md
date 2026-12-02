@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (97)
+## Needs Reply (98)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **raijapoignand**:  ([link](https://www.threads.com/@raijapoignand/post/DgdUjYmkhdx))
+  - Photo: Description: The photograph shows close-up foliage with elongated, narrow green leaves and small brown stems, some bearing water droplets; the background is a uniformly blurred green. Photograph read: The image has a shallow depth of field, with the central leaves in focus and the background rendered as a smooth green blur. Lighting is even and diffused, illuminating the leaves’ surfaces with visible water droplets. Rendering preserves surface texture and droplet reflections without apparent distortion or color aberration. Photo type: Macro
 - **coldhollowfarm**:  ([link](https://www.threads.com/@coldhollowfarm/post/DgdTm5sFgwr))
   - Photo: Description: A close-up of a purple flower with water droplets on its petals, set against a background of green leaves. Photograph read: The flower is in focus with visible petal texture and droplets; background leaves are softly blurred. Lighting is even, illuminating the subject without harsh shadows or overexposure. Rendering preserves surface detail and color saturation. Photo type: Macro
 - **annegie1**:  ([link](https://www.threads.com/@annegie1/post/DgdTX2jEUhD))
