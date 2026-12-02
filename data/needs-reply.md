@@ -4,7 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (54)
+## Needs Reply (55)
+
+### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
+- **florian.tuffskull**: Thanks a lot. This is Frankfurt airport when we left to Maldives last summer. ([link](https://www.threads.com/@florian.tuffskull/post/DgcMRrsBVYM))
+  - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
 - **rusty_station**:  ([link](https://www.threads.com/@rusty_station/post/DgcJ7L1GIfy))
