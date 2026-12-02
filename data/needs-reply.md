@@ -4,9 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (82)
+## Needs Reply (88)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **nicolasmacpherson**:  ([link](https://www.threads.com/@nicolasmacpherson/post/Dgc-hivFstz))
+  - Photo: Description: A waterfall cascades from a rocky overhang into a stream below, with autumn foliage visible in the background through an opening. The foreground shows wet stone steps and scattered leaves. Photograph read: The image features a waterfall with droplets frozen in motion, creating a misty, sparkling effect. Lighting is directional, illuminating the foliage behind the waterfall with warm tones, while the foreground and rock walls are in shadow. The composition is framed by the cave-like entrance, with a wooden railing visible on the left. Photo type: Natural landscape
+    - Watch-outs: The waterfall droplets are rendered as distinct, bright points, which may obscure the actual flow and texture of the water. The background foliage is softly blurred, reducing detail in the autumn leaves and trees.
+- **kidsdrs**: Does this count? ([link](https://www.threads.com/@kidsdrs/post/Dgc-d0CpV0z))
+  - Photo: Description: A large plume of water and mist rises from the ocean surface, likely from a whale or large marine animal, against a flat horizon under a pale sky. Photograph read: The image has a uniform blue color cast, with moderate contrast between the water and the mist plume. The mist plume is centrally located and appears as a soft, diffuse shape. The surface of the water shows small waves and ripples. The horizon is a smooth, horizontal line with no discernible texture or detail. Photo type: Unclear
+    - Watch-outs: The mist plume is indistinct, lacking sharp edges or internal structure, making it difficult to discern specific features. The entire image exhibits a soft focus, reducing the visibility of fine surface details on the water.
+- **soflokittykat**: Spider web under my 5th wheel ([link](https://www.threads.com/@soflokittykat/post/Dgc-X5mJXVY))
+  - Photo: Description: A large, intricate spiderweb, glistening with dew, stretches across a grassy area beneath a vehicle, with mechanical components and a paved surface visible in the background. Photograph read: The image is taken from a low angle under a vehicle, with natural daylight illuminating the web and foreground. The composition is dominated by the web, with background elements slightly out of focus. The rendering preserves texture and detail in the web and grass, though some areas are less sharp. Photo type: Documentary
+- **dan.farkas**:  ([link](https://www.threads.com/@dan.farkas/post/Dgc-PkPETWA))
+  - Photo: Description: Raindrops create concentric ripples on a wet, square-tiled pavement, with some tiles showing moss or algae in the grout lines and a single dry leaf resting on the surface. Photograph read: The image is a close-up, eye-level shot with even, diffused lighting that highlights water ripples and tile textures. The composition is grid-like, emphasizing the repeating pattern of tiles and grout. Rendering is clear enough to discern surface details and water patterns, though some areas are slightly overexposed due to reflected light. Photo type: Macro
 - **bevz123**:  ([link](https://www.threads.com/@bevz123/post/Dgc97_WkjsS))
   - Photo: Description: A cluster of bright pink, cup-shaped flowers with golden centers, emerging from green stems and leaves, with some water droplets visible on the foliage. Photograph read: The image is a close-up with shallow depth of field, focusing on the flowers; lighting is even and natural, with no visible signs of overexposure or underexposure. The rendering preserves surface texture and color saturation without apparent distortion or compression artifacts. Photo type: Macro
 - **achtung_wildwechsel**:  ([link](https://www.threads.com/@achtung_wildwechsel/post/Dgc9ykZiEaS))
@@ -65,6 +75,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Were you waiting for the rain, or did it catch you? The str…_
 - **artiekay2**: Yes. Not hard to do here in Florida ([link](https://www.threads.com/@artiekay2/post/Dgc6NAOETIl))
   - _Replying to: The orange petals are still beaded with rain, and that blue…_
+- **maureenozerimages**: I was in the passenger seat 😃 ([link](https://www.threads.com/@maureenozerimages/post/Dgc-JY5jYih))
+  - _Replying to: Were you inside the car for this one? The red lights meltin…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **silmarillioncollector**: Thanks! It was still raining very lightly. ([link](https://www.threads.com/@silmarillioncollector/post/Dgc5CuPCHk_))
@@ -97,6 +109,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **abstiefvater**: Ganz eindeutig das da😉 ([link](https://www.threads.com/@abstiefvater/post/Dgc4PH_Dcb3))
   - Photo: Description: The photograph shows an immersive art installation featuring curved, polka-dotted surfaces with black backgrounds and yellow circular patterns, extending across walls, ceiling, and floor, creating a continuous, repeating visual field. Photograph read: The composition is dominated by repeating circular patterns that recede into perspective, with surfaces curving inward. Lighting is even and diffuse, illuminating the patterns uniformly without harsh shadows or highlights. The rendering is crisp, with clear edges and consistent pattern repetition across all surfaces. Photo type: Installation
   - _Replying to: Five patterns in one post - yellow dots everywhere, a ribbe…_
+- **harriontheroad**: Not really, I knew the pattern, as the tank is located close by and I have seen it quite often from the outside. Now, when its empty and used for cultural events, it looks stunning, when watching it from the inside! ([link](https://www.threads.com/@harriontheroad/post/Dgc-dpQiM3L))
+  - _Replying to: An old oil tank, turned into a wall of warm little lights -…_
 - **philwelch1961**: I shot it like this. Normally, I wouldn't shoot in black and white, but a photographer friend challenged me to shoot in monochrome for a week and this was by far my best effort. I agree, that's what makes it. ([link](https://www.threads.com/@philwelch1961/post/Dgc1b7QAMy7))
   - _Replying to: Arch after arch, lantern after lantern, and two tiny figure…_
 - **florian.tuffskull**: No he was just walking infront of us… just luck for me ([link](https://www.threads.com/@florian.tuffskull/post/DgcyugaB7-j))
