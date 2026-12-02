@@ -10,8 +10,20 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 219,
+      "reply_count": 221,
       "replies": [
+        {
+          "username": "coldhollowfarm",
+          "text": "",
+          "permalink": "https://www.threads.com/@coldhollowfarm/post/DgdTm5sFgwr",
+          "photos": [
+            "Description: A close-up of a purple flower with water droplets on its petals, set against a background of green leaves. Photograph read: The flower is in focus with visible petal texture and droplets; background leaves are softly blurred. Lighting is even, illuminating the subject without harsh shadows or overexposure. Rendering preserves surface detail and color saturation. Photo type: Macro"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "annegie1",
           "text": "",
@@ -23,7 +35,18 @@
           "needs_response": true,
           "action": "reply",
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "annegie1",
+              "text": "We had bougt a new car and on its roof was a window. It started to rain!",
+              "permalink": "https://www.threads.com/@annegie1/post/DgdTp4Ekft0",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "oznatureart",
