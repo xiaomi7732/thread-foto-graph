@@ -106,7 +106,7 @@
       "photos": [
         "Description: A close-up view of a light green perforated surface with numerous circular holes, covered in small water droplets, through which blurred outdoor elements are visible. Photograph read: The image is composed of a uniform grid of circular apertures. Lighting is even and diffused, with no harsh shadows or highlights. The surface texture and water droplets are visible, but the background seen through the holes is out of focus and indistinct. Photo type: Macro"
       ],
-      "reply_count": 464,
+      "reply_count": 466,
       "replies": [
         {
           "username": "mr.lubes",
@@ -437,7 +437,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "eyeofgotham",
+                  "text": "It\u2019s been a number of years since I\u2019ve taken the photo. If I had to guess.. 40-50 stories, minimum. Took this in Manhattan, NYC.",
+                  "permalink": "https://www.threads.com/@eyeofgotham/post/DgcqXl4hgaH",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -760,7 +771,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "loramere",
+                  "text": "We came for the books and got to see the world \ud83c\udf0e",
+                  "permalink": "https://www.threads.com/@loramere/post/DgcqXa0lcbp",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
