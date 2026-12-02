@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (72)
+## Needs Reply (74)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **travellady**: Rain soaked cars and road this AM. ([link](https://www.threads.com/@travellady/post/DgdI0HlGmI-))
+  - Photo: Description: The image captures a commercial area at dusk, featuring a multi-story building on the left, a large shopping center with a glass facade, and a row of storefronts along a street with parking lots. A “shag CROSSROADS SENIOR LIVING” sign is visible in the foreground. The sky shows a gradient of orange and pink near the horizon, with dark clouds above. Photograph read: The composition is wide-angle, capturing a broad view of the commercial district and surrounding trees. Lighting is dim, with artificial lights from buildings and street lamps illuminating the scene. The sky’s colors are visible but not saturated, and the image lacks sharpness in the foreground and midground, particularly in the parking areas and signage. Photo type: Commercial landscape
+- **lindascates2012**:  ([link](https://www.threads.com/@lindascates2012/post/DgdIm9Rmp5X))
+  - Photo: Description: Two fallen leaves, one reddish and one orange-yellow, lie on a bed of dried, brown leaves and twigs. Both leaves are covered with water droplets. Photograph read: The image is a close-up shot with shallow depth of field, keeping the two central leaves in focus while the surrounding foliage is blurred. Lighting appears diffuse, casting soft highlights on the water droplets. The rendering is naturalistic, with no visible signs of digital artifacts or color distortion. Photo type: Macro
 - **ballwithme21**:  ([link](https://www.threads.com/@ballwithme21/post/DgdISNVmlNd))
   - Photo: Description: A cluster of small, round berries—some green and others darkening to near-black—are attached to a plant with broad, veined leaves and a hairy stem. The leaves are wet with droplets, and a small, pale flower cluster is visible near the base. Photograph read: The image is a close-up shot with natural, diffused lighting. The focus is centered on the berries and stem, with moderate depth of field; background foliage is slightly out of focus. The rendering preserves surface texture and moisture detail on the leaves and berries. Photo type: Macro
 - **im_theresa_too**:  ([link](https://www.threads.com/@im_theresa_too/post/DgdHrvXGm7F))
