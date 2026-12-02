@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (69)
+## Needs Reply (70)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DgcLnKSFXH_))
 - **momentulist**:  ([link](https://www.threads.com/@momentulist/post/DgcQEi-CGxu))
@@ -16,6 +16,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @florian.tuffskull Yours closes the Pattern Tuesday favorit…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
+- **documentingordinance**:  ([link](https://www.threads.com/@documentingordinance/post/Dgcnj6VCLxi))
+  - Photo: Description: A black-and-white photograph shows a long, curved colonnade with repeating pillars and a grid-like overhead structure, casting strong shadows on a paved walkway. A few distant figures are visible along the path, with trees and an open sky visible beyond the structure. Photograph read: The image is composed with strong linear perspective, emphasizing the repeating grid of shadows and pillars. Lighting is high-contrast, with deep blacks in the shadows and bright highlights on the pillars and sky. The rendering is grainy, with visible texture in the pavement and stone surfaces. Photo type: Architectural
 - **kaarinanlangat**:  ([link](https://www.threads.com/@kaarinanlangat/post/DgclbDmCIsX))
   - Photo: Description: Two small cats are curled together on a patterned rug, with one cat resting its head on the other. A pair of feet in light-colored socks is visible at the bottom edge of the frame. Photograph read: The image is taken from a high angle, looking down at the subjects. The rug features a repeating geometric pattern in yellow, white, and blue-gray tones. Lighting is even and diffuse, with no visible shadows or highlights indicating a specific light source. The image has a uniform resolution and no visible distortion. Photo type: Still life
 - **kristinakeilig**:  ([link](https://www.threads.com/@kristinakeilig/post/DgchttfAF2m))
