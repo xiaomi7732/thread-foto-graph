@@ -6,9 +6,14 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (66)
+## Needs Reply (68)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **mcoger55**:  ([link](https://www.threads.com/@mcoger55/post/Dgc64Oflrbx))
+  - Photo: Description: A deep red calla lily is centered among large, broad green leaves with white speckles, all covered in water droplets. Photograph read: The image is in natural daylight with even illumination; the calla lily and surrounding leaves are in focus, showing surface texture and water droplets. The composition is tight, with the flower as the central subject. Photo type: Botanical
+- **artfor4me**:  ([link](https://www.threads.com/@artfor4me/post/Dgc6sSdG4g7))
+  - Photo: Description: The image shows numerous water droplets of varying sizes resting on a flat, textured surface that appears metallic or semi-translucent, with some areas reflecting light. Photograph read: The droplets are scattered across the frame, with some appearing spherical and others irregularly shaped due to surface tension or contact. Lighting is diffuse and even, casting soft highlights on the droplets. The surface beneath has visible scratches and minor imperfections, and the overall image has a uniform, slightly grainy texture. Photo type: Macro
+    - Watch-outs: - Surface texture is partially obscured by droplets, especially in areas with larger droplets, reducing visibility of underlying scratches and patterns. - Some droplets contain small debris or imperfections, which are visible as dark specks or irregularities within the droplet’s surface.
 - **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/Dgc6XHYkQOb))
   - Photo: Description: The image shows a close-up of two adjacent wooden planks with a visible gap between them, overlaid with soft, out-of-focus shadows that appear to be from tree branches. Photograph read: The composition is a diagonal split between the two planks, with the gap running from top-left to bottom-right. Lighting is diffuse, casting muted tones across the wood grain. The shadows are rendered as soft, indistinct silhouettes, and the surface texture of the wood is partially visible but not sharply defined. Photo type: Close-up
     - Watch-outs: The gap between the planks is narrow and not clearly defined due to shallow depth of field; the edges of the planks are slightly blurred. The tree shadows are heavily blurred and lack discernible structure, obscuring any fine detail in the background.
