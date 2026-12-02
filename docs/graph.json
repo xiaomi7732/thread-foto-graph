@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,14 +10,85 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 82,
+      "reply_count": 87,
       "replies": [
+        {
+          "username": "bevz123",
+          "text": "",
+          "permalink": "https://www.threads.com/@bevz123/post/Dgc97_WkjsS",
+          "photos": [
+            "Description: A cluster of bright pink, cup-shaped flowers with golden centers, emerging from green stems and leaves, with some water droplets visible on the foliage. Photograph read: The image is a close-up with shallow depth of field, focusing on the flowers; lighting is even and natural, with no visible signs of overexposure or underexposure. The rendering preserves surface texture and color saturation without apparent distortion or compression artifacts. Photo type: Macro"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "achtung_wildwechsel",
           "text": "",
-          "permalink": "https://www.threads.com/@achtung_wildwechsel/post/Dgc9YBeiOTt",
+          "permalink": "https://www.threads.com/@achtung_wildwechsel/post/Dgc9ykZiEaS",
           "photos": [
-            "Description: A shallow stream flows through a forested area, with moss-covered rocks and fallen logs lining the banks. Sunlight filters through the canopy, illuminating patches of green water and vegetation. Photograph read: The composition is a straight-on view of the stream, with light and shadow creating contrast. Reflections of foliage ripple across the water\u2019s surface. The image appears to be captured with a standard camera, showing natural depth of field and no visible distortion. Photo type: Natural landscape"
+            "Description: A close-up shot shows a wet, black circular tabletop with water droplets and pooling water, adjacent to an orange plastic chair and a wet paved surface. In the background, a partially visible advertisement for beverages is present. Photograph read: The image is a close-up with shallow depth of field, focusing on the water-slicked tabletop. Lighting appears diffuse, likely from an overcast sky, creating reflections on the water and surface. The composition is tight, with the tabletop and chair occupying most of the frame. Photo type: Close-up"
+          ],
+          "watch_outs": [
+            "- The tabletop surface is covered in water droplets and pooling water, obscuring fine texture and detail. - The background advertisement is partially visible and out of focus, limiting readable text or imagery."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "bonfires_and_birdsong",
+          "text": "Bloodroot emerging in the spring in Ohio",
+          "permalink": "https://www.threads.com/@bonfires_and_birdsong/post/Dgc9r9blRkh",
+          "photos": [
+            "Description: A single white, dew-covered flower bud on a slender stem, with green leaves at its base, is in focus against a blurred forest floor and background of trees and fallen leaves. Photograph read: The foreground subject is sharply rendered, while the background is softly out of focus. Lighting is diffuse, likely from an overcast sky, casting even illumination without harsh shadows. The image has a shallow depth of field, emphasizing the flower. Photo type: Nature macro"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "hardhatwindchimes",
+          "text": "",
+          "permalink": "https://www.threads.com/@hardhatwindchimes/post/Dgc9hnqEXzh",
+          "photos": [
+            "Description: The image shows a close-up of a textured surface with numerous circular, raised, translucent elements and smaller, scattered dots, possibly on a glass or plastic object. Photograph read: The composition is tightly framed on the surface texture, with no discernible background. Lighting is diffuse, creating soft highlights on the rounded elements and casting subtle shadows. Rendering is uniform, with no visible signs of lens distortion or chromatic aberration. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "Whole-image blur obscures fine detail within the circular elements and dot patterns. The texture\u2019s surface irregularities are not resolvable due to the blur, affecting clarity of the subject\u2019s structure."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "floresgeo_t",
+          "text": "Right now is raining where I live\u2026..took some drops before falling. \u2614\ufe0f \ud83d\udca7",
+          "permalink": "https://www.threads.com/@floresgeo_t/post/Dgc9hDiG9OC",
+          "photos": [
+            "Description: A single water droplet hangs from the edge of a dark, textured surface, poised above a smooth, warm-toned wooden surface below. Photograph read: The image is a close-up shot with even, diffuse lighting. The droplet is in focus, showing a clear, rounded shape. The surfaces above and below are in focus, with the dark upper surface showing minor texture and the wood displaying grain. No motion blur or lens distortion is visible. Photo type: Macro",
+            "Description: A single water droplet hangs from the edge of a dark, textured surface, with a blurred green background and a brown foreground. Photograph read: The image is a close-up with shallow depth of field, showing the droplet in focus while the background and foreground are out of focus. Lighting is diffuse, with no harsh shadows or highlights. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "",
+            "- The droplet\u2019s surface is partially obscured by a vertical shadow or mark on the surface above it, reducing visible detail. - The background and foreground are blurred, limiting context and depth perception."
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "lauren.not.lauren",
+          "text": "",
+          "permalink": "https://www.threads.com/@lauren.not.lauren/post/Dgc9fd2EcrS",
+          "photos": [
+            "Description: A close-up of a vibrant pink flower with water droplets on its petals, set against a blurred green and brown background with visible leaves and buds. Photograph read: The flower is in focus with visible petal texture and droplets; background is softly blurred. Lighting is even, without harsh shadows or overexposure. Rendering preserves color saturation and detail on the subject. Photo type: Macro"
           ],
           "needs_response": true,
           "action": "reply",
@@ -1029,7 +1100,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -1157,7 +1228,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
