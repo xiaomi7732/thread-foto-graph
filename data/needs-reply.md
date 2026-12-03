@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (86)
+## Needs Reply (88)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **2killamockingbird**:  ([link](https://www.threads.com/@2killamockingbird/post/Dgfa3mlAIip))
+  - Photo: (photo pending description - will be described on a future run)
+- **perrywlamarche**:  ([link](https://www.threads.com/@perrywlamarche/post/Dgfatqgm0pf))
+  - Photo: (photo pending description - will be described on a future run)
 - **amy.salt**:  ([link](https://www.threads.com/@amy.salt/post/DgfaSR3nGod))
   - Photo: Description: The image shows a red arched doorway leading into a room containing a large, dark green mechanical lamp fixture mounted on a pedestal, with a white-painted interior wall and wooden floor visible. Photograph read: The composition is framed by the red arch, with the red door slightly ajar. Lighting is even and diffuse, illuminating the scene without harsh shadows. The rendering is clear, with visible texture on the painted surfaces and mechanical details on the lamp. Photo type: Documentary
 - **corwyn671**: Shot taken in Downtown Brooklyn on a trip back home. A few years ago. ([link](https://www.threads.com/@corwyn671/post/DgfaHMMG5Vy))
