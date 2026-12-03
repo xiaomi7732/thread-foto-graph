@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (80)
+## Needs Reply (81)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **cbernsteinphoto**:  ([link](https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-))
@@ -104,6 +104,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Forty stories of grid, well kept. Thanks for sharing it._
 - **wisemangirl2**: I like to take pictures at twilight/ sunset, however the shadows tried to steal the show ([link](https://www.threads.com/@wisemangirl2/post/Dgc1TI2Ja47))
   - _Replying to: The railing shadows stripe the whole deck, straight down to…_
+- **fotogirlheather**: Drs office / urgent care waiting room 🤣 ([link](https://www.threads.com/@fotogirlheather/post/DgeFmbDG8sB))
+  - _Replying to: Square after square of skylight, each one fanning out like …_
 - **ulrike6417**: In einem Festspielhaus! ([link](https://www.threads.com/@ulrike6417/post/DgbnxFBDBhr))
   - _Replying to: Three rows of little lit squares glowing against the dark -…_
 - **cherylmorgan55**: In Florence Italy. The Laurentian Library. Michelangelo designed the foyer, this is the adjoining reading room . The floor is terracotta tiles. ([link](https://www.threads.com/@cherylmorgan55/post/Dgc5r84m6vE))
