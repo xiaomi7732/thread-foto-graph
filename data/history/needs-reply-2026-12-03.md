@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (95)
+## Needs Reply (96)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **mikapulk**: At that time, there were Chinese New Year celebrations in Paris. Lanterns were scattered here and there, and this solitary one was hanging from a tree branch—as if it were waiting to be photographed. ([link](https://www.threads.com/@mikapulk/post/DggJyQUESME))
@@ -22,6 +22,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A cluster of red berries, covered in a crystalline frost, hangs from a thin, brown branch against a clear blue sky. Photograph read: The image is a close-up with shallow depth of field, focusing on the frosted berries. Lighting is bright and even, highlighting the texture of the ice crystals. The background is uniformly out of focus, and the foreground berries are sharp but not hyper-detailed. Photo type: Macro
     - Watch-outs: - The central berry is partially obscured by ice crystals, reducing surface detail visibility. - Background blur is uniform and does not obscure the subject, but the shallow depth of field limits context.
   - _Replying to: That droplet is about to fall, and the berries look ready t…_
+- **ulrike6417**: Diese Laterne ist eine von vielen bunten Laternen. Jedes Jahr zur Adventszeit gibt es den wunderschönen Laternenweg, und am Abend leuchten die Kerzen! ([link](https://www.threads.com/@ulrike6417/post/DggR367EThY))
+  - _Replying to: That red lantern against the blue sky, with the whole valle…_
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgftpVPmOXP))
   - Photo: Description: Two people stand on a wooden platform outdoors; one, wearing a yellow shirt and denim shorts, holds a blue compound bow, while the other, in a red cap and light blue shirt, stands close, appearing to assist or observe. Photograph read: The image is taken in bright daylight with natural outdoor lighting. The subjects are in focus, though the background shows soft depth-of-field blur. The composition is casual, with the subjects positioned centrally, and the ground and surrounding vegetation are visible. Photo type: Casual outdoor snapshot
   - _Replying to: This is Pizza-his camp name. He has come from the Dominican…_
