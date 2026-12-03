@@ -10,7 +10,7 @@
       "photos": [
         "Description: A festive holiday display featuring red and silver ornaments, greenery, and string lights arranged along a wooden ledge, with large leafy plants in the background and blurred figures of people in the distance. Photograph read: The composition is a shallow depth-of-field shot focusing on the holiday decorations, with the foreground elements sharp and the background softly blurred. Lighting is bright and even, highlighting the reflective surfaces of the ornaments and the texture of the foliage. The rendering is clear in the focused area, with no visible distortion or color aberration. Photo type: Commercial interior"
       ],
-      "reply_count": 107,
+      "reply_count": 108,
       "replies": [
         {
           "username": "andresliciosa",
@@ -170,7 +170,7 @@
               "replies": [
                 {
                   "username": "hannele.heikkinen",
-                  "text": "I was there a couple of hours. I took the picture because I noticed that snowy tree looked like my hair.",
+                  "text": "I was there a couple of hours. I took the photo because I noticed that snowy tree looked like my hair.",
                   "permalink": "https://www.threads.com/@hannele.heikkinen/post/DgfnHLngBkW",
                   "photos": [],
                   "needs_response": true,
@@ -482,7 +482,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "welperson",
+                  "text": "The original vermillion paint formulation centuries ago had a mercury compound in it that was anti-fungal and anti-insect, so it protected the wood. This is the Imperial Palace compound in what is now the Kyoto National Gardens.",
+                  "permalink": "https://www.threads.com/@welperson/post/DgfncCfmul7",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
