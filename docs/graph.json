@@ -17,7 +17,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@picsall/post/DgfslLnmEua",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up photograph shows a vibrant red rose in full bloom, surrounded by green leaves, with a blurred background including reddish soil and a dark metal fence. Photograph read: The image is brightly lit by direct sunlight, casting strong shadows and highlights across the petals and leaves. The focus is sharp on the central rose, but the background is out of focus. The leaves show some minor imperfections, including small holes and water droplets. Photo type: Natural"
+          ],
+          "watch_outs": [
+            "- The background is significantly out of focus, obscuring context and depth. - Some leaves exhibit small holes and water droplets, which are visible but not necessarily indicative of a technical flaw."
           ],
           "needs_response": true,
           "action": "reply",

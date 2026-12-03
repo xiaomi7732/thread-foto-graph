@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **picsall**:  ([link](https://www.threads.com/@picsall/post/DgfslLnmEua))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up photograph shows a vibrant red rose in full bloom, surrounded by green leaves, with a blurred background including reddish soil and a dark metal fence. Photograph read: The image is brightly lit by direct sunlight, casting strong shadows and highlights across the petals and leaves. The focus is sharp on the central rose, but the background is out of focus. The leaves show some minor imperfections, including small holes and water droplets. Photo type: Natural
+    - Watch-outs: - The background is significantly out of focus, obscuring context and depth. - Some leaves exhibit small holes and water droplets, which are visible but not necessarily indicative of a technical flaw.
 - **liverpool_jon**:  ([link](https://www.threads.com/@liverpool_jon/post/DgfsO2dCONC))
   - Photo: Description: A cluster of small, round, red berries with dark, star-shaped calyxes at their tops, some bearing water droplets, is in focus against a softly blurred green and blue background. Photograph read: The image is a close-up with shallow depth of field, focusing on the berries in the foreground; lighting is even and diffused, with no visible shadows or harsh highlights. The background is uniformly out of focus, and the berries show surface texture and moisture. Photo type: Macro
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
