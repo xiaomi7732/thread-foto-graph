@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/Dgfrgz5EaU2))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Two individuals in matching red robes walk side-by-side in a brightly lit, multi-level public transit or shopping atrium, with a glass railing and commercial storefronts visible in the background. Photograph read: The image is composed with the subjects in the foreground, viewed from a slightly low angle. Lighting is even and artificial, typical of indoor public spaces. Rendering is clear enough to discern clothing, facial features, and background elements, though some motion blur is present on the walking subjects. Photo type: Documentary
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DgfrcfhljdU))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A branch with reddish-orange leaves and small, round, red berries is in focus against a softly blurred green and yellow background. Photograph read: The subject is centrally framed with shallow depth of field, isolating the branch. Lighting is even and diffused, casting soft shadows. Color saturation is high, with natural contrast between the reds and the muted background. Photo type: Nature macro
 - **syrjanenmerja**:  ([link](https://www.threads.com/@syrjanenmerja/post/Dgfp_lOAlgJ))
   - Photo: Description: A bowl filled with red currants still attached to their stems sits on a patterned surface, with a computer mouse and cable partially visible in the background. Photograph read: The image is taken from a slightly elevated angle, with even, diffuse lighting that highlights the glossy surface of the berries. The bowl’s interior and the currants are in focus, but the background is slightly out of focus. The composition is centered on the bowl, with no visible lens distortion or color aberration. Photo type: Still life
 - **linda73linda**: Chicken ([link](https://www.threads.com/@linda73linda/post/DgfpQ2XDXAh))
