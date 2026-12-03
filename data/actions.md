@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **simonwildn**: 📍red. 1 photo from my gallery. ([link](https://www.threads.com/@simonwildn/post/DgffmGhggtR))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a cluster of bright red maple leaves in sharp focus, with a softly blurred background of out-of-focus branches and muted tones. Photograph read: The composition centers on the leaves, with shallow depth of field blurring the background. Lighting is even and diffused, illuminating the leaves without harsh shadows or overexposure. Color saturation is high, and the rendering preserves fine leaf venation and petiole structure. Photo type: Nature portrait
 - **jersey_bean**:  ([link](https://www.threads.com/@jersey_bean/post/DgffXXGkSRK))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A decorative wreath in the shape of a stylized figure, composed of woven branches, red berries, cinnamon sticks, and ribbons, hangs on a reddish-brown paneled door. A small bell wreath is centered above the figure’s torso. Photograph read: The image is a close-up shot with saturated colors and high contrast between the red door and the festive decorations. The subject is in focus, but the rendering shows visible texture and slight grain. Lighting is even, likely from an indoor or diffused outdoor source, with no harsh shadows. Photo type: Holiday decor
 - **bugs_eye_view_of_you**:  ([link](https://www.threads.com/@bugs_eye_view_of_you/post/Dgfe1IYkQdA))
   - Photo: Description: A bumblebee is perched on the center of a bright pink flower, surrounded by green foliage in the background. Photograph read: The image is a close-up with shallow depth of field, showing the bee and flower in focus against a blurred background. Lighting is even and natural, with no visible shadows or overexposure. The rendering preserves surface texture of the bee’s body and flower petals. Photo type: Macro
 - **welperson**:  ([link](https://www.threads.com/@welperson/post/DgfelQ_mxIH))
