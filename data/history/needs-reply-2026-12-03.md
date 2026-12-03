@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (99)
+## Needs Reply (100)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **dmoi2encore**:  ([link](https://www.threads.com/@dmoi2encore/post/Dgf1z8AmMzZ))
+  - Photo: (photo pending description - will be described on a future run)
 - **nanceharder81**: NOLA cemetery ([link](https://www.threads.com/@nanceharder81/post/DgfxuzBpZpP))
   - Photo: Description: A weathered bronze plaque mounted on a textured, light-gray wall, with a single red rose placed in a stone basin below it. The plaque contains engraved text identifying a historical figure and associated cult. Photograph read: The image is captured with even, diffuse lighting, showing clear contrast between the dark plaque and the lighter wall. The rose and basin are in focus, but the plaque’s text is legible only due to its size and the engraved lettering. The wall’s texture is visible, and the plaque’s mounting frame shows signs of wear. Photo type: Documentary
 - **kaarinanlangat**: My teenage daughter’s favourite artist, Finnish singer-songwriter Behm ❤️. ([link](https://www.threads.com/@kaarinanlangat/post/DgftT6sDUiZ))
