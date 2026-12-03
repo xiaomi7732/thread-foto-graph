@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **pattykl**: Theme: RED Women By Me Vietnam • • #travel #vietnam ([link](https://www.threads.com/@pattykl/post/Dgf35p0ko8H))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A person wearing a conical hat and a white garment stands in the center of a field of red incense sticks, holding a bundle of incense in their hands. Photograph read: The image is composed with the subject centered, surrounded by rows of red incense bundles. Bright, direct lighting casts strong shadows, and the ground appears to be a dark blue surface. The incense bundles are sharply defined, while the subject’s face and hands are partially obscured. Photo type: Still life
 - **steve.cozort**: Autumn Red Maple in full force from my front yard this past November 2026z ([link](https://www.threads.com/@steve.cozort/post/Dgf4RI0nWqo))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cluster of bright red maple leaves hangs from a branch, with a softly blurred green and brown background suggesting foliage. Photograph read: The foreground leaves are in focus with visible veins and serrated edges; lighting is directional, casting subtle shadows. The background is out of focus, creating a bokeh effect. The image has a shallow depth of field. Photo type: Macro
   - _Replying to: Theme: RED Women By Me Vietnam • • #travel #vietnam_
 - **dmoi2encore**:  ([link](https://www.threads.com/@dmoi2encore/post/Dgf1z8AmMzZ))
   - Photo: Description: A round wooden table holds a central bowl filled with colorful Christmas ornaments, surrounded by several small decorative dishes and a small card, all set upon a patterned rug. Photograph read: The image is taken from a high angle, showing the tabletop and surrounding rug. Lighting is even and diffuse, with no visible shadows or highlights indicating a specific light source. The image has no apparent motion blur or focus issues; all objects are sharp and clearly defined. Photo type: Still life
