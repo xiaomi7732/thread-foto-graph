@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (103)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **bendlesmaid269**:  ([link](https://www.threads.com/@bendlesmaid269/post/DgfhUutCJC6))
+  - Photo: (photo pending description - will be described on a future run)
+- **stickyshutterphotography**:  ([link](https://www.threads.com/@stickyshutterphotography/post/DgfhTrYgulR))
+  - Photo: (photo pending description - will be described on a future run)
+- **meandmywoofers**:  ([link](https://www.threads.com/@meandmywoofers/post/DgfhCNgl2JE))
+  - Photo: (photo pending description - will be described on a future run)
 - **gloriamayerlyblanco**:  ([link](https://www.threads.com/@gloriamayerlyblanco/post/DgfgwZHEW4K))
   - Photo: Description: A large, red, spherical object rests on a paved surface, partially on a textured red tactile paving strip and partially on a gray concrete slab with a raised edge. Photograph read: The image is taken from a slightly elevated angle, with direct sunlight creating a bright specular highlight on the sphere’s surface. The sphere’s surface has a rough, textured finish. The background consists of concrete paving with visible seams and a parallel tactile strip. Photo type: Still life
   - Photo: Description: A close-up view of a poinsettia plant, featuring large, vivid red bracts with irregular white and pale yellow variegation, set against a softly blurred background with circular bokeh. Photograph read: The image is a tight close-up with shallow depth of field, focusing on the textured surface of the bracts. Lighting is even and diffused, illuminating the leaf veins and color variations. The background is out of focus, showing indistinct bright spots. Photo type: Macro
