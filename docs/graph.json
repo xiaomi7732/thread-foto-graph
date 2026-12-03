@@ -10,7 +10,7 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 317,
+      "reply_count": 319,
       "replies": [
         {
           "username": "cbernsteinphoto",
@@ -210,7 +210,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "sproqitman",
+                  "text": "It\u2019s a tulip plant that grows on our front porch. I had just gotten my Fujifilm XE-4, and was trying it out. It was a wet and gray February morning, so I was concentrating on raindrops",
+                  "permalink": "https://www.threads.com/@sproqitman/post/DgeIK4VGwFO",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -502,7 +513,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "annegie1",
+                  "text": "No, we were waiting on a parking place.",
+                  "permalink": "https://www.threads.com/@annegie1/post/DgeH-rIjJ-7",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "annegie1",

@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (81)
+## Needs Reply (83)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **cbernsteinphoto**:  ([link](https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-))
@@ -18,8 +18,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A stone fountain features a carved face with flowing, ornate hair, from which water streams into a shallow basin below. The surrounding area includes grass, pavement, and scattered leaves. Photograph read: The image is taken in bright daylight with natural lighting, showing clear textures on the stone and water movement. The composition focuses on the fountain’s face and spout, with the basin and surrounding ground in the foreground. The water’s motion creates slight motion blur. Photo type: Architectural
     - Watch-outs: - Water flow creates motion blur, reducing clarity of the spout’s edges and water’s trajectory. - Surface of the basin shows algae and discoloration, obscuring fine texture details.
   - _Replying to: That thin stream falling into the dark pool, with the moss …_
+- **sproqitman**: It’s a tulip plant that grows on our front porch. I had just gotten my Fujifilm XE-4, and was trying it out. It was a wet and gray February morning, so I was concentrating on raindrops ([link](https://www.threads.com/@sproqitman/post/DgeIK4VGwFO))
+  - _Replying to: How long did they sit there before you found them? The drop…_
 - **shellyharry**: It’s a piece of black construction paper! ([link](https://www.threads.com/@shellyharry/post/DgeEGzBjZKk))
   - _Replying to: The big drops are holding the light like little lenses. Wha…_
+- **annegie1**: No, we were waiting on a parking place. ([link](https://www.threads.com/@annegie1/post/DgeH-rIjJ-7))
+  - _Replying to: A brand-new car, a window in the roof, and the rain arrivin…_
 - **annegie1**: We had bougt a new car and on its roof was a window. It started to rain! ([link](https://www.threads.com/@annegie1/post/DgdTp4Ekft0))
   - _Replying to: (photo reply, no text)_
 - **photosinnaturebynancy**: Poor Rudolph. More rain on the way! ([link](https://www.threads.com/@photosinnaturebynancy/post/DgeEjeslFNB))
