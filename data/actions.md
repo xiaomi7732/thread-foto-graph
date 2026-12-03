@@ -6,9 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (96)
+## Needs Reply (100)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **gloriamayerlyblanco**:  ([link](https://www.threads.com/@gloriamayerlyblanco/post/DgfgwZHEW4K))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **blueeyes_florida_girl**: I have a red sky ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfgoNwEXn7))
+  - Photo: (photo pending description - will be described on a future run)
+- **globetoppers**: A small hand lays atop an American flag. #red #photography ([link](https://www.threads.com/@globetoppers/post/DgfghguEbSh))
+  - Photo: (photo pending description - will be described on a future run)
 - **simonwildn**: 📍red. 1 photo from my gallery. ([link](https://www.threads.com/@simonwildn/post/DgffmGhggtR))
   - Photo: Description: The photograph shows a cluster of bright red maple leaves in sharp focus, with a softly blurred background of out-of-focus branches and muted tones. Photograph read: The composition centers on the leaves, with shallow depth of field blurring the background. Lighting is even and diffused, illuminating the leaves without harsh shadows or overexposure. Color saturation is high, and the rendering preserves fine leaf venation and petiole structure. Photo type: Nature portrait
 - **jersey_bean**:  ([link](https://www.threads.com/@jersey_bean/post/DgffXXGkSRK))
@@ -34,6 +42,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
 - **medium.gords7**: Yes, it is. ([link](https://www.threads.com/@medium.gords7/post/Dgffkeukc1H))
   - _Replying to: The wire snowflake laid over that glowing red heart is the …_
+- **jh1962bike**: It’s been added by someone as a bit of street art. ([link](https://www.threads.com/@jh1962bike/post/DgfgYOciGNW))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: A bear made of triangles guarding a no-entry sign - the mos…_
 - **paulsparks85**: Just moments before. The Red was intense and coloured the sky for 15/20 mins beyond. ([link](https://www.threads.com/@paulsparks85/post/Dgfei7MiIXI))
   - Photo: Description: A bright sun sets on the horizon over a calm sea, with a silhouetted buoy or marker structure in the foreground. The sky is dominated by intense red and orange hues with streaky cloud formations. Photograph read: The composition is centered on the sun and buoy, with the horizon dividing the frame. The sky exhibits strong color saturation and gradient, while the water shows gentle ripples reflecting the light. The buoy is rendered as a dark silhouette with minimal visible detail. Photo type: Aesthetic landscape
     - Watch-outs: The sun’s disc is overexposed, causing a loss of texture and detail within the solar disc itself. The buoy’s structure is silhouetted, obscuring any fine features or markings on its surface.
