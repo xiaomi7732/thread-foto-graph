@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **smilingjeannie**: A scarlet ibis at the Sylvan Heights Bird Park in Scotland Neck, NC. ([link](https://www.threads.com/@smilingjeannie/post/DgfoTrREYr2))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A bright red bird with a long, curved black beak is perched among green foliage, with a blurred background of trees and leaves. Photograph read: The subject is in focus with natural lighting, but the background is softly blurred. The image has a shallow depth of field, with visible leaf textures in the foreground and midground. Rendering is consistent with a standard digital capture, showing no signs of distortion or color aberration. Photo type: Natural
 - **andresliciosa**: A random lock on Marko-Feingold-Steg, Salzburg, Austria ([link](https://www.threads.com/@andresliciosa/post/DgfmQxcmA25))
   - Photo: Description: A red heart-shaped padlock with engraved text “Majka + Bea Sis.” is fastened to a metal cable, with a blurred background showing water and distant land. Photograph read: The image has a shallow depth of field, with the padlock in sharp focus and the background significantly blurred. Lighting is even and natural, suggesting daylight. The rendering is clear on the padlock’s surface, with visible texture and engraving. Photo type: Portrait
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgfmISLgNK1))
