@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **unmitigatedme**:  ([link](https://www.threads.com/@unmitigatedme/post/DgfkpsYkfib))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A small red angel figurine with white wings and a red hat stands next to a red wooden horse decorated with Christmas lights and garland, both resting on a wooden surface. In the background, a blurred Christmas tree with lights is visible. Photograph read: The image has a shallow depth of field, with the angel and horse in focus while the background is softly blurred. Lighting is even and ambient, with no visible shadows or harsh highlights. The rendering is clear on the foreground subjects, with no visible digital artifacts or noise. Photo type: Still life
 - **silmarillioncollector**:  ([link](https://www.threads.com/@silmarillioncollector/post/DgfiDiCCIYA))
   - Photo: Description: The image shows a dense thicket of thin, bright red stems with scattered yellow and green leaves, some showing browning or spotting, suggesting autumnal foliage. Photograph read: The composition is dominated by a tangle of red stems, with a cluster of leaves in the lower-left foreground. Lighting is bright and direct, casting sharp highlights on the stems. Rendering is clear in the foreground leaves and stems, with no visible motion blur or chromatic aberration. Photo type: Nature
 - **fabienne_journey**: Paris, Gare du Nord. The Eurostar train. ([link](https://www.threads.com/@fabienne_journey/post/Dgfh5etAmgU))
