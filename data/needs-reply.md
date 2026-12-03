@@ -4,10 +4,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (86)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
 - **fabienne_journey**: Again not good enough ([link](https://www.threads.com/@fabienne_journey/post/Dgep8qjjahz))
+- **my_tiny_kingdom**: Yaay! Thank you! I took this photo in a sculpture garage where I used to live. When my oldest was a baby I used to take a lot of early morning walks and I always took my camera with me, just in case. ([link](https://www.threads.com/@my_tiny_kingdom/post/DgfCmPiBe26))
+  - _Replying to: @my_tiny_kingdom The middle slide of the Wet Wednesday favo…_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **ulrike6417**: Auf meinen Terrassentisch! ([link](https://www.threads.com/@ulrike6417/post/DgedaqqkUwu))
@@ -29,6 +31,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A vibrant green aurora illuminates the night sky above dark, silhouetted mountains and a partially frozen riverbed. The scene is set under a starry sky with a faint gradient near the horizon. Photograph read: The aurora is the dominant visual element, glowing against a deep blue to black sky. The foreground river and midground mountains are rendered in shadow, with minimal surface detail visible. The aurora’s light reflects faintly on the ice and water surface. Photo type: Night landscape
     - Watch-outs: - The aurora is overexposed relative to the surrounding sky, causing loss of detail in its brightest regions. - The foreground river and surrounding terrain are underexposed, obscuring texture and form.
   - _Replying to: Wiseman to Fairbanks, and the leaves did the glowing all on…_
+- **my_tiny_kingdom**: I think I definitely noticed the water drops. It's an older picture but I've always really liked it. ([link](https://www.threads.com/@my_tiny_kingdom/post/DgfCqVhhHvo))
+  - _Replying to: A whole jewel box strung between the holly leaves, and ever…_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
   - Photo: Description: Two orange-capped, trumpet-shaped fungi emerge from a mossy patch and leaf litter on forest floor ground, with one mushroom partially obscured by a leaf. Photograph read: The image is taken from a high angle, with natural, diffuse lighting. The fungi are in focus relative to the background, but the surrounding leaf litter and moss show some softness. No visible lens distortion or chromatic aberration is present. Photo type: Natural
   - _Replying to: The color does all the work there - hard to walk past. Than…_
