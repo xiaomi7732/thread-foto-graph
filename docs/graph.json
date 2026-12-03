@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18117205601130118",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, photo, visible, type",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,7 +10,7 @@
       "photos": [
         "Description: A festive holiday display featuring red and silver ornaments, greenery, and string lights arranged along a wooden ledge, with large leafy plants in the background and blurred figures of people in the distance. Photograph read: The composition is a shallow depth-of-field shot focusing on the holiday decorations, with the foreground elements sharp and the background softly blurred. Lighting is bright and even, highlighting the reflective surfaces of the ornaments and the texture of the foliage. The rendering is clear in the focused area, with no visible distortion or color aberration. Photo type: Commercial interior"
       ],
-      "reply_count": 165,
+      "reply_count": 184,
       "replies": [
         {
           "username": "virginie.bqtbdt",
@@ -19,10 +19,21 @@
           "photos": [
             "Description: A small spider with a bright red abdomen and dark cephalothorax is perched on a thin, light-colored plant stem against a uniformly green background. Photograph read: The spider is in focus, with visible legs and body details, and the stem shows surface texture. Lighting is even and natural, with no obvious shadows or overexposure. The background is uniformly out of focus, creating a smooth green bokeh. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That red abdomen is doing all the work here - a tiny lantern hanging under the leaf. Did you spot it by the color first, or by the web?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggH7HYgVBv",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "sokolalene",
@@ -31,10 +42,21 @@
           "photos": [
             "Description: The image shows a close-up of a stained glass window composed of red and translucent white or silver-colored glass panes, separated by black lead lines, arranged in a repeating diamond pattern. Photograph read: The composition is a uniform grid of diamond-shaped panels, with alternating red and translucent sections. Lighting appears even across the surface, with no visible shadows or directional highlights. The glass surfaces show slight surface texture and minor imperfections, but no significant distortion or aberration. Photo type: Stained Glass"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Is the middle diamond the reddest one, or does the light just love it most?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggH8b9gQ23",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "greghillman11",
@@ -43,10 +65,21 @@
           "photos": [
             "Description: A woman in a bright pink blazer dress stands upright, holding a microphone, with a mirrored inverted version of herself below, against a gradient pink background with large, three-dimensional pink text. Photograph read: The image features bold, blocky text in a gradient pink hue, with a central figure and her inverted reflection. Lighting is even and flat, with no visible shadows or directional highlights. The rendering appears digitally generated or heavily stylized, with smooth surfaces and uniform color gradients. Photo type: Digital composite"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think the mirror flip is the whole trick here - Vivien standing on her own reflection, and that pink type holding the frame together. What made you flip her?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggH9pKj43L",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "howard_83kg",
@@ -55,10 +88,21 @@
           "photos": [
             "Description: The image shows Mount Fuji, its snow-capped peak visible through the frame of a red torii gate, with a thick rope and tassels hanging across the foreground. Autumn foliage in red and yellow surrounds the gate, and a small settlement is visible at the base of the mountain. Photograph read: The composition uses the torii gate as a framing device, with the mountain centered in the background. Lighting is bright and direct, casting clear shadows and highlighting the textures of the rope and mountain. The rendering is sharp, with no visible motion blur or chromatic aberration. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The torii does the framing and Fuji does the rest. I think the rope is what ties the whole picture together.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggH-vaASTm",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "mikapulk",
@@ -67,10 +111,21 @@
           "photos": [
             "Description: A red Chinese lantern hangs suspended from bare tree branches in front of a multi-story stone building with ornate wrought-iron balconies and windows, with street signs indicating \u201cRue de Turbigo\u201d and \u201cRue Volta\u201d on the lower level. Photograph read: The image is taken at eye level, with even, diffused lighting that suggests an overcast day. The building\u2019s facade and balconies are in focus, and the lantern is clearly visible with readable Chinese characters. The tree branches are in sharp focus, and the composition is framed by them. Photo type: Urban architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Was it just hanging there when you walked by? One red lantern, and the whole grey Paris facade wakes up.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggIBDRgZnh",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "coxcarl1",
@@ -79,10 +134,21 @@
           "photos": [
             "Description: A red wooden covered bridge with a corrugated metal roof stands in a wooded area, featuring an American flag on its peak; the foreground includes a dirt path and overgrown vegetation. Photograph read: The image is taken from a slightly low angle, with even, diffused lighting suggesting an overcast day. The bridge is in focus, but the surrounding foliage and background trees are less sharp. The foreground dirt path shows some texture and tire tracks. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The red roof is the first thing I see, and the flag is the second. Was this a drive-by find, or a bridge you went looking for?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggICT8D6mm",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "steve.cozort",
@@ -94,10 +160,21 @@
           "watch_outs": [
             "- The staff member at the counter is blurred, indicating motion during exposure. - The lower-left corner shows a dark, indistinct area with no discernible subject, likely due to low ambient light and lack of detail."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That red neon does half the decorating on its own. Did it pull you in from down the block, or were you already headed for coffee?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggIDehjyAh",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "pattykl",
@@ -106,10 +183,20 @@
           "photos": [
             "Description: A person wearing a conical hat and a white garment stands in the center of a field of red incense sticks, holding a bundle of incense in their hands. Photograph read: The image is composed with the subject centered, surrounded by rows of red incense bundles. Bright, direct lighting casts strong shadows, and the ground appears to be a dark blue surface. The incense bundles are sharply defined, while the subject\u2019s face and hands are partially obscured. Photo type: Still life"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One white figure in a sea of red - that contrast is the whole photograph.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggIE12mymT",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "steve.cozort",
               "text": "Autumn Red Maple in full force from my front yard this past November 2026z",
@@ -117,10 +204,21 @@
               "photos": [
                 "Description: A cluster of bright red maple leaves hangs from a branch, with a softly blurred green and brown background suggesting foliage. Photograph read: The foreground leaves are in focus with visible veins and serrated edges; lighting is directional, casting subtle shadows. The background is out of focus, creating a bokeh effect. The image has a shallow depth of field. Photo type: Macro"
               ],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "Full force is right - that branch is on fire. Was the pale leaf at the top the last one to turn, or the first to fade?",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DggINRRHyrr",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -131,10 +229,21 @@
           "photos": [
             "Description: A round wooden table holds a central bowl filled with colorful Christmas ornaments, surrounded by several small decorative dishes and a small card, all set upon a patterned rug. Photograph read: The image is taken from a high angle, showing the tabletop and surrounding rug. Lighting is even and diffuse, with no visible shadows or highlights indicating a specific light source. The image has no apparent motion blur or focus issues; all objects are sharp and clearly defined. Photo type: Still life"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Bowl first or ornaments first - which came out of storage first? The cardinal dishes around the edges tie it together.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggIF-uGcxe",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "saars.foto",
@@ -153,10 +262,21 @@
           "photos": [
             "Description: A weathered bronze plaque mounted on a textured, light-gray wall, with a single red rose placed in a stone basin below it. The plaque contains engraved text identifying a historical figure and associated cult. Photograph read: The image is captured with even, diffuse lighting, showing clear contrast between the dark plaque and the lighter wall. The rose and basin are in focus, but the plaque\u2019s text is legible only due to its size and the engraved lettering. The wall\u2019s texture is visible, and the plaque\u2019s mounting frame shows signs of wear. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One rose for the Voodoo Queen - did you bring it, or was it already there when you arrived?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggIHDKmp3b",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "kaarinanlangat",
@@ -165,10 +285,21 @@
           "photos": [
             "Description: A performer stands on a stage under red lighting, holding a microphone in one hand and gesturing with the other, wearing a black dress with a white lace blouse and white knee-high socks. Photograph read: The image is illuminated by red stage lights and features visible smoke or haze. The subject is centrally framed, with background elements including a drum set and red curtains partially obscured by atmospheric effects. Lighting is saturated and directional, casting strong highlights and shadows. Photo type: Live performance"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think the red wash is what makes this one - the white socks and lace stay bright while everything else burns red around her. Was the whole set lit like that, or just this song?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggIIKSoH9v",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "craigkeepingbusy",
@@ -177,10 +308,21 @@
           "photos": [
             "Description: A canal scene featuring a green houseboat with wooden windows, a smaller red and yellow dinghy nearby, and a black boat to the right, all moored against a backdrop of multi-story brick and grey residential buildings with balconies and trees. Photograph read: The image is taken in bright daylight with clear visibility of the canal surface and buildings. Reflections of the boats and buildings are visible on the water. The composition is straightforward, with the boats in the midground and buildings in the background. No signs of motion blur, focus issues, or color distortion are evident. Photo type: Urban canal scene"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The little red dinghy just outshone a whole houseboat.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggIJiGmRvg",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "picsall",
@@ -192,10 +334,21 @@
           "watch_outs": [
             "- The background is significantly out of focus, obscuring context and depth. - Some leaves exhibit small holes and water droplets, which are visible but not necessarily indicative of a technical flaw."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Did the sun do the work here, or is this rose just that red? Either way, it fills the whole frame.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggIK0bibrD",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "liverpool_jon",
@@ -204,10 +357,21 @@
           "photos": [
             "Description: A cluster of small, round, red berries with dark, star-shaped calyxes at their tops, some bearing water droplets, is in focus against a softly blurred green and blue background. Photograph read: The image is a close-up with shallow depth of field, focusing on the berries in the foreground; lighting is even and diffused, with no visible shadows or harsh highlights. The background is uniformly out of focus, and the berries show surface texture and moisture. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That droplet is about to fall, and the berries look ready to burst as it is. How long did it hold on?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DggIL-XmRwc",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "aaronschwartz1",
@@ -280,10 +444,21 @@
                   "text": "I picked a huge amount of these redcurrants, then made jam and juice the same way my grandma Hilma used to do centuries ago",
                   "permalink": "https://www.threads.com/@syrjanenmerja/post/DgftqRiAq4o",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A bowl full of family history. Lovely.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DggIPo0I1L9",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -314,10 +489,21 @@
                   "text": "About 5 minuts, this one likes to be pet !",
                   "permalink": "https://www.threads.com/@linda73linda/post/DggGDG8DYy3",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "That stare has clearly trained you well.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DggIQ3bGUa6",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -348,10 +534,21 @@
                   "text": "I had never seen one before. There were at least a dozen in the enclosure. This was a very lucky millisecond.",
                   "permalink": "https://www.threads.com/@smilingjeannie/post/Dgfs95zEZZ5",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "One perfect millisecond, out of a whole enclosure. Worth the wait.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DggISEYlgB-",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -924,10 +1121,20 @@
               "photos": [
                 "Description: A single red rose bud, partially unfurled, is shown on a green stem with serrated leaves against a uniformly textured, out-of-focus brown background. Photograph read: The rose bud is in focus and centrally positioned, with natural lighting highlighting its color and texture. The background is softly blurred, creating depth. The stem and leaves are in focus, showing surface detail and minor imperfections. Photo type: Portrait"
               ],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
               "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "A bud holding its red in reserve, against a wall that stays out of the way.",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DggIOdUGs0V",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                },
                 {
                   "username": "simonwildn",
                   "text": "That's a lovely \u2665\ufe0f red",
@@ -1950,7 +2157,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, photo, visible, type",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -2104,7 +2311,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, photo, visible, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -6251,7 +6458,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, photo, visible, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -6423,7 +6630,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, photo, visible, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
