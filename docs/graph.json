@@ -10,7 +10,7 @@
       "photos": [
         "Description: A festive holiday display featuring red and silver ornaments, greenery, and string lights arranged along a wooden ledge, with large leafy plants in the background and blurred figures of people in the distance. Photograph read: The composition is a shallow depth-of-field shot focusing on the holiday decorations, with the foreground elements sharp and the background softly blurred. Lighting is bright and even, highlighting the reflective surfaces of the ornaments and the texture of the foliage. The rendering is clear in the focused area, with no visible distortion or color aberration. Photo type: Commercial interior"
       ],
-      "reply_count": 189,
+      "reply_count": 190,
       "replies": [
         {
           "username": "virginie.bqtbdt",
@@ -123,7 +123,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "mikapulk",
+                  "text": "At that time, there were Chinese New Year celebrations in Paris. Lanterns were scattered here and there, and this solitary one was hanging from a tree branch\u2014as if it were waiting to be photographed.",
+                  "permalink": "https://www.threads.com/@mikapulk/post/DggJyQUESME",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
