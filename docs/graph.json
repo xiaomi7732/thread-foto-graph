@@ -17,7 +17,7 @@
           "text": "Red train",
           "permalink": "https://www.threads.com/@ritaveeps/post/DgfdUrcEcCn",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows the upper portion of an orange train car with a black roof and windows, set against a bright blue sky with scattered white clouds. Photograph read: The composition is a low-angle shot looking upward, with the train car occupying the lower half of the frame. Lighting is bright daylight, casting clear shadows and highlights on the car\u2019s surface. Rendering is sharp, with visible rivets and window frames, and the sky is detailed with cloud texture. Photo type: Documentary"
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +29,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@wendyloveswalking/post/Dgfc_c9kRkm",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows an indoor greenhouse pathway lined with diverse tropical and cactus plants, including poinsettias and large-leafed species, under a glass and metal roof structure with wooden supports. Photograph read: The image is taken from a low angle looking down a paved path, with natural light filtering through the roof. The composition leads the eye toward a wooden archway in the distance. The rendering has a slightly soft focus and a warm, slightly overexposed highlight in the upper left corner, with visible structural elements like pipes and beams. Photo type: Natural light interior scene"
+          ],
+          "watch_outs": [
+            "- Upper left corner: bright overexposure obscures fine detail in the roof structure. - Background through archway: depth of field causes reduced sharpness, making distant plants indistinct."
           ],
           "needs_response": true,
           "action": "reply",

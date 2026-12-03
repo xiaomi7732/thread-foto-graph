@@ -8,9 +8,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **ritaveeps**: Red train ([link](https://www.threads.com/@ritaveeps/post/DgfdUrcEcCn))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the upper portion of an orange train car with a black roof and windows, set against a bright blue sky with scattered white clouds. Photograph read: The composition is a low-angle shot looking upward, with the train car occupying the lower half of the frame. Lighting is bright daylight, casting clear shadows and highlights on the car’s surface. Rendering is sharp, with visible rivets and window frames, and the sky is detailed with cloud texture. Photo type: Documentary
 - **wendyloveswalking**:  ([link](https://www.threads.com/@wendyloveswalking/post/Dgfc_c9kRkm))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows an indoor greenhouse pathway lined with diverse tropical and cactus plants, including poinsettias and large-leafed species, under a glass and metal roof structure with wooden supports. Photograph read: The image is taken from a low angle looking down a paved path, with natural light filtering through the roof. The composition leads the eye toward a wooden archway in the distance. The rendering has a slightly soft focus and a warm, slightly overexposed highlight in the upper left corner, with visible structural elements like pipes and beams. Photo type: Natural light interior scene
+    - Watch-outs: - Upper left corner: bright overexposure obscures fine detail in the roof structure. - Background through archway: depth of field causes reduced sharpness, making distant plants indistinct.
 - **charhedman**:  ([link](https://www.threads.com/@charhedman/post/DgfchETmyhF))
   - Photo: Description: A pair of black rubber boots rests on a bed of vibrant red maple leaves, viewed from a top-down perspective. Photograph read: The composition is centered on the boots and leaves, with even, diffused lighting that highlights the texture and color of the leaves. The rendering is sharp enough to discern leaf veins and boot surface details, with no visible motion blur or chromatic aberration. Photo type: Still life
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
