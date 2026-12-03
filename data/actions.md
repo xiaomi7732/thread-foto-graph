@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (92)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **bugs_eye_view_of_you**:  ([link](https://www.threads.com/@bugs_eye_view_of_you/post/Dgfe1IYkQdA))
+  - Photo: (photo pending description - will be described on a future run)
+- **welperson**:  ([link](https://www.threads.com/@welperson/post/DgfelQ_mxIH))
+  - Photo: (photo pending description - will be described on a future run)
 - **nicolasmacpherson**:  ([link](https://www.threads.com/@nicolasmacpherson/post/DgfeWYalqGy))
   - Photo: Description: A weathered red vintage Chevrolet truck is positioned outdoors on grass, with visible rust, peeling paint, and fallen leaves on its front bumper and grille. The background includes trees and a partially visible structure. Photograph read: The image is taken in bright daylight with strong contrast, showing clear details on the truck’s front end. The composition is a close-up shot focused on the grille and hood, with the background slightly out of focus. Rendering exhibits saturated colors and visible texture, particularly on the rusted surfaces. Photo type: Aesthetic
     - Watch-outs: Rust and peeling paint obscure the original paint finish on the hood and grille, reducing surface detail. The front bumper is partially covered with leaves, obscuring its shape and texture.
@@ -22,6 +26,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: - The red illumination on the branches obscures fine texture and surface detail, particularly on the thinner twigs. - The moon is a small, bright disc with no discernible surface features or atmospheric effects, indicating it is not a composite or manipulated image.
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
+- **paulsparks85**: Just moments before. The Red was intense and coloured the sky for 15/20 mins beyond. ([link](https://www.threads.com/@paulsparks85/post/Dgfei7MiIXI))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: That sky went full red and left one little marker standing …_
+- **2killamockingbird**: It really is a pleasure 🙏 ([link](https://www.threads.com/@2killamockingbird/post/DgffDcJgD6Y))
+  - _Replying to: A tree you can wear is the best kind of Christmas dressing.…_
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
 - **nicolasmacpherson**: Thank you so much! Honestly, not as much splash as I was anticipating, though I really didn't want to test the limits of the waterproofing on the camera and lens. 😂 ([link](https://www.threads.com/@nicolasmacpherson/post/DgfXEp-lrBJ))
