@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (103)
+## Needs Reply (104)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **steve.cozort**: Fullers Coffee Shop in Portland Oregon..Full of the Christmas Spirit: ([link](https://www.threads.com/@steve.cozort/post/Dgf4ayHnajf))
+  - Photo: (photo pending description - will be described on a future run)
 - **pattykl**: Theme: RED Women By Me Vietnam • • #travel #vietnam ([link](https://www.threads.com/@pattykl/post/Dgf35p0ko8H))
   - Photo: Description: A person wearing a conical hat and a white garment stands in the center of a field of red incense sticks, holding a bundle of incense in their hands. Photograph read: The image is composed with the subject centered, surrounded by rows of red incense bundles. Bright, direct lighting casts strong shadows, and the ground appears to be a dark blue surface. The incense bundles are sharply defined, while the subject’s face and hands are partially obscured. Photo type: Still life
 - **steve.cozort**: Autumn Red Maple in full force from my front yard this past November 2026z ([link](https://www.threads.com/@steve.cozort/post/Dgf4RI0nWqo))
