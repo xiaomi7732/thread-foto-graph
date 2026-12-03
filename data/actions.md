@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (82)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
+- **nicolasmacpherson**: Thank you so much! Honestly, not as much splash as I was anticipating, though I really didn't want to test the limits of the waterproofing on the camera and lens. 😂 ([link](https://www.threads.com/@nicolasmacpherson/post/DgfXEp-lrBJ))
+  - _Replying to: @nicolasmacpherson Slide two of the Wet Wednesday favorites…_
 - **my_tiny_kingdom**: Yaay! Thank you! I took this photo in a sculpture garage where I used to live. When my oldest was a baby I used to take a lot of early morning walks and I always took my camera with me, just in case. ([link](https://www.threads.com/@my_tiny_kingdom/post/DgfCmPiBe26))
   - _Replying to: @my_tiny_kingdom The middle slide of the Wet Wednesday favo…_
 
@@ -18,24 +20,14 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **cbernsteinphoto**:  ([link](https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-))
   - Photo: Description: A black-and-white photograph shows the Leaning Tower of Pisa, viewed from a low angle with a puddle in the foreground reflecting part of the tower’s base. The sky is overcast with clouds. Photograph read: The image is rendered in monochrome with high contrast between the tower and sky. The composition uses a low-angle perspective, emphasizing the tower’s tilt. Reflections in the puddle are visible but distorted. The tower’s architectural details are discernible, though not sharply defined. Photo type: Architectural
     - Watch-outs: The reflection in the puddle is distorted and lacks clarity, obscuring fine architectural detail. The tower’s base and lower columns are partially obscured by the puddle’s surface, reducing readability of texture and form.
-- **brooks1ante**: Unsure, I hopped in a boat and headed upriver through the fog trout fishing. Took some other real nice pics that day. ([link](https://www.threads.com/@brooks1ante/post/DgfDqfeEoN6))
-  - _Replying to: That web is wearing the morning like jewelry - every thread…_
-- **meijering.jan**: On my way to work, I saw the Achmea Tower (the building you see) captured in a puddle. With an almost empty street and framed in the puddle for the full length, it was too beautiful to walk past. ([link](https://www.threads.com/@meijering.jan/post/Dgega_LCHig))
-  - _Replying to: I think the black and white was the right call - a whole bu…_
 - **annegie1**: We had bougt a new car and on its roof was a window. It started to rain! ([link](https://www.threads.com/@annegie1/post/DgdTp4Ekft0))
   - _Replying to: (photo reply, no text)_
-- **oznatureart**: The beads... I'd been seening the blooms for a while, but then this was another dimension ([link](https://www.threads.com/@oznatureart/post/DgelRoMCWPV))
-  - _Replying to: A passionflower after the rain, every purple thread holding…_
 - **photosinnaturebynancy**: Poor Rudolph. More rain on the way! ([link](https://www.threads.com/@photosinnaturebynancy/post/DgeEjeslFNB))
   - _Replying to: Only a couple of days, and already beaded all over. Rudolph…_
-- **sue_wigs**: It was on our way home and I was standing under a bridge! I just liked the moodiness of the shot. ([link](https://www.threads.com/@sue_wigs/post/Dge5ZwLCAzr))
-  - _Replying to: Rain on the canal, boats moored up, and the towpath holding…_
 - **lindascates2012**: It was beautiful up there. ([link](https://www.threads.com/@lindascates2012/post/DgeaXTzm7Y1))
   - Photo: Description: A vibrant green aurora illuminates the night sky above dark, silhouetted mountains and a partially frozen riverbed. The scene is set under a starry sky with a faint gradient near the horizon. Photograph read: The aurora is the dominant visual element, glowing against a deep blue to black sky. The foreground river and midground mountains are rendered in shadow, with minimal surface detail visible. The aurora’s light reflects faintly on the ice and water surface. Photo type: Night landscape
     - Watch-outs: - The aurora is overexposed relative to the surrounding sky, causing loss of detail in its brightest regions. - The foreground river and surrounding terrain are underexposed, obscuring texture and form.
   - _Replying to: Wiseman to Fairbanks, and the leaves did the glowing all on…_
-- **my_tiny_kingdom**: I think I definitely noticed the water drops. It's an older picture but I've always really liked it. ([link](https://www.threads.com/@my_tiny_kingdom/post/DgfCqVhhHvo))
-  - _Replying to: A whole jewel box strung between the holly leaves, and ever…_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
   - Photo: Description: Two orange-capped, trumpet-shaped fungi emerge from a mossy patch and leaf litter on forest floor ground, with one mushroom partially obscured by a leaf. Photograph read: The image is taken from a high angle, with natural, diffuse lighting. The fungi are in focus relative to the background, but the surrounding leaf litter and moss show some softness. No visible lens distortion or chromatic aberration is present. Photo type: Natural
   - _Replying to: The color does all the work there - hard to walk past. Than…_
@@ -49,8 +41,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rain from every direction and you still got the shot. Thank…_
 - **abnerabel125**: I’m glad you enjoyed the photo . ([link](https://www.threads.com/@abnerabel125/post/DgeEH-dFa3C))
   - _Replying to: A phone in the rain at Shore Acres, and the purple held any…_
-- **gayepietrocola**: It stopped halfway up our driveway but everyone across the street was not so lucky. So many ruined cars and ground levels of their homes. It was a nightmare. ([link](https://www.threads.com/@gayepietrocola/post/DgfPSxFljJr))
-  - _Replying to: That is a lot of water for a Thanksgiving street, and the c…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))
