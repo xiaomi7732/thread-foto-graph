@@ -141,7 +141,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **ulrike6417**: In einem Festspielhaus! ([link](https://www.threads.com/@ulrike6417/post/DgbnxFBDBhr))
   - _Replying to: Three rows of little lit squares glowing against the dark -…_
 - **the.quiet.lifeeee**:  ([link](https://www.threads.com/@the.quiet.lifeeee/post/DgbOK0eknfI))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A long, covered pedestrian walkway with a curved, arched metal and glass roof structure, leading toward a distant, bright opening. The walkway has metal railings and a paved surface with visible shadows cast by the roof’s geometry. Photograph read: The image is taken from a central perspective looking down the length of the walkway, with symmetrical framing. Light enters through the glass panels in the roof, casting geometric shadows on the floor. The structure’s repeating arches create a strong linear perspective. The image is in focus and well-lit, with no visible signs of motion blur or underexposure. Photo type: Architectural
 - **cherylmorgan55**: In Florence Italy. The Laurentian Library. Michelangelo designed the foyer, this is the adjoining reading room . The floor is terracotta tiles. ([link](https://www.threads.com/@cherylmorgan55/post/Dgc5r84m6vE))
   - _Replying to: Red and cream, knot after knot, all the way down the hall -…_
 - **phototripaddict**: That’s the Fenchurch building (also known as the Walkie Talkie) in the City, London ([link](https://www.threads.com/@phototripaddict/post/DgbAA0yDeAD))
