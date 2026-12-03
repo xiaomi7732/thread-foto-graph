@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (104)
+## Needs Reply (105)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **coxcarl1**:  ([link](https://www.threads.com/@coxcarl1/post/Dgf5R4Vk02d))
+  - Photo: (photo pending description - will be described on a future run)
 - **steve.cozort**: Fullers Coffee Shop in Portland Oregon..Full of the Christmas Spirit: ([link](https://www.threads.com/@steve.cozort/post/Dgf4ayHnajf))
   - Photo: Description: A nighttime exterior view of a coffee shop with large windows decorated for the holidays, featuring painted snowflakes and Christmas trees, and a bright red neon sign reading “FULLERS COFFEE SHOP.” Photograph read: The image is taken from a low angle at night, with the shop’s interior brightly lit against a dark exterior. The windows are divided into multiple panes, and the neon sign is prominent in the upper right. The interior shows a counter and staff, with some motion blur visible on the staff member. The lighting creates strong contrast between the illuminated shop and the dark sidewalk. Photo type: Commercial interior
     - Watch-outs: - The staff member at the counter is blurred, indicating motion during exposure. - The lower-left corner shows a dark, indistinct area with no discernible subject, likely due to low ambient light and lack of detail.
