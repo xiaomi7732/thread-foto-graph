@@ -17,7 +17,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@nicolasmacpherson/post/DgfeWYalqGy",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A weathered red vintage Chevrolet truck is positioned outdoors on grass, with visible rust, peeling paint, and fallen leaves on its front bumper and grille. The background includes trees and a partially visible structure. Photograph read: The image is taken in bright daylight with strong contrast, showing clear details on the truck\u2019s front end. The composition is a close-up shot focused on the grille and hood, with the background slightly out of focus. Rendering exhibits saturated colors and visible texture, particularly on the rusted surfaces. Photo type: Aesthetic"
+          ],
+          "watch_outs": [
+            "Rust and peeling paint obscure the original paint finish on the hood and grille, reducing surface detail. The front bumper is partially covered with leaves, obscuring its shape and texture."
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +32,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@lucillepippetti/post/DgfeUXkEdAZ",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up view of a pile of fallen autumn leaves, dominated by a single bright red maple leaf in the foreground, surrounded by brown, reddish, and purplish leaves and some green grass blades. Photograph read: The image is brightly lit by direct sunlight, casting sharp shadows and highlighting leaf textures and veins. The composition is dense with overlapping leaves, creating a layered, textured foreground. The red leaf is in focus and contrasts with the surrounding muted tones. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "- The red leaf\u2019s surface shows small dark spots and minor surface imperfections, which are visible but not necessarily a technical flaw. - Some leaf edges and background areas are partially obscured by overlapping leaves, reducing detail in those regions."
           ],
           "needs_response": true,
           "action": "reply",
