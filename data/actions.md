@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (103)
+## Needs Reply (108)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **fabienne_journey**: Paris, Gare du Nord. The Eurostar train. ([link](https://www.threads.com/@fabienne_journey/post/Dgfh5etAmgU))
+  - Photo: (photo pending description - will be described on a future run)
+- **hannele.heikkinen**: Nature really does make you match your surroundings 😀 ([link](https://www.threads.com/@hannele.heikkinen/post/DgfhqQ1gDHd))
+  - Photo: (photo pending description - will be described on a future run)
+- **newblueday**:  ([link](https://www.threads.com/@newblueday/post/DgfhjHGEUSx))
+  - Photo: (photo pending description - will be described on a future run)
 - **bendlesmaid269**:  ([link](https://www.threads.com/@bendlesmaid269/post/DgfhUutCJC6))
   - Photo: Description: A close-up view of a bush with dark green, frost-covered leaves and clusters of bright red berries, set against a softly blurred background of foliage and earth. Photograph read: The image is a close-up with shallow depth of field, focusing on the foreground foliage and berries. Lighting is natural and diffused, casting soft highlights on the frost. The rendering preserves texture details of the frost and berry surfaces, with minimal visible noise or compression artifacts. Photo type: Natural
 - **stickyshutterphotography**:  ([link](https://www.threads.com/@stickyshutterphotography/post/DgfhTrYgulR))
@@ -43,8 +49,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **auerbach_photos**: Full moon and a red lit tree ([link](https://www.threads.com/@auerbach_photos/post/Dgfdi-6lifZ))
   - Photo: Description: The photograph shows a night sky with a bright moon visible through the bare, branching structure of trees that are illuminated in red. The trees dominate the frame, with their intricate, leafless limbs forming a complex network against the dark blue sky. Photograph read: The composition is dominated by the red-lit tree branches, which create a dense, web-like foreground. The moon is centrally positioned behind the branches, appearing as a bright, circular disc. The sky is a uniform deep blue, with no visible clouds or atmospheric features. The red illumination appears to be applied uniformly to the branches, casting them in a saturated hue. Photo type: Night photography with artificial color illumination
     - Watch-outs: - The red illumination on the branches obscures fine texture and surface detail, particularly on the thinner twigs. - The moon is a small, bright disc with no discernible surface features or atmospheric effects, indicating it is not a composite or manipulated image.
+- **ritaveeps**: It’s an attraction at a farmers market ([link](https://www.threads.com/@ritaveeps/post/DgfhxdZkSoV))
+  - _Replying to: A whole red train under a big blue sky, and the clouds doin…_
 - **wendyloveswalking**: It’s part of our Minnesota Arboretum, and we go often. ([link](https://www.threads.com/@wendyloveswalking/post/Dgffwtxka88))
   - _Replying to: I think the poinsettias are doing the heavy lifting here - …_
+- **charhedman**: I went in the back yard to shoot the leaves that had fallen from the tree. I wore my rubber boots because it was wet. Looked down and had to shoot it. ([link](https://www.threads.com/@charhedman/post/DgfhfRNm2_u))
+  - _Replying to: Were the boots the plan, or did the leaves steal the shot? …_
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
 - **medium.gords7**: Yes, it is. ([link](https://www.threads.com/@medium.gords7/post/Dgffkeukc1H))

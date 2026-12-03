@@ -10,8 +10,44 @@
       "photos": [
         "Description: A festive holiday display featuring red and silver ornaments, greenery, and string lights arranged along a wooden ledge, with large leafy plants in the background and blurred figures of people in the distance. Photograph read: The composition is a shallow depth-of-field shot focusing on the holiday decorations, with the foreground elements sharp and the background softly blurred. Lighting is bright and even, highlighting the reflective surfaces of the ornaments and the texture of the foliage. The rendering is clear in the focused area, with no visible distortion or color aberration. Photo type: Commercial interior"
       ],
-      "reply_count": 61,
+      "reply_count": 66,
       "replies": [
+        {
+          "username": "fabienne_journey",
+          "text": "Paris, Gare du Nord. The Eurostar train.",
+          "permalink": "https://www.threads.com/@fabienne_journey/post/Dgfh5etAmgU",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "hannele.heikkinen",
+          "text": "Nature really does make you match your surroundings \ud83d\ude00",
+          "permalink": "https://www.threads.com/@hannele.heikkinen/post/DgfhqQ1gDHd",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "newblueday",
+          "text": "",
+          "permalink": "https://www.threads.com/@newblueday/post/DgfhjHGEUSx",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "bendlesmaid269",
           "text": "",
@@ -213,7 +249,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "ritaveeps",
+                  "text": "It\u2019s an attraction at a farmers market",
+                  "permalink": "https://www.threads.com/@ritaveeps/post/DgfhxdZkSoV",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -273,7 +320,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "charhedman",
+                  "text": "I went in the back yard to shoot the leaves that had fallen from the tree. I wore my rubber boots because it was wet. Looked down and had to shoot it.",
+                  "permalink": "https://www.threads.com/@charhedman/post/DgfhfRNm2_u",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
