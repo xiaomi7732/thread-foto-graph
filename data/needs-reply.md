@@ -4,36 +4,21 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (80)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
-- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgeOTKeDP_Z))
-  - Photo: Description: The image shows a close-up of numerous water droplets of varying sizes on a smooth, reflective surface, with distorted reflections visible through the droplets. Photograph read: The composition is filled with droplets and their reflections, with no discernible background or foreground elements. Lighting is diffuse and even, creating soft highlights on the droplets. The rendering is uniform, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro
+- **ulrike6417**: Auf den Terrassentisch! ([link](https://www.threads.com/@ulrike6417/post/DgeaDI1AF0W))
+  - _Replying to: (photo reply, no text)_
 - **cbernsteinphoto**:  ([link](https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-))
   - Photo: Description: A black-and-white photograph shows the Leaning Tower of Pisa, viewed from a low angle with a puddle in the foreground reflecting part of the tower’s base. The sky is overcast with clouds. Photograph read: The image is rendered in monochrome with high contrast between the tower and sky. The composition uses a low-angle perspective, emphasizing the tower’s tilt. Reflections in the puddle are visible but distorted. The tower’s architectural details are discernible, though not sharply defined. Photo type: Architectural
     - Watch-outs: The reflection in the puddle is distorted and lacks clarity, obscuring fine architectural detail. The tower’s base and lower columns are partially obscured by the puddle’s surface, reducing readability of texture and form.
-- **brooks1ante**:  ([link](https://www.threads.com/@brooks1ante/post/DgeAxwakmFC))
-  - Photo: Description: A close-up view of a spiderweb adorned with numerous dew droplets, set against a uniformly hazy, pale blue-grey background. Photograph read: The composition is dominated by the web’s radial and spiral threads, with droplets distributed along them. Lighting is diffuse and even, creating soft highlights on the droplets without harsh shadows. The rendering is sharp on the web and droplets, but the background lacks texture or detail. Photo type: Macro
-- **shel_bee_g**: 5-10 minutes ([link](https://www.threads.com/@shel_bee_g/post/DgeSjdplGhy))
-  - _Replying to: Every leaf in there is holding its own little pool, and the…_
-- **newporton17**: I thought the geyser looked like a caricature I’d seen of Hope before his TV shows. ([link](https://www.threads.com/@newporton17/post/DgeJt5lALLB))
-  - _Replying to: Is Bob Hope the geyser's name, or the joke? Either way, tha…_
-- **seniorfitgal**: This one I found in Rome ([link](https://www.threads.com/@seniorfitgal/post/Dgd_c9tjdqQ))
-  - Photo: Description: A stone fountain features a carved face with flowing, ornate hair, from which water streams into a shallow basin below. The surrounding area includes grass, pavement, and scattered leaves. Photograph read: The image is taken in bright daylight with natural lighting, showing clear textures on the stone and water movement. The composition focuses on the fountain’s face and spout, with the basin and surrounding ground in the foreground. The water’s motion creates slight motion blur. Photo type: Architectural
-    - Watch-outs: - Water flow creates motion blur, reducing clarity of the spout’s edges and water’s trajectory. - Surface of the basin shows algae and discoloration, obscuring fine texture details.
-  - _Replying to: That thin stream falling into the dark pool, with the moss …_
-- **sproqitman**: It’s a tulip plant that grows on our front porch. I had just gotten my Fujifilm XE-4, and was trying it out. It was a wet and gray February morning, so I was concentrating on raindrops ([link](https://www.threads.com/@sproqitman/post/DgeIK4VGwFO))
-  - _Replying to: How long did they sit there before you found them? The drop…_
-- **shellyharry**: It’s a piece of black construction paper! ([link](https://www.threads.com/@shellyharry/post/DgeEGzBjZKk))
-  - _Replying to: The big drops are holding the light like little lenses. Wha…_
-- **annegie1**: No, we were waiting on a parking place. ([link](https://www.threads.com/@annegie1/post/DgeH-rIjJ-7))
-  - _Replying to: A brand-new car, a window in the roof, and the rain arrivin…_
 - **annegie1**: We had bougt a new car and on its roof was a window. It started to rain! ([link](https://www.threads.com/@annegie1/post/DgdTp4Ekft0))
   - _Replying to: (photo reply, no text)_
 - **photosinnaturebynancy**: Poor Rudolph. More rain on the way! ([link](https://www.threads.com/@photosinnaturebynancy/post/DgeEjeslFNB))
   - _Replying to: Only a couple of days, and already beaded all over. Rudolph…_
-- **lindascates2012**: I was on a photo excursion to Wiseman, Alaska, above the Arctic Circle with the goal of learning how to shoot auroras. We stopped a couple of places between Fairbanks and Wiseman for some photo ops, and I spotted these leaves. I loved the way they stood out from the brown leaves around them, which I didn’t have to desaturate in processing. This is pretty much how it came out of the camera. I got some great shots on that trip. ([link](https://www.threads.com/@lindascates2012/post/DgeWaIkpWkg))
-  - _Replying to: Two leaves, one red and one orange, both holding the rain l…_
+- **lindascates2012**: It was beautiful up there. ([link](https://www.threads.com/@lindascates2012/post/DgeaXTzm7Y1))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Wiseman to Fairbanks, and the leaves did the glowing all on…_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
   - Photo: Description: Two orange-capped, trumpet-shaped fungi emerge from a mossy patch and leaf litter on forest floor ground, with one mushroom partially obscured by a leaf. Photograph read: The image is taken from a high angle, with natural, diffuse lighting. The fungi are in focus relative to the background, but the surrounding leaf litter and moss show some softness. No visible lens distortion or chromatic aberration is present. Photo type: Natural
   - _Replying to: The color does all the work there - hard to walk past. Than…_

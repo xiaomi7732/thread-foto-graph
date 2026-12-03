@@ -7,9 +7,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ## Needs Like (24)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
-- adobe_gyps_cat:  ([link](https://www.threads.com/@adobe_gyps_cat/post/DgeAPBLjb2m))
 - seniorfitgal: Italy. Hiking ([link](https://www.threads.com/@seniorfitgal/post/Dgd-XxjDZer))
 - tiffany.art2020: Exactly! ([link](https://www.threads.com/@tiffany.art2020/post/Dgdnq5fG1C0))
+- soflokittykat: Thanks ([link](https://www.threads.com/@soflokittykat/post/DgeYzUHpexQ))
 - dan.farkas: Thanks very much. ([link](https://www.threads.com/@dan.farkas/post/DgdCl9xEZTx))
 - floresgeo_t: You’re welcome. ▓ ([link](https://www.threads.com/@floresgeo_t/post/DgdJI2Zn8nK))
 - dwordops: Thank you ! ([link](https://www.threads.com/@dwordops/post/DgdqyPlmPGd))

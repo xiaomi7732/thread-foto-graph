@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,7 +10,7 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 323,
+      "reply_count": 338,
       "replies": [
         {
           "username": "ulrike6417",
@@ -19,10 +19,31 @@
           "photos": [
             "Description: The image shows a close-up of numerous water droplets of varying sizes on a smooth, reflective surface, with distorted reflections visible through the droplets. Photograph read: The composition is filled with droplets and their reflections, with no discernible background or foreground elements. Lighting is diffuse and even, creating soft highlights on the droplets. The rendering is uniform, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "ulrike6417",
+              "text": "Auf den Terrassentisch!",
+              "permalink": "https://www.threads.com/@ulrike6417/post/DgeaDI1AF0W",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            },
+            {
+              "username": "saars.foto",
+              "text": "A whole frame of little lenses, each one bending the light differently. What were they sitting on?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgeZqG5lDHt",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "cbernsteinphoto",
@@ -46,20 +67,42 @@
           "photos": [
             "Description: A close-up view of a spiderweb adorned with numerous dew droplets, set against a uniformly hazy, pale blue-grey background. Photograph read: The composition is dominated by the web\u2019s radial and spiral threads, with droplets distributed along them. Lighting is diffuse and even, creating soft highlights on the droplets without harsh shadows. The rendering is sharp on the web and droplets, but the background lacks texture or detail. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That web is wearing the morning like jewelry - every thread beaded. How long did it hold before the sun took it?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgeZrIHG8iI",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "adobe_gyps_cat",
           "text": "",
           "permalink": "https://www.threads.com/@adobe_gyps_cat/post/DgeAPBLjb2m",
           "photos": [],
-          "needs_response": true,
-          "action": "like",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That tree is taking the whole storm standing up, and the rain is coming down in sheets around it. How long did the downpour last?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgeZr9oG8hR",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "shel_bee_g",
@@ -86,10 +129,21 @@
                   "text": "5-10 minutes",
                   "permalink": "https://www.threads.com/@shel_bee_g/post/DgeSjdplGhy",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Five minutes, and every leaf still holding its pool. A lucky window, well caught.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgeZv9ylPxh",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -120,10 +174,21 @@
                   "text": "I thought the geyser looked like a caricature I\u2019d seen of Hope before his TV shows.",
                   "permalink": "https://www.threads.com/@newporton17/post/DgeJt5lALLB",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A caricature in steam - the joke landed either way. Thanks for the story behind it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgeZw0EG13L",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -206,10 +271,21 @@
                   "watch_outs": [
                     "- Water flow creates motion blur, reducing clarity of the spout\u2019s edges and water\u2019s trajectory. - Surface of the basin shows algae and discoloration, obscuring fine texture details."
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Rome, then - and that carved face has been pouring longer than any of us. A fine find.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgeZxl7lCCP",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 },
                 {
                   "username": "seniorfitgal",
@@ -250,10 +326,21 @@
                   "text": "It\u2019s a tulip plant that grows on our front porch. I had just gotten my Fujifilm XE-4, and was trying it out. It was a wet and gray February morning, so I was concentrating on raindrops",
                   "permalink": "https://www.threads.com/@sproqitman/post/DgeIK4VGwFO",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A new camera, a wet February morning, and a tulip doing the posing. A good first outing for the Fuji.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgeZyeSFIjk",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -333,10 +420,21 @@
                   "text": "It\u2019s a piece of black construction paper!",
                   "permalink": "https://www.threads.com/@shellyharry/post/DgeEGzBjZKk",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Black construction paper, doing all the work behind those lenses. A clever catch.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgeZzfim4uO",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -361,7 +459,29 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "reef_ausic",
+                  "text": "\ud83e\udee2\ud83e\udee2\ud83e\udee2I think I watered a few moment before taking photo.",
+                  "permalink": "https://www.threads.com/@reef_ausic/post/DgeZMdyIyfq",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A drink just before the photo, and every petal holding its drop. Thanks for telling me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgeZ5aZG-ag",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -553,10 +673,21 @@
                   "text": "No, we were waiting on a parking place.",
                   "permalink": "https://www.threads.com/@annegie1/post/DgeH-rIjJ-7",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A parking place, then - the rain arriving right on cue anyway. Thanks for telling me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgeZ3rzlHEI",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             },
@@ -917,10 +1048,34 @@
                   "text": "I was on a photo excursion to Wiseman, Alaska, above the Arctic Circle with the goal of learning how to shoot auroras. We stopped a couple of places between Fairbanks and Wiseman for some photo ops, and I spotted these leaves. I loved the way they stood out from the brown leaves around them, which I didn\u2019t have to desaturate in processing. This is pretty much how it came out of the camera. I got some great shots on that trip.",
                   "permalink": "https://www.threads.com/@lindascates2012/post/DgeWaIkpWkg",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Wiseman to Fairbanks, and the leaves did the glowing all on their own. A fine trip to remember.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgeZ4odm_lK",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": [
+                        {
+                          "username": "lindascates2012",
+                          "text": "It was beautiful up there.",
+                          "permalink": "https://www.threads.com/@lindascates2012/post/DgeaXTzm7Y1",
+                          "photos": [
+                            "(photo pending description - will be described on a future run)"
+                          ],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -1969,7 +2124,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "soflokittykat",
+                          "text": "Thanks",
+                          "permalink": "https://www.threads.com/@soflokittykat/post/DgeYzUHpexQ",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "like",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -3836,7 +4002,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -4008,7 +4174,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
