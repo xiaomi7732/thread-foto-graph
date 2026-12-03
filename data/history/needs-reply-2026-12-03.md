@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (109)
+## Needs Reply (112)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **sokolalene**:  ([link](https://www.threads.com/@sokolalene/post/DggDBlgDe7i))
+  - Photo: (photo pending description - will be described on a future run)
+- **greghillman11**: A cover I did for Vivien ([link](https://www.threads.com/@greghillman11/post/DggBf7akzDO))
+  - Photo: (photo pending description - will be described on a future run)
 - **howard_83kg**:  ([link](https://www.threads.com/@howard_83kg/post/Dgf7bIZnbtN))
   - Photo: Description: The image shows Mount Fuji, its snow-capped peak visible through the frame of a red torii gate, with a thick rope and tassels hanging across the foreground. Autumn foliage in red and yellow surrounds the gate, and a small settlement is visible at the base of the mountain. Photograph read: The composition uses the torii gate as a framing device, with the mountain centered in the background. Lighting is bright and direct, casting clear shadows and highlighting the textures of the rope and mountain. The rendering is sharp, with no visible motion blur or chromatic aberration. Photo type: Landscape
 - **mikapulk**:  ([link](https://www.threads.com/@mikapulk/post/Dgf5hB1kefM))
@@ -56,6 +60,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: 📍red. 1 photo from my gallery._
 - **simonwildn**: That's a lovely ♥️ red ([link](https://www.threads.com/@simonwildn/post/Dgf_TP8ApwO))
   - _Replying to: (photo reply, no text)_
+- **lucillepippetti**: Things shout out to me to take their picture . ([link](https://www.threads.com/@lucillepippetti/post/DggBwXAIEGs))
+  - _Replying to: One bright red leaf doing all the work in that pile - the r…_
 - **charhedman**: If you saw my post today, you’ll see I’m literally going outside to get wet. There’s nothing but rain in the forecast so might as well use it 😉🌧️ ([link](https://www.threads.com/@charhedman/post/DgfmeDRm5a-))
   - _Replying to: Sometimes the shot finds you while you are just trying to s…_
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
