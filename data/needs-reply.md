@@ -52,7 +52,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **fragilita_12**:  ([link](https://www.threads.com/@fragilita_12/post/Dgf-w7OgAth))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single red rose bud, partially unfurled, is shown on a green stem with serrated leaves against a uniformly textured, out-of-focus brown background. Photograph read: The rose bud is in focus and centrally positioned, with natural lighting highlighting its color and texture. The background is softly blurred, creating depth. The stem and leaves are in focus, showing surface detail and minor imperfections. Photo type: Portrait
   - _Replying to: 📍red. 1 photo from my gallery._
 - **simonwildn**: That's a lovely ♥️ red ([link](https://www.threads.com/@simonwildn/post/Dgf_TP8ApwO))
   - _Replying to: (photo reply, no text)_
