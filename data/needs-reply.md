@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **dmoi2encore**:  ([link](https://www.threads.com/@dmoi2encore/post/Dgf1z8AmMzZ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A round wooden table holds a central bowl filled with colorful Christmas ornaments, surrounded by several small decorative dishes and a small card, all set upon a patterned rug. Photograph read: The image is taken from a high angle, showing the tabletop and surrounding rug. Lighting is even and diffuse, with no visible shadows or highlights indicating a specific light source. The image has no apparent motion blur or focus issues; all objects are sharp and clearly defined. Photo type: Still life
 - **nanceharder81**: NOLA cemetery ([link](https://www.threads.com/@nanceharder81/post/DgfxuzBpZpP))
   - Photo: Description: A weathered bronze plaque mounted on a textured, light-gray wall, with a single red rose placed in a stone basin below it. The plaque contains engraved text identifying a historical figure and associated cult. Photograph read: The image is captured with even, diffuse lighting, showing clear contrast between the dark plaque and the lighter wall. The rose and basin are in focus, but the plaque’s text is legible only due to its size and the engraved lettering. The wall’s texture is visible, and the plaque’s mounting frame shows signs of wear. Photo type: Documentary
 - **kaarinanlangat**: My teenage daughter’s favourite artist, Finnish singer-songwriter Behm ❤️. ([link](https://www.threads.com/@kaarinanlangat/post/DgftT6sDUiZ))
