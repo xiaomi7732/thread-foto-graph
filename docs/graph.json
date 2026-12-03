@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18117205601130118",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -17,7 +17,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@amy.salt/post/DgfaSR3nGod",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image shows a red arched doorway leading into a room containing a large, dark green mechanical lamp fixture mounted on a pedestal, with a white-painted interior wall and wooden floor visible. Photograph read: The composition is framed by the red arch, with the red door slightly ajar. Lighting is even and diffuse, illuminating the scene without harsh shadows. The rendering is clear, with visible texture on the painted surfaces and mechanical details on the lamp. Photo type: Documentary"
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +29,10 @@
           "text": "Shot taken in Downtown Brooklyn on a trip back home. A few years ago.",
           "permalink": "https://www.threads.com/@corwyn671/post/DgfaHMMG5Vy",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A painted Spider-Man figure, in red and blue costume with web patterns, is mounted on a blue mechanical base, appearing to be a children\u2019s ride or display. The setting is outdoors, near a storefront with glass windows and a sign partially visible in the background. Photograph read: The image is taken at normal exposure, with even daylight illumination. The subject is in focus, though the mechanical base shows signs of wear and some plastic wrapping. Background elements are slightly out of focus but legible. Photo type: Commercial"
+          ],
+          "watch_outs": [
+            "The Spider-Man figure\u2019s right hand is painted with a visible crack or chip in the red paint, affecting surface detail. The mechanical base has visible wear, including rust and scuff marks, which obscure some structural features."
           ],
           "needs_response": true,
           "action": "reply",
@@ -77,7 +80,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -209,7 +212,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -4356,7 +4359,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -4528,7 +4531,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
