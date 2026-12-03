@@ -10,7 +10,7 @@
       "photos": [
         "Description: A festive holiday display featuring red and silver ornaments, greenery, and string lights arranged along a wooden ledge, with large leafy plants in the background and blurred figures of people in the distance. Photograph read: The composition is a shallow depth-of-field shot focusing on the holiday decorations, with the foreground elements sharp and the background softly blurred. Lighting is bright and even, highlighting the reflective surfaces of the ornaments and the texture of the foliage. The rendering is clear in the focused area, with no visible distortion or color aberration. Photo type: Commercial interior"
       ],
-      "reply_count": 104,
+      "reply_count": 107,
       "replies": [
         {
           "username": "andresliciosa",
@@ -70,7 +70,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "unmitigatedme",
+                  "text": "Yes! I painted the Dala horse and my daughter gave me a pair of angels. The other is atop the tree.",
+                  "permalink": "https://www.threads.com/@unmitigatedme/post/DgfmpCpG98K",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -156,7 +167,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "hannele.heikkinen",
+                  "text": "I was there a couple of hours. I took the picture because I noticed that snowy tree looked like my hair.",
+                  "permalink": "https://www.threads.com/@hannele.heikkinen/post/DgfnHLngBkW",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -572,7 +594,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "auerbach_photos",
+                  "text": "Red lights were aimed at this tree and it really popped !",
+                  "permalink": "https://www.threads.com/@auerbach_photos/post/Dgfm8u_lhTF",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
