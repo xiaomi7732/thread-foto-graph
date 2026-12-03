@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **mikapulk**:  ([link](https://www.threads.com/@mikapulk/post/Dgf5hB1kefM))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A red Chinese lantern hangs suspended from bare tree branches in front of a multi-story stone building with ornate wrought-iron balconies and windows, with street signs indicating “Rue de Turbigo” and “Rue Volta” on the lower level. Photograph read: The image is taken at eye level, with even, diffused lighting that suggests an overcast day. The building’s facade and balconies are in focus, and the lantern is clearly visible with readable Chinese characters. The tree branches are in sharp focus, and the composition is framed by them. Photo type: Urban architectural
 - **coxcarl1**:  ([link](https://www.threads.com/@coxcarl1/post/Dgf5R4Vk02d))
   - Photo: Description: A red wooden covered bridge with a corrugated metal roof stands in a wooded area, featuring an American flag on its peak; the foreground includes a dirt path and overgrown vegetation. Photograph read: The image is taken from a slightly low angle, with even, diffused lighting suggesting an overcast day. The bridge is in focus, but the surrounding foliage and background trees are less sharp. The foreground dirt path shows some texture and tire tracks. Photo type: Documentary
 - **steve.cozort**: Fullers Coffee Shop in Portland Oregon..Full of the Christmas Spirit: ([link](https://www.threads.com/@steve.cozort/post/Dgf4ayHnajf))
