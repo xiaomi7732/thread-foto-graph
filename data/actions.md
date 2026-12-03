@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (86)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **amy.salt**:  ([link](https://www.threads.com/@amy.salt/post/DgfaSR3nGod))
+  - Photo: (photo pending description - will be described on a future run)
+- **corwyn671**: Shot taken in Downtown Brooklyn on a trip back home. A few years ago. ([link](https://www.threads.com/@corwyn671/post/DgfaHMMG5Vy))
+  - Photo: (photo pending description - will be described on a future run)
 - **raylehr1783**:  ([link](https://www.threads.com/@raylehr1783/post/DgfZ08jnPL3))
   - Photo: Description: A forest floor covered in mossy, weathered stone steps, scattered with bright red maple leaves, surrounded by bare tree trunks and tangled branches under a pale sky. Photograph read: The image is composed with a shallow depth of field, focusing on the foreground stones and leaves; sunlight filters through the trees, creating contrast between illuminated and shadowed areas. The rendering shows natural textures and color saturation without visible signs of compression or noise. Photo type: Natural landscape
 - **craigjacksonimages**:  ([link](https://www.threads.com/@craigjacksonimages/post/DgfZxZjkdeQ))
