@@ -2,7 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, visible, photo, read
+## Topic: red, reel, door, dusk
+
+- **Thread** [18117205601130118](https://www.threads.com/@saars.foto/post/DgfZWSboPCi): Red Thursday 🔴 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
+  - Photo: (photo pending description - will be described on a future run)
+
+## Topic: photograph, visible, read, type
 
 - **Thread** [18181807132443416](https://www.threads.com/@saars.foto/post/Dgem-X6nAna): Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/
   - Photo: Description: A duck’s head and upper neck emerge from rippling water, with a single water droplet hanging from its beak and bubbles visible around its neck. Photograph read: The subject is in focus with moderate contrast, set against a blurred water background. The lighting is even, with no visible shadows or highlights indicating harsh or soft light. The image has a slightly grainy or pixelated texture. Photo type: Natural
