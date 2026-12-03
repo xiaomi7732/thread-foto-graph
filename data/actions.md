@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **liverpool_jon**:  ([link](https://www.threads.com/@liverpool_jon/post/DgfsO2dCONC))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cluster of small, round, red berries with dark, star-shaped calyxes at their tops, some bearing water droplets, is in focus against a softly blurred green and blue background. Photograph read: The image is a close-up with shallow depth of field, focusing on the berries in the foreground; lighting is even and diffused, with no visible shadows or harsh highlights. The background is uniformly out of focus, and the berries show surface texture and moisture. Photo type: Macro
 - **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/Dgfrgz5EaU2))
   - Photo: Description: Two individuals in matching red robes walk side-by-side in a brightly lit, multi-level public transit or shopping atrium, with a glass railing and commercial storefronts visible in the background. Photograph read: The image is composed with the subjects in the foreground, viewed from a slightly low angle. Lighting is even and artificial, typical of indoor public spaces. Rendering is clear enough to discern clothing, facial features, and background elements, though some motion blur is present on the walking subjects. Photo type: Documentary
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DgfrcfhljdU))
