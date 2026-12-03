@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (83)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **cbernsteinphoto**:  ([link](https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-))
@@ -61,8 +61,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: Whole-image blur obscures fine detail and texture. No identifiable subject or detail is visible due to the uniform streaking.
   - Photo: Description: The photograph shows a grid of interlocking, square-patterned floor tiles, with the top row in yellow and the rest in varying shades of teal and green, and small patches of green vegetation growing through openings. Photograph read: The image is composed of a uniform grid of repeating square tiles, with a color gradient from yellow to teal. Lighting is even across the surface, with no visible shadows or directional highlights. The rendering shows slight color saturation and contrast enhancement, with visible grain or texture in the tile surfaces. Photo type: Abstract
     - Watch-outs: Top row: Yellow tiles show visible green vegetation growing through openings, with some small white square objects embedded in the grid. Lower rows: Teal tiles exhibit faint, repeating embossed markings and minor surface imperfections, including small dark spots and slight discoloration.
-- **longlook_photography**: A flower at Holden Arboretum. Love macro work and pattern study! ([link](https://www.threads.com/@longlook_photography/post/DgdmXLGoPGr))
-  - _Replying to: @longlook_photography Your coneflower opens the Pattern Tue…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
 - **meijering.jan**: Mirror, mirror on the wall ([link](https://www.threads.com/@meijering.jan/post/DgdeT9YCA4_))
