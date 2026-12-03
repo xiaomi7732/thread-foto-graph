@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (90)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **shel_bee_g**:  ([link](https://www.threads.com/@shel_bee_g/post/Dgd4-9gIA2X))
+  - Photo: Description: A coastal scene with rocky outcrops and shallow water near a sandy beach, under a sky with wispy clouds and faint contrails. Photograph read: The image has even, natural daylight with no visible shadows or overexposed areas. The horizon is clear, and the sea and rocks are rendered with moderate contrast. No signs of motion blur, focus issues, or color distortion are apparent. Photo type: Natural landscape
 - **newporton17**: Bob Hope ([link](https://www.threads.com/@newporton17/post/DgdtsekGc2F))
   - Photo: Description: A geyser erupts vigorously, releasing a dense plume of white steam into a clear blue sky, with a barren, rocky, and wet ground surface in the foreground. Photograph read: The image is taken in bright daylight with high contrast between the white steam and the deep blue sky. The steam plume dominates the center, with visible texture and volume. The foreground terrain is detailed but appears slightly washed out in some areas. No signs of motion blur or focus issues are evident. Photo type: Natural landscape
 - **photog84**: Here’s mine. iPhone 14 Pro Max. Droplet & Rain ([link](https://www.threads.com/@photog84/post/Dgdsmbgl10N))
@@ -46,6 +48,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
 - **wakefieldalice**: They're in 2 different places. The pool is near our home in southeastern Arizona and the leaf is in my garden in the central highlands of New Mexico. ([link](https://www.threads.com/@wakefieldalice/post/Dgdr7Pqo1NR))
   - _Replying to: Two quiet ones - a pool holding the bare branches upside do…_
+- **kidsdrs**: We were on whale watching boat trip. They can only get so close as allowed by the law. ([link](https://www.threads.com/@kidsdrs/post/Dgd2N93GJs8))
+  - _Replying to: It counts, and then some - a whole whale, announced by one …_
 - **achtung_wildwechsel**: With pleasure❣️ ([link](https://www.threads.com/@achtung_wildwechsel/post/DgdH2VmiEnh))
   - Photo: Description: A smiling person with light-colored hair and a dark quilted hat is photographed against a graffiti-covered wall, with strands of hair partially obscuring their face. Photograph read: The image is in black and white, with a shallow depth of field that renders the background graffiti and foreground subject somewhat out of focus. Lighting appears to be natural and frontal, casting soft shadows on the subject’s face. The image has a grainy texture and moderate contrast. Photo type: Portrait
     - Watch-outs: The subject’s face is partially obscured by hair, reducing facial detail visibility. The background graffiti is indistinct due to shallow depth of field and low contrast, limiting readability of text and markings.
