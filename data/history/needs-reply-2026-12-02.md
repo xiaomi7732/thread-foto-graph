@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgeOTKeDP_Z))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a close-up of numerous water droplets of varying sizes on a smooth, reflective surface, with distorted reflections visible through the droplets. Photograph read: The composition is filled with droplets and their reflections, with no discernible background or foreground elements. Lighting is diffuse and even, creating soft highlights on the droplets. The rendering is uniform, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro
 - **cbernsteinphoto**:  ([link](https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-))
   - Photo: Description: A black-and-white photograph shows the Leaning Tower of Pisa, viewed from a low angle with a puddle in the foreground reflecting part of the tower’s base. The sky is overcast with clouds. Photograph read: The image is rendered in monochrome with high contrast between the tower and sky. The composition uses a low-angle perspective, emphasizing the tower’s tilt. Reflections in the puddle are visible but distorted. The tower’s architectural details are discernible, though not sharply defined. Photo type: Architectural
     - Watch-outs: The reflection in the puddle is distorted and lacks clarity, obscuring fine architectural detail. The tower’s base and lower columns are partially obscured by the puddle’s surface, reducing readability of texture and form.

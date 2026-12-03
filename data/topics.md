@@ -2,12 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, description
+## Topic: photograph, photo, read, type
 
 - **Thread** [18020059412973397](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle’s engraved text and surface texture are legible. Photo type: Macro
   - **[NEEDS REPLY]** Reply by ulrike6417:  ([link](https://www.threads.com/@ulrike6417/post/DgeOTKeDP_Z))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: The image shows a close-up of numerous water droplets of varying sizes on a smooth, reflective surface, with distorted reflections visible through the droplets. Photograph read: The composition is filled with droplets and their reflections, with no discernible background or foreground elements. Lighting is diffuse and even, creating soft highlights on the droplets. The rendering is uniform, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro
   - **[NEEDS REPLY]** Reply by cbernsteinphoto:  ([link](https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-))
     - Photo: Description: A black-and-white photograph shows the Leaning Tower of Pisa, viewed from a low angle with a puddle in the foreground reflecting part of the tower’s base. The sky is overcast with clouds. Photograph read: The image is rendered in monochrome with high contrast between the tower and sky. The composition uses a low-angle perspective, emphasizing the tower’s tilt. Reflections in the puddle are visible but distorted. The tower’s architectural details are discernible, though not sharply defined. Photo type: Architectural
   - **[NEEDS REPLY]** Reply by brooks1ante:  ([link](https://www.threads.com/@brooks1ante/post/DgeAxwakmFC))
