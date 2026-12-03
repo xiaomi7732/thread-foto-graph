@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **charhedman**:  ([link](https://www.threads.com/@charhedman/post/DgfchETmyhF))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A pair of black rubber boots rests on a bed of vibrant red maple leaves, viewed from a top-down perspective. Photograph read: The composition is centered on the boots and leaves, with even, diffused lighting that highlights the texture and color of the leaves. The rendering is sharp enough to discern leaf veins and boot surface details, with no visible motion blur or chromatic aberration. Photo type: Still life
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
 - **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/DgfcNa1EcPe))
   - Photo: Description: A close-up shot of a red heart-shaped Christmas ornament with a wire snowflake design, hanging from a string on a decorated evergreen tree with colorful lights. Photograph read: The image is brightly lit with saturated colors, featuring bokeh from out-of-focus lights and a shallow depth of field. The ornament is in focus, but surrounding branches and lights are blurred or overexposed. Photo type: Portrait
     - Watch-outs: - The background lights, particularly the yellow and red bulbs, are overexposed, causing loss of detail and creating bright, indistinct discs. - The tree branches surrounding the ornament are blurred and indistinct, reducing context and depth clarity.
