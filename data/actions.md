@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (97)
+## Needs Reply (98)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **kaarinanlangat**: My teenage daughter’s favourite artist, Finnish singer-songwriter Behm ❤️. ([link](https://www.threads.com/@kaarinanlangat/post/DgftT6sDUiZ))
@@ -29,6 +29,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: This is Pizza-his camp name. He has come from the Dominican…_
 - **silmarillioncollector**: It really is. ([link](https://www.threads.com/@silmarillioncollector/post/DgfuBltCFTt))
   - _Replying to: Slimbridge sounds like a place worth the trip. Thanks for s…_
+- **fabienne_journey**: I was waiting to get on the train. ([link](https://www.threads.com/@fabienne_journey/post/DgfwO8rDTze))
+  - _Replying to: Two red noses facing you down the platform - that symmetry …_
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **charhedman**: If you saw my post today, you’ll see I’m literally going outside to get wet. There’s nothing but rain in the forecast so might as well use it 😉🌧️ ([link](https://www.threads.com/@charhedman/post/DgfmeDRm5a-))
