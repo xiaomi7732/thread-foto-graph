@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (106)
+## Needs Reply (107)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **howard_83kg**:  ([link](https://www.threads.com/@howard_83kg/post/Dgf7bIZnbtN))
+  - Photo: (photo pending description - will be described on a future run)
 - **mikapulk**:  ([link](https://www.threads.com/@mikapulk/post/Dgf5hB1kefM))
   - Photo: Description: A red Chinese lantern hangs suspended from bare tree branches in front of a multi-story stone building with ornate wrought-iron balconies and windows, with street signs indicating “Rue de Turbigo” and “Rue Volta” on the lower level. Photograph read: The image is taken at eye level, with even, diffused lighting that suggests an overcast day. The building’s facade and balconies are in focus, and the lantern is clearly visible with readable Chinese characters. The tree branches are in sharp focus, and the composition is framed by them. Photo type: Urban architectural
 - **coxcarl1**:  ([link](https://www.threads.com/@coxcarl1/post/Dgf5R4Vk02d))
