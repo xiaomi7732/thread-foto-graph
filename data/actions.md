@@ -6,49 +6,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (104)
+## Needs Reply (90)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **picsall**:  ([link](https://www.threads.com/@picsall/post/DgfslLnmEua))
+  - Photo: (photo pending description - will be described on a future run)
 - **liverpool_jon**:  ([link](https://www.threads.com/@liverpool_jon/post/DgfsO2dCONC))
   - Photo: Description: A cluster of small, round, red berries with dark, star-shaped calyxes at their tops, some bearing water droplets, is in focus against a softly blurred green and blue background. Photograph read: The image is a close-up with shallow depth of field, focusing on the berries in the foreground; lighting is even and diffused, with no visible shadows or harsh highlights. The background is uniformly out of focus, and the berries show surface texture and moisture. Photo type: Macro
-- **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/Dgfrgz5EaU2))
-  - Photo: Description: Two individuals in matching red robes walk side-by-side in a brightly lit, multi-level public transit or shopping atrium, with a glass railing and commercial storefronts visible in the background. Photograph read: The image is composed with the subjects in the foreground, viewed from a slightly low angle. Lighting is even and artificial, typical of indoor public spaces. Rendering is clear enough to discern clothing, facial features, and background elements, though some motion blur is present on the walking subjects. Photo type: Documentary
-- **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DgfrcfhljdU))
-  - Photo: Description: A branch with reddish-orange leaves and small, round, red berries is in focus against a softly blurred green and yellow background. Photograph read: The subject is centrally framed with shallow depth of field, isolating the branch. Lighting is even and diffused, casting soft shadows. Color saturation is high, with natural contrast between the reds and the muted background. Photo type: Nature macro
-- **unmitigatedme**: Yes! I painted the Dala horse and my daughter gave me a pair of angels. The other is atop the tree. ([link](https://www.threads.com/@unmitigatedme/post/DgfmpCpG98K))
-  - _Replying to: An angel and a Dala horse, both dressed for Christmas - tha…_
-- **silmarillioncollector**: I saw it at a wetland nature reserve, WWT Slimbridge. ([link](https://www.threads.com/@silmarillioncollector/post/DgfmZssiJfY))
-  - _Replying to: That tangle of red stems reads like someone scribbled acros…_
-- **hannele.heikkinen**: I was there a couple of hours. I took the photo because I noticed that snowy tree looked like my hair. ([link](https://www.threads.com/@hannele.heikkinen/post/DgfnHLngBkW))
-  - _Replying to: That frost-covered scarf and the red frames - you really di…_
-- **bendlesmaid269**: Yes, it was a beautiful frosty morning here, everything looks beautiful when there’s a frost. Deep and crisp and even ([link](https://www.threads.com/@bendlesmaid269/post/DgfmAlMCPjZ))
-  - _Replying to: Frosted red berries, still hanging on - I think the cold is…_
-- **meandmywoofers**: In the local woods, never seen so many, the bushes are full of them 🥰 ([link](https://www.threads.com/@meandmywoofers/post/DgfpVV0l-Nh))
-  - _Replying to: Holly doing its December job - those berries against the gl…_
-- **blueeyes_florida_girl**: I live very rural and I am near a National Forest. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmXEykUPn))
-  - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
-- **simonwildn**: Not against glass. Taken outside in a light breeze. ([link](https://www.threads.com/@simonwildn/post/Dgfl9efAhfM))
-  - _Replying to: Maple leaves doing their best stained glass - that red agai…_
-- **bugs_eye_view_of_you**: City garden where i live. ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgforILlabV))
-  - _Replying to: That bee is right in the middle of its lunch and the zinnia…_
-- **welperson**: The original vermillion paint formulation centuries ago had a mercury compound in it that was anti-fungal and anti-insect, so it protected the wood. This is the Imperial Palace compound in what is now the Kyoto National Gardens. ([link](https://www.threads.com/@welperson/post/DgfncCfmul7))
-  - _Replying to: That vermilion against the white walls and grey tiles - the…_
-- **nicolasmacpherson**: I honestly don't know! I was in New York State taking photos of a nearby waterfall when I spotted it on their lawn, it did have a historic plate on it, so I assume it still runs. ([link](https://www.threads.com/@nicolasmacpherson/post/DgfmiiZlgvN))
-  - _Replying to: I think the rust and peeling paint only make that red bette…_
-- **sir_nicholas_de_mimsy**: Sort of. Did similar in the village and wondered how it would look against this barn. ([link](https://www.threads.com/@sir_nicholas_de_mimsy/post/DgfoN38Ajp5))
-  - _Replying to: One red box against a grey world - the selective color make…_
-- **auerbach_photos**: Red lights were aimed at this tree and it really popped ! ([link](https://www.threads.com/@auerbach_photos/post/Dgfm8u_lhTF))
-  - _Replying to: The moon caught in those red branches is a wild combination…_
 - **charhedman**: If you saw my post today, you’ll see I’m literally going outside to get wet. There’s nothing but rain in the forecast so might as well use it 😉🌧️ ([link](https://www.threads.com/@charhedman/post/DgfmeDRm5a-))
   - _Replying to: Sometimes the shot finds you while you are just trying to s…_
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
-- **amaginings**: the wall ([link](https://www.threads.com/@amaginings/post/Dgfl3ypGx4Y))
-  - Photo: Description: A black-and-white photograph shows the corner of a modern building with a stone facade, featuring mounted surveillance cameras and an engraved plaque reading “The Museum of Contemporary Art.” In the background, a high-rise residential building is partially visible. Photograph read: The image is composed with strong diagonal lines from the building’s corner and uses high contrast between the dark stone and lighter horizontal bands. Lighting appears even, likely from an overcast sky, with no visible shadows or highlights indicating specific camera exposure. The rendering is sharp, with clear textures on the stone and readable text on the plaque. Photo type: Architectural
-  - Photo: Description: The image shows the exterior corner of a modern building with reddish-brown stone cladding, identified by engraved text as “The Museum of Contemporary Art,” set against a paved plaza with urban high-rises in the background under a partly cloudy sky. Photograph read: The composition is a low-angle shot capturing the building’s corner, with the foreground pavement displaying a pattern of light and dark tiles. Lighting is diffuse daylight, casting soft shadows; the sky shows a mix of blue and white clouds. The image appears to be a standard digital photograph with no visible signs of distortion or aberration. Photo type: Architectural
-  - _Replying to: (photo reply, no text)_
 - **2killamockingbird**: It really is a pleasure 🙏 ([link](https://www.threads.com/@2killamockingbird/post/DgffDcJgD6Y))
   - _Replying to: A tree you can wear is the best kind of Christmas dressing.…_
 
