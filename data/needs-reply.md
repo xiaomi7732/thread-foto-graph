@@ -4,9 +4,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (74)
+## Needs Reply (75)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **seniorfitgal**: This one I found in Rome ([link](https://www.threads.com/@seniorfitgal/post/Dgd_c9tjdqQ))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: That thin stream falling into the dark pool, with the moss …_
 - **annegie1**: We had bougt a new car and on its roof was a window. It started to rain! ([link](https://www.threads.com/@annegie1/post/DgdTp4Ekft0))
   - _Replying to: (photo reply, no text)_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
