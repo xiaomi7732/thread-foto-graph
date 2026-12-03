@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (89)
+## Needs Reply (93)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **charhedman**:  ([link](https://www.threads.com/@charhedman/post/DgfchETmyhF))
+  - Photo: (photo pending description - will be described on a future run)
+- **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
+  - Photo: (photo pending description - will be described on a future run)
 - **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/DgfcNa1EcPe))
   - Photo: Description: A close-up shot of a red heart-shaped Christmas ornament with a wire snowflake design, hanging from a string on a decorated evergreen tree with colorful lights. Photograph read: The image is brightly lit with saturated colors, featuring bokeh from out-of-focus lights and a shallow depth of field. The ornament is in focus, but surrounding branches and lights are blurred or overexposed. Photo type: Portrait
     - Watch-outs: - The background lights, particularly the yellow and red bulbs, are overexposed, causing loss of detail and creating bright, indistinct discs. - The tree branches surrounding the ornament are blurred and indistinct, reducing context and depth clarity.
@@ -26,6 +30,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: The circular sign has visible screw heads and minor surface wear, but these do not obscure readability. The rectangular sign shows slight surface discoloration and a small crack near the top edge, which may affect perceived clarity.
 - **paulsparks85**:  ([link](https://www.threads.com/@paulsparks85/post/DgfbTLViHWj))
   - Photo: Description: A solitary navigational marker stands in the water under a vividly colored sunset sky, with the horizon dividing the fiery orange sky from the reflective sea surface. Photograph read: The composition is horizontally oriented, with the marker centered on the horizon line. The sky exhibits strong, saturated orange and red gradients, while the water shows gentle ripples reflecting the sky’s hues. The image has a uniform color cast and lacks visible depth-of-field effects or sharpness variations. Photo type: Aesthetic landscape
+- **perrywlamarche**: It was definitely coming down. ☔️ ([link](https://www.threads.com/@perrywlamarche/post/DgfcXk7m0yt))
+  - _Replying to: (photo reply, no text)_
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
 - **nicolasmacpherson**: Thank you so much! Honestly, not as much splash as I was anticipating, though I really didn't want to test the limits of the waterproofing on the camera and lens. 😂 ([link](https://www.threads.com/@nicolasmacpherson/post/DgfXEp-lrBJ))
@@ -154,6 +160,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Diamonds on Argyle Street - the mirrors caught the sky and …_
 - **sothisisfatboi**: Just came upon the scene 🥳 ([link](https://www.threads.com/@sothisisfatboi/post/DgbV8XUkdGY))
   - _Replying to: A turtle paddling through a whole sea of ripples - the wate…_
+- **winstonsworld927**: Sea gulls and sand pipers☀️ ([link](https://www.threads.com/@winstonsworld927/post/Dgfcc2bHB7u))
+  - _Replying to: Little three-toed tracks wandering all over the sand - a wh…_
 - **favourite_pics_by_katie**: Not too long actually. Was part of a whistle-stop tour whilst day-tripping in Malta. ([link](https://www.threads.com/@favourite_pics_by_katie/post/DgdieC1CCwW))
   - _Replying to: A whole ceiling of gold diamonds spiraling up to one bright…_
 - **dustbunnyinvasion**: I just stood there in amazement! ([link](https://www.threads.com/@dustbunnyinvasion/post/DgbKikkCexb))
