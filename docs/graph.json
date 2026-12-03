@@ -17,7 +17,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@bugs_eye_view_of_you/post/Dgfe1IYkQdA",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A bumblebee is perched on the center of a bright pink flower, surrounded by green foliage in the background. Photograph read: The image is a close-up with shallow depth of field, showing the bee and flower in focus against a blurred background. Lighting is even and natural, with no visible shadows or overexposure. The rendering preserves surface texture of the bee\u2019s body and flower petals. Photo type: Macro"
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +29,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@welperson/post/DgfelQ_mxIH",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows a traditional Japanese temple structure with vibrant red wooden pillars and beams, a tiled roof with decorative end caps, and white walls beneath the eaves. A visitor is partially visible on the right side of the frame. Photograph read: The image is taken from a low angle, emphasizing the roofline and structural elements. Lighting is bright and even, suggesting daylight with minimal shadows. The rendering is sharp, with clear visibility of architectural details such as the roof tiles, joinery, and painted ornamentation. Photo type: Architectural"
           ],
           "needs_response": true,
           "action": "reply",
@@ -393,7 +393,10 @@
                   "text": "Just moments before. The Red was intense and coloured the sky for 15/20 mins beyond.",
                   "permalink": "https://www.threads.com/@paulsparks85/post/Dgfei7MiIXI",
                   "photos": [
-                    "(photo pending description - will be described on a future run)"
+                    "Description: A bright sun sets on the horizon over a calm sea, with a silhouetted buoy or marker structure in the foreground. The sky is dominated by intense red and orange hues with streaky cloud formations. Photograph read: The composition is centered on the sun and buoy, with the horizon dividing the frame. The sky exhibits strong color saturation and gradient, while the water shows gentle ripples reflecting the light. The buoy is rendered as a dark silhouette with minimal visible detail. Photo type: Aesthetic landscape"
+                  ],
+                  "watch_outs": [
+                    "The sun\u2019s disc is overexposed, causing a loss of texture and detail within the solar disc itself. The buoy\u2019s structure is silhouetted, obscuring any fine features or markings on its surface."
                   ],
                   "needs_response": true,
                   "action": "reply",
