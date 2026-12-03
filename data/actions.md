@@ -6,31 +6,20 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (88)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **nicolasmacpherson**:  ([link](https://www.threads.com/@nicolasmacpherson/post/DgfeWYalqGy))
+  - Photo: (photo pending description - will be described on a future run)
+- **lucillepippetti**:  ([link](https://www.threads.com/@lucillepippetti/post/DgfeUXkEdAZ))
+  - Photo: (photo pending description - will be described on a future run)
 - **sir_nicholas_de_mimsy**:  ([link](https://www.threads.com/@sir_nicholas_de_mimsy/post/DgfdnOsgoPk))
   - Photo: Description: A bright red British telephone box stands against a stone wall with a tiled roof, with a clock tower visible in the background to the left. Photograph read: The image uses selective color, rendering the red phone box in full color while the rest of the scene is in grayscale. The lighting is even and diffuse, with no visible shadows or highlights indicating harsh conditions. The rendering appears sharp, with clear edges and textures on the stone wall and phone box. Photo type: Selective color
 - **auerbach_photos**: Full moon and a red lit tree ([link](https://www.threads.com/@auerbach_photos/post/Dgfdi-6lifZ))
   - Photo: Description: The photograph shows a night sky with a bright moon visible through the bare, branching structure of trees that are illuminated in red. The trees dominate the frame, with their intricate, leafless limbs forming a complex network against the dark blue sky. Photograph read: The composition is dominated by the red-lit tree branches, which create a dense, web-like foreground. The moon is centrally positioned behind the branches, appearing as a bright, circular disc. The sky is a uniform deep blue, with no visible clouds or atmospheric features. The red illumination appears to be applied uniformly to the branches, casting them in a saturated hue. Photo type: Night photography with artificial color illumination
     - Watch-outs: - The red illumination on the branches obscures fine texture and surface detail, particularly on the thinner twigs. - The moon is a small, bright disc with no discernible surface features or atmospheric effects, indicating it is not a composite or manipulated image.
-- **ritaveeps**: Red train ([link](https://www.threads.com/@ritaveeps/post/DgfdUrcEcCn))
-  - Photo: Description: The photograph shows the upper portion of an orange train car with a black roof and windows, set against a bright blue sky with scattered white clouds. Photograph read: The composition is a low-angle shot looking upward, with the train car occupying the lower half of the frame. Lighting is bright daylight, casting clear shadows and highlights on the car’s surface. Rendering is sharp, with visible rivets and window frames, and the sky is detailed with cloud texture. Photo type: Documentary
-- **wendyloveswalking**:  ([link](https://www.threads.com/@wendyloveswalking/post/Dgfc_c9kRkm))
-  - Photo: Description: The photograph shows an indoor greenhouse pathway lined with diverse tropical and cactus plants, including poinsettias and large-leafed species, under a glass and metal roof structure with wooden supports. Photograph read: The image is taken from a low angle looking down a paved path, with natural light filtering through the roof. The composition leads the eye toward a wooden archway in the distance. The rendering has a slightly soft focus and a warm, slightly overexposed highlight in the upper left corner, with visible structural elements like pipes and beams. Photo type: Natural light interior scene
-    - Watch-outs: - Upper left corner: bright overexposure obscures fine detail in the roof structure. - Background through archway: depth of field causes reduced sharpness, making distant plants indistinct.
-- **charhedman**:  ([link](https://www.threads.com/@charhedman/post/DgfchETmyhF))
-  - Photo: Description: A pair of black rubber boots rests on a bed of vibrant red maple leaves, viewed from a top-down perspective. Photograph read: The composition is centered on the boots and leaves, with even, diffused lighting that highlights the texture and color of the leaves. The rendering is sharp enough to discern leaf veins and boot surface details, with no visible motion blur or chromatic aberration. Photo type: Still life
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
-- **lluvia3487**: Actually, it was a sunrise! 😊 Everything was already there, including the little balloon. I was just lucky enough to capture that beautiful moment. ([link](https://www.threads.com/@lluvia3487/post/DgfdRbAm5Au))
-  - _Replying to: That whole sky going red over the rooftops is a proper end-…_
-- **anniemreid**: It was in the summer. At their peak. ([link](https://www.threads.com/@anniemreid/post/DgfdU1ZCEAk))
-  - _Replying to: How red can one bush get? That wall of blooms against the b…_
-- **2killamockingbird**: I visited a a historical place for Christmas and they dress up dressed dummies as Christmas trees... ([link](https://www.threads.com/@2killamockingbird/post/Dgfc1oLAAHd))
-  - _Replying to: A dress that is also a Christmas tree - the red bow ties th…_
-- **perrywlamarche**: It was definitely coming down. ☔️ ([link](https://www.threads.com/@perrywlamarche/post/DgfcXk7m0yt))
-  - _Replying to: (photo reply, no text)_
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
 - **nicolasmacpherson**: Thank you so much! Honestly, not as much splash as I was anticipating, though I really didn't want to test the limits of the waterproofing on the camera and lens. 😂 ([link](https://www.threads.com/@nicolasmacpherson/post/DgfXEp-lrBJ))
