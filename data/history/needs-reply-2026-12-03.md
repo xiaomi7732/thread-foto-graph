@@ -4,11 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (92)
+## Needs Reply (94)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **mikapulk**: At that time, there were Chinese New Year celebrations in Paris. Lanterns were scattered here and there, and this solitary one was hanging from a tree branch—as if it were waiting to be photographed. ([link](https://www.threads.com/@mikapulk/post/DggJyQUESME))
   - _Replying to: Was it just hanging there when you walked by? One red lante…_
+- **coxcarl1**: Just a Random bridge in NE. Came with the flag😎 ([link](https://www.threads.com/@coxcarl1/post/DggOpjzhBaC))
+  - _Replying to: The red roof is the first thing I see, and the flag is the …_
+- **steve.cozort**: Every time I’m visit Portland I eat breakfast at Fullers…it’s been around for a long time and they also sell great T-Shirts.. ([link](https://www.threads.com/@steve.cozort/post/DggNsrWHZgc))
+  - _Replying to: That red neon does half the decorating on its own. Did it p…_
 - **kaarinanlangat**: This was an outdoor concert at night in the Finnish summer so it’s basically as light as daytime. The stage was draped in black so the colored lights stay back in the stage. She’s dancing on the edge so the natural light hits her. There was also purple and blue lights in some songs but I think the red is most dramatic. Most times she wears a long black and very dramatic dress to shows so this outfit was surprisingly girlish and fun 😊 ([link](https://www.threads.com/@kaarinanlangat/post/DggI3-NjSWz))
   - _Replying to: I think the red wash is what makes this one - the white soc…_
 - **liverpool_jon**: I took pretty instantly. ([link](https://www.threads.com/@liverpool_jon/post/DggKfJ2CJUj))
