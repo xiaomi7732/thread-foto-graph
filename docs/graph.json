@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18117205601130118",
-      "label": "photograph, visible, photo, read",
+      "label": "photograph, photo, visible, read",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,44 @@
       "photos": [
         "Description: A festive holiday display featuring red and silver ornaments, greenery, and string lights arranged along a wooden ledge, with large leafy plants in the background and blurred figures of people in the distance. Photograph read: The composition is a shallow depth-of-field shot focusing on the holiday decorations, with the foreground elements sharp and the background softly blurred. Lighting is bright and even, highlighting the reflective surfaces of the ornaments and the texture of the foliage. The rendering is clear in the focused area, with no visible distortion or color aberration. Photo type: Commercial interior"
       ],
-      "reply_count": 7,
+      "reply_count": 16,
       "replies": [
+        {
+          "username": "suz_sharperphotos",
+          "text": "",
+          "permalink": "https://www.threads.com/@suz_sharperphotos/post/Dgfbq8IEWE6",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "jh1962bike",
+          "text": "",
+          "permalink": "https://www.threads.com/@jh1962bike/post/Dgfbi63iG_0",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "paulsparks85",
+          "text": "",
+          "permalink": "https://www.threads.com/@paulsparks85/post/DgfbTLViHWj",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "2killamockingbird",
           "text": "",
@@ -19,10 +55,21 @@
           "photos": [
             "Description: A mannequin displays a garment with a patterned, richly colored fabric and a large red bow at the waist, with a green, pine-like skirt decorated with small ornaments and red heart-shaped objects. Photograph read: The image is vertically oriented, with the subject centered against a wooden-paneled wall and floor. Lighting is even and ambient, illuminating the subject without harsh shadows. The image has a moderate resolution, with visible texture in the fabric and foliage, but no signs of motion blur, lens distortion, or chromatic aberration. Photo type: Still life"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A dress that is also a Christmas tree - the red bow ties the whole thing together. Did you find it dressed like this, or did someone trim it for the season?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgfbmJZlKiV",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "perrywlamarche",
@@ -31,10 +78,21 @@
           "photos": [
             "Description: A person with blonde hair, holding a red umbrella, stands on a wet, metallic pier near water, with boats and a large stadium visible in the background under an overcast sky. Photograph read: The image has diffuse, even lighting with no strong directional highlights or shadows. The background stadium and buildings are slightly hazy, and the water surface shows gentle motion blur. The foreground pier and subject are in focus, but the overall image lacks sharpness in fine textures. Photo type: Urban landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That red umbrella is the only warm thing in the whole grey harbor. Was the rain coming down when you shot it, or had it just stopped?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgfbnI9IWjI",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "amy.salt",
@@ -43,10 +101,21 @@
           "photos": [
             "Description: The image shows a red arched doorway leading into a room containing a large, dark green mechanical lamp fixture mounted on a pedestal, with a white-painted interior wall and wooden floor visible. Photograph read: The composition is framed by the red arch, with the red door slightly ajar. Lighting is even and diffuse, illuminating the scene without harsh shadows. The rendering is clear, with visible texture on the painted surfaces and mechanical details on the lamp. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "How often does a doorway hand you a composition this clean? The red arch framing that green lamp feels like a set built for one photo.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgfbn9nIGBT",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "corwyn671",
@@ -58,10 +127,21 @@
           "watch_outs": [
             "The Spider-Man figure\u2019s right hand is painted with a visible crack or chip in the red paint, affecting surface detail. The mechanical base has visible wear, including rust and scuff marks, which obscure some structural features."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think keeping the chipped paint in frame was the right call - it makes him feel like a neighborhood fixture, not a prop. Did you ride one of these as a kid, or just walk past and double back?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgfbo71IZnU",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "raylehr1783",
@@ -70,10 +150,21 @@
           "photos": [
             "Description: A forest floor covered in mossy, weathered stone steps, scattered with bright red maple leaves, surrounded by bare tree trunks and tangled branches under a pale sky. Photograph read: The image is composed with a shallow depth of field, focusing on the foreground stones and leaves; sunlight filters through the trees, creating contrast between illuminated and shadowed areas. The rendering shows natural textures and color saturation without visible signs of compression or noise. Photo type: Natural landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Red leaves scattered on green stone, like confetti someone dropped in the woods and left there. Lovely find.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgfbp7bkTbb",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "craigjacksonimages",
@@ -85,10 +176,21 @@
           "watch_outs": [
             "- The background flower is significantly out of focus, obscuring its details. - The central disc of the main flower is partially obscured by overlapping petals and droplets, reducing clarity of its structure."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The droplets make the whole flower look lit from within. What made you get in this close?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgfbq7UFDEP",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "saars.foto",
@@ -104,7 +206,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, visible, photo, read",
+      "label": "photograph, photo, visible, read",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -236,7 +338,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, visible, photo, read",
+      "label": "photograph, photo, visible, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -4383,7 +4485,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, visible, photo, read",
+      "label": "photograph, photo, visible, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -4555,7 +4657,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, visible, photo, read",
+      "label": "photograph, photo, visible, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",

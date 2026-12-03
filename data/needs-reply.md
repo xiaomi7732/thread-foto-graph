@@ -4,23 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (85)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
-- **2killamockingbird**:  ([link](https://www.threads.com/@2killamockingbird/post/Dgfa3mlAIip))
-  - Photo: Description: A mannequin displays a garment with a patterned, richly colored fabric and a large red bow at the waist, with a green, pine-like skirt decorated with small ornaments and red heart-shaped objects. Photograph read: The image is vertically oriented, with the subject centered against a wooden-paneled wall and floor. Lighting is even and ambient, illuminating the subject without harsh shadows. The image has a moderate resolution, with visible texture in the fabric and foliage, but no signs of motion blur, lens distortion, or chromatic aberration. Photo type: Still life
-- **perrywlamarche**:  ([link](https://www.threads.com/@perrywlamarche/post/Dgfatqgm0pf))
-  - Photo: Description: A person with blonde hair, holding a red umbrella, stands on a wet, metallic pier near water, with boats and a large stadium visible in the background under an overcast sky. Photograph read: The image has diffuse, even lighting with no strong directional highlights or shadows. The background stadium and buildings are slightly hazy, and the water surface shows gentle motion blur. The foreground pier and subject are in focus, but the overall image lacks sharpness in fine textures. Photo type: Urban landscape
-- **amy.salt**:  ([link](https://www.threads.com/@amy.salt/post/DgfaSR3nGod))
-  - Photo: Description: The image shows a red arched doorway leading into a room containing a large, dark green mechanical lamp fixture mounted on a pedestal, with a white-painted interior wall and wooden floor visible. Photograph read: The composition is framed by the red arch, with the red door slightly ajar. Lighting is even and diffuse, illuminating the scene without harsh shadows. The rendering is clear, with visible texture on the painted surfaces and mechanical details on the lamp. Photo type: Documentary
-- **corwyn671**: Shot taken in Downtown Brooklyn on a trip back home. A few years ago. ([link](https://www.threads.com/@corwyn671/post/DgfaHMMG5Vy))
-  - Photo: Description: A painted Spider-Man figure, in red and blue costume with web patterns, is mounted on a blue mechanical base, appearing to be a children’s ride or display. The setting is outdoors, near a storefront with glass windows and a sign partially visible in the background. Photograph read: The image is taken at normal exposure, with even daylight illumination. The subject is in focus, though the mechanical base shows signs of wear and some plastic wrapping. Background elements are slightly out of focus but legible. Photo type: Commercial
-    - Watch-outs: The Spider-Man figure’s right hand is painted with a visible crack or chip in the red paint, affecting surface detail. The mechanical base has visible wear, including rust and scuff marks, which obscure some structural features.
-- **raylehr1783**:  ([link](https://www.threads.com/@raylehr1783/post/DgfZ08jnPL3))
-  - Photo: Description: A forest floor covered in mossy, weathered stone steps, scattered with bright red maple leaves, surrounded by bare tree trunks and tangled branches under a pale sky. Photograph read: The image is composed with a shallow depth of field, focusing on the foreground stones and leaves; sunlight filters through the trees, creating contrast between illuminated and shadowed areas. The rendering shows natural textures and color saturation without visible signs of compression or noise. Photo type: Natural landscape
-- **craigjacksonimages**:  ([link](https://www.threads.com/@craigjacksonimages/post/DgfZxZjkdeQ))
-  - Photo: Description: A close-up photograph features a vibrant red flower with water droplets on its petals, alongside a second, out-of-focus red flower in the background. Photograph read: The main flower is in focus, with visible water droplets and petal texture, while the background flower is blurred. Lighting is directional, highlighting the droplets and petal surfaces. The image has a shallow depth of field, with a dark, indistinct background. Photo type: Macro
-    - Watch-outs: - The background flower is significantly out of focus, obscuring its details. - The central disc of the main flower is partially obscured by overlapping petals and droplets, reducing clarity of its structure.
+- **suz_sharperphotos**:  ([link](https://www.threads.com/@suz_sharperphotos/post/Dgfbq8IEWE6))
+  - Photo: (photo pending description - will be described on a future run)
+- **jh1962bike**:  ([link](https://www.threads.com/@jh1962bike/post/Dgfbi63iG_0))
+  - Photo: (photo pending description - will be described on a future run)
+- **paulsparks85**:  ([link](https://www.threads.com/@paulsparks85/post/DgfbTLViHWj))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
 - **nicolasmacpherson**: Thank you so much! Honestly, not as much splash as I was anticipating, though I really didn't want to test the limits of the waterproofing on the camera and lens. 😂 ([link](https://www.threads.com/@nicolasmacpherson/post/DgfXEp-lrBJ))
