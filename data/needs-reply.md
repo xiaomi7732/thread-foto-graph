@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgflRHnGqzX))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A man with a beard and blonde hair, wearing sunglasses and a red shirt, is seated among dense green foliage, holding a small object in his hands. Photograph read: The image is taken from a slightly low angle, with foreground foliage partially obscuring the subject. Lighting appears natural and diffused, with some bright highlights on leaves. The image has a shallow depth of field, causing some background foliage to be out of focus. Photo type: Natural
+    - Watch-outs: Foreground foliage partially obscures the subject’s face and hands. The subject’s hands are slightly out of focus, reducing detail visibility.
 - **unmitigatedme**:  ([link](https://www.threads.com/@unmitigatedme/post/DgfkpsYkfib))
   - Photo: Description: A small red angel figurine with white wings and a red hat stands next to a red wooden horse decorated with Christmas lights and garland, both resting on a wooden surface. In the background, a blurred Christmas tree with lights is visible. Photograph read: The image has a shallow depth of field, with the angel and horse in focus while the background is softly blurred. Lighting is even and ambient, with no visible shadows or harsh highlights. The rendering is clear on the foreground subjects, with no visible digital artifacts or noise. Photo type: Still life
 - **silmarillioncollector**:  ([link](https://www.threads.com/@silmarillioncollector/post/DgfiDiCCIYA))
