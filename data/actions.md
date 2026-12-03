@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **syrjanenmerja**:  ([link](https://www.threads.com/@syrjanenmerja/post/Dgfp_lOAlgJ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A bowl filled with red currants still attached to their stems sits on a patterned surface, with a computer mouse and cable partially visible in the background. Photograph read: The image is taken from a slightly elevated angle, with even, diffuse lighting that highlights the glossy surface of the berries. The bowl’s interior and the currants are in focus, but the background is slightly out of focus. The composition is centered on the bowl, with no visible lens distortion or color aberration. Photo type: Still life
 - **linda73linda**: Chicken ([link](https://www.threads.com/@linda73linda/post/DgfpQ2XDXAh))
   - Photo: Description: A close-up shot of a black chicken with prominent red comb and wattles, facing the camera directly; the background is out of focus and indistinct. Photograph read: The image is a shallow depth-of-field portrait with the chicken’s head and upper chest in focus, showing fine feather texture and vivid coloration; lighting is even and frontal, illuminating the subject without harsh shadows or overexposure. Photo type: Portrait
 - **smilingjeannie**: A scarlet ibis at the Sylvan Heights Bird Park in Scotland Neck, NC. ([link](https://www.threads.com/@smilingjeannie/post/DgfoTrREYr2))
