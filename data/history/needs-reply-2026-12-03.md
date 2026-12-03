@@ -4,26 +4,20 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (90)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
-- **dianelynnturnbull**: This is Pizza-his camp name. He has come from the Dominican Republic to work at camp every summer for 4 years. He'll be back again this year. This was a silent hike we took our camp staff on at Mt. Hood. Despite his inward contemplation of this moment he is very outgoing and loved by all of our campers. ([link](https://www.threads.com/@dianelynnturnbull/post/DgftRwyGEVy))
-  - _Replying to: That red shirt is a beacon in all that green - the ferns ne…_
+- **kaarinanlangat**: This was an outdoor concert at night in the Finnish summer so it’s basically as light as daytime. The stage was draped in black so the colored lights stay back in the stage. She’s dancing on the edge so the natural light hits her. There was also purple and blue lights in some songs but I think the red is most dramatic. Most times she wears a long black and very dramatic dress to shows so this outfit was surprisingly girlish and fun 😊 ([link](https://www.threads.com/@kaarinanlangat/post/DggI3-NjSWz))
+  - _Replying to: I think the red wash is what makes this one - the white soc…_
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgftpVPmOXP))
   - Photo: Description: Two people stand on a wooden platform outdoors; one, wearing a yellow shirt and denim shorts, holds a blue compound bow, while the other, in a red cap and light blue shirt, stands close, appearing to assist or observe. Photograph read: The image is taken in bright daylight with natural outdoor lighting. The subjects are in focus, though the background shows soft depth-of-field blur. The composition is casual, with the subjects positioned centrally, and the ground and surrounding vegetation are visible. Photo type: Casual outdoor snapshot
   - _Replying to: This is Pizza-his camp name. He has come from the Dominican…_
 - **silmarillioncollector**: It really is. ([link](https://www.threads.com/@silmarillioncollector/post/DgfuBltCFTt))
   - _Replying to: Slimbridge sounds like a place worth the trip. Thanks for s…_
-- **fabienne_journey**: I was waiting to get on the train. ([link](https://www.threads.com/@fabienne_journey/post/DgfwO8rDTze))
-  - _Replying to: Two red noses facing you down the platform - that symmetry …_
-- **newblueday**: New Bedford, Massachusetts ([link](https://www.threads.com/@newblueday/post/Dgf2wnumBiY))
-  - _Replying to: The rope, the chipped paint, the name in red - this one fee…_
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **simonwildn**: That's a lovely ♥️ red ([link](https://www.threads.com/@simonwildn/post/Dgf_TP8ApwO))
   - _Replying to: (photo reply, no text)_
-- **lucillepippetti**: Things shout out to me to take their picture . ([link](https://www.threads.com/@lucillepippetti/post/DggBwXAIEGs))
-  - _Replying to: One bright red leaf doing all the work in that pile - the r…_
 - **charhedman**: If you saw my post today, you’ll see I’m literally going outside to get wet. There’s nothing but rain in the forecast so might as well use it 😉🌧️ ([link](https://www.threads.com/@charhedman/post/DgfmeDRm5a-))
   - _Replying to: Sometimes the shot finds you while you are just trying to s…_
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
