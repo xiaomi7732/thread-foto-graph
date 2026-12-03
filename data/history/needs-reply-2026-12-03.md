@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (98)
+## Needs Reply (99)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **nanceharder81**: NOLA cemetery ([link](https://www.threads.com/@nanceharder81/post/DgfxuzBpZpP))
+  - Photo: (photo pending description - will be described on a future run)
 - **kaarinanlangat**: My teenage daughter’s favourite artist, Finnish singer-songwriter Behm ❤️. ([link](https://www.threads.com/@kaarinanlangat/post/DgftT6sDUiZ))
   - Photo: Description: A performer stands on a stage under red lighting, holding a microphone in one hand and gesturing with the other, wearing a black dress with a white lace blouse and white knee-high socks. Photograph read: The image is illuminated by red stage lights and features visible smoke or haze. The subject is centrally framed, with background elements including a drum set and red curtains partially obscured by atmospheric effects. Lighting is saturated and directional, casting strong highlights and shadows. Photo type: Live performance
 - **craigkeepingbusy**:  ([link](https://www.threads.com/@craigkeepingbusy/post/DgftApFG_lV))
