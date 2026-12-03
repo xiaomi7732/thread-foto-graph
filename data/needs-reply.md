@@ -4,7 +4,10 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (82)
+## Needs Reply (83)
+
+### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
+- **fabienne_journey**: Again not good enough ([link](https://www.threads.com/@fabienne_journey/post/Dgep8qjjahz))
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **ulrike6417**: Auf meinen Terrassentisch! ([link](https://www.threads.com/@ulrike6417/post/DgedaqqkUwu))
