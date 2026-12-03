@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (75)
+## Needs Reply (76)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **brooks1ante**:  ([link](https://www.threads.com/@brooks1ante/post/DgeAxwakmFC))
+  - Photo: (photo pending description - will be described on a future run)
 - **seniorfitgal**: This one I found in Rome ([link](https://www.threads.com/@seniorfitgal/post/Dgd_c9tjdqQ))
   - Photo: Description: A stone fountain features a carved face with flowing, ornate hair, from which water streams into a shallow basin below. The surrounding area includes grass, pavement, and scattered leaves. Photograph read: The image is taken in bright daylight with natural lighting, showing clear textures on the stone and water movement. The composition focuses on the fountain’s face and spout, with the basin and surrounding ground in the foreground. The water’s motion creates slight motion blur. Photo type: Architectural
     - Watch-outs: - Water flow creates motion blur, reducing clarity of the spout’s edges and water’s trajectory. - Surface of the basin shows algae and discoloration, obscuring fine texture details.
