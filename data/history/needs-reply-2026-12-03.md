@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (113)
+## Needs Reply (114)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **virginie.bqtbdt**:  ([link](https://www.threads.com/@virginie.bqtbdt/post/DggDb_tDADw))
@@ -42,6 +42,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A cluster of small, round, red berries with dark, star-shaped calyxes at their tops, some bearing water droplets, is in focus against a softly blurred green and blue background. Photograph read: The image is a close-up with shallow depth of field, focusing on the berries in the foreground; lighting is even and diffused, with no visible shadows or harsh highlights. The background is uniformly out of focus, and the berries show surface texture and moisture. Photo type: Macro
 - **syrjanenmerja**: I picked a huge amount of these redcurrants, then made jam and juice the same way my grandma Hilma used to do centuries ago ([link](https://www.threads.com/@syrjanenmerja/post/DgftqRiAq4o))
   - _Replying to: A whole bowl of little red lanterns, stems still attached -…_
+- **linda73linda**: About 5 minuts, this one likes to be pet ! ([link](https://www.threads.com/@linda73linda/post/DggGDG8DYy3))
+  - _Replying to: That stare is doing all the talking, and the red comb again…_
 - **smilingjeannie**: I had never seen one before. There were at least a dozen in the enclosure. This was a very lucky millisecond. ([link](https://www.threads.com/@smilingjeannie/post/Dgfs95zEZZ5))
   - _Replying to: The green does all the framing and the ibis does all the sh…_
 - **dianelynnturnbull**: This is Pizza-his camp name. He has come from the Dominican Republic to work at camp every summer for 4 years. He'll be back again this year. This was a silent hike we took our camp staff on at Mt. Hood. Despite his inward contemplation of this moment he is very outgoing and loved by all of our campers. ([link](https://www.threads.com/@dianelynnturnbull/post/DgftRwyGEVy))
