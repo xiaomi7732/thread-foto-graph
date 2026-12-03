@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (107)
+## Needs Reply (109)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/Dgfrgz5EaU2))
+  - Photo: (photo pending description - will be described on a future run)
+- **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DgfrcfhljdU))
+  - Photo: (photo pending description - will be described on a future run)
 - **syrjanenmerja**:  ([link](https://www.threads.com/@syrjanenmerja/post/Dgfp_lOAlgJ))
   - Photo: Description: A bowl filled with red currants still attached to their stems sits on a patterned surface, with a computer mouse and cable partially visible in the background. Photograph read: The image is taken from a slightly elevated angle, with even, diffuse lighting that highlights the glossy surface of the berries. The bowl’s interior and the currants are in focus, but the background is slightly out of focus. The composition is centered on the bowl, with no visible lens distortion or color aberration. Photo type: Still life
 - **linda73linda**: Chicken ([link](https://www.threads.com/@linda73linda/post/DgfpQ2XDXAh))
