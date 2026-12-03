@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (109)
+## Needs Reply (110)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **unmitigatedme**:  ([link](https://www.threads.com/@unmitigatedme/post/DgfkpsYkfib))
+  - Photo: (photo pending description - will be described on a future run)
 - **silmarillioncollector**:  ([link](https://www.threads.com/@silmarillioncollector/post/DgfiDiCCIYA))
   - Photo: Description: The image shows a dense thicket of thin, bright red stems with scattered yellow and green leaves, some showing browning or spotting, suggesting autumnal foliage. Photograph read: The composition is dominated by a tangle of red stems, with a cluster of leaves in the lower-left foreground. Lighting is bright and direct, casting sharp highlights on the stems. Rendering is clear in the foreground leaves and stems, with no visible motion blur or chromatic aberration. Photo type: Nature
 - **fabienne_journey**: Paris, Gare du Nord. The Eurostar train. ([link](https://www.threads.com/@fabienne_journey/post/Dgfh5etAmgU))
