@@ -6,10 +6,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (87)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
-- **fabienne_journey**: Again not good enough ([link](https://www.threads.com/@fabienne_journey/post/Dgep8qjjahz))
 - **my_tiny_kingdom**: Yaay! Thank you! I took this photo in a sculpture garage where I used to live. When my oldest was a baby I used to take a lot of early morning walks and I always took my camera with me, just in case. ([link](https://www.threads.com/@my_tiny_kingdom/post/DgfCmPiBe26))
   - _Replying to: @my_tiny_kingdom The middle slide of the Wet Wednesday favo…_
 
