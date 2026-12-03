@@ -6,38 +6,10 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (91)
+## Needs Reply (74)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
-- **photog84**: Here’s mine. iPhone 14 Pro Max. Droplet & Rain ([link](https://www.threads.com/@photog84/post/Dgdsmbgl10N))
-  - Photo: Description: The image shows a view through a rain-splattered window, with blurred buildings and greenery visible in the background under an overcast sky. Photograph read: The composition is dominated by the foreground raindrops, which obscure the view. Lighting is diffuse and flat, with no strong directional highlights. The background is out of focus, and the image lacks sharpness across the entire frame. Photo type: Unclear
-    - Watch-outs: - Foreground: Raindrops and streaks cover the entire window surface, obscuring the view and reducing clarity of the scene beyond. - Background: The buildings and vegetation are indistinct due to shallow depth of field and atmospheric haze, making fine details unreadable.
-- **photog84**: Very creative and unique image!! Love the selective focus!📷 ([link](https://www.threads.com/@photog84/post/DgdsAFhl9ZM))
-- **seniorfitgal**:  ([link](https://www.threads.com/@seniorfitgal/post/DgdpilVn2Vn))
-  - Photo: Description: A metal faucet with a Y-shaped spout is mounted on a weathered stone wall, from which water flows into a shallow pool below, surrounded by moss and mineral stains. Photograph read: The image is a close-up, with even lighting that highlights textures and water droplets. The faucet and stone surface are in focus, while the water flow and pool area show natural motion blur and reflections. Photo type: Documentary
-- **sproqitman**:  ([link](https://www.threads.com/@sproqitman/post/Dgdphk0EUgc))
-  - Photo: Description: The photograph shows close-up, overlapping green leaves with numerous water droplets resting on their surfaces, set against a dark, indistinct background. Photograph read: The composition is tightly framed on the leaves, with shallow depth of field blurring the background. Lighting is even and diffused, highlighting the droplets and leaf textures without harsh shadows. Rendering preserves surface detail but lacks sharpness across the entire frame. Photo type: Macro
-- **longlook_photography**:  ([link](https://www.threads.com/@longlook_photography/post/Dgdm-o2IEjR))
-  - Photo: Description: The photograph shows a close-up of a dry, brownish leaf with numerous water droplets resting on its surface, capturing light and revealing the leaf’s veins and texture. Photograph read: The image is composed with the leaf occupying the frame, lit by direct light that creates specular highlights on the droplets. The droplets vary in size and are distributed across the leaf’s surface, with some merging into larger beads. The leaf’s veins are visible but not sharply defined in all areas. The rendering is detailed in the droplets and leaf surface, but lacks uniform sharpness across the entire frame. Photo type: Macro
-- **citizenb**: Wet fur on alpacas grazing at Machu Picchu . ([link](https://www.threads.com/@citizenb/post/DgdmtzmkUss))
-  - Photo: Description: Two alpacas with thick, curly fleece are positioned close together, their heads lowered toward dry grass on the ground, with a rocky background behind them. Photograph read: The image is a close-up shot with natural, even lighting. The alpacas’ faces and fleece are in focus, though the background rocks are slightly out of focus. The rendering preserves texture and detail in the fleece and facial features. Photo type: Portrait
-- **nanceharder81**: I was part of a Scott Kelby Photo Walk that October. ([link](https://www.threads.com/@nanceharder81/post/Dgd5uznEdxV))
-  - _Replying to: Every tile holding its own shine, and the pillars marching …_
-- **bojonvelvet2.0**: Nah a friend was in town we were just down there walking the dog. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dgdkg71kv2v))
-  - _Replying to: Did you go looking for the reflections, or did the puddles …_
 - **annegie1**: We had bougt a new car and on its roof was a window. It started to rain! ([link](https://www.threads.com/@annegie1/post/DgdTp4Ekft0))
-  - _Replying to: (photo reply, no text)_
-- **yarnprincess21**: The maple leaf... then the clover. ([link](https://www.threads.com/@yarnprincess21/post/DgdkhfNliYW))
-  - _Replying to: Two lucky finds in one post - a pink maple leaf beaded all …_
-- **dgriffin980**: About another two hours ([link](https://www.threads.com/@dgriffin980/post/DgdpfzBloI8))
-  - _Replying to: Out in the rain with the camera wrapped up and the hood up …_
-- **photosinnaturebynancy**: Only a couple of days so far ([link](https://www.threads.com/@photosinnaturebynancy/post/Dgdm_d4Eqob))
-  - _Replying to: Even Rudolph is not staying dry - every drop beaded on his …_
-- **deputysec**: The flash of color caught my eye walking past ☺️🫶🏽 ([link](https://www.threads.com/@deputysec/post/DgdvjP9lVE_))
-  - _Replying to: The whole sunset, upside down in a puddle, palms and all. W…_
-- **im_theresa_too**: 28 miles north of me ([link](https://www.threads.com/@im_theresa_too/post/DgdkGaZEr-u))
-  - _Replying to: The stop sign standing in the middle of the flood says it a…_
-- **fallriverpostman**: Feeding....going under and popping up for air. ([link](https://www.threads.com/@fallriverpostman/post/Dgd7xkoAM96))
   - _Replying to: (photo reply, no text)_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
   - Photo: Description: Two orange-capped, trumpet-shaped fungi emerge from a mossy patch and leaf litter on forest floor ground, with one mushroom partially obscured by a leaf. Photograph read: The image is taken from a high angle, with natural, diffuse lighting. The fungi are in focus relative to the background, but the surrounding leaf litter and moss show some softness. No visible lens distortion or chromatic aberration is present. Photo type: Natural
@@ -46,16 +18,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A brightly painted street box featuring a stylized guitar with a heart at its center stands in the foreground, with a wet cobblestone street and illuminated theater signs, including “PARAMOUNT,” visible in the background at night. Photograph read: The image is composed with the painted box on the left and the street scene extending to the right. Lighting is artificial, with neon signs and street lamps casting reflections on the wet pavement. The rendering shows visible texture from paint application on the box and slight reflections on the wet surface. Photo type: Urban street photography
     - Watch-outs: - The painted box’s text “BY HOWIE GREEN” is partially legible but not fully clear due to paint texture and angle. - The wet pavement reflects neon signs, causing some areas to appear overexposed and losing detail in the reflections.
   - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
-- **wakefieldalice**: They're in 2 different places. The pool is near our home in southeastern Arizona and the leaf is in my garden in the central highlands of New Mexico. ([link](https://www.threads.com/@wakefieldalice/post/Dgdr7Pqo1NR))
-  - _Replying to: Two quiet ones - a pool holding the bare branches upside do…_
-- **kidsdrs**: We were on whale watching boat trip. They can only get so close as allowed by the law. ([link](https://www.threads.com/@kidsdrs/post/Dgd2N93GJs8))
-  - _Replying to: It counts, and then some - a whole whale, announced by one …_
 - **achtung_wildwechsel**: With pleasure❣️ ([link](https://www.threads.com/@achtung_wildwechsel/post/DgdH2VmiEnh))
   - Photo: Description: A smiling person with light-colored hair and a dark quilted hat is photographed against a graffiti-covered wall, with strands of hair partially obscuring their face. Photograph read: The image is in black and white, with a shallow depth of field that renders the background graffiti and foreground subject somewhat out of focus. Lighting appears to be natural and frontal, casting soft shadows on the subject’s face. The image has a grainy texture and moderate contrast. Photo type: Portrait
     - Watch-outs: The subject’s face is partially obscured by hair, reducing facial detail visibility. The background graffiti is indistinct due to shallow depth of field and low contrast, limiting readability of text and markings.
   - _Replying to: Rain from every direction and you still got the shot. Thank…_
-- **abnerabel125**: I took this with my phone because it was raining. This was at the Christmas lights at Shore Acres ([link](https://www.threads.com/@abnerabel125/post/Dgd89NZFTBi))
-  - _Replying to: How did the water hold that purple? The fountain, the Chris…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))
@@ -232,9 +198,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (21)
+## Needs Like (22)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- seniorfitgal: Italy. Hiking ([link](https://www.threads.com/@seniorfitgal/post/Dgd-XxjDZer))
 - tiffany.art2020: Exactly! ([link](https://www.threads.com/@tiffany.art2020/post/Dgdnq5fG1C0))
 - dan.farkas: Thanks very much. ([link](https://www.threads.com/@dan.farkas/post/DgdCl9xEZTx))
 - floresgeo_t: You’re welcome. ▓ ([link](https://www.threads.com/@floresgeo_t/post/DgdJI2Zn8nK))

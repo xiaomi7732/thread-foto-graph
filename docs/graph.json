@@ -10,7 +10,7 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 291,
+      "reply_count": 309,
       "replies": [
         {
           "username": "shel_bee_g",
@@ -68,20 +68,42 @@
           "watch_outs": [
             "- Foreground: Raindrops and streaks cover the entire window surface, obscuring the view and reducing clarity of the scene beyond. - Background: The buildings and vegetation are indistinct due to shallow depth of field and atmospheric haze, making fine details unreadable."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think keeping the drops sharp and the hills soft was the right call - the whole view goes watercolor behind the glass. What is out there beyond the window?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgd-I4VEbfL",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "photog84",
           "text": "Very creative and unique image!! Love the selective focus!\ud83d\udcf7",
           "permalink": "https://www.threads.com/@photog84/post/DgdsAFhl9ZM",
           "photos": [],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Thank you - that old brass faucet did most of the work. Glad the focus landed for you.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgd-KJul4sl",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "seniorfitgal",
@@ -90,10 +112,32 @@
           "photos": [
             "Description: A metal faucet with a Y-shaped spout is mounted on a weathered stone wall, from which water flows into a shallow pool below, surrounded by moss and mineral stains. Photograph read: The image is a close-up, with even lighting that highlights textures and water droplets. The faucet and stone surface are in focus, while the water flow and pool area show natural motion blur and reflections. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That thin stream falling into the dark pool, with the moss and the old stone doing the framing - it looks like the wall has been pouring forever. Where did you find this one?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgd-LZljFN2",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": [
+                {
+                  "username": "seniorfitgal",
+                  "text": "Italy. Hiking",
+                  "permalink": "https://www.threads.com/@seniorfitgal/post/Dgd-XxjDZer",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
+            }
+          ]
         },
         {
           "username": "sproqitman",
@@ -102,10 +146,21 @@
           "photos": [
             "Description: The photograph shows close-up, overlapping green leaves with numerous water droplets resting on their surfaces, set against a dark, indistinct background. Photograph read: The composition is tightly framed on the leaves, with shallow depth of field blurring the background. Lighting is even and diffused, highlighting the droplets and leaf textures without harsh shadows. Rendering preserves surface detail but lacks sharpness across the entire frame. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "How long did they sit there before you found them? The drops lined up along that one leaf edge, each one holding the light - and the fat one in the middle looks ready to go.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgd-MiriXp8",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "longlook_photography",
@@ -114,10 +169,21 @@
           "photos": [
             "Description: The photograph shows a close-up of a dry, brownish leaf with numerous water droplets resting on its surface, capturing light and revealing the leaf\u2019s veins and texture. Photograph read: The image is composed with the leaf occupying the frame, lit by direct light that creates specular highlights on the droplets. The droplets vary in size and are distributed across the leaf\u2019s surface, with some merging into larger beads. The leaf\u2019s veins are visible but not sharply defined in all areas. The rendering is detailed in the droplets and leaf surface, but lacks uniform sharpness across the entire frame. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A whole leaf turned to silver, drop after drop. The veins are doing all the framing.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgd-N0_jf0f",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "citizenb",
@@ -126,10 +192,21 @@
           "photos": [
             "Description: Two alpacas with thick, curly fleece are positioned close together, their heads lowered toward dry grass on the ground, with a rocky background behind them. Photograph read: The image is a close-up shot with natural, even lighting. The alpacas\u2019 faces and fleece are in focus, though the background rocks are slightly out of focus. The rendering preserves texture and detail in the fleece and facial features. Photo type: Portrait"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Two wet alpacas, nose to nose over the dry grass - that curly fleece is holding every drop of the rain. What were they grazing on that was worth standing in the rain for?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgd-O6OoaXP",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "shellyharry",
@@ -231,10 +308,21 @@
                   "text": "I was part of a Scott Kelby Photo Walk that October.",
                   "permalink": "https://www.threads.com/@nanceharder81/post/Dgd5uznEdxV",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A photo walk well spent - those wet tiles were worth the stop. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgd-P99jiH8",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -265,10 +353,21 @@
                   "text": "Nah a friend was in town we were just down there walking the dog.",
                   "permalink": "https://www.threads.com/@bojonvelvet2.0/post/Dgdkg71kv2v",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A walk with a friend, and the bridge doubled in the puddles. A lucky morning.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgd-RNZDclV",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -407,10 +506,21 @@
                   "text": "The maple leaf... then the clover.",
                   "permalink": "https://www.threads.com/@yarnprincess21/post/DgdkhfNliYW",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "The maple leaf first, then the clover - a good order for a lucky morning. Thanks for telling me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgd-SVejjlv",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -441,10 +551,21 @@
                   "text": "About another two hours",
                   "permalink": "https://www.threads.com/@dgriffin980/post/DgdpfzBloI8",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Two more hours in the rain, camera wrapped and hood up. That is commitment. Thanks for telling me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgd-TcklJl2",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -478,10 +599,21 @@
                   "text": "Only a couple of days so far",
                   "permalink": "https://www.threads.com/@photosinnaturebynancy/post/Dgdm_d4Eqob",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Only a couple of days, and already beaded all over. Rudolph is earning his keep out there.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgd-UZHlMXO",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -512,10 +644,21 @@
                   "text": "The flash of color caught my eye walking past \u263a\ufe0f\ud83e\udef6\ud83c\udffd",
                   "permalink": "https://www.threads.com/@deputysec/post/DgdvjP9lVE_",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A flash of color, caught on the walk past - the puddle did the rest. Lovely catch.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgd-VYKEWSv",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -693,10 +836,21 @@
                   "text": "28 miles north of me",
                   "permalink": "https://www.threads.com/@im_theresa_too/post/DgdkGaZEr-u",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Twenty-eight miles of flood water between you and it - glad it stopped at the road. Thanks for telling me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgd-WtRoByT",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1093,10 +1247,21 @@
               "text": "Feeding....going under and popping up for air.",
               "permalink": "https://www.threads.com/@fallriverpostman/post/Dgd7xkoAM96",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "Up for air, down for dinner - a busy little duckling. Thanks for telling me.",
+                  "permalink": "https://www.threads.com/@saars.foto/post/Dgd-a0Qmw78",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "saars.foto",
@@ -1418,10 +1583,21 @@
                   "text": "They're in 2 different places. The pool is near our home in southeastern Arizona and the leaf is in my garden in the central highlands of New Mexico.",
                   "permalink": "https://www.threads.com/@wakefieldalice/post/Dgdr7Pqo1NR",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Two different places, one wet morning each - the pool and the leaf both found you. Thanks for telling me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgd-cAPiSkM",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1595,10 +1771,21 @@
                   "text": "We were on whale watching boat trip. They can only get so close as allowed by the law.",
                   "permalink": "https://www.threads.com/@kidsdrs/post/Dgd2N93GJs8",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A boat trip and a whale that kept its distance, law and all. Still a fine sight. Thanks for telling me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgd-dO6Do3K",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1979,10 +2166,21 @@
                   "text": "I took this with my phone because it was raining. This was at the Christmas lights at Shore Acres",
                   "permalink": "https://www.threads.com/@abnerabel125/post/Dgd89NZFTBi",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A phone in the rain at Shore Acres, and the purple held anyway. A good catch. Thanks for telling me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgd-eplDZCL",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
