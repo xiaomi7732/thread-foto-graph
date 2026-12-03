@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (104)
+## Needs Reply (106)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **linda73linda**: Chicken ([link](https://www.threads.com/@linda73linda/post/DgfpQ2XDXAh))
+  - Photo: (photo pending description - will be described on a future run)
 - **smilingjeannie**: A scarlet ibis at the Sylvan Heights Bird Park in Scotland Neck, NC. ([link](https://www.threads.com/@smilingjeannie/post/DgfoTrREYr2))
   - Photo: Description: A bright red bird with a long, curved black beak is perched among green foliage, with a blurred background of trees and leaves. Photograph read: The subject is in focus with natural lighting, but the background is softly blurred. The image has a shallow depth of field, with visible leaf textures in the foreground and midground. Rendering is consistent with a standard digital capture, showing no signs of distortion or color aberration. Photo type: Natural
 - **andresliciosa**: A random lock on Marko-Feingold-Steg, Salzburg, Austria ([link](https://www.threads.com/@andresliciosa/post/DgfmQxcmA25))
@@ -26,6 +28,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That frost-covered scarf and the red frames - you really di…_
 - **bendlesmaid269**: Yes, it was a beautiful frosty morning here, everything looks beautiful when there’s a frost. Deep and crisp and even ([link](https://www.threads.com/@bendlesmaid269/post/DgfmAlMCPjZ))
   - _Replying to: Frosted red berries, still hanging on - I think the cold is…_
+- **meandmywoofers**: In the local woods, never seen so many, the bushes are full of them 🥰 ([link](https://www.threads.com/@meandmywoofers/post/DgfpVV0l-Nh))
+  - _Replying to: Holly doing its December job - those berries against the gl…_
 - **blueeyes_florida_girl**: I live very rural and I am near a National Forest. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmXEykUPn))
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
