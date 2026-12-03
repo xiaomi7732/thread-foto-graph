@@ -397,9 +397,14 @@
                   "text": "I took pretty instantly.",
                   "permalink": "https://www.threads.com/@liverpool_jon/post/DggKfJ2CJUj",
                   "photos": [
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)"
+                    "Description: A cluster of bright red berries is in focus, accompanied by a dry, brown leaf with visible veins and edges, against a blurred background of sky and vegetation. Photograph read: The foreground subject is sharply rendered, with the berries and leaf clearly defined. The background is out of focus, showing a blue sky and indistinct plant stems. Lighting is bright and direct, casting subtle shadows on the berries and leaf. Photo type: Nature macro",
+                    "Description: A cluster of bright red, spherical berries with a single water droplet hanging from the bottom of the central berry, reflecting a distorted view of the surroundings. Photograph read: The image is a close-up with shallow depth of field, showing the berries in sharp focus against a softly blurred background. Lighting is even and diffused, highlighting the glossy surface of the berries and the reflective quality of the droplet. The droplet\u2019s reflection is clear but distorted, showing indistinct shapes. Photo type: Macro",
+                    "Description: A cluster of red berries, covered in a crystalline frost, hangs from a thin, brown branch against a clear blue sky. Photograph read: The image is a close-up with shallow depth of field, focusing on the frosted berries. Lighting is bright and even, highlighting the texture of the ice crystals. The background is uniformly out of focus, and the foreground berries are sharp but not hyper-detailed. Photo type: Macro"
+                  ],
+                  "watch_outs": [
+                    "",
+                    "The droplet\u2019s reflection is distorted and lacks recognizable detail, limiting the interpretability of the reflected scene. The uppermost berry shows a small dark blemish or imperfection, which is not otherwise masked or obscured.",
+                    "- The central berry is partially obscured by ice crystals, reducing surface detail visibility. - Background blur is uniform and does not obscure the subject, but the shallow depth of field limits context."
                   ],
                   "needs_response": true,
                   "action": "reply",
