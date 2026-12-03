@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (110)
+## Needs Reply (111)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgflRHnGqzX))
+  - Photo: (photo pending description - will be described on a future run)
 - **unmitigatedme**:  ([link](https://www.threads.com/@unmitigatedme/post/DgfkpsYkfib))
   - Photo: Description: A small red angel figurine with white wings and a red hat stands next to a red wooden horse decorated with Christmas lights and garland, both resting on a wooden surface. In the background, a blurred Christmas tree with lights is visible. Photograph read: The image has a shallow depth of field, with the angel and horse in focus while the background is softly blurred. Lighting is even and ambient, with no visible shadows or harsh highlights. The rendering is clear on the foreground subjects, with no visible digital artifacts or noise. Photo type: Still life
 - **silmarillioncollector**:  ([link](https://www.threads.com/@silmarillioncollector/post/DgfiDiCCIYA))
