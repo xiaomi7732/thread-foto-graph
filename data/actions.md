@@ -6,9 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (85)
+## Needs Reply (89)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/DgfcNa1EcPe))
+  - Photo: (photo pending description - will be described on a future run)
+- **lluvia3487**:  ([link](https://www.threads.com/@lluvia3487/post/DgfcCYRG6_W))
+  - Photo: (photo pending description - will be described on a future run)
+- **anniemreid**:  ([link](https://www.threads.com/@anniemreid/post/DgfcBppiBOV))
+  - Photo: (photo pending description - will be described on a future run)
+- **amaginings**:  ([link](https://www.threads.com/@amaginings/post/DgfbuzgG4MJ))
+  - Photo: (photo pending description - will be described on a future run)
 - **suz_sharperphotos**:  ([link](https://www.threads.com/@suz_sharperphotos/post/Dgfbq8IEWE6))
   - Photo: Description: The photograph shows a close-up, upward-angled view of a multi-tiered traditional Japanese temple roof, featuring red-painted wooden beams, ornate golden accents, and grey tiled eaves. Photograph read: The composition is dominated by repeating architectural elements, with strong diagonal lines created by the roof’s layers. Lighting is even and diffuse, suggesting an overcast day, with no harsh shadows. The rendering is sharp enough to discern fine details on the wood and tiles, though some areas are partially obscured by a visible netting overlay. Photo type: Architectural
     - Watch-outs: A fine grid-like netting is superimposed over the entire image, obscuring fine details and creating a patterned distortion across all visible surfaces. The netting is most apparent on the lower tiers and beams, where it reduces the clarity of carved ornamentation and structural joinery.

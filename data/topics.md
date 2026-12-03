@@ -6,6 +6,14 @@ _Compact, actionable-first view: only replies still awaiting a response are show
 
 - **Thread** [18117205601130118](https://www.threads.com/@saars.foto/post/DgfZWSboPCi): Red Thursday 🔴 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A festive holiday display featuring red and silver ornaments, greenery, and string lights arranged along a wooden ledge, with large leafy plants in the background and blurred figures of people in the distance. Photograph read: The composition is a shallow depth-of-field shot focusing on the holiday decorations, with the foreground elements sharp and the background softly blurred. Lighting is bright and even, highlighting the reflective surfaces of the ornaments and the texture of the foliage. The rendering is clear in the focused area, with no visible distortion or color aberration. Photo type: Commercial interior
+  - **[NEEDS REPLY]** Reply by medium.gords7:  ([link](https://www.threads.com/@medium.gords7/post/DgfcNa1EcPe))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by lluvia3487:  ([link](https://www.threads.com/@lluvia3487/post/DgfcCYRG6_W))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by anniemreid:  ([link](https://www.threads.com/@anniemreid/post/DgfcBppiBOV))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by amaginings:  ([link](https://www.threads.com/@amaginings/post/DgfbuzgG4MJ))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by suz_sharperphotos:  ([link](https://www.threads.com/@suz_sharperphotos/post/Dgfbq8IEWE6))
     - Photo: Description: The photograph shows a close-up, upward-angled view of a multi-tiered traditional Japanese temple roof, featuring red-painted wooden beams, ornate golden accents, and grey tiled eaves. Photograph read: The composition is dominated by repeating architectural elements, with strong diagonal lines created by the roof’s layers. Lighting is even and diffuse, suggesting an overcast day, with no harsh shadows. The rendering is sharp enough to discern fine details on the wood and tiles, though some areas are partially obscured by a visible netting overlay. Photo type: Architectural
   - **[NEEDS REPLY]** Reply by jh1962bike:  ([link](https://www.threads.com/@jh1962bike/post/Dgfbi63iG_0))
