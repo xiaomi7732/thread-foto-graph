@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (94)
+## Needs Reply (96)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **kaarinanlangat**: My teenage daughter’s favourite artist, Finnish singer-songwriter Behm ❤️. ([link](https://www.threads.com/@kaarinanlangat/post/DgftT6sDUiZ))
@@ -18,10 +18,15 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: - The background is significantly out of focus, obscuring context and depth. - Some leaves exhibit small holes and water droplets, which are visible but not necessarily indicative of a technical flaw.
 - **liverpool_jon**:  ([link](https://www.threads.com/@liverpool_jon/post/DgfsO2dCONC))
   - Photo: Description: A cluster of small, round, red berries with dark, star-shaped calyxes at their tops, some bearing water droplets, is in focus against a softly blurred green and blue background. Photograph read: The image is a close-up with shallow depth of field, focusing on the berries in the foreground; lighting is even and diffused, with no visible shadows or harsh highlights. The background is uniformly out of focus, and the berries show surface texture and moisture. Photo type: Macro
+- **syrjanenmerja**: I picked a huge amount of these redcurrants, then made jam and juice the same way my grandma Hilma used to do centuries ago ([link](https://www.threads.com/@syrjanenmerja/post/DgftqRiAq4o))
+  - _Replying to: A whole bowl of little red lanterns, stems still attached -…_
 - **smilingjeannie**: I had never seen one before. There were at least a dozen in the enclosure. This was a very lucky millisecond. ([link](https://www.threads.com/@smilingjeannie/post/Dgfs95zEZZ5))
   - _Replying to: The green does all the framing and the ibis does all the sh…_
 - **dianelynnturnbull**: This is Pizza-his camp name. He has come from the Dominican Republic to work at camp every summer for 4 years. He'll be back again this year. This was a silent hike we took our camp staff on at Mt. Hood. Despite his inward contemplation of this moment he is very outgoing and loved by all of our campers. ([link](https://www.threads.com/@dianelynnturnbull/post/DgftRwyGEVy))
   - _Replying to: That red shirt is a beacon in all that green - the ferns ne…_
+- **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgftpVPmOXP))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: This is Pizza-his camp name. He has come from the Dominican…_
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **charhedman**: If you saw my post today, you’ll see I’m literally going outside to get wet. There’s nothing but rain in the forecast so might as well use it 😉🌧️ ([link](https://www.threads.com/@charhedman/post/DgfmeDRm5a-))
