@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (108)
+## Needs Reply (109)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **silmarillioncollector**:  ([link](https://www.threads.com/@silmarillioncollector/post/DgfiDiCCIYA))
+  - Photo: (photo pending description - will be described on a future run)
 - **fabienne_journey**: Paris, Gare du Nord. The Eurostar train. ([link](https://www.threads.com/@fabienne_journey/post/Dgfh5etAmgU))
   - Photo: Description: Two red high-speed trains are positioned on adjacent tracks inside a large, arched railway station with a complex metal and glass roof structure. Photograph read: The image exhibits high-contrast color saturation, with the trains and structural elements rendered in vivid tones. The composition is symmetrical, with the trains facing the viewer. Lighting appears to be diffused through the roof, casting even illumination across the scene. The image has a stylized, digitally enhanced appearance with visible grain or texture in certain areas. Photo type: Stylized
     - Watch-outs: The left train’s front emblem is partially obscured by glare and surface texture, reducing legibility. The number “4536” on the right train’s side is partially washed out by specular highlights and surface wear, limiting readability.
