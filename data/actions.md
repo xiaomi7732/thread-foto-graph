@@ -6,15 +6,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (76)
+## Needs Reply (79)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
+- **cbernsteinphoto**:  ([link](https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-))
+  - Photo: (photo pending description - will be described on a future run)
 - **brooks1ante**:  ([link](https://www.threads.com/@brooks1ante/post/DgeAxwakmFC))
   - Photo: Description: A close-up view of a spiderweb adorned with numerous dew droplets, set against a uniformly hazy, pale blue-grey background. Photograph read: The composition is dominated by the web’s radial and spiral threads, with droplets distributed along them. Lighting is diffuse and even, creating soft highlights on the droplets without harsh shadows. The rendering is sharp on the web and droplets, but the background lacks texture or detail. Photo type: Macro
 - **seniorfitgal**: This one I found in Rome ([link](https://www.threads.com/@seniorfitgal/post/Dgd_c9tjdqQ))
   - Photo: Description: A stone fountain features a carved face with flowing, ornate hair, from which water streams into a shallow basin below. The surrounding area includes grass, pavement, and scattered leaves. Photograph read: The image is taken in bright daylight with natural lighting, showing clear textures on the stone and water movement. The composition focuses on the fountain’s face and spout, with the basin and surrounding ground in the foreground. The water’s motion creates slight motion blur. Photo type: Architectural
     - Watch-outs: - Water flow creates motion blur, reducing clarity of the spout’s edges and water’s trajectory. - Surface of the basin shows algae and discoloration, obscuring fine texture details.
   - _Replying to: That thin stream falling into the dark pool, with the moss …_
+- **shellyharry**: It’s a piece of black construction paper! ([link](https://www.threads.com/@shellyharry/post/DgeEGzBjZKk))
+  - _Replying to: The big drops are holding the light like little lenses. Wha…_
 - **annegie1**: We had bougt a new car and on its roof was a window. It started to rain! ([link](https://www.threads.com/@annegie1/post/DgdTp4Ekft0))
   - _Replying to: (photo reply, no text)_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
@@ -28,6 +32,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A smiling person with light-colored hair and a dark quilted hat is photographed against a graffiti-covered wall, with strands of hair partially obscuring their face. Photograph read: The image is in black and white, with a shallow depth of field that renders the background graffiti and foreground subject somewhat out of focus. Lighting appears to be natural and frontal, casting soft shadows on the subject’s face. The image has a grainy texture and moderate contrast. Photo type: Portrait
     - Watch-outs: The subject’s face is partially obscured by hair, reducing facial detail visibility. The background graffiti is indistinct due to shallow depth of field and low contrast, limiting readability of text and markings.
   - _Replying to: Rain from every direction and you still got the shot. Thank…_
+- **abnerabel125**: I’m glad you enjoyed the photo . ([link](https://www.threads.com/@abnerabel125/post/DgeEH-dFa3C))
+  - _Replying to: A phone in the rain at Shore Acres, and the purple held any…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))

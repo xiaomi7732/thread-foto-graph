@@ -10,8 +10,20 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 313,
+      "reply_count": 316,
       "replies": [
+        {
+          "username": "cbernsteinphoto",
+          "text": "",
+          "permalink": "https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "brooks1ante",
           "text": "",
@@ -267,7 +279,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "shellyharry",
+                  "text": "It\u2019s a piece of black construction paper!",
+                  "permalink": "https://www.threads.com/@shellyharry/post/DgeEGzBjZKk",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -2215,7 +2238,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "abnerabel125",
+                          "text": "I\u2019m glad you enjoyed the photo .",
+                          "permalink": "https://www.threads.com/@abnerabel125/post/DgeEH-dFa3C",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
