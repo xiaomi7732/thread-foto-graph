@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **anouc90**:  ([link](https://www.threads.com/@anouc90/post/DggTx4xoFLn))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A small, light-colored dog wearing a red sweater and harness is walking on a path covered with fallen leaves, with green foliage in the background. Photograph read: The image is taken from a slightly elevated angle, with the dog positioned toward the right side of the frame. The foreground leaves are in focus, while the dog and background are somewhat softer. Lighting appears natural and diffused, with no obvious shadows or highlights. The leash leads from the bottom right toward the dog. Photo type: Natural
 - **mikapulk**: At that time, there were Chinese New Year celebrations in Paris. Lanterns were scattered here and there, and this solitary one was hanging from a tree branch—as if it were waiting to be photographed. ([link](https://www.threads.com/@mikapulk/post/DggJyQUESME))
   - _Replying to: Was it just hanging there when you walked by? One red lante…_
 - **coxcarl1**: Just a Random bridge in NE. Came with the flag😎 ([link](https://www.threads.com/@coxcarl1/post/DggOpjzhBaC))
