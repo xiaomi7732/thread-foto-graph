@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (91)
+## Needs Reply (93)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **sir_nicholas_de_mimsy**:  ([link](https://www.threads.com/@sir_nicholas_de_mimsy/post/DgfdnOsgoPk))
+  - Photo: (photo pending description - will be described on a future run)
+- **auerbach_photos**: Full moon and a red lit tree ([link](https://www.threads.com/@auerbach_photos/post/Dgfdi-6lifZ))
+  - Photo: (photo pending description - will be described on a future run)
 - **ritaveeps**: Red train ([link](https://www.threads.com/@ritaveeps/post/DgfdUrcEcCn))
   - Photo: Description: The photograph shows the upper portion of an orange train car with a black roof and windows, set against a bright blue sky with scattered white clouds. Photograph read: The composition is a low-angle shot looking upward, with the train car occupying the lower half of the frame. Lighting is bright daylight, casting clear shadows and highlights on the car’s surface. Rendering is sharp, with visible rivets and window frames, and the sky is detailed with cloud texture. Photo type: Documentary
 - **wendyloveswalking**:  ([link](https://www.threads.com/@wendyloveswalking/post/Dgfc_c9kRkm))
