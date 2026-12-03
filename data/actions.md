@@ -6,7 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (82)
+## Needs Reply (84)
+
+### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **raylehr1783**:  ([link](https://www.threads.com/@raylehr1783/post/DgfZ08jnPL3))
+  - Photo: (photo pending description - will be described on a future run)
+- **craigjacksonimages**:  ([link](https://www.threads.com/@craigjacksonimages/post/DgfZxZjkdeQ))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
 - **nicolasmacpherson**: Thank you so much! Honestly, not as much splash as I was anticipating, though I really didn't want to test the limits of the waterproofing on the camera and lens. 😂 ([link](https://www.threads.com/@nicolasmacpherson/post/DgfXEp-lrBJ))
