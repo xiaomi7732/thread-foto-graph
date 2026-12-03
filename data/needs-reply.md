@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (80)
+## Needs Reply (81)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **ulrike6417**: Auf meinen Terrassentisch! ([link](https://www.threads.com/@ulrike6417/post/DgedaqqkUwu))
@@ -12,6 +12,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **cbernsteinphoto**:  ([link](https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-))
   - Photo: Description: A black-and-white photograph shows the Leaning Tower of Pisa, viewed from a low angle with a puddle in the foreground reflecting part of the tower’s base. The sky is overcast with clouds. Photograph read: The image is rendered in monochrome with high contrast between the tower and sky. The composition uses a low-angle perspective, emphasizing the tower’s tilt. Reflections in the puddle are visible but distorted. The tower’s architectural details are discernible, though not sharply defined. Photo type: Architectural
     - Watch-outs: The reflection in the puddle is distorted and lacks clarity, obscuring fine architectural detail. The tower’s base and lower columns are partially obscured by the puddle’s surface, reducing readability of texture and form.
+- **meijering.jan**: On my way to work, I saw the Achmea Tower (the building you see) captured in a puddle. With an almost empty street and framed in the puddle for the full length, it was too beautiful to walk past. ([link](https://www.threads.com/@meijering.jan/post/Dgega_LCHig))
+  - _Replying to: I think the black and white was the right call - a whole bu…_
 - **annegie1**: We had bougt a new car and on its roof was a window. It started to rain! ([link](https://www.threads.com/@annegie1/post/DgdTp4Ekft0))
   - _Replying to: (photo reply, no text)_
 - **photosinnaturebynancy**: Poor Rudolph. More rain on the way! ([link](https://www.threads.com/@photosinnaturebynancy/post/DgeEjeslFNB))
