@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (91)
+## Needs Reply (93)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **shel_bee_g**:  ([link](https://www.threads.com/@shel_bee_g/post/Dgd5HYBoHhQ))
@@ -39,6 +39,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The whole sunset, upside down in a puddle, palms and all. W…_
 - **im_theresa_too**: 28 miles north of me ([link](https://www.threads.com/@im_theresa_too/post/DgdkGaZEr-u))
   - _Replying to: The stop sign standing in the middle of the flood says it a…_
+- **fallriverpostman**: Feeding....going under and popping up for air. ([link](https://www.threads.com/@fallriverpostman/post/Dgd7xkoAM96))
+  - _Replying to: (photo reply, no text)_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
   - Photo: Description: Two orange-capped, trumpet-shaped fungi emerge from a mossy patch and leaf litter on forest floor ground, with one mushroom partially obscured by a leaf. Photograph read: The image is taken from a high angle, with natural, diffuse lighting. The fungi are in focus relative to the background, but the surrounding leaf litter and moss show some softness. No visible lens distortion or chromatic aberration is present. Photo type: Natural
   - _Replying to: The color does all the work there - hard to walk past. Than…_
@@ -54,6 +56,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A smiling person with light-colored hair and a dark quilted hat is photographed against a graffiti-covered wall, with strands of hair partially obscuring their face. Photograph read: The image is in black and white, with a shallow depth of field that renders the background graffiti and foreground subject somewhat out of focus. Lighting appears to be natural and frontal, casting soft shadows on the subject’s face. The image has a grainy texture and moderate contrast. Photo type: Portrait
     - Watch-outs: The subject’s face is partially obscured by hair, reducing facial detail visibility. The background graffiti is indistinct due to shallow depth of field and low contrast, limiting readability of text and markings.
   - _Replying to: Rain from every direction and you still got the shot. Thank…_
+- **abnerabel125**: I took this with my phone because it was raining. This was at the Christmas lights at Shore Acres ([link](https://www.threads.com/@abnerabel125/post/Dgd89NZFTBi))
+  - _Replying to: How did the water hold that purple? The fountain, the Chris…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))

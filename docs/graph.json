@@ -10,7 +10,7 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 287,
+      "reply_count": 289,
       "replies": [
         {
           "username": "shel_bee_g",
@@ -1067,6 +1067,16 @@
           "hidden": false,
           "replies": [
             {
+              "username": "fallriverpostman",
+              "text": "Feeding....going under and popping up for air.",
+              "permalink": "https://www.threads.com/@fallriverpostman/post/Dgd7xkoAM96",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            },
+            {
               "username": "saars.foto",
               "text": "Straight at the camera with a drop hanging off its beak - that stare is doing all the work. Was it coming toward you, or just drifting past?",
               "permalink": "https://www.threads.com/@saars.foto/post/DgdHfFAmAqQ",
@@ -1941,7 +1951,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "abnerabel125",
+                  "text": "I took this with my phone because it was raining. This was at the Christmas lights at Shore Acres",
+                  "permalink": "https://www.threads.com/@abnerabel125/post/Dgd89NZFTBi",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
