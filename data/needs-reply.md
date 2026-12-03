@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **virginie.bqtbdt**:  ([link](https://www.threads.com/@virginie.bqtbdt/post/DggDb_tDADw))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A small spider with a bright red abdomen and dark cephalothorax is perched on a thin, light-colored plant stem against a uniformly green background. Photograph read: The spider is in focus, with visible legs and body details, and the stem shows surface texture. Lighting is even and natural, with no obvious shadows or overexposure. The background is uniformly out of focus, creating a smooth green bokeh. Photo type: Macro
 - **sokolalene**:  ([link](https://www.threads.com/@sokolalene/post/DggDBlgDe7i))
   - Photo: Description: The image shows a close-up of a stained glass window composed of red and translucent white or silver-colored glass panes, separated by black lead lines, arranged in a repeating diamond pattern. Photograph read: The composition is a uniform grid of diamond-shaped panels, with alternating red and translucent sections. Lighting appears even across the surface, with no visible shadows or directional highlights. The glass surfaces show slight surface texture and minor imperfections, but no significant distortion or aberration. Photo type: Stained Glass
 - **greghillman11**: A cover I did for Vivien ([link](https://www.threads.com/@greghillman11/post/DggBf7akzDO))
