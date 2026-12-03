@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18117205601130118",
-      "label": "photograph, visible, photo, read",
+      "label": "photograph, photo, visible, read",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -1950,7 +1950,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, visible, photo, read",
+      "label": "photograph, photo, visible, read",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -1962,7 +1962,7 @@
         "Description: A group of people walks along a gravel path near the water, with puddles reflecting the Golden Gate Bridge and sky; a white building with a red roof stands to the left, and the bridge\u2019s red towers loom in the background. Photograph read: The image has a muted color palette with soft, even lighting. Reflections in the puddles are clear, but the overall image lacks sharpness, with visible softness in the foreground and midground. The composition is framed with the bridge and building as background elements, and the path leads toward them. Photo type: Landscape",
         "Description: A man in a blue hooded rain jacket stands in the rain, holding a folded black umbrella and a white garment with red and black logos. The background is out of focus with blurred signage. Photograph read: The subject is in sharp focus, with visible raindrops on his jacket and the umbrella. Lighting is diffuse, likely from overcast conditions. The background is softly blurred, with bokeh from out-of-focus lights or signs. The image has no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Portrait"
       ],
-      "reply_count": 11,
+      "reply_count": 13,
       "replies": [
         {
           "username": "momentofsubjectiveaesthetics",
@@ -2030,10 +2030,21 @@
               "text": "Thank you so much! Honestly, not as much splash as I was anticipating, though I really didn't want to test the limits of the waterproofing on the camera and lens. \ud83d\ude02",
               "permalink": "https://www.threads.com/@nicolasmacpherson/post/DgfXEp-lrBJ",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "Thanks for sharing the story behind it - the photo still has all the splash it needs.",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DggHqDulOg-",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -2051,10 +2062,21 @@
               "text": "Yaay! Thank you! I took this photo in a sculpture garage where I used to live. When my oldest was a baby I used to take a lot of early morning walks and I always took my camera with me, just in case.",
               "permalink": "https://www.threads.com/@my_tiny_kingdom/post/DgfCmPiBe26",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "That sounds like a lovely way to start the day. Thanks for sharing the story behind it.",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DggHrSBn1YF",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -2082,7 +2104,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, visible, photo, read",
+      "label": "photograph, photo, visible, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -6229,7 +6251,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, visible, photo, read",
+      "label": "photograph, photo, visible, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -6401,7 +6423,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, visible, photo, read",
+      "label": "photograph, photo, visible, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",

@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (114)
+## Needs Reply (112)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **virginie.bqtbdt**:  ([link](https://www.threads.com/@virginie.bqtbdt/post/DggDb_tDADw))
@@ -72,12 +72,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
 - **2killamockingbird**: It really is a pleasure 🙏 ([link](https://www.threads.com/@2killamockingbird/post/DgffDcJgD6Y))
   - _Replying to: A tree you can wear is the best kind of Christmas dressing.…_
-
-### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
-- **nicolasmacpherson**: Thank you so much! Honestly, not as much splash as I was anticipating, though I really didn't want to test the limits of the waterproofing on the camera and lens. 😂 ([link](https://www.threads.com/@nicolasmacpherson/post/DgfXEp-lrBJ))
-  - _Replying to: @nicolasmacpherson Slide two of the Wet Wednesday favorites…_
-- **my_tiny_kingdom**: Yaay! Thank you! I took this photo in a sculpture garage where I used to live. When my oldest was a baby I used to take a lot of early morning walks and I always took my camera with me, just in case. ([link](https://www.threads.com/@my_tiny_kingdom/post/DgfCmPiBe26))
-  - _Replying to: @my_tiny_kingdom The middle slide of the Wet Wednesday favo…_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **ulrike6417**: Auf meinen Terrassentisch! ([link](https://www.threads.com/@ulrike6417/post/DgedaqqkUwu))
