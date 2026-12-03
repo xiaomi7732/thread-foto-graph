@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **brooks1ante**:  ([link](https://www.threads.com/@brooks1ante/post/DgeAxwakmFC))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up view of a spiderweb adorned with numerous dew droplets, set against a uniformly hazy, pale blue-grey background. Photograph read: The composition is dominated by the web’s radial and spiral threads, with droplets distributed along them. Lighting is diffuse and even, creating soft highlights on the droplets without harsh shadows. The rendering is sharp on the web and droplets, but the background lacks texture or detail. Photo type: Macro
 - **seniorfitgal**: This one I found in Rome ([link](https://www.threads.com/@seniorfitgal/post/Dgd_c9tjdqQ))
   - Photo: Description: A stone fountain features a carved face with flowing, ornate hair, from which water streams into a shallow basin below. The surrounding area includes grass, pavement, and scattered leaves. Photograph read: The image is taken in bright daylight with natural lighting, showing clear textures on the stone and water movement. The composition focuses on the fountain’s face and spout, with the basin and surrounding ground in the foreground. The water’s motion creates slight motion blur. Photo type: Architectural
     - Watch-outs: - Water flow creates motion blur, reducing clarity of the spout’s edges and water’s trajectory. - Surface of the basin shows algae and discoloration, obscuring fine texture details.
