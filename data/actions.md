@@ -25,7 +25,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **dianelynnturnbull**: This is Pizza-his camp name. He has come from the Dominican Republic to work at camp every summer for 4 years. He'll be back again this year. This was a silent hike we took our camp staff on at Mt. Hood. Despite his inward contemplation of this moment he is very outgoing and loved by all of our campers. ([link](https://www.threads.com/@dianelynnturnbull/post/DgftRwyGEVy))
   - _Replying to: That red shirt is a beacon in all that green - the ferns ne…_
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgftpVPmOXP))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Two people stand on a wooden platform outdoors; one, wearing a yellow shirt and denim shorts, holds a blue compound bow, while the other, in a red cap and light blue shirt, stands close, appearing to assist or observe. Photograph read: The image is taken in bright daylight with natural outdoor lighting. The subjects are in focus, though the background shows soft depth-of-field blur. The composition is casual, with the subjects positioned centrally, and the ground and surrounding vegetation are visible. Photo type: Casual outdoor snapshot
   - _Replying to: This is Pizza-his camp name. He has come from the Dominican…_
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
