@@ -4,30 +4,23 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (91)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **ritaveeps**: Red train ([link](https://www.threads.com/@ritaveeps/post/DgfdUrcEcCn))
+  - Photo: (photo pending description - will be described on a future run)
+- **wendyloveswalking**:  ([link](https://www.threads.com/@wendyloveswalking/post/Dgfc_c9kRkm))
+  - Photo: (photo pending description - will be described on a future run)
 - **charhedman**:  ([link](https://www.threads.com/@charhedman/post/DgfchETmyhF))
   - Photo: Description: A pair of black rubber boots rests on a bed of vibrant red maple leaves, viewed from a top-down perspective. Photograph read: The composition is centered on the boots and leaves, with even, diffused lighting that highlights the texture and color of the leaves. The rendering is sharp enough to discern leaf veins and boot surface details, with no visible motion blur or chromatic aberration. Photo type: Still life
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
-- **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/DgfcNa1EcPe))
-  - Photo: Description: A close-up shot of a red heart-shaped Christmas ornament with a wire snowflake design, hanging from a string on a decorated evergreen tree with colorful lights. Photograph read: The image is brightly lit with saturated colors, featuring bokeh from out-of-focus lights and a shallow depth of field. The ornament is in focus, but surrounding branches and lights are blurred or overexposed. Photo type: Portrait
-    - Watch-outs: - The background lights, particularly the yellow and red bulbs, are overexposed, causing loss of detail and creating bright, indistinct discs. - The tree branches surrounding the ornament are blurred and indistinct, reducing context and depth clarity.
-- **lluvia3487**:  ([link](https://www.threads.com/@lluvia3487/post/DgfcCYRG6_W))
-  - Photo: Description: The photograph captures a sunset sky with vivid orange and pink hues transitioning into a darker purple above, silhouetted against low-rise buildings and industrial structures in the foreground. Photograph read: The sky dominates the frame with a horizontal gradient of color, while the foreground consists of dark, indistinct building outlines and a single balloon-like object suspended in the air. Lighting is atmospheric, with no direct illumination on foreground elements. Rendering appears flat, with no visible texture or depth cues beyond silhouette. Photo type: Aerial landscape
-- **anniemreid**:  ([link](https://www.threads.com/@anniemreid/post/DgfcBppiBOV))
-  - Photo: Description: A dense bush of bright red flowers with green leaves dominates the foreground, set against a clear blue sky; to the left, a tree with white blossoms is partially visible. Photograph read: The image is taken from a low angle, with direct sunlight illuminating the red flowers and casting some shadows. The sky is a uniform, saturated blue with no clouds. The foliage and flowers are in focus, though some areas show slight softness. Photo type: Natural
-- **amaginings**:  ([link](https://www.threads.com/@amaginings/post/DgfbuzgG4MJ))
-  - Photo: Description: A long, reddish-brown stone wall with engraved text reading “The Museum of Contemporary Art” runs diagonally across the frame, adjacent to a paved walkway with geometric tile patterns. In the background, a tall, modern high-rise building with repeating window patterns rises against a partly cloudy sky. Photograph read: The image is taken at an oblique angle, emphasizing the wall’s length and texture. Lighting is diffuse, casting soft shadows and avoiding harsh contrast. The wall’s surface and engraved text are visible, though not sharply defined. The pavement shows clear tile patterns, and distant elements like bicycles and a traffic sign are discernible but not in focus. Photo type: Architectural
-- **suz_sharperphotos**:  ([link](https://www.threads.com/@suz_sharperphotos/post/Dgfbq8IEWE6))
-  - Photo: Description: The photograph shows a close-up, upward-angled view of a multi-tiered traditional Japanese temple roof, featuring red-painted wooden beams, ornate golden accents, and grey tiled eaves. Photograph read: The composition is dominated by repeating architectural elements, with strong diagonal lines created by the roof’s layers. Lighting is even and diffuse, suggesting an overcast day, with no harsh shadows. The rendering is sharp enough to discern fine details on the wood and tiles, though some areas are partially obscured by a visible netting overlay. Photo type: Architectural
-    - Watch-outs: A fine grid-like netting is superimposed over the entire image, obscuring fine details and creating a patterned distortion across all visible surfaces. The netting is most apparent on the lower tiers and beams, where it reduces the clarity of carved ornamentation and structural joinery.
-- **jh1962bike**:  ([link](https://www.threads.com/@jh1962bike/post/Dgfbi63iG_0))
-  - Photo: Description: A circular red traffic sign with a white geometric bear symbol and a horizontal white bar, mounted above a rectangular white sign with a black bicycle icon and the word "frei". The background is out of focus with blurred green and brown tones. Photograph read: The image is a close-up shot with shallow depth of field, keeping the signs in focus while the background is blurred. Lighting is even and diffuse, with no visible shadows or highlights. The signs are rendered clearly, with no visible distortion or color aberration. Photo type: Portrait
-    - Watch-outs: The circular sign has visible screw heads and minor surface wear, but these do not obscure readability. The rectangular sign shows slight surface discoloration and a small crack near the top edge, which may affect perceived clarity.
-- **paulsparks85**:  ([link](https://www.threads.com/@paulsparks85/post/DgfbTLViHWj))
-  - Photo: Description: A solitary navigational marker stands in the water under a vividly colored sunset sky, with the horizon dividing the fiery orange sky from the reflective sea surface. Photograph read: The composition is horizontally oriented, with the marker centered on the horizon line. The sky exhibits strong, saturated orange and red gradients, while the water shows gentle ripples reflecting the sky’s hues. The image has a uniform color cast and lacks visible depth-of-field effects or sharpness variations. Photo type: Aesthetic landscape
+- **lluvia3487**: Actually, it was a sunrise! 😊 Everything was already there, including the little balloon. I was just lucky enough to capture that beautiful moment. ([link](https://www.threads.com/@lluvia3487/post/DgfdRbAm5Au))
+  - _Replying to: That whole sky going red over the rooftops is a proper end-…_
+- **anniemreid**: It was in the summer. At their peak. ([link](https://www.threads.com/@anniemreid/post/DgfdU1ZCEAk))
+  - _Replying to: How red can one bush get? That wall of blooms against the b…_
+- **2killamockingbird**: I visited a a historical place for Christmas and they dress up dressed dummies as Christmas trees... ([link](https://www.threads.com/@2killamockingbird/post/Dgfc1oLAAHd))
+  - _Replying to: A dress that is also a Christmas tree - the red bow ties th…_
 - **perrywlamarche**: It was definitely coming down. ☔️ ([link](https://www.threads.com/@perrywlamarche/post/DgfcXk7m0yt))
   - _Replying to: (photo reply, no text)_
 
