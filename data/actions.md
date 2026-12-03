@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (90)
+## Needs Reply (91)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **shel_bee_g**:  ([link](https://www.threads.com/@shel_bee_g/post/Dgd5HYBoHhQ))
@@ -25,6 +25,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a close-up of a dry, brownish leaf with numerous water droplets resting on its surface, capturing light and revealing the leaf’s veins and texture. Photograph read: The image is composed with the leaf occupying the frame, lit by direct light that creates specular highlights on the droplets. The droplets vary in size and are distributed across the leaf’s surface, with some merging into larger beads. The leaf’s veins are visible but not sharply defined in all areas. The rendering is detailed in the droplets and leaf surface, but lacks uniform sharpness across the entire frame. Photo type: Macro
 - **citizenb**: Wet fur on alpacas grazing at Machu Picchu . ([link](https://www.threads.com/@citizenb/post/DgdmtzmkUss))
   - Photo: Description: Two alpacas with thick, curly fleece are positioned close together, their heads lowered toward dry grass on the ground, with a rocky background behind them. Photograph read: The image is a close-up shot with natural, even lighting. The alpacas’ faces and fleece are in focus, though the background rocks are slightly out of focus. The rendering preserves texture and detail in the fleece and facial features. Photo type: Portrait
+- **nanceharder81**: I was part of a Scott Kelby Photo Walk that October. ([link](https://www.threads.com/@nanceharder81/post/Dgd5uznEdxV))
+  - _Replying to: Every tile holding its own shine, and the pillars marching …_
 - **bojonvelvet2.0**: Nah a friend was in town we were just down there walking the dog. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dgdkg71kv2v))
   - _Replying to: Did you go looking for the reflections, or did the puddles …_
 - **annegie1**: We had bougt a new car and on its roof was a window. It started to rain! ([link](https://www.threads.com/@annegie1/post/DgdTp4Ekft0))
