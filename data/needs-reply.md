@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (101)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **dmoi2encore**:  ([link](https://www.threads.com/@dmoi2encore/post/Dgf1z8AmMzZ))
@@ -33,6 +33,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Slimbridge sounds like a place worth the trip. Thanks for s…_
 - **fabienne_journey**: I was waiting to get on the train. ([link](https://www.threads.com/@fabienne_journey/post/DgfwO8rDTze))
   - _Replying to: Two red noses facing you down the platform - that symmetry …_
+- **newblueday**: New Bedford, Massachusetts ([link](https://www.threads.com/@newblueday/post/Dgf2wnumBiY))
+  - _Replying to: The rope, the chipped paint, the name in red - this one fee…_
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **charhedman**: If you saw my post today, you’ll see I’m literally going outside to get wet. There’s nothing but rain in the forecast so might as well use it 😉🌧️ ([link](https://www.threads.com/@charhedman/post/DgfmeDRm5a-))
