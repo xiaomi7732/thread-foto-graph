@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (88)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
 - **fabienne_journey**: Again not good enough ([link](https://www.threads.com/@fabienne_journey/post/Dgep8qjjahz))
@@ -48,6 +48,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rain from every direction and you still got the shot. Thank…_
 - **abnerabel125**: I’m glad you enjoyed the photo . ([link](https://www.threads.com/@abnerabel125/post/DgeEH-dFa3C))
   - _Replying to: A phone in the rain at Shore Acres, and the purple held any…_
+- **gayepietrocola**: It stopped halfway up our driveway but everyone across the street was not so lucky. So many ruined cars and ground levels of their homes. It was a nightmare. ([link](https://www.threads.com/@gayepietrocola/post/DgfPSxFljJr))
+  - _Replying to: That is a lot of water for a Thanksgiving street, and the c…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
   - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
 - **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))
