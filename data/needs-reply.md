@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (85)
+## Needs Reply (86)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgeOTKeDP_Z))
@@ -14,6 +14,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: The reflection in the puddle is distorted and lacks clarity, obscuring fine architectural detail. The tower’s base and lower columns are partially obscured by the puddle’s surface, reducing readability of texture and form.
 - **brooks1ante**:  ([link](https://www.threads.com/@brooks1ante/post/DgeAxwakmFC))
   - Photo: Description: A close-up view of a spiderweb adorned with numerous dew droplets, set against a uniformly hazy, pale blue-grey background. Photograph read: The composition is dominated by the web’s radial and spiral threads, with droplets distributed along them. Lighting is diffuse and even, creating soft highlights on the droplets without harsh shadows. The rendering is sharp on the web and droplets, but the background lacks texture or detail. Photo type: Macro
+- **shel_bee_g**: 5-10 minutes ([link](https://www.threads.com/@shel_bee_g/post/DgeSjdplGhy))
+  - _Replying to: Every leaf in there is holding its own little pool, and the…_
 - **newporton17**: I thought the geyser looked like a caricature I’d seen of Hope before his TV shows. ([link](https://www.threads.com/@newporton17/post/DgeJt5lALLB))
   - _Replying to: Is Bob Hope the geyser's name, or the joke? Either way, tha…_
 - **seniorfitgal**: This one I found in Rome ([link](https://www.threads.com/@seniorfitgal/post/Dgd_c9tjdqQ))
