@@ -354,6 +354,8 @@ _Compact, actionable-first view: only replies still awaiting a response are show
       - Reply by abnerabel125: I found them that way on my walk . ([link](https://www.threads.com/@abnerabel125/post/Dgbs3nMmyPQ))
         - Reply by saars.foto: A walk that pays off in shells. Thanks for sharing it. ([link](https://www.threads.com/@saars.foto/post/Dgb0k4wkbcL))
           - **[NEEDS LIKE]** Reply by abnerabel125: You’re welcome ([link](https://www.threads.com/@abnerabel125/post/Dgc8qF8G76i))
+  - **[NEEDS REPLY]** Reply by the.quiet.lifeeee:  ([link](https://www.threads.com/@the.quiet.lifeeee/post/DgbOK0eknfI))
+    - Photo: (photo pending description - will be described on a future run)
   - Reply by cherylmorgan55:  ([link](https://www.threads.com/@cherylmorgan55/post/DgbHVo7CUqE))
     - Photo: Description: The photograph shows a long, narrow aisle flanked by rows of dark wooden pews, with a highly decorative, patterned floor extending into the distance. The floor features intricate red and cream tilework with symmetrical motifs, including floral and geometric designs. Photograph read: The image is taken from a low angle looking down the aisle, emphasizing the perspective of the floor pattern. Lighting is directional, casting strong shadows from the pews and creating high contrast between illuminated and shaded areas. The rendering is clear, with no visible distortion or motion blur. Photo type: Architectural
     - Reply by saars.foto: Red and cream, knot after knot, all the way down the hall - and the choir stalls standing guard on both sides. Where is this one? ([link](https://www.threads.com/@saars.foto/post/DgbabCOjtPc))
