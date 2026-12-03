@@ -6,13 +6,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (91)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
-- **shel_bee_g**:  ([link](https://www.threads.com/@shel_bee_g/post/Dgd5HYBoHhQ))
-  - Photo: Description: A close-up view of dense green foliage with numerous water droplets resting on the leaves and stems, showing varied leaf shapes and some discoloration. Photograph read: The image is composed of overlapping leaves and stems, with diffuse, even lighting that highlights the water droplets. Rendering is consistent with a standard digital capture, showing no visible signs of motion blur, lens distortion, or chromatic aberration. Photo type: Natural
-- **newporton17**: Bob Hope ([link](https://www.threads.com/@newporton17/post/DgdtsekGc2F))
-  - Photo: Description: A geyser erupts vigorously, releasing a dense plume of white steam into a clear blue sky, with a barren, rocky, and wet ground surface in the foreground. Photograph read: The image is taken in bright daylight with high contrast between the white steam and the deep blue sky. The steam plume dominates the center, with visible texture and volume. The foreground terrain is detailed but appears slightly washed out in some areas. No signs of motion blur or focus issues are evident. Photo type: Natural landscape
 - **photog84**: Here’s mine. iPhone 14 Pro Max. Droplet & Rain ([link](https://www.threads.com/@photog84/post/Dgdsmbgl10N))
   - Photo: Description: The image shows a view through a rain-splattered window, with blurred buildings and greenery visible in the background under an overcast sky. Photograph read: The composition is dominated by the foreground raindrops, which obscure the view. Lighting is diffuse and flat, with no strong directional highlights. The background is out of focus, and the image lacks sharpness across the entire frame. Photo type: Unclear
     - Watch-outs: - Foreground: Raindrops and streaks cover the entire window surface, obscuring the view and reducing clarity of the scene beyond. - Background: The buildings and vegetation are indistinct due to shallow depth of field and atmospheric haze, making fine details unreadable.
