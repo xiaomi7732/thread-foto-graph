@@ -6,14 +6,30 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (96)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **andresliciosa**: A random lock on Marko-Feingold-Steg, Salzburg, Austria ([link](https://www.threads.com/@andresliciosa/post/DgfmQxcmA25))
+  - Photo: (photo pending description - will be described on a future run)
+- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgfmISLgNK1))
+  - Photo: (photo pending description - will be described on a future run)
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgflRHnGqzX))
   - Photo: Description: A man with a beard and blonde hair, wearing sunglasses and a red shirt, is seated among dense green foliage, holding a small object in his hands. Photograph read: The image is taken from a slightly low angle, with foreground foliage partially obscuring the subject. Lighting appears natural and diffused, with some bright highlights on leaves. The image has a shallow depth of field, causing some background foliage to be out of focus. Photo type: Natural
     - Watch-outs: Foreground foliage partially obscures the subject’s face and hands. The subject’s hands are slightly out of focus, reducing detail visibility.
+- **silmarillioncollector**: I saw it at a wetland nature reserve, WWT Slimbridge. ([link](https://www.threads.com/@silmarillioncollector/post/DgfmZssiJfY))
+  - _Replying to: That tangle of red stems reads like someone scribbled acros…_
+- **bendlesmaid269**: Yes, it was a beautiful frosty morning here, everything looks beautiful when there’s a frost. Deep and crisp and even ([link](https://www.threads.com/@bendlesmaid269/post/DgfmAlMCPjZ))
+  - _Replying to: Frosted red berries, still hanging on - I think the cold is…_
+- **blueeyes_florida_girl**: I live very rural and I am near a National Forest. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmXEykUPn))
+  - _Replying to: You were not kidding about that red sky - the whole treelin…_
+- **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
+  - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **simonwildn**: Not against glass. Taken outside in a light breeze. ([link](https://www.threads.com/@simonwildn/post/Dgfl9efAhfM))
   - _Replying to: Maple leaves doing their best stained glass - that red agai…_
+- **nicolasmacpherson**: I honestly don't know! I was in New York State taking photos of a nearby waterfall when I spotted it on their lawn, it did have a historic plate on it, so I assume it still runs. ([link](https://www.threads.com/@nicolasmacpherson/post/DgfmiiZlgvN))
+  - _Replying to: I think the rust and peeling paint only make that red bette…_
+- **charhedman**: If you saw my post today, you’ll see I’m literally going outside to get wet. There’s nothing but rain in the forecast so might as well use it 😉🌧️ ([link](https://www.threads.com/@charhedman/post/DgfmeDRm5a-))
+  - _Replying to: Sometimes the shot finds you while you are just trying to s…_
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
 - **amaginings**: the wall ([link](https://www.threads.com/@amaginings/post/Dgfl3ypGx4Y))
