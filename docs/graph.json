@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18117205601130118",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -17,7 +17,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@suz_sharperphotos/post/Dgfbq8IEWE6",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows a close-up, upward-angled view of a multi-tiered traditional Japanese temple roof, featuring red-painted wooden beams, ornate golden accents, and grey tiled eaves. Photograph read: The composition is dominated by repeating architectural elements, with strong diagonal lines created by the roof\u2019s layers. Lighting is even and diffuse, suggesting an overcast day, with no harsh shadows. The rendering is sharp enough to discern fine details on the wood and tiles, though some areas are partially obscured by a visible netting overlay. Photo type: Architectural"
+          ],
+          "watch_outs": [
+            "A fine grid-like netting is superimposed over the entire image, obscuring fine details and creating a patterned distortion across all visible surfaces. The netting is most apparent on the lower tiers and beams, where it reduces the clarity of carved ornamentation and structural joinery."
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +32,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@jh1962bike/post/Dgfbi63iG_0",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A circular red traffic sign with a white geometric bear symbol and a horizontal white bar, mounted above a rectangular white sign with a black bicycle icon and the word \"frei\". The background is out of focus with blurred green and brown tones. Photograph read: The image is a close-up shot with shallow depth of field, keeping the signs in focus while the background is blurred. Lighting is even and diffuse, with no visible shadows or highlights. The signs are rendered clearly, with no visible distortion or color aberration. Photo type: Portrait"
+          ],
+          "watch_outs": [
+            "The circular sign has visible screw heads and minor surface wear, but these do not obscure readability. The rectangular sign shows slight surface discoloration and a small crack near the top edge, which may affect perceived clarity."
           ],
           "needs_response": true,
           "action": "reply",
@@ -41,7 +47,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@paulsparks85/post/DgfbTLViHWj",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A solitary navigational marker stands in the water under a vividly colored sunset sky, with the horizon dividing the fiery orange sky from the reflective sea surface. Photograph read: The composition is horizontally oriented, with the marker centered on the horizon line. The sky exhibits strong, saturated orange and red gradients, while the water shows gentle ripples reflecting the sky\u2019s hues. The image has a uniform color cast and lacks visible depth-of-field effects or sharpness variations. Photo type: Aesthetic landscape"
           ],
           "needs_response": true,
           "action": "reply",
@@ -206,7 +212,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -338,7 +344,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -4485,7 +4491,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -4657,7 +4663,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
