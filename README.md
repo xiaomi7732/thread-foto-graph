@@ -305,7 +305,9 @@ https://ai.google.dev/gemini-api/docs/models for current model IDs.
 
 ## Running on a schedule (Windows Task Scheduler)
 
-`run_daily.ps1` runs the pipeline and commits/pushes any changes.
+`run_daily.ps1` first publishes the collected graph using cached descriptions
+and pending-photo markers, then runs image recognition and publishes enriched
+output. Recognition failures do not undo the first publication.
 
 1. Open Task Scheduler → **Create Task…**
 2. **General**: name it `Thread Foto Graph`, run whether user is logged on or not.
@@ -408,11 +410,15 @@ requires a clean checkout.
   existing unavailable semantics and are cached with provenance.
 - `MAX_VISION_REQUESTS_PER_RUN` counts Gemini POST attempts, including retries
   (default 1400). `MAX_LOCAL_VISION_REQUESTS_PER_RUN` separately counts local
-  attempts (default 200). Exhausting one budget does not consume the other.
-  These are provisional operational limits, not benchmark results.
+  attempts only when explicitly configured: unset/blank means unlimited,
+  a positive number opts into a cap, and 0 disables local attempts. Remove or
+  blank an existing `200` setting to use the unlimited default. Local-only
+  inference has no cloud pacing delay; memory safeguards, deadlines, and
+  failure cooldowns still apply. Gemini fallback retains its cap and pacing.
 - `VISION_RUN_TIMEOUT_SECONDS` defaults to 2700s and bounds new vision work
   and retry waits. Requests already in flight can finish within their
-  connect/read timeouts. The Linux wrapper adds a 3000s hard backstop
+  connect/read timeouts. The Linux wrapper shares a 3000s hard-backstop budget
+  between graph collection, the first publication, and vision using a monotonic deadline
   (`PIPELINE_TIMEOUT_SECONDS`, supplied in the process environment), and the
   sample systemd service has a 55-minute limit.
 - New cache entries contain `description`, `provider` (`ollama` or `gemini`),
@@ -470,12 +476,26 @@ Publishing uses the checked-out branch's upstream, **not hard-coded main**.
 Choose the branch deliberately; keep deployment testing on the feature
 branch. The wrapper requires a clean checkout, rejects pre-existing unpushed
 commits, fast-forwards before processing, and stages only generated outputs.
-A pipeline failure does not publish. Push rejection gets bounded fetch/rebase
-recovery; conflicting outputs abort the rebase and retain the local commit
-and cache for manual recovery. Never force-push to resolve such failures.
-Each Git command, including credential-helper time, has a 120s limit
+After collection, the wrapper publishes the graph immediately, using cached
+descriptions and explicit pending markers for new photos. It then recognizes
+photos from the same private `cache/graph-snapshot.json` collection and publishes
+the enriched graph. Staged publishers do not re-fetch during enrichment; the
+next scheduled run collects newer activity. Direct, non-staged `src.main` runs
+retain their re-fetch passes. The snapshot can contain signed
+media URLs: keep it private and never commit it.
+A collection failure publishes nothing; a vision failure leaves the initial
+graph available. Each stage commits only changed output and gets two push
+attempts with bounded fetch/rebase recovery. An unresolved initial graph push
+failure stops before recognition. If the remote changed generated files during
+either stage, or changed pipeline code/dependencies, stop before rebasing so
+enrichment cannot overwrite/mix newer output or switch pipeline revisions.
+Other rebase conflicts abort and retain the local commit and cache
+for manual recovery. Never force-push to resolve such failures.
+Each Git command, including credential-helper time, has a 110s limit
 (`GIT_TIMEOUT_SECONDS` in the process environment) and a 5s termination grace
-period. If interrupted Git recovery cannot abort cleanly, inspect `git status`
+period. The default keeps both publication/recovery stages within the installed
+6000s continuous-service stop bound; excessive timeout overrides are rejected.
+If interrupted Git recovery cannot abort cleanly, inspect `git status`
 and resolve any rebase or lock before retrying; do not delete recovery state
 or force-push blindly. The service's 55-minute limit bounds the complete run.
 
@@ -595,8 +615,14 @@ notifications. A stopped service still requires manual recovery.
 Continuous mode stops on enabled-provider authentication/configuration errors,
 even if fallback could work. Default daily mode retains its existing behavior.
 Threads collection/token-refresh transients get five retries with bounded
-backoff and valid Retry-After deadlines. Unknown errors, corrupt private state,
-lock contention, and Git failures stop visibly; they do not count as quiet.
+backoff and valid Retry-After deadlines. A preflight Git fetch that cannot
+resolve its host or proxy retries automatically with 30s exponential backoff,
+capped at 15 minutes, until DNS recovers or the service is stopped. This is safe
+before any collection or local commit, and lets the user service survive boot
+before networking is ready. Authentication/keyring errors, dirty or unpushed
+checkouts, and failures after a local commit still require manual recovery.
+Unknown errors, corrupt private state, lock contention, and other Git failures
+stop visibly; they do not count as quiet.
 Protected mornings never shorten failure backoff or provider cooldowns.
 Meta body throttling codes 4, 17, and 613 are handled using the
 [Graph error guide](https://developers.facebook.com/docs/graph-api/guides/error-handling/)
@@ -674,9 +700,9 @@ systemctl --user stop thread-foto-graph-continuous.service
 Stopping during a wait is prompt; stopping during a cycle waits for that
 bounded cycle to finish without interrupting rendering, commit, push, or
 rebase. `KillMode=mixed` and a 6000s service stop timeout allow this. The runner
-validates `21 * (GIT_TIMEOUT_SECONDS + 5) + PIPELINE_TIMEOUT_SECONDS + 60`
-against that limit (5685s with defaults), covering Git commands, kill graces,
-the pipeline, and recovery sleeps. Larger timeout overrides are rejected.
+validates `25 * (GIT_TIMEOUT_SECONDS + 5) + PIPELINE_TIMEOUT_SECONDS + 71`
+against that limit (5946s with defaults), covering Git commands, both pipeline
+kill graces, recovery sleeps, and timer handoff. Larger overrides are rejected.
 Shutdown/reboot may therefore wait for an active cycle; it is not a hang.
 
 A foreground Ctrl-C, forced kill, or power loss can interrupt child processes.

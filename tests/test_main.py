@@ -1,5 +1,7 @@
 import copy
 import os
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -42,7 +44,7 @@ class MainIterationTests(unittest.TestCase):
         ) = self.mocks
         self.describe.return_value = (0, False, 0, 0, 0)
         self.enterContext(patch.object(main.photo_styles, "load_styles", return_value={}))
-        self.enterContext(patch.dict(os.environ, {"PHOTO_STYLES_PUBLISHER": "1"}))
+        self.enterContext(patch.dict(os.environ, {"PHOTO_STYLES_PUBLISHER": "1", "PIPELINE_RUN_ID": "test-run"}))
         self.export_styles = self.enterContext(patch.object(main.photo_styles, "write_styles"))
 
     def stop_patches(self):
@@ -127,6 +129,62 @@ class MainIterationTests(unittest.TestCase):
         states = [call.kwargs["state"] for call in self.describe.call_args_list]
         self.assertTrue(all(state is states[0] for state in states))
 
+    def test_staged_daily_enrichment_does_not_replace_the_published_collection(self):
+        with tempfile.TemporaryDirectory() as directory, patch.object(
+            main, "SNAPSHOT_PATH", Path(directory) / "snapshot.json",
+        ):
+            self.assertEqual(main.main("graph"), 0)
+            self.collect.reset_mock()
+            self.describe.reset_mock()
+            self.assertEqual(main.main("vision"), 0)
+        self.collect.assert_not_called()
+        self.assertEqual(self.describe.call_count, 2)
+        self.assertEqual(self.build_graph.call_args.args[0], self.threads)
+
+    def test_graph_cli_can_import_malformed_vision_settings_but_validation_rejects_them(self):
+        script = """
+import runpy
+import sys
+from unittest.mock import Mock
+from src import cache, config, continuous, photo_styles, threads_client, topic_graph, vision
+cache.load_cache = lambda: {}
+photo_styles.load_styles = lambda: {}
+photo_styles.write_styles = Mock()
+topic_graph.build_topic_graph = lambda threads: {"nodes": [], "edges": []}
+threads_client.collect_threads_with_replies = lambda *args: [
+    {"id": "photo", "media_type": "IMAGE", "media_url": "https://example.invalid/photo"}
+]
+continuous.atomic_json = Mock()
+vision.fetch_image = Mock(side_effect=AssertionError("Graph stage attempted inference"))
+sys.argv = ["src.main", "--stage", "graph"]
+try:
+    runpy.run_module("src.main", run_name="__main__")
+except SystemExit as exc:
+    assert exc.code == 0
+vision.fetch_image.assert_not_called()
+try:
+    config.validate_vision()
+except ValueError:
+    pass
+else:
+    raise AssertionError("Malformed vision configuration was accepted")
+"""
+        invalid = {name: "not-a-number" for name in (
+            "VISION_RUN_TIMEOUT_SECONDS", "MAX_LOCAL_VISION_REQUESTS_PER_RUN",
+            "MAX_VISION_REQUESTS_PER_RUN", "OLLAMA_CONNECT_TIMEOUT_SECONDS",
+            "OLLAMA_READ_TIMEOUT_SECONDS", "OLLAMA_NUM_CTX",
+            "OLLAMA_MIN_AVAILABLE_MEMORY_MIB",
+        )}
+        result = subprocess.run(
+            [sys.executable, "-c", script],
+            cwd=Path(main.__file__).resolve().parent.parent,
+            env={**os.environ, **invalid, "THREADS_ACCESS_TOKEN": "fixture",
+                 "THREADS_USERNAME": "owner", "CONTINUOUS_CYCLE_ID": "",
+                 "PIPELINE_RUN_ID": "cli-test"},
+            capture_output=True, text=True, timeout=30,
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
 
 class ContinuousMainTests(unittest.TestCase):
     def setUp(self):
@@ -134,16 +192,18 @@ class ContinuousMainTests(unittest.TestCase):
         self.root = Path(self.directory)
         self.status = self.root / "cache" / "continuous-cycle.json"
         self.enterContext(patch.dict(os.environ, {"CONTINUOUS_CYCLE_ID": "current"}))
-        self.enterContext(patch.dict(os.environ, {"PHOTO_STYLES_PUBLISHER": "1"}))
+        self.enterContext(patch.dict(os.environ, {"PHOTO_STYLES_PUBLISHER": "1", "PIPELINE_RUN_ID": "test-run"}))
         self.enterContext(patch.multiple(
             main.config, THREADS_ACCESS_TOKEN="private", THREADS_USERNAME="owner",
             VISION_PROVIDER="ollama", MAX_ITERATIONS=3,
         ))
         self.enterContext(patch.object(continuous, "STATUS_PATH", self.status))
+        self.enterContext(patch.object(main, "SNAPSHOT_PATH", self.root / "cache" / "graph-snapshot.json"))
         hashes = continuous.live_hashes
         self.enterContext(patch.object(continuous, "live_hashes", side_effect=lambda: hashes(self.root)))
         self.enterContext(patch.object(main, "VisionRetry", side_effect=lambda: VisionRetry(self.root / "cache" / "retry.json")))
-        self.enterContext(patch.object(main, "load_cache", return_value={}))
+        self.cache = {}
+        self.enterContext(patch.object(main, "load_cache", return_value=self.cache))
         self.enterContext(patch.object(main, "save_cache"))
         self.enterContext(patch.object(main.photo_styles, "STYLE_PATH", self.root / "data" / "photo-styles.json"))
         paths = {
@@ -172,6 +232,118 @@ class ContinuousMainTests(unittest.TestCase):
         (self.root / "data" / "history" / "extra-day.md").write_text("snapshot")
         self.assertEqual(main.main(), 0)
         self.assertFalse(self.record()["live_changed"])
+
+    def test_graph_stage_renders_cached_and_pending_nested_photos_without_vision(self):
+        self.cache["cached"] = "A mountain landscape."
+        self.collect.return_value = [{
+            "id": "root", "text": "A mountain", "replies": [{
+                "id": "reply", "username": "other", "media_type": "IMAGE",
+                "media_url": "https://example.com/new.jpg", "replies": [{
+                    "id": "cached", "username": "other", "media_type": "IMAGE",
+                    "media_url": "https://example.com/cached.jpg",
+                }],
+            }],
+        }]
+        with patch.object(main.vision, "fetch_image") as fetch, patch.object(
+            main.vision, "describe_local",
+        ) as local:
+            self.assertEqual(main.main("graph"), 0)
+            fetch.assert_not_called()
+            local.assert_not_called()
+        text = (self.root / "data" / "needs-reply.md").read_text(encoding="utf-8")
+        self.assertIn("A mountain landscape.", text)
+        self.assertIn("photo pending", text)
+        self.assertTrue(main.SNAPSHOT_PATH.exists())
+        self.assertFalse(self.status.exists())
+
+    def test_cached_watch_outs_render_identically_in_both_stages(self):
+        self.cache["photo"] = (
+            "Description: A mountain.\nPhoto type: Landscape.\nWatch-outs: Clipped sky."
+        )
+        self.collect.return_value = [{
+            "id": "root", "text": "Mountain", "replies": [{
+                "id": "photo", "username": "other", "media_type": "IMAGE",
+                "media_url": "https://example.com/cached.jpg",
+            }],
+        }]
+        self.assertEqual(main.main("graph"), 0)
+        initial = continuous.live_hashes()
+        self.assertEqual(main.main("vision"), 0)
+        self.assertEqual(continuous.live_hashes(), initial)
+        self.assertIn(
+            "Clipped sky.",
+            (self.root / "docs" / "graph.json").read_text(encoding="utf-8"),
+        )
+
+    def test_collection_time_counts_toward_the_vision_deadline(self):
+        self.collect.return_value = [{
+            "id": "root", "media_type": "IMAGE", "media_url": "https://example.com/new.jpg",
+        }]
+        with patch.object(main.config, "VISION_RUN_TIMEOUT_SECONDS", 20), patch.object(
+            main.time, "monotonic", return_value=100,
+        ):
+            self.assertEqual(main.main("graph"), 0)
+        with patch.object(main.time, "monotonic", return_value=200), patch.object(
+            main.vision, "fetch_image",
+        ) as fetch:
+            self.assertEqual(main.main("vision"), 0)
+            fetch.assert_not_called()
+        self.assertTrue(self.record()["eligible_unattempted"])
+
+    def test_invalid_vision_timeout_does_not_block_initial_graph_output(self):
+        for duration in (float("nan"), float("inf"), -1, 0):
+            with self.subTest(duration=duration), patch.object(
+                main.config, "VISION_RUN_TIMEOUT_SECONDS", duration,
+            ):
+                self.assertEqual(main.main("graph"), 0)
+                self.assertTrue((self.root / "docs" / "graph.json").exists())
+                self.assertEqual(main.main("vision"), 78)
+
+    def test_snapshot_write_failure_does_not_dirty_generated_output(self):
+        with patch.object(main.continuous, "atomic_json", side_effect=OSError), patch.object(
+            main.topic_graph, "build_topic_graph",
+        ) as render:
+            self.assertEqual(main.main("graph"), 1)
+            render.assert_not_called()
+        self.assertFalse((self.root / "docs" / "graph.json").exists())
+
+    def test_vision_stage_reuses_collected_snapshot_and_preserves_graph_activity(self):
+        self.collect.return_value = [{
+            "id": "root", "text": "Mountain", "media_type": "IMAGE",
+            "media_url": "https://example.com/new.jpg", "replies": [],
+        }]
+        self.assertEqual(main.main("graph"), 0)
+        with patch.object(main.vision, "fetch_image", return_value=("image/jpeg", "encoded")), \
+             patch.object(main.vision.LocalMemoryGuard, "ready", return_value=True), \
+             patch.object(main.vision, "describe_local", return_value="A mountain landscape."):
+            self.assertEqual(main.main("vision"), 0)
+        self.collect.assert_called_once()
+        self.assertTrue(self.record()["live_changed"])
+        self.assertFalse(main.SNAPSHOT_PATH.exists())
+        self.assertIn(
+            "A mountain landscape.",
+            (self.root / "docs" / "graph.json").read_text(encoding="utf-8"),
+        )
+
+    def test_vision_stage_rejects_snapshot_from_another_cycle_before_inference(self):
+        self.assertEqual(main.main("graph"), 0)
+        with patch.dict(os.environ, {"CONTINUOUS_CYCLE_ID": "different"}), \
+             patch.object(main.vision, "describe_images") as describe:
+            self.assertEqual(main.main("vision"), 1)
+            describe.assert_not_called()
+        self.collect.assert_called_once()
+
+    def test_staged_cli_requires_a_run_identity_and_rejects_other_runs(self):
+        with patch.dict(os.environ, {"PIPELINE_RUN_ID": ""}):
+            self.assertEqual(main.main("graph"), 78)
+            self.assertEqual(main.main("vision"), 78)
+        self.collect.assert_not_called()
+        self.assertEqual(main.main("graph"), 0)
+        with patch.dict(os.environ, {"PIPELINE_RUN_ID": "different"}), patch.object(
+            main.vision, "fetch_image",
+        ) as fetch:
+            self.assertEqual(main.main("vision"), 1)
+            fetch.assert_not_called()
 
     def test_canonical_shuffled_inputs_produce_identical_live_bytes(self):
         threads = [

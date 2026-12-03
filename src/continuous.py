@@ -189,12 +189,14 @@ class Cadence:
 
 
 def validate_limits() -> float:
-    git = finite_seconds(os.environ.get("GIT_TIMEOUT_SECONDS", "120"))
+    git = finite_seconds(os.environ.get("GIT_TIMEOUT_SECONDS", "110"))
     pipeline = finite_seconds(os.environ.get("PIPELINE_TIMEOUT_SECONDS", "3000"))
     if git is None or pipeline is None or git <= 0 or pipeline <= 0:
         raise ValueError("Timeouts must be finite and positive")
-    # 8 preflight + 3 staging/commit + 9 push/recovery + 1 abort; all kill graces.
-    bound = 21 * (git + 5) + pipeline + 30 + 30
+    # 7 preflight + 6 staging/commit + 4 pushes + 8 recovery.
+    # A failed rebase's abort replaces the last push. Include both retry sleeps.
+    # Both stages share a monotonic deadline; allow both kill graces and handoff.
+    bound = 25 * (git + 5) + pipeline + 60 + 10 + 1
     if bound > STOP_TIMEOUT:
         raise ValueError("Cycle timeout overrides exceed the 6000s service stop bound")
     return bound
@@ -210,6 +212,7 @@ def supervise(root: Path = ROOT, *, clock=time.monotonic, wall_clock=None, waite
         previous[sig] = signal.signal(sig, lambda *_: stop.set())
     cadence = Cadence()
     failures = 0
+    dns_failures = 0
     path = root / "cache" / "continuous-cycle.json"
     try:
         try:
@@ -238,6 +241,14 @@ def supervise(root: Path = ROOT, *, clock=time.monotonic, wall_clock=None, waite
             if code == 78:
                 return code
             if code == 75:
+                if record.get("reason") == "git_dns":
+                    dns_failures += 1
+                    delay = min(30 * 2 ** min(dns_failures - 1, 5), 900)
+                    print(f"Git DNS retry {dns_failures} in {delay:.1f}s", flush=True)
+                    if wait(delay):
+                        break
+                    continue
+                dns_failures = 0
                 failures += 1
                 if failures > 5:
                     print("Threads retry limit reached; manual restart required.", flush=True)
@@ -252,6 +263,7 @@ def supervise(root: Path = ROOT, *, clock=time.monotonic, wall_clock=None, waite
                 print(f"Threads retry {failures}/5 in {delay:.1f}s", flush=True)
             else:
                 failures = 0
+                dns_failures = 0
                 wall_now = utcnow()
                 protected = protected_morning(wall_now)
                 interval = cadence.succeeded(record, protected=protected)
@@ -271,6 +283,21 @@ def supervise(root: Path = ROOT, *, clock=time.monotonic, wall_clock=None, waite
 
 
 def main() -> int:
+    if len(sys.argv) == 3 and sys.argv[1] in ("pipeline-deadline", "pipeline-remaining"):
+        value = finite_seconds(sys.argv[2])
+        if value is None or value <= 0:
+            return 78
+        if sys.argv[1] == "pipeline-deadline":
+            print(f"{time.monotonic() + value:.6f}")
+        else:
+            remaining = value - time.monotonic()
+            if remaining < 0.001:
+                return 124
+            print(f"{remaining:.6f}")
+        return 0
+    if len(sys.argv) == 2 and sys.argv[1] == "git-dns-failure":
+        write_status(75, "git_dns")
+        return 0
     if len(sys.argv) == 3 and sys.argv[1] == "validate-status":
         try:
             code = int(sys.argv[2])

@@ -745,11 +745,14 @@ def describe_local(image_data: tuple[str, str], deadline: float) -> str:
 
 @dataclass
 class VisionRun:
-    """Provider budgets and breakers shared by every batch in one run."""
+    """Provider budgets and breakers shared by every batch in one run.
+
+    A None local budget allows unlimited attempts, subject to safety guards.
+    """
 
     provider: str = field(default_factory=lambda: config.VISION_PROVIDER)
     gemini_budget: int = field(default_factory=lambda: config.MAX_VISION_REQUESTS_PER_RUN)
-    local_budget: int = field(default_factory=lambda: config.MAX_LOCAL_VISION_REQUESTS_PER_RUN)
+    local_budget: int | None = field(default_factory=lambda: config.MAX_LOCAL_VISION_REQUESTS_PER_RUN)
     deadline: float = field(default_factory=lambda: time.monotonic() + config.VISION_RUN_TIMEOUT_SECONDS)
     gemini_requests: int = 0
     local_requests: int = 0
@@ -787,7 +790,8 @@ class VisionRun:
         if not self.media_ready(media_id) or self.cooling("image_host"):
             return False
         local = (
-            self.provider in {"auto", "ollama"} and self.local_budget > 0
+            self.provider in {"auto", "ollama"}
+            and (self.local_budget is None or self.local_budget > 0)
             and not self.cooling("ollama") and not self.memory_deferred
         )
         gemini = (
@@ -853,7 +857,7 @@ class VisionRun:
     def can_local(self) -> bool:
         return (
             self.provider in {"auto", "ollama"} and not self.local_disabled and not self.cooling("ollama")
-            and self.local_requests < self.local_budget
+            and (self.local_budget is None or self.local_requests < self.local_budget)
         )
 
     def can_gemini(self) -> bool:

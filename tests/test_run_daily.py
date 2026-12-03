@@ -87,6 +87,7 @@ class LinuxRunnerTests(unittest.TestCase):
         self.identity(self.repo)
         self.git("init", "--bare", str(self.remote))
         self.write("run_daily.sh", (ROOT / "run_daily.sh").read_text(encoding="utf-8"))
+        self.write("src/continuous.py", (ROOT / "src" / "continuous.py").read_text(encoding="utf-8"))
         self.write(".gitignore", "cache/\n.venv/\ntest-bin/\n__pycache__/\n")
         self.write(".gitattributes", "*.sh text eol=lf\n")
         for path in (
@@ -104,21 +105,37 @@ class LinuxRunnerTests(unittest.TestCase):
         self.write("test-bin/timeout", '#!/usr/bin/env bash\nshift 3\nexec "$@"\n')
         self.write("test-bin/sleep", "#!/usr/bin/env bash\nexit 0\n")
         self.write(".venv/bin/python", """#!/usr/bin/env bash
+if [[ "$2" == src.continuous ]]; then exec "$TEST_REAL_PYTHON" "$@"; fi
 printf 'retained' > cache/media_cache.json
+stage=${5:-all}
 if [[ -n "${TEST_REQUIRE_STYLES_CAPABILITY:-}" && "${PHOTO_STYLES_PUBLISHER:-}" != 1 ]]; then
   exit 42
 fi
 if [[ -n "${TEST_PIPELINE_FAIL:-}" ]]; then exit 7; fi
-if [[ -n "${TEST_OTHER:-}" ]]; then
-  printf 'remote change' > "$TEST_OTHER/data/needs-reply.md"
-  git -C "$TEST_OTHER" add data/needs-reply.md
+if [[ -n "${TEST_VISION_FAIL:-}" && "$stage" == vision ]]; then exit 7; fi
+if [[ -n "${TEST_OTHER:-}" && "$stage" == "${TEST_OTHER_STAGE:-vision}" ]]; then
+  other_path=data/needs-reply.md
+  if [[ -n "${TEST_OTHER_UNRELATED:-}" ]]; then other_path=README.md; fi
+  if [[ -n "${TEST_OTHER_PIPELINE:-}" ]]; then
+    other_path=src/main.py
+    mkdir -p "$TEST_OTHER/src"
+  fi
+  printf 'remote change' > "$TEST_OTHER/$other_path"
+  git -C "$TEST_OTHER" add "$other_path"
   git -C "$TEST_OTHER" commit -m 'Concurrent output'
   git -C "$TEST_OTHER" push origin main
 fi
-if [[ -n "${TEST_CHANGE:-}" ]]; then
+if [[ -n "${TEST_GRAPH_CHANGE:-}" && "$stage" == graph ]]; then
+  printf '%s' "$TEST_GRAPH_CHANGE" > data/needs-reply.md
+fi
+if [[ -n "${TEST_CHECK_GRAPH_PUSH:-}" && "$stage" == vision ]]; then
+  published=$(git show origin/main:data/needs-reply.md)
+  [[ "$published" == "$TEST_GRAPH_CHANGE" ]] || exit 43
+fi
+if [[ -n "${TEST_CHANGE:-}" && "$stage" != graph ]]; then
   printf '%s' "$TEST_CHANGE" > data/needs-reply.md
 fi
-if [[ -n "${TEST_STYLES:-}" ]]; then
+if [[ -n "${TEST_STYLES:-}" && "$stage" != graph ]]; then
   printf '%s' "$TEST_STYLES" > data/photo-styles.json
 fi
 """)
@@ -143,7 +160,7 @@ fi
     def run_script(self, *args, **env):
         return subprocess.run(
             [BASH, "-c", 'export PATH="$PWD/test-bin:$PATH"; exec bash ./run_daily.sh "$@"', "--", *args],
-            cwd=self.repo, env={**os.environ, **env},
+            cwd=self.repo, env={**os.environ, "TEST_REAL_PYTHON": sys.executable, **env},
             capture_output=True, text=True, timeout=30,
         )
 
@@ -186,6 +203,24 @@ fi
         self.assertEqual(self.git("rev-parse", "origin/main").stdout.strip(), self.head())
         self.assertTrue((self.repo / "cache/media_cache.json").exists())
 
+    def test_graph_is_pushed_before_vision_and_enrichment_is_pushed_again(self):
+        result = self.run_script(
+            "--publish", TEST_GRAPH_CHANGE="pending graph", TEST_CHANGE="enriched graph",
+            TEST_CHECK_GRAPH_PUSH="1",
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(self.git("rev-list", "--count", f"{self.baseline}..HEAD").stdout.strip(), "2")
+        self.assertEqual(self.git("show", "origin/main:data/needs-reply.md").stdout, "enriched graph")
+
+    def test_vision_failure_keeps_the_already_published_graph(self):
+        result = self.run_script(
+            "--publish", TEST_GRAPH_CHANGE="pending graph", TEST_VISION_FAIL="1",
+        )
+        self.assertEqual(result.returncode, 7, result.stdout + result.stderr)
+        self.assertEqual(self.git("show", "origin/main:data/needs-reply.md").stdout, "pending graph")
+        self.assertEqual(self.git("rev-list", "--count", f"{self.baseline}..HEAD").stdout.strip(), "1")
+        self.assertEqual(self.git("status", "--porcelain").stdout, "")
+
     def test_style_only_change_is_published_without_the_private_cache(self):
         result = self.run_script(
             "--publish", TEST_STYLES='{"version":1,"styles":{"photo":"Macro"}}',
@@ -198,10 +233,16 @@ fi
 
     @unittest.skipUnless(os.name == "nt" and (shutil.which("pwsh") or shutil.which("powershell")),
                          "Windows PowerShell is required")
-    def test_windows_publisher_commits_style_only_changes_without_the_private_cache(self):
+    def test_windows_publisher_uses_upstream_not_push_default_for_style_updates(self):
         source = (ROOT / "run_daily.ps1").read_text(encoding="utf-8")
-        publish = "git add" + source.split("\ngit add", 1)[1]
-        self.write("publish.ps1", '$ErrorActionPreference = "Stop"\nSet-Location $PSScriptRoot\n' + publish)
+        publish = source.split("function Publish-Outputs {\n", 1)[1].split("\n}\n", 1)[0]
+        self.write("publish.ps1", '$ErrorActionPreference = "Stop"\nSet-Location $PSScriptRoot\n'
+                   '$remote = "origin"\n$remoteRef = "refs/heads/main"\n' + publish)
+        other_remote = self.root / "other.git"
+        self.git("init", "--bare", str(other_remote))
+        self.git("remote", "add", "elsewhere", str(other_remote))
+        self.git("config", "remote.pushDefault", "elsewhere")
+        self.git("config", "push.default", "current")
         updated = '{"version":1,"styles":{"photo":"Landscape"}}'
         self.write("data/photo-styles.json", updated)
         self.write("cache/media_cache.json", "private cache")
@@ -216,6 +257,82 @@ fi
         )
         changed = self.git("diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD").stdout.splitlines()
         self.assertEqual(changed, ["data/photo-styles.json"])
+        self.assertEqual(self.git(
+            "--git-dir", str(other_remote), "for-each-ref", "--format=%(refname)", "refs/heads",
+        ).stdout, "")
+
+    @unittest.skipUnless(os.name == "nt" and (shutil.which("pwsh") or shutil.which("powershell")),
+                         "Windows PowerShell is required")
+    def test_windows_publisher_refuses_pre_staged_unrelated_content(self):
+        script = self.write("run_daily.ps1", (ROOT / "run_daily.ps1").read_text(encoding="utf-8"))
+        self.write("private.txt", "unrelated staged content")
+        self.git("add", "private.txt")
+        result = subprocess.run(
+            [shutil.which("pwsh") or shutil.which("powershell"),
+             "-NoProfile", "-NonInteractive", "-File", str(script)],
+            cwd=self.repo, capture_output=True, text=True, timeout=30,
+        )
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("pre-staged", result.stdout + result.stderr)
+        self.assertEqual(self.head(), self.baseline)
+        self.assertFalse((self.repo / "cache/media_cache.json").exists())
+
+    @unittest.skipUnless(os.name == "nt" and (shutil.which("pwsh") or shutil.which("powershell")),
+                         "Windows PowerShell is required")
+    def test_windows_publisher_lock_blocks_overlapping_runs_before_collection(self):
+        self.write("run_daily.ps1", (ROOT / "run_daily.ps1").read_text(encoding="utf-8"))
+        (self.repo / "cache").mkdir()
+        script = self.write("hold-lock.ps1", r"""
+$ErrorActionPreference = "Stop"
+$held = [IO.File]::Open((Join-Path $PSScriptRoot "cache\pipeline.lock"),
+    [IO.FileMode]::OpenOrCreate, [IO.FileAccess]::ReadWrite, [IO.FileShare]::None)
+try { & (Join-Path $PSScriptRoot "run_daily.ps1") } finally { $held.Dispose() }
+""")
+        result = subprocess.run(
+            [shutil.which("pwsh") or shutil.which("powershell"),
+             "-NoProfile", "-NonInteractive", "-File", str(script)],
+            cwd=self.repo, capture_output=True, text=True, timeout=30,
+        )
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("pipeline.lock", result.stdout + result.stderr)
+        self.assertEqual(self.head(), self.baseline)
+        self.assertFalse((self.repo / "cache/media_cache.json").exists())
+
+    @unittest.skipUnless(os.name == "nt" and (shutil.which("pwsh") or shutil.which("powershell")),
+                         "Windows PowerShell is required")
+    def test_windows_publisher_refuses_an_unpublished_graph_commit(self):
+        script = self.write("run_daily.ps1", (ROOT / "run_daily.ps1").read_text(encoding="utf-8"))
+        self.write("data/needs-reply.md", "unpublished pending graph")
+        self.git("add", "data/needs-reply.md")
+        self.git("commit", "-m", "Unpublished graph")
+        unpublished = self.head()
+        result = subprocess.run(
+            [shutil.which("pwsh") or shutil.which("powershell"),
+             "-NoProfile", "-NonInteractive", "-File", str(script)],
+            cwd=self.repo, capture_output=True, text=True, timeout=30,
+        )
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("Unpushed commits", result.stdout + result.stderr)
+        self.assertEqual(self.head(), unpublished)
+        self.assertEqual(self.git("rev-parse", "origin/main").stdout.strip(), self.baseline)
+        self.assertFalse((self.repo / "cache/media_cache.json").exists())
+
+    def test_hosted_cleanup_removes_private_snapshots_but_preserves_persistent_cache(self):
+        workflow = (ROOT / ".github" / "workflows" / "thread-foto-graph.yml").read_text(encoding="utf-8")
+        cleanup = workflow.split("      - name: Remove private transient graph snapshot\n", 1)[1]
+        command = cleanup.split("        run: ", 1)[1].splitlines()[0]
+        self.write("cache/graph-snapshot.json", "private signed URLs")
+        self.write("cache/graph-snapshot.tmp", "partial private collection")
+        self.write("cache/media_cache.json", "retained descriptions")
+        self.write("cache/token_store.json", "retained token fixture")
+        result = subprocess.run(
+            [BASH, "-ec", command], cwd=self.repo, capture_output=True, text=True, timeout=10,
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertFalse((self.repo / "cache/graph-snapshot.json").exists())
+        self.assertFalse((self.repo / "cache/graph-snapshot.tmp").exists())
+        self.assertEqual((self.repo / "cache/media_cache.json").read_text(), "retained descriptions")
+        self.assertEqual((self.repo / "cache/token_store.json").read_text(), "retained token fixture")
 
     def test_rejected_push_retains_commit_and_refuses_another_pipeline_run(self):
         hook = self.remote / "hooks" / "pre-receive"
@@ -230,16 +347,128 @@ fi
         self.assertNotEqual(again.returncode, 0)
         self.assertIn("Unpushed commits", again.stderr)
 
-    def test_generated_file_conflict_aborts_rebase_and_retains_our_commit(self):
+    def test_generated_file_conflict_retains_our_commit_without_rebasing(self):
         other = self.root / "other"
         self.git("clone", "--branch", "main", str(self.remote), str(other))
         self.identity(other)
         result = self.run_script("--publish", TEST_CHANGE="our output", TEST_OTHER=str(other))
         self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
-        self.assertIn("Conflicting remote changes", result.stderr)
+        self.assertIn("Concurrent generated output", result.stderr)
         self.assertEqual((self.repo / "data/needs-reply.md").read_text(), "our output")
         self.assertFalse((self.repo / ".git/rebase-merge").exists())
         self.assertEqual(self.git("rev-list", "--count", "origin/main..HEAD").stdout.strip(), "1")
+
+    def test_graph_push_recovers_from_a_nonconflicting_remote_update_before_vision(self):
+        other = self.root / "other"
+        self.git("clone", "--branch", "main", str(self.remote), str(other))
+        self.identity(other)
+        result = self.run_script(
+            "--publish", TEST_GRAPH_CHANGE="pending graph", TEST_CHANGE="enriched graph",
+            TEST_CHECK_GRAPH_PUSH="1", TEST_OTHER=str(other), TEST_OTHER_STAGE="graph",
+            TEST_OTHER_UNRELATED="1",
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(self.git("show", "origin/main:data/needs-reply.md").stdout, "enriched graph")
+        self.assertEqual(self.git("show", "origin/main:README.md").stdout, "remote change")
+
+    def test_graph_push_does_not_switch_pipeline_code_before_enrichment(self):
+        other = self.root / "other"
+        self.git("clone", "--branch", "main", str(self.remote), str(other))
+        self.identity(other)
+        result = self.run_script(
+            "--publish", TEST_GRAPH_CHANGE="pending graph", TEST_CHANGE="enriched graph",
+            TEST_OTHER=str(other), TEST_OTHER_STAGE="graph", TEST_OTHER_PIPELINE="1",
+        )
+        self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("pipeline code changed", result.stderr)
+        self.assertEqual(self.git("show", "origin/main:data/needs-reply.md").stdout, "")
+        self.assertEqual((self.repo / "data/needs-reply.md").read_text(), "pending graph")
+        self.assertEqual(self.git("rev-list", "--count", "origin/main..HEAD").stdout.strip(), "1")
+
+    def test_graph_recovery_does_not_overwrite_concurrent_generated_outputs(self):
+        other = self.root / "other"
+        self.git("clone", "--branch", "main", str(self.remote), str(other))
+        self.identity(other)
+        # A concurrent publisher changes a file that our initial graph leaves untouched.
+        self.write("test-bin/git", """#!/usr/bin/env bash
+if [[ "$1" == push && ! -f cache/concurrent-push ]]; then
+  printf yes > cache/concurrent-push
+  printf 'new remote likes' > "$TEST_OTHER/data/needs-like.md"
+  "$TEST_REAL_GIT" -C "$TEST_OTHER" add data/needs-like.md
+  "$TEST_REAL_GIT" -C "$TEST_OTHER" commit -m 'Concurrent likes'
+  "$TEST_REAL_GIT" -C "$TEST_OTHER" push origin main
+fi
+exec "$TEST_REAL_GIT" "$@"
+""")
+        result = self.run_script(
+            "--publish", TEST_GRAPH_CHANGE="pending graph", TEST_OTHER=str(other),
+            TEST_OTHER_STAGE="unused", TEST_REAL_GIT=shutil.which("git"),
+        )
+        self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("Concurrent generated output", result.stderr)
+        self.assertEqual(self.git("show", "origin/main:data/needs-like.md").stdout, "new remote likes")
+        self.assertEqual(self.git("rev-list", "--count", "origin/main..HEAD").stdout.strip(), "1")
+
+    def test_deleted_upstream_is_not_recreated_by_publishing(self):
+        # Leave the local tracking ref stale, as a default non-pruning fetch would.
+        self.git("--git-dir", str(self.remote), "update-ref", "-d", "refs/heads/main")
+        result = self.run_script("--publish", TEST_GRAPH_CHANGE="new graph")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual(self.head(), self.baseline)
+        self.assertFalse((self.repo / "cache/media_cache.json").exists())
+        self.assertEqual(self.git(
+            "--git-dir", str(self.remote), "for-each-ref", "--format=%(refname)", "refs/heads",
+        ).stdout, "")
+
+    def test_unchanged_initial_graph_does_not_allow_mixed_remote_and_vision_outputs(self):
+        other = self.root / "other"
+        self.git("clone", "--branch", "main", str(self.remote), str(other))
+        self.identity(other)
+        self.write("test-bin/git", """#!/usr/bin/env bash
+if [[ "$1" == push && ! -f cache/concurrent-push ]]; then
+  printf yes > cache/concurrent-push
+  printf 'new remote likes' > "$TEST_OTHER/data/needs-like.md"
+  "$TEST_REAL_GIT" -C "$TEST_OTHER" add data/needs-like.md
+  "$TEST_REAL_GIT" -C "$TEST_OTHER" commit -m 'Concurrent likes'
+  "$TEST_REAL_GIT" -C "$TEST_OTHER" push origin main
+fi
+exec "$TEST_REAL_GIT" "$@"
+""")
+        result = self.run_script(
+            "--publish", TEST_CHANGE="enriched graph", TEST_OTHER=str(other),
+            TEST_OTHER_STAGE="unused", TEST_REAL_GIT=shutil.which("git"),
+        )
+        self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("Concurrent generated output", result.stderr)
+        self.assertEqual(self.git("show", "origin/main:data/needs-like.md").stdout, "new remote likes")
+        self.assertEqual(self.git("show", "origin/main:data/needs-reply.md").stdout, "")
+
+    def test_recovery_rebases_only_the_commit_checked_before_a_concurrent_fetch(self):
+        other = self.root / "other"
+        self.git("clone", "--branch", "main", str(self.remote), str(other))
+        self.identity(other)
+        self.write("test-bin/git", """#!/usr/bin/env bash
+if [[ "$1" == diff && "$2" == --quiet && "$3" == HEAD...* && ! -f cache/concurrent-fetch ]]; then
+  "$TEST_REAL_GIT" "$@"
+  result=$?
+  printf yes > cache/concurrent-fetch
+  printf 'new remote likes' > "$TEST_OTHER/data/needs-like.md"
+  "$TEST_REAL_GIT" -C "$TEST_OTHER" add data/needs-like.md
+  "$TEST_REAL_GIT" -C "$TEST_OTHER" commit -m 'Concurrent likes after guard'
+  "$TEST_REAL_GIT" -C "$TEST_OTHER" push origin main
+  "$TEST_REAL_GIT" fetch origin
+  exit "$result"
+fi
+exec "$TEST_REAL_GIT" "$@"
+""")
+        result = self.run_script(
+            "--publish", TEST_GRAPH_CHANGE="pending graph", TEST_CHANGE="enriched graph",
+            TEST_OTHER=str(other), TEST_OTHER_STAGE="graph", TEST_OTHER_UNRELATED="1",
+            TEST_REAL_GIT=shutil.which("git"),
+        )
+        self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(self.git("show", "origin/main:data/needs-like.md").stdout, "new remote likes")
+        self.assertEqual(self.git("show", "origin/main:data/needs-reply.md").stdout, "")
 
     def test_git_transport_timeouts_stop_preflight_or_preserve_unpushed_output(self):
         self.write("test-bin/timeout", '#!/usr/bin/env bash\nexec /usr/bin/timeout "$@"\n')
@@ -283,11 +512,6 @@ exec "$TEST_REAL_GIT" "$@"
         self.assertEqual((self.repo / "cache/media_cache.json").read_text(), "retained")
 
     def continuous_fixture(self):
-        self.write("src/continuous.py", (ROOT / "src" / "continuous.py").read_text(encoding="utf-8"))
-        self.git("add", "src/continuous.py")
-        self.git("commit", "-m", "Cycle contract fixture")
-        self.git("push")
-        self.baseline = self.head()
         self.write(".venv/bin/python", """#!/usr/bin/env bash
 if [[ "$2" == src.continuous ]]; then exec "$TEST_REAL_PYTHON" "$@"; fi
 printf retained > cache/media_cache.json
@@ -324,6 +548,93 @@ exec "$TEST_REAL_GIT" "$@"
             )
             self.assertEqual(result.returncode, 70, result.stdout + result.stderr)
             self.assertEqual(self.head(), self.baseline)
+
+    def test_continuous_preflight_dns_failure_is_retryable_without_pipeline_work(self):
+        env = self.continuous_fixture()
+        self.write("test-bin/git", """#!/usr/bin/env bash
+if [[ "$1" == fetch ]]; then
+  echo "fatal: unable to access remote: Could not resolve host: github.com" >&2
+  exit 128
+fi
+exec "$TEST_REAL_GIT" "$@"
+""")
+        result = self.run_script("--publish", **env, TEST_REAL_GIT=shutil.which("git"))
+        self.assertEqual(result.returncode, 75, result.stdout + result.stderr)
+        self.assertEqual(self.head(), self.baseline)
+        self.assertFalse((self.repo / "cache/media_cache.json").exists())
+        import json
+        record = json.loads((self.repo / "cache/continuous-cycle.json").read_text())
+        self.assertEqual((record["cycle_id"], record["reason"], record["code"]), ("current", "git_dns", 75))
+
+    def test_ssh_dns_retries_but_ssh_authentication_failure_stops(self):
+        env = self.continuous_fixture()
+        self.write("test-bin/git", """#!/usr/bin/env bash
+if [[ "$1" == fetch ]]; then
+  printf '%s\\n' "$TEST_FETCH_ERROR" >&2
+  exit 128
+fi
+exec "$TEST_REAL_GIT" "$@"
+""")
+        for message, code in (
+            ("ssh: Could not resolve hostname github.com: Temporary failure in name resolution", 75),
+            ("git@github.com: Permission denied (publickey).", 70),
+        ):
+            result = self.run_script(
+                "--publish", **env, TEST_REAL_GIT=shutil.which("git"), TEST_FETCH_ERROR=message,
+            )
+            self.assertEqual(result.returncode, code, result.stdout + result.stderr)
+            self.assertEqual(self.head(), self.baseline)
+            self.assertFalse((self.repo / "cache/media_cache.json").exists())
+
+    def test_known_unpushed_commits_are_fatal_even_during_a_dns_outage(self):
+        env = self.continuous_fixture()
+        self.write("README.md", "manual local work")
+        self.git("add", "README.md")
+        self.git("commit", "-m", "Unpushed work")
+        self.write("test-bin/git", """#!/usr/bin/env bash
+if [[ "$1" == fetch ]]; then
+  echo "Could not resolve host: github.com" >&2
+  exit 128
+fi
+exec "$TEST_REAL_GIT" "$@"
+""")
+        result = self.run_script("--publish", **env, TEST_REAL_GIT=shutil.which("git"))
+        self.assertEqual(result.returncode, 70, result.stdout + result.stderr)
+        self.assertIn("Unpushed commits", result.stderr)
+        self.assertFalse((self.repo / "cache/media_cache.json").exists())
+        self.assertFalse((self.repo / "cache/continuous-cycle.json").exists())
+
+    def test_clean_unfinished_merge_is_fatal_before_dns_retry(self):
+        env = self.continuous_fixture()
+        self.git("checkout", "-b", "empty-side")
+        self.git("commit", "--allow-empty", "-m", "Empty side commit")
+        self.git("checkout", "main")
+        self.git("merge", "--no-ff", "--no-commit", "empty-side")
+        self.assertEqual(self.git("status", "--porcelain").stdout, "")
+        self.write("test-bin/git", """#!/usr/bin/env bash
+if [[ "$1" == fetch ]]; then
+  echo "Could not resolve host: github.com" >&2
+  exit 128
+fi
+exec "$TEST_REAL_GIT" "$@"
+""")
+        result = self.run_script("--publish", **env, TEST_REAL_GIT=shutil.which("git"))
+        self.assertEqual(result.returncode, 70, result.stdout + result.stderr)
+        self.assertIn("Git operation in progress", result.stderr)
+        self.assertFalse((self.repo / "cache/media_cache.json").exists())
+        self.assertFalse((self.repo / "cache/continuous-cycle.json").exists())
+
+    def test_successful_fetch_is_not_followed_by_a_second_dns_dependent_pull(self):
+        env = self.continuous_fixture()
+        self.write("test-bin/git", """#!/usr/bin/env bash
+if [[ "$1" == pull ]]; then
+  echo "Could not resolve host: github.com" >&2
+  exit 128
+fi
+exec "$TEST_REAL_GIT" "$@"
+""")
+        result = self.run_script("--publish", **env, TEST_REAL_GIT=shutil.which("git"))
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
     def test_continuous_success_no_change_and_lock_contention(self):
         env = self.continuous_fixture()

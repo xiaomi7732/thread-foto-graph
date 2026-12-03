@@ -9,20 +9,44 @@ can read them.
 from __future__ import annotations
 
 import datetime as dt
+import argparse
+import json
 import os
 import sys
 import time
+from pathlib import Path
 
 from . import config, threads_client, topic_graph, vision, continuous, photo_styles
 from .cache import load_cache, save_cache
 from .vision_retry import VisionRetry
 
 
-def main() -> int:
+SNAPSHOT_PATH = Path(__file__).resolve().parent.parent / "cache" / "graph-snapshot.json"
+
+
+def render_outputs(threads, cache, previous_styles):
+    graph = topic_graph.build_topic_graph(threads)
+    if (
+        os.environ.get("GIT_TERMINAL_PROMPT") == "0"
+        and os.environ.get("PHOTO_STYLES_PUBLISHER") != "1"
+    ):
+        print("Photo-style export deferred until an updated publisher wrapper starts.", flush=True)
+    else:
+        photo_styles.write_styles(threads, cache, previous_styles)
+        print("Wrote data/photo-styles.json.", flush=True)
+    print(
+        f"Wrote data/needs-reply.md, data/needs-like.md, data/actions.md, "
+        f"data/topics.md, data/history/ and docs/graph.json "
+        f"({len(graph['nodes'])} nodes, {len(graph['edges'])} edges).",
+        flush=True,
+    )
+
+
+def main(stage: str = "all") -> int:
     if not continuous.enabled():
-        return run()
+        return run(stage)
     try:
-        return run()
+        return run(stage)
     except continuous.CycleFailure as exc:
         continuous.write_status(exc.code, exc.reason, retry_at=exc.retry_at)
         print(f"Cycle failed: {exc.reason}", flush=True)
@@ -33,12 +57,15 @@ def main() -> int:
         return 1
 
 
-def run() -> int:
+def run(stage: str = "all") -> int:
     mode = continuous.enabled()
     try:
+        if stage != "all" and not os.environ.get("PIPELINE_RUN_ID", "").strip():
+            raise ValueError("Staged runs require PIPELINE_RUN_ID")
         config.require("THREADS_ACCESS_TOKEN", config.THREADS_ACCESS_TOKEN)
         config.require("THREADS_USERNAME", config.THREADS_USERNAME)
-        config.validate_vision()
+        if stage != "graph":
+            config.validate_vision()
     except (RuntimeError, ValueError) as exc:
         if mode:
             raise continuous.CycleFailure(78, "configuration") from exc
@@ -47,7 +74,47 @@ def run() -> int:
 
     cache = load_cache()
     previous_styles = photo_styles.load_styles()
+    snapshot = None
+    if stage == "vision":
+        with SNAPSHOT_PATH.open(encoding="utf-8") as source:
+            snapshot = json.load(source)
+        if (
+            not isinstance(snapshot, dict) or snapshot.get("version") != 1
+            or snapshot.get("cycle_id") != os.environ.get("CONTINUOUS_CYCLE_ID")
+            or snapshot.get("run_id") != os.environ.get("PIPELINE_RUN_ID")
+            or not isinstance(snapshot.get("threads"), list)
+            or not all(isinstance(item, dict) for item in snapshot["threads"])
+            or continuous.finite_seconds(snapshot.get("vision_deadline")) is None
+        ):
+            raise ValueError("Invalid graph snapshot")
+        if mode:
+            before_outputs = snapshot["before_outputs"]
+    if stage == "graph":
+        vision_duration = continuous.finite_seconds(config.VISION_RUN_TIMEOUT_SECONDS)
+        vision_deadline = time.monotonic() + (vision_duration or 0)
+        threads = threads_client.collect_threads_with_replies(
+            config.LOOKBACK_DAYS, config.MAX_ROOT_THREADS,
+        )
+        if mode:
+            continuous.canonical_threads(threads)
+        cached_only = vision.VisionRun(stop_calls=True, deadline=vision_deadline)
+        for thread in threads:
+            vision.describe_images(
+                [thread, *threads_client.iter_replies(thread.get("replies", []))],
+                cache, 0, state=cached_only,
+            )
+        continuous.atomic_json(SNAPSHOT_PATH, {
+            "version": 1, "cycle_id": os.environ.get("CONTINUOUS_CYCLE_ID"),
+            "run_id": os.environ.get("PIPELINE_RUN_ID"), "vision_deadline": vision_deadline,
+            "threads": threads, "before_outputs": before_outputs,
+        })
+        render_outputs(threads, cache, previous_styles)
+        print("Graph ready using cached descriptions; image recognition is deferred.", flush=True)
+        return 0
+
     state = vision.VisionRun(retry=VisionRetry() if mode else None)
+    if snapshot is not None:
+        state.deadline = min(state.deadline, snapshot["vision_deadline"])
     started = time.monotonic()
     if config.VISION_PROVIDER == "auto" and not config.GEMINI_API_KEY:
         print("Gemini fallback disabled: GEMINI_API_KEY is not configured.", flush=True)
@@ -68,7 +135,7 @@ def run() -> int:
         else f"last {config.LOOKBACK_DAYS} day(s), capped to {config.MAX_ROOT_THREADS} post(s)"
     )
 
-    iterations = 1 if mode else config.MAX_ITERATIONS
+    iterations = 1 if mode or snapshot is not None else config.MAX_ITERATIONS
     for iteration in range(1, iterations + 1):
         cache_at_iteration_start = dict(cache)
         new_recognition_needed = False
@@ -86,9 +153,12 @@ def run() -> int:
             f"Iteration {iteration}/{iterations}: fetching threads ({scope})...",
             flush=True,
         )
-        threads = threads_client.collect_threads_with_replies(
-            config.LOOKBACK_DAYS, config.MAX_ROOT_THREADS
-        )
+        if snapshot is not None and iteration == 1:
+            threads = snapshot["threads"]
+        else:
+            threads = threads_client.collect_threads_with_replies(
+                config.LOOKBACK_DAYS, config.MAX_ROOT_THREADS
+            )
         if mode:
             continuous.canonical_threads(threads)
         print(f"Found {len(threads)} root thread(s).", flush=True)
@@ -210,16 +280,7 @@ def run() -> int:
         flush=True,
     )
 
-    graph = topic_graph.build_topic_graph(threads)
-    if (
-        os.environ.get("GIT_TERMINAL_PROMPT") == "0"
-        and os.environ.get("PHOTO_STYLES_PUBLISHER") != "1"
-    ):
-        # An old wrapper may pull new Python code while retaining its old staging list.
-        print("Photo-style export deferred until an updated publisher wrapper starts.", flush=True)
-    else:
-        photo_styles.write_styles(threads, cache, previous_styles)
-        print("Wrote data/photo-styles.json.", flush=True)
+    render_outputs(threads, cache, previous_styles)
     if mode:
         media_ids = {
             photo["id"]
@@ -232,14 +293,12 @@ def run() -> int:
             0, "success", live_changed=continuous.live_hashes() != before_outputs,
             eligible_unattempted=bool(state.eligible_unattempted),
         )
-    print(
-        f"Wrote data/needs-reply.md, data/needs-like.md, data/actions.md, "
-        f"data/topics.md, data/history/ and docs/graph.json "
-        f"({len(graph['nodes'])} nodes, {len(graph['edges'])} edges).",
-        flush=True,
-    )
+    if stage == "vision":
+        SNAPSHOT_PATH.unlink()
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--stage", choices=("all", "graph", "vision"), default="all")
+    sys.exit(main(parser.parse_args().stage))

@@ -293,6 +293,14 @@ Publishing is a separate step. It uses the checked-out branch's upstream,
 not hard-coded `main`. Keep initial deployment work on the feature branch.
 Do not publish the two-post smoke output to production.
 
+Publishing now has two stages: push the collected graph with cached descriptions
+and pending-photo markers first, then recognize images and push enriched output.
+A vision failure does not remove the first publication. The intermediate
+`cache/graph-snapshot.json` is private and may contain signed photo URLs.
+For uncapped local recognition, remove or blank
+`MAX_LOCAL_VISION_REQUESTS_PER_RUN`; positive smoke/production caps still apply
+when explicitly configured. Memory and runtime safeguards remain enabled.
+
 Configure your Git identity and an OS-protected credential helper. A
 fine-grained PAT needs Contents read/write for this repository and permission
 under its branch rules. Supply the PAT through the helper, not a remote URL,

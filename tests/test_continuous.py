@@ -1,10 +1,12 @@
 import json
+import io
 import os
 import signal
 import subprocess
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import Mock, patch
@@ -108,12 +110,33 @@ class CycleContractTests(unittest.TestCase):
             self.assertEqual(raised.exception.code, 75)
 
     def test_service_bound_rejects_invalid_or_excessive_overrides(self):
-        with patch.dict(os.environ, {"GIT_TIMEOUT_SECONDS": "120", "PIPELINE_TIMEOUT_SECONDS": "3000"}):
-            self.assertEqual(continuous.validate_limits(), 5685)
+        with patch.dict(os.environ, {"GIT_TIMEOUT_SECONDS": "110", "PIPELINE_TIMEOUT_SECONDS": "3000"}):
+            self.assertEqual(continuous.validate_limits(), 5946)
         for value in ("nan", "inf", "0", "-1", "10000"):
             with patch.dict(os.environ, {"GIT_TIMEOUT_SECONDS": value}):
                 with self.assertRaises(ValueError):
                     continuous.validate_limits()
+
+    def test_pipeline_budget_uses_monotonic_time_despite_wall_clock_steps(self):
+        output = io.StringIO()
+        with patch.object(sys, "argv", ["continuous", "pipeline-deadline", "3000"]), patch.object(
+            continuous.time, "monotonic", return_value=100,
+        ), redirect_stdout(output):
+            self.assertEqual(continuous.main(), 0)
+        deadline = output.getvalue().strip()
+        output = io.StringIO()
+        with patch.object(sys, "argv", ["continuous", "pipeline-remaining", deadline]), patch.object(
+            continuous.time, "monotonic", return_value=280,
+        ), patch.object(continuous.time, "time", return_value=-120), redirect_stdout(output):
+            self.assertEqual(continuous.main(), 0)
+        self.assertEqual(float(output.getvalue()), 2820)
+        with patch.object(sys, "argv", ["continuous", "pipeline-remaining", deadline]), patch.object(
+            continuous.time, "monotonic", return_value=3101,
+        ):
+            self.assertEqual(continuous.main(), 124)
+        for value in ("nan", "inf", "0", "-1", "invalid"):
+            with patch.object(sys, "argv", ["continuous", "pipeline-deadline", value]):
+                self.assertEqual(continuous.main(), 78)
 
 
 class AdaptiveTests(unittest.TestCase):
@@ -168,7 +191,7 @@ class AdaptiveTests(unittest.TestCase):
                     start, 1800, now, datetime.fromisoformat(stamp),
                 ), expected)
 
-    def run_cycles(self, codes, *, durations=None, hints=None, changed=False, wall_start=None):
+    def run_cycles(self, codes, *, durations=None, hints=None, changed=False, wall_start=None, reason="test"):
         self.clock = 0
         wall_start = wall_start or datetime(2026, 11, 16, tzinfo=timezone.utc)
         waits = []
@@ -183,7 +206,7 @@ class AdaptiveTests(unittest.TestCase):
                 record = {
                     "version": 1, "cycle_id": kwargs["env"]["CONTINUOUS_CYCLE_ID"],
                     "code": code, "live_changed": changed, "eligible_unattempted": False,
-                    "retry_at": hints,
+                    "retry_at": hints, "reason": reason,
                 }
                 continuous.atomic_json(root / "cache" / "continuous-cycle.json", record)
                 return Mock(wait=Mock(return_value=code))
@@ -246,6 +269,11 @@ class AdaptiveTests(unittest.TestCase):
     def test_fatal_codes_do_not_retry(self):
         for code in (70, 73, 78, 124, 1):
             self.assertEqual(self.run_cycles([code]), (code, []))
+
+    def test_git_dns_retries_beyond_threads_limit_and_caps_backoff(self):
+        code, waits = self.run_cycles([75] * 8 + [0], reason="git_dns")
+        self.assertEqual(code, 0)
+        self.assertEqual(waits, [30, 60, 120, 240, 480, 900, 900, 900, 300])
 
     def test_graceful_handler_waits_for_real_child_and_launches_no_next_cycle(self):
         with tempfile.TemporaryDirectory() as directory:

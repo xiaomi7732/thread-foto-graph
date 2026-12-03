@@ -1,4 +1,6 @@
 import json
+import os
+import runpy
 import tempfile
 import time
 import unittest
@@ -199,7 +201,7 @@ class LocalVisionTests(unittest.TestCase):
         ))
         self.cache = {}
         self.attempted = {}
-        self.state = vision.VisionRun(provider="auto", gemini_budget=10, local_budget=10)
+        self.state = vision.VisionRun(provider="auto", gemini_budget=10, local_budget=None)
 
     def describe(self, media_id="photo"):
         item = photo(media_id)
@@ -296,6 +298,57 @@ class LocalVisionTests(unittest.TestCase):
         self.describe("cloud")
         self.assertEqual(self.cache["cloud"]["fallback_reason"], "ollama_budget_exhausted")
         self.assertEqual((self.state.local_requests, self.state.gemini_requests), (1, 1))
+
+    def test_unlimited_local_processes_past_old_cap_without_gemini_or_pacing(self):
+        self.enterContext(patch("builtins.print"))
+        self.enterContext(patch.object(vision.config, "MAX_LOCAL_VISION_REQUESTS_PER_RUN", None))
+        self.post.return_value = local_response()
+        for provider in ("ollama", "auto"):
+            with self.subTest(provider=provider):
+                self.cache, self.attempted = {}, {}
+                self.state = vision.VisionRun(provider=provider, gemini_budget=0)
+                self.post.reset_mock()
+                for start, end in ((0, 100), (100, 201)):
+                    items = [photo(str(index)) for index in range(start, end)]
+                    result = vision.describe_images(
+                        items, self.cache, 0, state=self.state,
+                        attempted_media_ids=self.attempted,
+                    )
+                    self.assertEqual(result[0], 0)
+                    self.assertFalse(result[1])
+                self.assertEqual(self.state.local_requests, 201)
+                self.assertEqual(self.state.gemini_requests, 0)
+                self.assertEqual(len(self.cache), 201)
+                self.assertEqual(self.post.call_count, 201)
+        self.sleep.assert_not_called()
+
+    def test_explicit_local_cap_is_shared_across_batches_and_zero_disables_local(self):
+        self.post.return_value = local_response()
+        for cap in (0, 2):
+            with self.subTest(cap=cap):
+                self.cache, self.attempted = {}, {}
+                self.state = vision.VisionRun(provider="ollama", local_budget=cap)
+                self.post.reset_mock()
+                for index in range(3):
+                    item, result = self.describe(f"{cap}-{index}")
+                self.assertEqual(self.state.local_requests, cap)
+                self.assertEqual(self.post.call_count, cap)
+                self.assertEqual(len(self.cache), cap)
+                self.assertEqual(item["photo_descriptions"], [None])
+                self.assertTrue(result[1])
+        self.sleep.assert_not_called()
+
+    def test_unlimited_local_failure_keeps_cloud_fallback_capped_and_paced(self):
+        self.state.gemini_budget = 1
+        self.post.side_effect = [vision.requests.Timeout(), gemini_response()]
+        self.describe("fallback")
+        pending, result = self.describe("cloud-cap-reached")
+        self.assertEqual(self.cache["fallback"]["fallback_reason"], "ollama_timeout")
+        self.assertEqual((self.state.local_requests, self.state.gemini_requests), (1, 1))
+        self.assertEqual(pending["photo_descriptions"], [None])
+        self.assertTrue(result[1])
+        self.assertEqual(self.post.call_count, 2)
+        self.sleep.assert_called_once_with(vision.MIN_SECONDS_BETWEEN_CALLS)
 
     def test_local_success_does_not_reset_gemini_failure_streak(self):
         self.state.local_budget = 20
@@ -516,6 +569,25 @@ class LocalTransportTests(unittest.TestCase):
 
 
 class VisionConfigTests(unittest.TestCase):
+    def test_local_budget_defaults_to_unlimited_but_preserves_explicit_caps(self):
+        for raw, expected in ((None, None), ("", None), ("  ", None), ("0", 0), ("200", 200)):
+            with self.subTest(raw=raw):
+                env = {} if raw is None else {"MAX_LOCAL_VISION_REQUESTS_PER_RUN": raw}
+                with patch.dict(os.environ, env, clear=True), patch("dotenv.load_dotenv"):
+                    values = runpy.run_path(vision.config.__file__)
+                self.assertEqual(values["MAX_LOCAL_VISION_REQUESTS_PER_RUN"], expected)
+
+    def test_local_budget_validation_accepts_unlimited_and_rejects_negative(self):
+        with patch.object(vision.config, "VISION_PROVIDER", "ollama"):
+            for value in (None, 0, 2):
+                with self.subTest(value=value), patch.object(
+                    vision.config, "MAX_LOCAL_VISION_REQUESTS_PER_RUN", value,
+                ):
+                    vision.config.validate_vision()
+            with patch.object(vision.config, "MAX_LOCAL_VISION_REQUESTS_PER_RUN", -1):
+                with self.assertRaisesRegex(ValueError, "MAX_LOCAL_VISION_REQUESTS_PER_RUN"):
+                    vision.config.validate_vision()
+
     def test_provider_modes_enforce_only_required_keys(self):
         with patch.object(vision.config, "GEMINI_API_KEY", ""):
             for mode in ("ollama", "auto"):
@@ -658,7 +730,7 @@ class ContinuousVisionTests(unittest.TestCase):
         self.enterContext(patch.object(vision.time, "sleep"))
         self.enterContext(patch.multiple(
             vision.config, VISION_PROVIDER="auto", GEMINI_API_KEY="private",
-            MAX_LOCAL_VISION_REQUESTS_PER_RUN=5, MAX_VISION_REQUESTS_PER_RUN=5,
+            MAX_LOCAL_VISION_REQUESTS_PER_RUN=None, MAX_VISION_REQUESTS_PER_RUN=5,
         ))
         self.fetch = self.enterContext(patch.object(vision, "fetch_image", return_value=("image/jpeg", "encoded")))
         self.local = self.enterContext(patch.object(vision, "describe_local", return_value=PHOTO_DESCRIPTION))
@@ -787,6 +859,19 @@ class ContinuousVisionTests(unittest.TestCase):
         self.describe(state)
         self.assertFalse(state.eligible_unattempted)
         self.gemini.assert_not_called()
+
+    def test_unlimited_local_stays_eligible_after_run_deadline_but_not_during_cooldown(self):
+        state = self.state(provider="ollama", deadline=time.monotonic() - 1)
+        self.describe(state)
+        self.assertEqual(state.eligible_unattempted, {"photo"})
+        self.local.assert_not_called()
+        self.gemini.assert_not_called()
+        state.eligible_unattempted.clear()
+        state.retry.fail("providers", state.retry_key("ollama"), "outage")
+        self.describe(state, "cooling")
+        self.assertFalse(state.eligible_unattempted)
+        disabled = vision.VisionRun(provider="ollama", local_budget=0)
+        self.assertFalse(disabled.fresh_available("disabled"))
 
     def test_provider_auth_is_fatal_without_fallback(self):
         self.local.side_effect = vision.requests.HTTPError(response=response(401))
