@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (92)
+## Needs Reply (95)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **simonwildn**: 📍red. 1 photo from my gallery. ([link](https://www.threads.com/@simonwildn/post/DgffmGhggtR))
+  - Photo: (photo pending description - will be described on a future run)
+- **jersey_bean**:  ([link](https://www.threads.com/@jersey_bean/post/DgffXXGkSRK))
+  - Photo: (photo pending description - will be described on a future run)
 - **bugs_eye_view_of_you**:  ([link](https://www.threads.com/@bugs_eye_view_of_you/post/Dgfe1IYkQdA))
   - Photo: Description: A bumblebee is perched on the center of a bright pink flower, surrounded by green foliage in the background. Photograph read: The image is a close-up with shallow depth of field, showing the bee and flower in focus against a blurred background. Lighting is even and natural, with no visible shadows or overexposure. The rendering preserves surface texture of the bee’s body and flower petals. Photo type: Macro
 - **welperson**:  ([link](https://www.threads.com/@welperson/post/DgfelQ_mxIH))
@@ -24,6 +28,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: - The red illumination on the branches obscures fine texture and surface detail, particularly on the thinner twigs. - The moon is a small, bright disc with no discernible surface features or atmospheric effects, indicating it is not a composite or manipulated image.
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
+- **medium.gords7**: Yes, it is. ([link](https://www.threads.com/@medium.gords7/post/Dgffkeukc1H))
+  - _Replying to: The wire snowflake laid over that glowing red heart is the …_
 - **paulsparks85**: Just moments before. The Red was intense and coloured the sky for 15/20 mins beyond. ([link](https://www.threads.com/@paulsparks85/post/Dgfei7MiIXI))
   - Photo: Description: A bright sun sets on the horizon over a calm sea, with a silhouetted buoy or marker structure in the foreground. The sky is dominated by intense red and orange hues with streaky cloud formations. Photograph read: The composition is centered on the sun and buoy, with the horizon dividing the frame. The sky exhibits strong color saturation and gradient, while the water shows gentle ripples reflecting the light. The buoy is rendered as a dark silhouette with minimal visible detail. Photo type: Aesthetic landscape
     - Watch-outs: The sun’s disc is overexposed, causing a loss of texture and detail within the solar disc itself. The buoy’s structure is silhouetted, obscuring any fine features or markings on its surface.
