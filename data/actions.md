@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (101)
+## Needs Reply (104)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **smilingjeannie**: A scarlet ibis at the Sylvan Heights Bird Park in Scotland Neck, NC. ([link](https://www.threads.com/@smilingjeannie/post/DgfoTrREYr2))
+  - Photo: (photo pending description - will be described on a future run)
 - **andresliciosa**: A random lock on Marko-Feingold-Steg, Salzburg, Austria ([link](https://www.threads.com/@andresliciosa/post/DgfmQxcmA25))
   - Photo: Description: A red heart-shaped padlock with engraved text “Majka + Bea Sis.” is fastened to a metal cable, with a blurred background showing water and distant land. Photograph read: The image has a shallow depth of field, with the padlock in sharp focus and the background significantly blurred. Lighting is even and natural, suggesting daylight. The rendering is clear on the padlock’s surface, with visible texture and engraving. Photo type: Portrait
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgfmISLgNK1))
@@ -30,6 +32,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **simonwildn**: Not against glass. Taken outside in a light breeze. ([link](https://www.threads.com/@simonwildn/post/Dgfl9efAhfM))
   - _Replying to: Maple leaves doing their best stained glass - that red agai…_
+- **bugs_eye_view_of_you**: City garden where i live. ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgforILlabV))
+  - _Replying to: That bee is right in the middle of its lunch and the zinnia…_
 - **welperson**: The original vermillion paint formulation centuries ago had a mercury compound in it that was anti-fungal and anti-insect, so it protected the wood. This is the Imperial Palace compound in what is now the Kyoto National Gardens. ([link](https://www.threads.com/@welperson/post/DgfncCfmul7))
   - _Replying to: That vermilion against the white walls and grey tiles - the…_
 - **nicolasmacpherson**: I honestly don't know! I was in New York State taking photos of a nearby waterfall when I spotted it on their lawn, it did have a historic plate on it, so I assume it still runs. ([link](https://www.threads.com/@nicolasmacpherson/post/DgfmiiZlgvN))
@@ -184,6 +188,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A giant ball made of nothing but triangles - Epcot's golf b…_
 - **bumpy120**: This is the municipal building in Valletta Malta. ([link](https://www.threads.com/@bumpy120/post/DgbWfLclZwN))
   - _Replying to: Stone carved into zigzags and teeth, with blue windows hidi…_
+- **oirishsunshine**: When it’s not raining yes !! ([link](https://www.threads.com/@oirishsunshine/post/DgfoW6flznZ))
+  - _Replying to: The clouds are doing all the work up there - puff after puf…_
 - **kidsdrs**: One of the Temples in Holyland. ([link](https://www.threads.com/@kidsdrs/post/DgbGx9pGJSj))
   - Photo: Description: Three people are in an indoor space with tiled floors and a central altar; an older woman stands centrally, flanked by two others, one of whom is taking a photo. Photograph read: The image is taken from a slightly elevated angle, with even, diffuse indoor lighting. The composition centers the older woman, while the others are positioned to her left and right. The floor has mosaic patterns, and the altar is draped with a cloth and flanked by pillars. No visible lens distortion or color aberration is present. Photo type: Documentary
   - _Replying to: An ancient floor, and the knot just keeps looping - diamond…_
@@ -262,7 +268,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (25)
+## Needs Like (26)
+
+### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- gloriamayerlyblanco: The ball ([link](https://www.threads.com/@gloriamayerlyblanco/post/DgfoYWkm-AS))
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - seniorfitgal: Italy. Hiking ([link](https://www.threads.com/@seniorfitgal/post/Dgd-XxjDZer))
