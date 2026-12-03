@@ -9,8 +9,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ## Needs Reply (90)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
-- **shel_bee_g**:  ([link](https://www.threads.com/@shel_bee_g/post/Dgd4-9gIA2X))
-  - Photo: Description: A coastal scene with rocky outcrops and shallow water near a sandy beach, under a sky with wispy clouds and faint contrails. Photograph read: The image has even, natural daylight with no visible shadows or overexposed areas. The horizon is clear, and the sea and rocks are rendered with moderate contrast. No signs of motion blur, focus issues, or color distortion are apparent. Photo type: Natural landscape
+- **shel_bee_g**:  ([link](https://www.threads.com/@shel_bee_g/post/Dgd5HYBoHhQ))
+  - Photo: Description: A close-up view of dense green foliage with numerous water droplets resting on the leaves and stems, showing varied leaf shapes and some discoloration. Photograph read: The image is composed of overlapping leaves and stems, with diffuse, even lighting that highlights the water droplets. Rendering is consistent with a standard digital capture, showing no visible signs of motion blur, lens distortion, or chromatic aberration. Photo type: Natural
 - **newporton17**: Bob Hope ([link](https://www.threads.com/@newporton17/post/DgdtsekGc2F))
   - Photo: Description: A geyser erupts vigorously, releasing a dense plume of white steam into a clear blue sky, with a barren, rocky, and wet ground surface in the foreground. Photograph read: The image is taken in bright daylight with high contrast between the white steam and the deep blue sky. The steam plume dominates the center, with visible texture and volume. The foreground terrain is detailed but appears slightly washed out in some areas. No signs of motion blur or focus issues are evident. Photo type: Natural landscape
 - **photog84**: Here’s mine. iPhone 14 Pro Max. Droplet & Rain ([link](https://www.threads.com/@photog84/post/Dgdsmbgl10N))
