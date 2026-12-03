@@ -8,9 +8,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **raylehr1783**:  ([link](https://www.threads.com/@raylehr1783/post/DgfZ08jnPL3))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A forest floor covered in mossy, weathered stone steps, scattered with bright red maple leaves, surrounded by bare tree trunks and tangled branches under a pale sky. Photograph read: The image is composed with a shallow depth of field, focusing on the foreground stones and leaves; sunlight filters through the trees, creating contrast between illuminated and shadowed areas. The rendering shows natural textures and color saturation without visible signs of compression or noise. Photo type: Natural landscape
 - **craigjacksonimages**:  ([link](https://www.threads.com/@craigjacksonimages/post/DgfZxZjkdeQ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up photograph features a vibrant red flower with water droplets on its petals, alongside a second, out-of-focus red flower in the background. Photograph read: The main flower is in focus, with visible water droplets and petal texture, while the background flower is blurred. Lighting is directional, highlighting the droplets and petal surfaces. The image has a shallow depth of field, with a dark, indistinct background. Photo type: Macro
+    - Watch-outs: - The background flower is significantly out of focus, obscuring its details. - The central disc of the main flower is partially obscured by overlapping petals and droplets, reducing clarity of its structure.
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dgem-X6nAna))
 - **nicolasmacpherson**: Thank you so much! Honestly, not as much splash as I was anticipating, though I really didn't want to test the limits of the waterproofing on the camera and lens. 😂 ([link](https://www.threads.com/@nicolasmacpherson/post/DgfXEp-lrBJ))
