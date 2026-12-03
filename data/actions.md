@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (97)
+## Needs Reply (98)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **anouc90**:  ([link](https://www.threads.com/@anouc90/post/DggTx4xoFLn))
+  - Photo: (photo pending description - will be described on a future run)
 - **mikapulk**: At that time, there were Chinese New Year celebrations in Paris. Lanterns were scattered here and there, and this solitary one was hanging from a tree branch—as if it were waiting to be photographed. ([link](https://www.threads.com/@mikapulk/post/DggJyQUESME))
   - _Replying to: Was it just hanging there when you walked by? One red lante…_
 - **coxcarl1**: Just a Random bridge in NE. Came with the flag😎 ([link](https://www.threads.com/@coxcarl1/post/DggOpjzhBaC))
