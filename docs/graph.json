@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18117205601130118",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -17,7 +17,10 @@
           "text": "Paris, Gare du Nord. The Eurostar train.",
           "permalink": "https://www.threads.com/@fabienne_journey/post/Dgfh5etAmgU",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: Two red high-speed trains are positioned on adjacent tracks inside a large, arched railway station with a complex metal and glass roof structure. Photograph read: The image exhibits high-contrast color saturation, with the trains and structural elements rendered in vivid tones. The composition is symmetrical, with the trains facing the viewer. Lighting appears to be diffused through the roof, casting even illumination across the scene. The image has a stylized, digitally enhanced appearance with visible grain or texture in certain areas. Photo type: Stylized"
+          ],
+          "watch_outs": [
+            "The left train\u2019s front emblem is partially obscured by glare and surface texture, reducing legibility. The number \u201c4536\u201d on the right train\u2019s side is partially washed out by specular highlights and surface wear, limiting readability."
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +32,10 @@
           "text": "Nature really does make you match your surroundings \ud83d\ude00",
           "permalink": "https://www.threads.com/@hannele.heikkinen/post/DgfhqQ1gDHd",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A person wearing a black beanie, red-framed glasses, and a red scarf covered in frost is visible in a low-angle shot, with snow-laden tree branches in the background under an overcast sky. Photograph read: The image is taken at a low angle, with diffuse, even lighting from an overcast sky. The subject\u2019s face is partially obscured by the scarf and frost, and the background trees are softly out of focus. The image has a shallow depth of field, with the subject\u2019s face and scarf in relative focus but with visible texture and frost detail. Photo type: Portrait"
+          ],
+          "watch_outs": [
+            "The subject\u2019s face is partially obscured by the frost-covered scarf, limiting facial detail visibility. The background tree branches are out of focus, reducing depth and context clarity."
           ],
           "needs_response": true,
           "action": "reply",
@@ -41,7 +47,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@newblueday/post/DgfhjHGEUSx",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows the bow of a red and white wooden boat with the name \"RIANDA\" painted in red letters, moored in a harbor alongside other fishing vessels with complex rigging and nets. Photograph read: The image is taken from a low angle, focusing on the boat\u2019s bow. Lighting is diffuse and even, suggesting an overcast day. The rendering is sharp on the foreground boat, with visible texture on the paint and rope, while the background boats are less detailed due to depth of field. Water surface reflections are visible but not sharp. Photo type: Portraiture"
+          ],
+          "watch_outs": [
+            "- The name \"RIANDA\" is partially obscured by a thick rope and shows paint wear, reducing legibility. - The red paint on the bow exhibits chipping and rust, limiting the clarity of the boat\u2019s condition."
           ],
           "needs_response": true,
           "action": "reply",
@@ -813,7 +822,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -945,7 +954,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -5092,7 +5101,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -5264,7 +5273,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, visible, read",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
