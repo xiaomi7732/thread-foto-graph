@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (116)
+## Needs Reply (117)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **artiekay2**: So hard to choose just one to share with you. ([link](https://www.threads.com/@artiekay2/post/DgiH1B0kcoZ))
+  - Photo: (photo pending description - will be described on a future run)
 - **jglass8**: I do love pansies! ([link](https://www.threads.com/@jglass8/post/DgiHm6Dmjq-))
   - Photo: Description: The photograph shows a cluster of purple pansies with dark centers and yellow markings, surrounded by green foliage and some dried plant material on the ground. Photograph read: The image is a close-up with shallow depth of field, focusing on the central flower; surrounding blooms and background are softly blurred. Lighting appears natural and diffused, with no harsh shadows or overexposed areas. The rendering preserves color saturation and texture of the petals. Photo type: Macro
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgiGmpDACUp))

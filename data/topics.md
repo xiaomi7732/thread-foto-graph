@@ -2,10 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, visible, red
+## Topic: photograph, photo, red, visible
 
 - **Thread** [18112826069315892](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN): Flower Friday 🌼 Today's prompt is flowers - one bloom or a whole bed, whatever is still flowering near you. Mine is white pansies after the rain, droplets on the petals and purple blooms soft behind them. Show me ONE photo of a flower: a garden bed, a wildflower, a single stem in a jar. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro
+  - **[NEEDS REPLY]** Reply by artiekay2: So hard to choose just one to share with you. ([link](https://www.threads.com/@artiekay2/post/DgiH1B0kcoZ))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by jglass8: I do love pansies! ([link](https://www.threads.com/@jglass8/post/DgiHm6Dmjq-))
     - Photo: Description: The photograph shows a cluster of purple pansies with dark centers and yellow markings, surrounded by green foliage and some dried plant material on the ground. Photograph read: The image is a close-up with shallow depth of field, focusing on the central flower; surrounding blooms and background are softly blurred. Lighting appears natural and diffused, with no harsh shadows or overexposed areas. The rendering preserves color saturation and texture of the petals. Photo type: Macro
   - **[NEEDS REPLY]** Reply by hannele.heikkinen:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgiGmpDACUp))
