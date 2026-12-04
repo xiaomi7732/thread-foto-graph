@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **kimspettel**:  ([link](https://www.threads.com/@kimspettel/post/DgghHbrEaFx))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An aerial view shows a brick building with a large, colorful pinball-themed mural on its left side and a storefront with a blue awning labeled “PINBALL GARAGE” on the right. The storefront has glass windows and doors, with outdoor seating visible. Photograph read: The image is taken from a high angle, casting shadows from the building onto the pavement. Lighting is bright and direct, creating sharp contrasts. The rendering is clear, with no visible motion blur or chromatic aberration; edges are well-defined. Photo type: Aerial
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DggfR9fiHWP))
   - Photo: Description: A pair of scissors with orange and yellow handles rests atop a dense, uniform field of red roses. Photograph read: The image is a flat, top-down composition with even, diffuse lighting. The scissors are centrally positioned, with their metallic blades and handles clearly visible against the rose background. The roses fill the entire frame with consistent color and texture. Photo type: Still life
 - **ian_hanna**:  ([link](https://www.threads.com/@ian_hanna/post/DggbOgIDfYl))
