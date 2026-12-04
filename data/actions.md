@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (119)
+## Needs Reply (120)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **jamesfine57**: Frozen Roses ([link](https://www.threads.com/@jamesfine57/post/DgiX6VOn4lc))
+  - Photo: (photo pending description - will be described on a future run)
 - **brianroffe**:  ([link](https://www.threads.com/@brianroffe/post/DgiT8K0CEER))
   - Photo: Description: A cluster of small, light purple flowers with dark green, veined leaves grows amidst a bed of fallen autumn leaves in various shades of orange, red, and brown, with some green foliage interspersed. Photograph read: The image is a close-up, top-down view with natural, diffused lighting. The rendering is sharp on the central plant, but surrounding leaves and soil show some softness and minor texture loss. Color saturation is high, and contrast is moderate. Photo type: Naturalistic
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
