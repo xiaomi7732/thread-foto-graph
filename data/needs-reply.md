@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **jari.j.heino**:  ([link](https://www.threads.com/@jari.j.heino/post/DgiOufjCLOG))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Two white, heart-shaped flowers hang from a thin green stem against a dark background; the flowers are illuminated from behind, creating a silhouette effect with visible translucency. Photograph read: The image features a shallow depth of field, with the flowers in sharp focus and the background uniformly dark. Lighting is backlighting, causing the petals to appear luminous and translucent. The stem and flower structures are clearly rendered, with no visible motion blur or chromatic aberration. Photo type: Macro
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
   - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
