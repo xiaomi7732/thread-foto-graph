@@ -4,13 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (114)
+## Needs Reply (115)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **shiawasemainichi5**: Flower ([link](https://www.threads.com/@shiawasemainichi5/post/DgiwBpkE82J))
   - Photo: Description: A single pink camellia flower with a yellow center is in focus, hanging from a branch with sparse green leaves and bare twigs against a bright blue sky. Photograph read: The flower is the central subject with shallow depth of field, causing the background branches and sky to be softly blurred. Lighting is direct and bright, casting shadows on the petals and highlighting the flower’s texture. The image appears to be a close-up shot with natural outdoor conditions. Photo type: Nature portrait
 - **posts.by.norman**: Water from the fountain where the lotus was growing. ▓ ([link](https://www.threads.com/@posts.by.norman/post/DgivuBJEzNI))
   - _Replying to: Pale pink petals, a yellow heart, and that green seed pod w…_
+- **muppy007**: Yes the white bells you called them we call them snow drops there early this year usually they don’t come up until February it because it’s been so mild here and the purple burst I saw a little further along. ([link](https://www.threads.com/@muppy007/post/DgiwoPkiCoG))
+  - _Replying to: White bells in the leaf litter, then that purple burst - th…_
 - **brianroffe**: Own garden. Thanks ([link](https://www.threads.com/@brianroffe/post/DgivzBKiLFc))
   - _Replying to: Pale purple cyclamen pushing up through all that autumn lea…_
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
