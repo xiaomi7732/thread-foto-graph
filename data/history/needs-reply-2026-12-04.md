@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgiD6w7AKBb))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cluster of pink geraniums with green leaves is in the foreground, set against a narrow alleyway paved with dark stones and white mortar, flanked by whitewashed buildings with a blue door and staircase. Photograph read: The foreground flowers are in focus, while the background alley and buildings are softly blurred. Bright sunlight illuminates the scene, casting distinct shadows and highlighting the textures of the walls and pavement. The composition leads the eye down the alley toward a staircase. Photo type: Aesthetic
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
   - Photo: Description: A cluster of bright yellow flowers with green foliage grows in a bed of dark mulch, bordered by grass and a black irrigation pipe above, with a light-colored wooden edge visible at the bottom. Photograph read: The image is taken from a high angle, with even, diffuse lighting. The flowers are in focus, but the surrounding mulch and grass show no signs of blur or distortion. The composition is straightforward, with no visible lens aberrations or color banding. Photo type: Natural
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
