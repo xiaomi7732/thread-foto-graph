@@ -1,18 +1,81 @@
 # Needs Outward
 
-Generated 2026-12-03T10:42:07.233820-08:00 for @saars.foto. 120 of 184 registered replies checked (last 14 days; limit 120).
+Generated 2026-12-04T06:27:21.403592-08:00 for @saars.foto. 120 of 180 registered replies checked (last 14 days; limit 120).
 
 _API-only pilot. Full answer text; no photo descriptions or Threads writes. Target authors and styles come from the registry. New means first observed since the previous published snapshot, not unread._
 
-Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 46 discovery IDs not registered.
+Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 50 discovery IDs not registered.
 
 **Scope capped: older registered replies were not checked.**
 
-## New Answers (0)
+## New Answers (11)
 
-_Nothing outstanding._
+- **@macroworldss**: Just long enough for me to take a few too many photos of it🫣🫣💧💧 ([answer](<https://www.threads.com/@macroworldss/post/DghP8G1CE-h>))
+  - Our comment: One drop hanging off a pine needle, sharp as glass, the second one blurred behind it. How long before it fell? ([our reply](<https://www.threads.com/@saars.foto/post/DgfgTc6m781>)); answered after 16.3h.
 
-## Needs Reply (55)
+- **@bojonvelvet2.0**: @saars.foto I was just scoping out Hall Wines and there was a photo that better shows the art piece I was telling you about.. ([answer](<https://www.threads.com/@bojonvelvet2.0/post/DgglHJ9EdV0>))
+  - Our comment: How did you spot the vineyard hiding in those tubes? Every pipe holding a different slice of green and blue, the whole hillside folded into steel. ([our reply](<https://www.threads.com/@saars.foto/post/Dgf2Bm8mihh>)); answered after 6.9h.
+  - Photo present; open the answer to view it.
+
+- **@jmjamesphotography**: Quite a long time actually. ([answer](<https://www.threads.com/@jmjamesphotography/post/DggWleAjWSX>))
+  - Our comment: A first capture and it poses like a regular - that yellow bill against the slate blue, the bare branches doing the framing. How long did it hold still for you? ([our reply](<https://www.threads.com/@saars.foto/post/DgfcVbeIFZ3>)); answered after 8.5h.
+
+- **@wonderimages2024**: Thank you 🙏. Probably around 4-5 cm. Got closer to see whether I could get 2:1 on the macro lens!!! ([answer](<https://www.threads.com/@wonderimages2024/post/DggP7ExI8Ex>))
+  - Our comment: Pollen everywhere, the wing sharp as glass, and that orange flower doing the rest. How close were you when it decided to stay put? ([our reply](<https://www.threads.com/@saars.foto/post/DgfcQVilMTb>)); answered after 7.5h.
+
+- **@larrylawfer**: The street is small and tucked away in Beacon Hill. It doesn’t get a lot of traffic. I think I was 10 min waiting for them to get to a good spot ([answer](<https://www.threads.com/@larrylawfer/post/Dgf_2YmmDNm>))
+  - Our comment: Acorn Street looking that good in plain daylight - red brick, black shutters, cobblestones, and two people standing right in the middle of it. How long did you wait for the street to clear down to just those two? ([our reply](<https://www.threads.com/@saars.foto/post/Dgf18-AiaXV>)); answered after 1.4h.
+
+- **@ckollias**: Just show up!! we are on another sailing boat on the opposite site! ([answer](<https://www.threads.com/@ckollias/post/Dgf8wz1iNag>))
+  - Our comment: Were you out chasing the blue, or did it just show up like that? That turquoise, the boat parked in the middle of it, swimmers scattered across the whole frame. ([our reply](<https://www.threads.com/@saars.foto/post/Dgf1-GNmxwj>)); answered after 1.0h.
+
+- **@aayushrijal10**: Thankyou so much. I took this picture on 11th november at around 5 PM. The weather had just cleared up after a couple of days of rain. And the sky looked pretty.😃 ([answer](<https://www.threads.com/@aayushrijal10/post/Dgf6ydWG97d>))
+  - Our comment: I think keeping the tiny figure in the frame is what makes it - the lighthouse doing the tall part, the rocks doing the rough part, the sunset doing the rest. How long did you wait for the sky to go that pink? ([our reply](<https://www.threads.com/@saars.foto/post/Dgf1_d2lDq->)); answered after 0.7h.
+
+- **@fujiandhuaweitim**: Sat and waited patiently hoping it would appear before night time 👍 ([answer](<https://www.threads.com/@fujiandhuaweitim/post/Dgf4HTqEbFP>))
+  - Our comment: That heart-shaped face staring straight down the lens, the gold wings against all that dark barn wood. Were you already set up when it landed on the ledge, or did it drop in while you were shooting something else? ([our reply](<https://www.threads.com/@saars.foto/post/Dgf16nmoMfJ>)); answered after 0.3h.
+
+- **@bojonvelvet2.0**: The tubes are part of an art piece at Hall Winery. They’re varying lengths and diameters, mounted like a telescope that swivels, moves up/down. ([answer](<https://www.threads.com/@bojonvelvet2.0/post/Dgf3KfNE-oU>))
+  - Our comment: How did you spot the vineyard hiding in those tubes? Every pipe holding a different slice of green and blue, the whole hillside folded into steel. ([our reply](<https://www.threads.com/@saars.foto/post/Dgf2Bm8mihh>)); answered after 0.2h.
+
+- **@charhedman**: Thanks, Saar! Not too long. I put my camera in burst mode. Also, note that I was using a vintage, manual focus lens, which makes it sooo much more challenging 😉 ([answer](<https://www.threads.com/@charhedman/post/Dgf20SskxRG>))
+  - Our comment: One drop holding the whole backyard in it - that spiky leaf doing the framing, the light doing the rest. How long did you wait for a drop to hang that clean before it fell? ([our reply](<https://www.threads.com/@saars.foto/post/Dgf15eGm0hw>)); answered after 0.1h.
+
+- **@leighw.photos**: Thank you! ([answer](<https://www.threads.com/@leighw.photos/post/Dgf2KkPDRT4>))
+  - Our comment: A whole night layered into one window - the big white ring, the lights, the figure standing in the middle of it all. The kind of frame that rewards a second look. ([our reply](<https://www.threads.com/@saars.foto/post/Dgf17umCX13>)); answered after 0.0h.
+
+## Needs Reply (62)
+
+- **@macroworldss**: Just long enough for me to take a few too many photos of it🫣🫣💧💧 ([answer](<https://www.threads.com/@macroworldss/post/DghP8G1CE-h>))
+  - Our comment: One drop hanging off a pine needle, sharp as glass, the second one blurred behind it. How long before it fell? ([our reply](<https://www.threads.com/@saars.foto/post/DgfgTc6m781>)); answered after 16.3h.
+
+- **@bojonvelvet2.0**: @saars.foto I was just scoping out Hall Wines and there was a photo that better shows the art piece I was telling you about.. ([answer](<https://www.threads.com/@bojonvelvet2.0/post/DgglHJ9EdV0>))
+  - Our comment: How did you spot the vineyard hiding in those tubes? Every pipe holding a different slice of green and blue, the whole hillside folded into steel. ([our reply](<https://www.threads.com/@saars.foto/post/Dgf2Bm8mihh>)); answered after 6.9h.
+  - Photo present; open the answer to view it.
+
+- **@jmjamesphotography**: Quite a long time actually. ([answer](<https://www.threads.com/@jmjamesphotography/post/DggWleAjWSX>))
+  - Our comment: A first capture and it poses like a regular - that yellow bill against the slate blue, the bare branches doing the framing. How long did it hold still for you? ([our reply](<https://www.threads.com/@saars.foto/post/DgfcVbeIFZ3>)); answered after 8.5h.
+
+- **@wonderimages2024**: Thank you 🙏. Probably around 4-5 cm. Got closer to see whether I could get 2:1 on the macro lens!!! ([answer](<https://www.threads.com/@wonderimages2024/post/DggP7ExI8Ex>))
+  - Our comment: Pollen everywhere, the wing sharp as glass, and that orange flower doing the rest. How close were you when it decided to stay put? ([our reply](<https://www.threads.com/@saars.foto/post/DgfcQVilMTb>)); answered after 7.5h.
+
+- **@larrylawfer**: The street is small and tucked away in Beacon Hill. It doesn’t get a lot of traffic. I think I was 10 min waiting for them to get to a good spot ([answer](<https://www.threads.com/@larrylawfer/post/Dgf_2YmmDNm>))
+  - Our comment: Acorn Street looking that good in plain daylight - red brick, black shutters, cobblestones, and two people standing right in the middle of it. How long did you wait for the street to clear down to just those two? ([our reply](<https://www.threads.com/@saars.foto/post/Dgf18-AiaXV>)); answered after 1.4h.
+
+- **@ckollias**: Just show up!! we are on another sailing boat on the opposite site! ([answer](<https://www.threads.com/@ckollias/post/Dgf8wz1iNag>))
+  - Our comment: Were you out chasing the blue, or did it just show up like that? That turquoise, the boat parked in the middle of it, swimmers scattered across the whole frame. ([our reply](<https://www.threads.com/@saars.foto/post/Dgf1-GNmxwj>)); answered after 1.0h.
+
+- **@aayushrijal10**: Thankyou so much. I took this picture on 11th november at around 5 PM. The weather had just cleared up after a couple of days of rain. And the sky looked pretty.😃 ([answer](<https://www.threads.com/@aayushrijal10/post/Dgf6ydWG97d>))
+  - Our comment: I think keeping the tiny figure in the frame is what makes it - the lighthouse doing the tall part, the rocks doing the rough part, the sunset doing the rest. How long did you wait for the sky to go that pink? ([our reply](<https://www.threads.com/@saars.foto/post/Dgf1_d2lDq->)); answered after 0.7h.
+
+- **@fujiandhuaweitim**: Sat and waited patiently hoping it would appear before night time 👍 ([answer](<https://www.threads.com/@fujiandhuaweitim/post/Dgf4HTqEbFP>))
+  - Our comment: That heart-shaped face staring straight down the lens, the gold wings against all that dark barn wood. Were you already set up when it landed on the ledge, or did it drop in while you were shooting something else? ([our reply](<https://www.threads.com/@saars.foto/post/Dgf16nmoMfJ>)); answered after 0.3h.
+
+- **@bojonvelvet2.0**: The tubes are part of an art piece at Hall Winery. They’re varying lengths and diameters, mounted like a telescope that swivels, moves up/down. ([answer](<https://www.threads.com/@bojonvelvet2.0/post/Dgf3KfNE-oU>))
+  - Our comment: How did you spot the vineyard hiding in those tubes? Every pipe holding a different slice of green and blue, the whole hillside folded into steel. ([our reply](<https://www.threads.com/@saars.foto/post/Dgf2Bm8mihh>)); answered after 0.2h.
+
+- **@charhedman**: Thanks, Saar! Not too long. I put my camera in burst mode. Also, note that I was using a vintage, manual focus lens, which makes it sooo much more challenging 😉 ([answer](<https://www.threads.com/@charhedman/post/Dgf20SskxRG>))
+  - Our comment: One drop holding the whole backyard in it - that spiky leaf doing the framing, the light doing the rest. How long did you wait for a drop to hang that clean before it fell? ([our reply](<https://www.threads.com/@saars.foto/post/Dgf15eGm0hw>)); answered after 0.1h.
 
 - **@fujiandhuaweitim**: Oh it shook and shook and shook 👍 ([answer](<https://www.threads.com/@fujiandhuaweitim/post/Dgef216CD57>))
   - Our comment: How long did you sit with this one before the shake came? Every droplet frozen mid-air, and that red eye staring straight through it all. ([our reply](<https://www.threads.com/@saars.foto/post/Dgc66zJEXL4>)); answered after 14.7h.
@@ -170,16 +233,10 @@ _Nothing outstanding._
 - **@mw\_photographyldn**: Thank you very much. For this one I waited for someone to walk across. It was a little tricky as the light was coming and going so the tree shadow was not always there ([answer](<https://www.threads.com/@mw_photographyldn/post/DgNgdX-Dh1O>))
   - Our comment: I think the lone walker makes it - without her the wall is just a beautiful shadow pattern, and with her it has somewhere to go. Did you wait for someone to cross the frame, or did she walk in at the right second? ([our reply](<https://www.threads.com/@saars.foto/post/DgNeipzIdk5>)); answered after 0.3h.
 
-- **@foutsphotos**: these are in order of me taking them. ([answer](<https://www.threads.com/@foutsphotos/post/DgLU6y8Eo4V>))
-  - Our comment: Which slide came first, the maple through the arched bridge or the close-up at the trunk? That red against the gold canopy stops the eye in both frames. ([our reply](<https://www.threads.com/@saars.foto/post/DgLQRuelFb7>)); answered after 0.7h.
+## Needs Like (2)
 
-- **@leighw.photos**: It's the simplicity that leads your through ([answer](<https://www.threads.com/@leighw.photos/post/DgLSlbVDvw0>))
-  - Our comment: The bearded man with the guitar case, the fedora, the scarf, all of it framed through the window with that dark silhouette holding the left side. A street frame that rewards a second look. ([our reply](<https://www.threads.com/@saars.foto/post/DgLQSuJlAO0>)); answered after 0.3h.
-
-- **@charhedman**: Thanks, Saar. With that one, I was almost touching the flowers - maybe 1” away. ([answer](<https://www.threads.com/@charhedman/post/DgLREqzAQyo>))
-  - Our comment: Those stamens look lit from inside, every droplet catching the gold light while the storm does its thing outside. How close did the extension tube let you get? ([our reply](<https://www.threads.com/@saars.foto/post/DgLQQgdoBDI>)); answered after 0.1h.
-
-## Needs Like (1)
+- **@leighw.photos**: Thank you! ([answer](<https://www.threads.com/@leighw.photos/post/Dgf2KkPDRT4>))
+  - Our comment: A whole night layered into one window - the big white ring, the lights, the figure standing in the middle of it all. The kind of frame that rewards a second look. ([our reply](<https://www.threads.com/@saars.foto/post/Dgf17umCX13>)); answered after 0.0h.
 
 - **@cornelisse74**: Yes! ([answer](<https://www.threads.com/@cornelisse74/post/DgddNxXIB84>))
   - Our comment: Storm surf, a sunset path on wet sand, and a waterfall in the woods - water in every mood, all in one carousel. A fine way to open a Wednesday. ([our reply](<https://www.threads.com/@saars.foto/post/Dgc68CwFA3C>)); answered after 5.0h.
@@ -201,7 +258,7 @@ _Nothing outstanding._
 - [Our reply](<https://www.threads.com/@saars.foto/post/DgfcPYFHCsy>) (2026-12-03T15:22:35+0000): **no_answer**; likes: 0; answers: 0.
   - That close-up in slide two is the reward - every feather sharp, the orange against all that blue. How long before a regular starts posing like it knows the camera?
   - Target: @photographyliss; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgfcQVilMTb>) (2026-12-03T15:22:42+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgfcQVilMTb>) (2026-12-03T15:22:42+0000): **answered_by_author**; likes: 1; answers: 1.
   - Pollen everywhere, the wing sharp as glass, and that orange flower doing the rest. How close were you when it decided to stay put?
   - Target: @wonderimages2024; style: question; source: outward-batch.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DgfcRTkEQiD>) (2026-12-03T15:22:51+0000): **no_answer**; likes: 0; answers: 0.
@@ -216,7 +273,7 @@ _Nothing outstanding._
 - [Our reply](<https://www.threads.com/@saars.foto/post/DgfcUmDFHIu>) (2026-12-03T15:23:17+0000): **no_answer**; likes: 0; answers: 0.
   - One perfect flake holding its shape on the dark wool, every arm sharp while the next one blurs away. How many flakes did you shoot before one landed this clean?
   - Target: @joannanoblephotography; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgfcVbeIFZ3>) (2026-12-03T15:23:25+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgfcVbeIFZ3>) (2026-12-03T15:23:25+0000): **answered_by_author**; likes: 0; answers: 1.
   - A first capture and it poses like a regular - that yellow bill against the slate blue, the bare branches doing the framing. How long did it hold still for you?
   - Target: @jmjamesphotography; style: question; source: outward-batch.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DgfgP1Fm8le>) (2026-12-03T15:57:36+0000): **no_answer**; likes: 0; answers: 0.
@@ -228,9 +285,33 @@ _Nothing outstanding._
 - [Our reply](<https://www.threads.com/@saars.foto/post/DgfgR7Omqun>) (2026-12-03T15:57:55+0000): **no_answer**; likes: 0; answers: 0.
   - Red berries gone spiky with frost, the curled leaves edged in ice beside them. What made you go macro on a morning like that?
   - Target: @evanwill; style: question; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgfgTc6m781>) (2026-12-03T15:58:05+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgfgTc6m781>) (2026-12-03T15:58:05+0000): **answered_by_author**; likes: 1; answers: 1.
   - One drop hanging off a pine needle, sharp as glass, the second one blurred behind it. How long before it fell?
   - Target: @macroworldss; style: question; source: morning-briefing.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgf15eGm0hw>) (2026-12-03T19:06:47+0000): **answered_by_author**; likes: 1; answers: 1.
+  - One drop holding the whole backyard in it - that spiky leaf doing the framing, the light doing the rest. How long did you wait for a drop to hang that clean before it fell?
+  - Target: @charhedman; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgf16nmoMfJ>) (2026-12-03T19:06:57+0000): **answered_by_author**; likes: 1; answers: 1.
+  - That heart-shaped face staring straight down the lens, the gold wings against all that dark barn wood. Were you already set up when it landed on the ledge, or did it drop in while you were shooting something else?
+  - Target: @fujiandhuaweitim; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgf17umCX13>) (2026-12-03T19:07:06+0000): **answered_by_author**; likes: 1; answers: 1.
+  - A whole night layered into one window - the big white ring, the lights, the figure standing in the middle of it all. The kind of frame that rewards a second look.
+  - Target: @leighw.photos; style: closer; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgf18-AiaXV>) (2026-12-03T19:07:16+0000): **answered_by_author**; likes: 1; answers: 1.
+  - Acorn Street looking that good in plain daylight - red brick, black shutters, cobblestones, and two people standing right in the middle of it. How long did you wait for the street to clear down to just those two?
+  - Target: @larrylawfer; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgf1-GNmxwj>) (2026-12-03T19:07:26+0000): **answered_by_author**; likes: 1; answers: 1.
+  - Were you out chasing the blue, or did it just show up like that? That turquoise, the boat parked in the middle of it, swimmers scattered across the whole frame.
+  - Target: @ckollias; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgf1_d2lDq->) (2026-12-03T19:07:36+0000): **answered_by_author**; likes: 1; answers: 1.
+  - I think keeping the tiny figure in the frame is what makes it - the lighthouse doing the tall part, the rocks doing the rough part, the sunset doing the rest. How long did you wait for the sky to go that pink?
+  - Target: @aayushrijal10; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgf2AXIiV9c>) (2026-12-03T19:07:44+0000): **no_answer**; likes: 0; answers: 0.
+  - The balloons doing all the colour, the street doing the story, and then that yellow line about listening sitting right in the middle of it. Was the seller posing for you, or did you catch him between customers?
+  - Target: @storieswithneha; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgf2Bm8mihh>) (2026-12-03T19:07:55+0000): **answered_by_author**; likes: 4; answers: 2.
+  - How did you spot the vineyard hiding in those tubes? Every pipe holding a different slice of green and blue, the whole hillside folded into steel.
+  - Target: @bojonvelvet2.0; style: question; source: outward-batch.
 - [Our reply](<https://www.threads.com/@saars.foto/post/Dgc02QLFhLc>) (2026-12-02T14:59:53+0000): **no_answer**; likes: 1; answers: 0.
   - A holiday tree that needs no ornaments - one leaning palm, a whole empty beach, and that pale sky doing the decorating. Where was this one standing?
   - Target: @friskygeek; style: question; source: outward-batch.
@@ -522,27 +603,3 @@ _Nothing outstanding._
 - [Our reply](<https://www.threads.com/@saars.foto/post/DgN1y5VCUiY>) (2026-11-26T19:19:34+0000): **answered_by_author**; likes: 1; answers: 1.
   - A maroon car on a pole, nose down over the street, doing its best impression of a wrong turn. What is the story behind this one?
   - Target: @kennenkaufmann; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgK52_WFv6E>) (2026-11-25T15:57:21+0000): **no_answer**; likes: 0; answers: 0.
-  - A whole frosted field under that orange sky, the mist sitting low, and one cow out in it like the only audience. Did you wait long for the light to line up like that?
-  - Target: @dorothycombirch; style: question; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgK54H5oOYg>) (2026-11-25T15:57:31+0000): **no_answer**; likes: 0; answers: 0.
-  - What made the pylon worth stopping for? The lines slice the pale sky from corner to corner, and the second tower sits way out in the field like an echo.
-  - Target: @koleiski; style: question; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgK55OPFE9h>) (2026-11-25T15:57:38+0000): **no_answer**; likes: 1; answers: 0.
-  - White dunes, dark blue clouds, and the whole horizon on fire. Did the color peak fast or hang there a while?
-  - Target: @iamweebler; style: question; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgK56KpFAV8>) (2026-11-25T15:57:46+0000): **no_answer**; likes: 0; answers: 0.
-  - The woman in white standing dead center in the painted circle, the arrows pointing everywhere around her. A street frame that stops you cold.
-  - Target: @ajapictures; style: closer; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgLQQgdoBDI>) (2026-11-25T19:13:05+0000): **answered_by_author**; likes: 1; answers: 1.
-  - Those stamens look lit from inside, every droplet catching the gold light while the storm does its thing outside. How close did the extension tube let you get?
-  - Target: @charhedman; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgLQRuelFb7>) (2026-11-25T19:13:14+0000): **answered_by_author**; likes: 0; answers: 1.
-  - Which slide came first, the maple through the arched bridge or the close-up at the trunk? That red against the gold canopy stops the eye in both frames.
-  - Target: @foutsphotos; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgLQSuJlAO0>) (2026-11-25T19:13:22+0000): **answered_by_author**; likes: 1; answers: 1.
-  - The bearded man with the guitar case, the fedora, the scarf, all of it framed through the window with that dark silhouette holding the left side. A street frame that rewards a second look.
-  - Target: @leighw.photos; style: closer; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgLQTzJHQBH>) (2026-11-25T19:13:31+0000): **no_answer**; likes: 1; answers: 0.
-  - I think looking straight up was the right call, the two trunks pulling the eye into all that orange and red against the blue. How long did you stand under it before the light lined up like that?
-  - Target: @brockw20; style: question; source: outward-batch.
