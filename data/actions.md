@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (104)
+## Needs Reply (107)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **soirnouf_passmoilsel**: «Un jour plus rien ne fanera - One day, nothing will ever fade. » Nimes Aqueduc 20261110 ([link](https://www.threads.com/@soirnouf_passmoilsel/post/DgiBD7YDTT1))
+  - Photo: (photo pending description - will be described on a future run)
 - **briansmithphotography67**: San Pedro Cactus Flower ([link](https://www.threads.com/@briansmithphotography67/post/DgiAVDwk5y5))
   - Photo: Description: A cactus flower with white and pink petals and a yellow center blooms from a green, spiny cactus stem. The background consists of the cactus’s ridged surface and sharp spines. Photograph read: The image is a close-up with shallow depth of field, focusing on the flower. Lighting appears even, illuminating the petals and stamens. The background is softly blurred, and the edges of the flower show slight softness, but no visible motion blur or chromatic aberration. Photo type: Macro
     - Watch-outs: The flower’s stamens are slightly out of focus, reducing detail in the center. The spines in the upper left corner are partially obscured by shadow, limiting visibility of their texture.
@@ -17,6 +19,13 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **nicolasmacpherson**:  ([link](https://www.threads.com/@nicolasmacpherson/post/DgiALYfFilK))
   - Photo: Description: A close-up of a purple thistle flower with spiky, radiating petals and a dark, textured center, set against a softly blurred green and brown background. Photograph read: The image features a shallow depth of field with the flower in focus, while the background is uniformly blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering preserves the flower’s color and texture, though some fine details are soft. Photo type: Macro
     - Watch-outs: The flower’s center is slightly out of focus, reducing the visibility of its detailed texture. The outer petals show soft edges due to shallow depth of field, limiting crispness of individual filaments.
+- **corwyn671**: Unbelievable ([link](https://www.threads.com/@corwyn671/post/DgiA3LVG0gK))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Rows of orange and yellow running all the way to the treeli…_
+- **corwyn671**: A flower farm they have in San Diego once a year. ([link](https://www.threads.com/@corwyn671/post/DgiAxGzG86I))
+  - _Replying to: Rows of orange and yellow running all the way to the treeli…_
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
@@ -272,7 +281,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (31)
+## Needs Like (32)
+
+### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- paul.moorman91: Hotel gardens ([link](https://www.threads.com/@paul.moorman91/post/DgiBTgBFv8S))
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - pattykl: ✨✨✨👌🏻 ([link](https://www.threads.com/@pattykl/post/DghwsfclXtP))
