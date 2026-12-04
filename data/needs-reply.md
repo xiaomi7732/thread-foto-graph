@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **gingernuts65**:  ([link](https://www.threads.com/@gingernuts65/post/DgiAC-0HIX-))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cluster of blue, bell-shaped flowers on a stem is in focus, with a blurred background of modern building facades and pavement. Photograph read: The main subject is in focus with visible petal texture and stamen details, while the background is softly out of focus. Lighting is even and diffused, casting no harsh shadows. Color saturation is elevated, particularly in blues and greens. Photo type: Aesthetic
 - **paul.moorman91**: A few weeks ago in the Dominican ([link](https://www.threads.com/@paul.moorman91/post/Dgh_0zRFvQ5))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up of a vibrant red, spiky flower with layered petals, set against a blurred green and blue background with some foliage visible at the bottom. Photograph read: The main subject is in focus with visible texture and color saturation, but the background is significantly out of focus. Lighting appears even and natural, with no obvious shadows or overexposure. The rendering preserves the flower’s form and color without visible compression or noise artifacts. Photo type: Macro
 - **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/Dgh_YGum9wn))
   - Photo: Description: A vast field of orange and yellow flowers, arranged in distinct rows, stretches toward a distant treeline and buildings under an overcast sky. Photograph read: The image is composed with strong diagonal lines formed by the flower rows, under diffuse, even lighting. The foreground flowers are in focus, while the background is softly blurred. The color saturation is high, and the image has a natural, unedited appearance. Photo type: Agricultural landscape
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/Dgh_HxXFkY6))
