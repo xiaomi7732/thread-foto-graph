@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (122)
+## Needs Reply (123)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **muppy007**:  ([link](https://www.threads.com/@muppy007/post/DgifjwhiNV6))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **kaarinanlangat**: Linnaea borealis, the twinflower, vanamo in Finnish blooms in June. A tiny little flower, very pretty in my opinion. ([link](https://www.threads.com/@kaarinanlangat/post/Dgia90-jQWe))
   - Photo: Description: A cluster of small, pinkish flowers with slender stems emerges from green foliage and moss, surrounded by tall, thin grass blades with visible water droplets; the background is softly out of focus. Photograph read: The image has a shallow depth of field, with the flowers in focus and the foreground and background blurred; natural daylight illuminates the scene, and the rendering preserves fine textures on the leaves and stems. Photo type: Nature portrait
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgiZ0JqExwL))
