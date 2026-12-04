@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (121)
+## Needs Reply (122)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **kaarinanlangat**: Linnaea borealis, the twinflower, vanamo in Finnish blooms in June. A tiny little flower, very pretty in my opinion. ([link](https://www.threads.com/@kaarinanlangat/post/Dgia90-jQWe))
+  - Photo: (photo pending description - will be described on a future run)
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgiZ0JqExwL))
   - Photo: Description: A bouquet of red tulips in a metal bucket sits on a wooden surface near a window, with a small bowl containing an avocado and an orange to its right; the background shows a sunlit green lawn and trees. Photograph read: The image is taken from a window perspective, with strong backlighting creating silhouettes of the tulips and the bucket. The foreground elements are in relative shadow, while the background is brightly lit, resulting in high contrast. The tulip petals and leaves show some texture, but the image lacks sharpness in the foreground. Photo type: Still life
     - Watch-outs: The foreground bucket and tulips are underexposed, obscuring fine surface detail and texture. The bowl and its contents are partially in shadow, limiting visible detail of the avocado’s skin and the orange’s surface.

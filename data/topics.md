@@ -2,10 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, red, visible
+## Topic: photograph, red, photo, visible
 
 - **Thread** [18112826069315892](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN): Flower Friday 🌼 Today's prompt is flowers - one bloom or a whole bed, whatever is still flowering near you. Mine is white pansies after the rain, droplets on the petals and purple blooms soft behind them. Show me ONE photo of a flower: a garden bed, a wildflower, a single stem in a jar. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro
+  - **[NEEDS REPLY]** Reply by kaarinanlangat: Linnaea borealis, the twinflower, vanamo in Finnish blooms in June. A tiny little flower, very pretty in my opinion. ([link](https://www.threads.com/@kaarinanlangat/post/Dgia90-jQWe))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by bojonvelvet2.0:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgiZ0JqExwL))
     - Photo: Description: A bouquet of red tulips in a metal bucket sits on a wooden surface near a window, with a small bowl containing an avocado and an orange to its right; the background shows a sunlit green lawn and trees. Photograph read: The image is taken from a window perspective, with strong backlighting creating silhouettes of the tulips and the bucket. The foreground elements are in relative shadow, while the background is brightly lit, resulting in high contrast. The tulip petals and leaves show some texture, but the image lacks sharpness in the foreground. Photo type: Still life
   - **[NEEDS REPLY]** Reply by jamesfine57: Frozen Roses ([link](https://www.threads.com/@jamesfine57/post/DgiX6VOn4lc))
