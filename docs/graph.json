@@ -17,7 +17,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@bojonvelvet2.0/post/DgiZ0JqExwL",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A bouquet of red tulips in a metal bucket sits on a wooden surface near a window, with a small bowl containing an avocado and an orange to its right; the background shows a sunlit green lawn and trees. Photograph read: The image is taken from a window perspective, with strong backlighting creating silhouettes of the tulips and the bucket. The foreground elements are in relative shadow, while the background is brightly lit, resulting in high contrast. The tulip petals and leaves show some texture, but the image lacks sharpness in the foreground. Photo type: Still life"
+          ],
+          "watch_outs": [
+            "The foreground bucket and tulips are underexposed, obscuring fine surface detail and texture. The bowl and its contents are partially in shadow, limiting visible detail of the avocado\u2019s skin and the orange\u2019s surface."
           ],
           "needs_response": true,
           "action": "reply",
