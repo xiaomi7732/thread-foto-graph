@@ -20,8 +20,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That bee parked right on the orange center is the whole pho…_
 - **lilik_chen**: In a pot. Nama bunga ini oxalis ([link](https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk))
   - _Replying to: The way those pale blooms glow against the dark green - and…_
-- **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgiGmpDACUp))
-  - Photo: Description: The photograph shows a tree with bare, branching limbs bearing fluffy, white, cotton-like pods against a solid blue sky background. Photograph read: The composition features a low-angle view of the branches, with the white pods contrasting sharply against the blue sky. Lighting is even and bright, suggesting daylight. The rendering appears to be a digital capture with moderate resolution, showing some visible grain or compression artifacts. Photo type: Natural landscape
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
   - Photo: Description: A cluster of bright yellow flowers with green foliage grows in a bed of dark mulch, bordered by grass and a black irrigation pipe above, with a light-colored wooden edge visible at the bottom. Photograph read: The image is taken from a high angle, with even, diffuse lighting. The flowers are in focus, but the surrounding mulch and grass show no signs of blur or distortion. The composition is straightforward, with no visible lens aberrations or color banding. Photo type: Natural
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
@@ -184,6 +182,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Three rows of little lit squares glowing against the dark -…_
 - **the.quiet.lifeeee**:  ([link](https://www.threads.com/@the.quiet.lifeeee/post/DgbOK0eknfI))
   - Photo: Description: A long, covered pedestrian walkway with a curved, arched metal and glass roof structure, leading toward a distant, bright opening. The walkway has metal railings and a paved surface with visible shadows cast by the roof’s geometry. Photograph read: The image is taken from a central perspective looking down the length of the walkway, with symmetrical framing. Light enters through the glass panels in the roof, casting geometric shadows on the floor. The structure’s repeating arches create a strong linear perspective. The image is in focus and well-lit, with no visible signs of motion blur or underexposure. Photo type: Architectural
+- **abbytabby13**: Taken while on the train from Durango to Silverton, CO... ([link](https://www.threads.com/@abbytabby13/post/DgiSnU4Fuo-))
+  - _Replying to: A bridge of repeating rails over a river that never sits st…_
 - **cherylmorgan55**: In Florence Italy. The Laurentian Library. Michelangelo designed the foyer, this is the adjoining reading room . The floor is terracotta tiles. ([link](https://www.threads.com/@cherylmorgan55/post/Dgc5r84m6vE))
   - _Replying to: Red and cream, knot after knot, all the way down the hall -…_
 - **phototripaddict**: That’s the Fenchurch building (also known as the Walkie Talkie) in the City, London ([link](https://www.threads.com/@phototripaddict/post/DgbAA0yDeAD))
