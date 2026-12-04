@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18112826069315892",
-      "label": "red, photograph, photo, visible",
+      "label": "photograph, visible, photo, red",
       "group": 0,
       "snippet": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a \u2026",
       "text": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a whole bed, whatever is still flowering near you. Mine is white pansies after the rain, droplets on the petals and purple blooms soft behind them. Show me ONE photo of a flower: a garden bed, a wildflower, a single stem in a jar. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -17,7 +17,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@bevz123/post/Dgh--vlkozA",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up of a bright pink flower with yellow-tipped petals and a central cluster of orange stamens, set against a blurred green background of foliage. Photograph read: The flower is in focus with vivid color saturation, but the background is heavily blurred. Lighting appears even and natural, with no visible shadows or overexposure. The image has a shallow depth of field, with the main subject sharply rendered and the background indistinct. Photo type: Portrait"
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +29,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@bumpy120/post/Dgh-4fVlYS5",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up of a cluster of small, pinkish-purple flowers with a dense, rounded inflorescence, surrounded by broad, reddish-brown leaves. Photograph read: The image is a close-up with shallow depth of field, showing the flower cluster in focus while the background and foreground leaves are blurred. Lighting appears warm and directional, casting highlights on the petals and leaves. The rendering has a slightly soft or painterly quality, with visible texture in the petals and leaves. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "The flower cluster\u2019s center is partially obscured by overlapping petals and stems, reducing clarity of fine structure. The foreground leaf on the right is slightly out of focus, causing soft edges and reduced definition."
           ],
           "needs_response": true,
           "action": "reply",
@@ -41,7 +44,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@consie18/post/Dgh-3R9HI4K",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up of a white daisy-like flower with a dense, yellow central disc composed of numerous small florets, and elongated white petals radiating outward. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower\u2019s center; the petals in the foreground and background are slightly out of focus. Lighting is even and diffused, with visible water droplets on some petals. The background is dark and indistinct. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "- The central disc is in focus but shows a small, dark, irregularly shaped area near the center, possibly a blemish or missing floret. - Several petals in the foreground and mid-ground are out of focus, reducing the clarity of petal edges and surface texture."
           ],
           "needs_response": true,
           "action": "reply",
@@ -53,7 +59,7 @@
           "text": "The last flower in my Minnesota garden was from this Purple Queen I had just moved into the house. We're done with blooms until spring now.",
           "permalink": "https://www.threads.com/@nanceharder81/post/Dgh-3JDkZD6",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up of a small, three-petaled purple flower with yellow stamens at its center, set against a dark, out-of-focus background. Photograph read: The flower is in focus with visible surface texture, but the background is uniformly dark and indistinct. Lighting appears to be direct and frontal, illuminating the petals evenly. The image has a shallow depth of field, with no visible signs of motion blur or sensor noise. Photo type: Macro"
           ],
           "needs_response": true,
           "action": "reply",
@@ -65,7 +71,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@kk.sur26/post/Dgh-zM3IBHh",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A single, vivid red hibiscus flower is the central subject, with its petals and stamen visible against a dark background featuring scattered bright, irregular shapes and golden bokeh. Photograph read: The flower is illuminated from the front, creating strong contrast with the dark background. The background contains out-of-focus bright spots and irregular white shapes, suggesting water droplets or reflections. The rendering appears sharp on the flower\u2019s surface, but the background elements are not in focus. Photo type: Artistic macro"
+          ],
+          "watch_outs": [
+            "The background contains indistinct, irregular white shapes that obscure context and reduce visual clarity. The dark background with scattered bright spots creates a high-contrast area that may limit detail visibility in surrounding regions."
           ],
           "needs_response": true,
           "action": "reply",
@@ -86,7 +95,7 @@
     },
     {
       "id": "18115799873267424",
-      "label": "red, photograph, photo, visible",
+      "label": "photograph, visible, photo, red",
       "group": 0,
       "snippet": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pa\u2026",
       "text": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pattykl - red incense field @rajesh__dixit - roses and scissors @newblueday - red boat bow @sir_nicholas_de_mimsy - red phone box @mikapulk - lantern in Paris Beautiful work, all of you. Reel: https://www.instagram.com/reel/DghKETgvvNg/",
@@ -226,7 +235,7 @@
     },
     {
       "id": "18117205601130118",
-      "label": "red, photograph, photo, visible",
+      "label": "photograph, visible, photo, red",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -2911,7 +2920,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "red, photograph, photo, visible",
+      "label": "photograph, visible, photo, red",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -3054,7 +3063,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "red, photograph, photo, visible",
+      "label": "photograph, visible, photo, red",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -7195,7 +7204,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "red, photograph, photo, visible",
+      "label": "photograph, visible, photo, red",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -7367,7 +7376,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "red, photograph, photo, visible",
+      "label": "photograph, visible, photo, red",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
