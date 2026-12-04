@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (98)
+## Needs Reply (99)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **kimspettel**: I was taking photos from the fifth floor of the parking garage across the street. Scoping out a good parking spot for the Turkey Trot 5k. I looked around at the view and had to take some shots. Im glad you like it. I captured the YMCA building the same day. ([link](https://www.threads.com/@kimspettel/post/DggkOK5kS7n))
@@ -43,6 +43,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **photosinnaturebynancy**: Poor Rudolph. More rain on the way! ([link](https://www.threads.com/@photosinnaturebynancy/post/DgeEjeslFNB))
   - _Replying to: Only a couple of days, and already beaded all over. Rudolph…_
+- **travellady**: It’s the sunrise, taken from my apartment just after the rain ended. ([link](https://www.threads.com/@travellady/post/DggmSMum-_V))
+  - _Replying to: I think waiting for that sunset was the call - the whole we…_
 - **lindascates2012**: It was beautiful up there. ([link](https://www.threads.com/@lindascates2012/post/DgeaXTzm7Y1))
   - Photo: Description: A vibrant green aurora illuminates the night sky above dark, silhouetted mountains and a partially frozen riverbed. The scene is set under a starry sky with a faint gradient near the horizon. Photograph read: The aurora is the dominant visual element, glowing against a deep blue to black sky. The foreground river and midground mountains are rendered in shadow, with minimal surface detail visible. The aurora’s light reflects faintly on the ice and water surface. Photo type: Night landscape
     - Watch-outs: - The aurora is overexposed relative to the surrounding sky, causing loss of detail in its brightest regions. - The foreground river and surrounding terrain are underexposed, obscuring texture and form.
