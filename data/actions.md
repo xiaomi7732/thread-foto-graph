@@ -10,7 +10,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **jamesfine57**: Frozen Roses ([link](https://www.threads.com/@jamesfine57/post/DgiX6VOn4lc))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A frost-covered red rose and a smaller, drooping rosebud are in focus against a blurred background of bare tree branches and a pale sky. Photograph read: The main subject is sharply focused, with visible frost on petals and leaves. Lighting is diffuse, creating soft shadows and highlights. The background is out of focus, with tree silhouettes and a bright, overexposed sky. Rendering appears naturalistic with no obvious digital artifacts. Photo type: Naturalistic
+    - Watch-outs: Frost obscures fine petal texture on the main rose, especially along the edges. Background blur reduces detail in tree branches and sky, making them indistinct.
 - **brianroffe**:  ([link](https://www.threads.com/@brianroffe/post/DgiT8K0CEER))
   - Photo: Description: A cluster of small, light purple flowers with dark green, veined leaves grows amidst a bed of fallen autumn leaves in various shades of orange, red, and brown, with some green foliage interspersed. Photograph read: The image is a close-up, top-down view with natural, diffused lighting. The rendering is sharp on the central plant, but surrounding leaves and soil show some softness and minor texture loss. Color saturation is high, and contrast is moderate. Photo type: Naturalistic
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))

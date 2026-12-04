@@ -17,7 +17,10 @@
           "text": "Frozen Roses",
           "permalink": "https://www.threads.com/@jamesfine57/post/DgiX6VOn4lc",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A frost-covered red rose and a smaller, drooping rosebud are in focus against a blurred background of bare tree branches and a pale sky. Photograph read: The main subject is sharply focused, with visible frost on petals and leaves. Lighting is diffuse, creating soft shadows and highlights. The background is out of focus, with tree silhouettes and a bright, overexposed sky. Rendering appears naturalistic with no obvious digital artifacts. Photo type: Naturalistic"
+          ],
+          "watch_outs": [
+            "Frost obscures fine petal texture on the main rose, especially along the edges. Background blur reduces detail in tree branches and sky, making them indistinct."
           ],
           "needs_response": true,
           "action": "reply",
