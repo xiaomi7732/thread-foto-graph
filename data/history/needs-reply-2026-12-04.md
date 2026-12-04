@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **jglass8**: I do love pansies! ([link](https://www.threads.com/@jglass8/post/DgiHm6Dmjq-))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a cluster of purple pansies with dark centers and yellow markings, surrounded by green foliage and some dried plant material on the ground. Photograph read: The image is a close-up with shallow depth of field, focusing on the central flower; surrounding blooms and background are softly blurred. Lighting appears natural and diffused, with no harsh shadows or overexposed areas. The rendering preserves color saturation and texture of the petals. Photo type: Macro
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgiGmpDACUp))
   - Photo: Description: The photograph shows a tree with bare, branching limbs bearing fluffy, white, cotton-like pods against a solid blue sky background. Photograph read: The composition features a low-angle view of the branches, with the white pods contrasting sharply against the blue sky. Lighting is even and bright, suggesting daylight. The rendering appears to be a digital capture with moderate resolution, showing some visible grain or compression artifacts. Photo type: Natural landscape
 - **johnpetriella**: Gerbera ([link](https://www.threads.com/@johnpetriella/post/DgiFdbDkdTl))
