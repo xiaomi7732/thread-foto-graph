@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/DgimnsJk1tE))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single lotus flower with pale pink and white petals, a yellow center, and a green seed pod below, set against a dark, out-of-focus background with faint green leaves. Photograph read: The subject is centrally framed with strong backlighting that highlights petal edges and water droplets; the background is uniformly dark with no discernible detail. The image has high contrast and appears to be a close-up shot with no visible signs of motion blur or focus issues. Photo type: Macro
 - **just.anferny**:  ([link](https://www.threads.com/@just.anferny/post/DgikwzDkjYJ))
   - Photo: Description: A close-up photograph features a partially opened red rose in the foreground, with blurred red buds and green foliage in the background. Photograph read: The image uses shallow depth of field, rendering the main rose in focus while the background is softly blurred. Lighting appears even and diffused, with no harsh shadows or overexposed areas. The rendering preserves color saturation and texture on the focused petals. Photo type: Macro
 - **misschrisbunny**: Taken at the Portland International Rose Test Garden July 2026 ([link](https://www.threads.com/@misschrisbunny/post/Dgii7IFkjg_))
