@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (127)
+## Needs Reply (129)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgih491Ejdv))
+  - Photo: (photo pending description - will be described on a future run)
+- **wisemangirl2**:  ([link](https://www.threads.com/@wisemangirl2/post/DgihXOwEmTh))
+  - Photo: (photo pending description - will be described on a future run)
 - **ronaldstamant**:  ([link](https://www.threads.com/@ronaldstamant/post/DgigYAMFco8))
   - Photo: Description: A close-up of a purple orchid with prominent petal veins and a central reproductive structure featuring speckled and striped patterns, set against a plain, light-colored background. Photograph read: The image is a macro shot with saturated colors and visible texture in the petals; lighting is even across the subject, with no apparent shadows or highlights indicating a specific light source. The rendering shows fine surface detail on the petals and reproductive parts, though some areas are slightly soft. Photo type: Macro
 - **muppy007**:  ([link](https://www.threads.com/@muppy007/post/DgifjwhiNV6))
