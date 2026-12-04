@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DggfR9fiHWP))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A pair of scissors with orange and yellow handles rests atop a dense, uniform field of red roses. Photograph read: The image is a flat, top-down composition with even, diffuse lighting. The scissors are centrally positioned, with their metallic blades and handles clearly visible against the rose background. The roses fill the entire frame with consistent color and texture. Photo type: Still life
 - **ian_hanna**:  ([link](https://www.threads.com/@ian_hanna/post/DggbOgIDfYl))
   - Photo: Description: The photograph shows a close-up of a thorny shrub with vibrant red and orange leaves and small, round, reddish berries, set against a blurred background of green and yellow foliage. Photograph read: The image is composed of intersecting branches and leaves, with shallow depth of field rendering the background out of focus. Lighting appears even and diffused, without harsh shadows or highlights. The rendering preserves color saturation and texture of the foreground elements, though some fine details are indistinct due to the focus depth. Photo type: Nature documentary
 - **anouc90**:  ([link](https://www.threads.com/@anouc90/post/DggTx4xoFLn))
