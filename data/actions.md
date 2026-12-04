@@ -6,7 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (95)
+## Needs Reply (96)
+
+### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
+- **mikapulk**: We were on our way to watch the Chinese New Year parade, and this solitary lantern was just hanging from a tree—though, naturally, there were also various clusters of lanterns set up along the streets. This particular one caught my eye precisely because it was so lonely; that’s exactly why I spotted it. ([link](https://www.threads.com/@mikapulk/post/DghNioCEY-o))
+  - _Replying to: @mikapulk Yours closes the Red Thursday favorites - one red…_
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **ulrike6417**: Diese Laterne ist eine von vielen bunten Laternen. Jedes Jahr zur Adventszeit gibt es den wunderschönen Laternenweg, und am Abend leuchten die Kerzen! ([link](https://www.threads.com/@ulrike6417/post/DggR367EThY))

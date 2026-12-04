@@ -21,7 +21,7 @@
         "",
         ""
       ],
-      "reply_count": 5,
+      "reply_count": 6,
       "replies": [
         {
           "username": "saars.foto",
@@ -71,7 +71,18 @@
           "needs_response": false,
           "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "mikapulk",
+              "text": "We were on our way to watch the Chinese New Year parade, and this solitary lantern was just hanging from a tree\u2014though, naturally, there were also various clusters of lanterns set up along the streets. This particular one caught my eye precisely because it was so lonely; that\u2019s exactly why I spotted it.",
+              "permalink": "https://www.threads.com/@mikapulk/post/DghNioCEY-o",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
         }
       ]
     },
