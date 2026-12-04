@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **artiekay2**: So hard to choose just one to share with you. ([link](https://www.threads.com/@artiekay2/post/DgiH1B0kcoZ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up of a large, deep purple clematis flower with a central cluster of fine, pale filaments, surrounded by green leaves and a blurred background of foliage and possibly small blue flowers. Photograph read: The image is a close-up with shallow depth of field, focusing sharply on the flower’s petals and center. Lighting is even and natural, illuminating the flower’s texture and color. The background is softly out of focus, with no visible signs of underexposure, overexposure, or missed focus. Photo type: Portrait
 - **jglass8**: I do love pansies! ([link](https://www.threads.com/@jglass8/post/DgiHm6Dmjq-))
   - Photo: Description: The photograph shows a cluster of purple pansies with dark centers and yellow markings, surrounded by green foliage and some dried plant material on the ground. Photograph read: The image is a close-up with shallow depth of field, focusing on the central flower; surrounding blooms and background are softly blurred. Lighting appears natural and diffused, with no harsh shadows or overexposed areas. The rendering preserves color saturation and texture of the petals. Photo type: Macro
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgiGmpDACUp))
