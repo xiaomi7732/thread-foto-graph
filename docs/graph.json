@@ -150,7 +150,7 @@
       "photos": [
         "Description: A festive holiday display featuring red and silver ornaments, greenery, and string lights arranged along a wooden ledge, with large leafy plants in the background and blurred figures of people in the distance. Photograph read: The composition is a shallow depth-of-field shot focusing on the holiday decorations, with the foreground elements sharp and the background softly blurred. Lighting is bright and even, highlighting the reflective surfaces of the ornaments and the texture of the foliage. The rendering is clear in the focused area, with no visible distortion or color aberration. Photo type: Commercial interior"
       ],
-      "reply_count": 230,
+      "reply_count": 231,
       "replies": [
         {
           "username": "tearose68",
@@ -363,10 +363,21 @@
                   "text": "It was a tiny red point moving on the leaf that spot my eyes.",
                   "permalink": "https://www.threads.com/@virginie.bqtbdt/post/DghQC9eDKVP",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "That is exactly the kind of small wonder worth stopping for. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgh7fZOoFfy",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }

@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (102)
+## Needs Reply (101)
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
@@ -25,8 +25,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: - Background overexposure: The white surface and distant objects are washed out, obscuring detail. - Background blur: Green leaves and a red bowl are indistinct due to shallow depth of field, limiting context clarity.
   - Photo: Description: A baby wearing a red paper hat and a red Christmas-themed bib sits in a high chair with an elephant-patterned cushion, looking toward the camera with an open mouth and wide eyes. Photograph read: The image is taken indoors with ambient lighting, showing the baby as the central subject. The composition is straightforward, with the baby centered in the frame. The background includes household items and a partially visible Christmas decoration, but is not sharply focused. The rendering is clear enough to discern facial features and clothing details. Photo type: Casual
   - Photo: Description: A close-up view of a poinsettia plant with large, vibrant red bracts and small yellow flower buds at the center, set against a plain, light-colored background with some indistinct household items nearby. Photograph read: The image is a close-up shot with direct lighting that creates strong contrast between illuminated and shadowed areas. The red bracts are in focus, but the background is out of focus and lacks detail. The composition is centered on the plant, with no visible camera shake or distortion. Photo type: Still life
-- **virginie.bqtbdt**: It was a tiny red point moving on the leaf that spot my eyes. ([link](https://www.threads.com/@virginie.bqtbdt/post/DghQC9eDKVP))
-  - _Replying to: That red abdomen is doing all the work here - a tiny lanter…_
 - **ulrike6417**: Diese Laterne ist eine von vielen bunten Laternen. Jedes Jahr zur Adventszeit gibt es den wunderschönen Laternenweg, und am Abend leuchten die Kerzen! ([link](https://www.threads.com/@ulrike6417/post/DggR367EThY))
   - _Replying to: That red lantern against the blue sky, with the whole valle…_
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgftpVPmOXP))
