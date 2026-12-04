@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **johnpetriella**: Gerbera ([link](https://www.threads.com/@johnpetriella/post/DgiFdbDkdTl))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single yellow flower, likely a gerbera daisy, is shown against a solid black background, with a slender green stem curving downward from the flower’s base. Photograph read: The flower is illuminated from the front, casting soft shadows within its petals and highlighting the dark center. The background is uniformly black, creating high contrast. The image has a shallow depth of field, with the flower in focus and the stem slightly softer. No visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Studio macro
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgiD6w7AKBb))
   - Photo: Description: A cluster of pink geraniums with green leaves is in the foreground, set against a narrow alleyway paved with dark stones and white mortar, flanked by whitewashed buildings with a blue door and staircase. Photograph read: The foreground flowers are in focus, while the background alley and buildings are softly blurred. Bright sunlight illuminates the scene, casting distinct shadows and highlighting the textures of the walls and pavement. The composition leads the eye down the alley toward a staircase. Photo type: Aesthetic
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
