@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (115)
+## Needs Reply (116)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
@@ -35,6 +35,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Next year I’m planting more of these._
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
   - Photo: Description: A hand holds a dried, fluffy plant head against a solid green background; the plant’s white, feathery structures are visible, with a thin stem and a central brownish node. Photograph read: The image is in focus with even lighting, showing fine texture of the plant fibers and hand details. The background is uniformly colored and out of focus, creating a shallow depth of field. The hand is partially covered by a purple sleeve. Photo type: Still life
+- **syldelteglia**: They do. ([link](https://www.threads.com/@syldelteglia/post/DgiL4ZmHFYU))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: A whole purple carpet under the trees - Rosario in jacarand…_
 - **gingernuts65**: In my camera roll. Thanks. ([link](https://www.threads.com/@gingernuts65/post/DgiBUN4HH9m))
   - _Replying to: Where did you find this one - that teal glass behind it mak…_
 - **corwyn671**: Unbelievable ([link](https://www.threads.com/@corwyn671/post/DgiA3LVG0gK))
