@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (103)
+## Needs Reply (104)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DggfR9fiHWP))
@@ -25,6 +25,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Bowl first or ornaments first - which came out of storage f…_
 - **kaarinanlangat**: This was an outdoor concert at night in the Finnish summer so it’s basically as light as daytime. The stage was draped in black so the colored lights stay back in the stage. She’s dancing on the edge so the natural light hits her. There was also purple and blue lights in some songs but I think the red is most dramatic. Most times she wears a long black and very dramatic dress to shows so this outfit was surprisingly girlish and fun 😊 ([link](https://www.threads.com/@kaarinanlangat/post/DggI3-NjSWz))
   - _Replying to: I think the red wash is what makes this one - the white soc…_
+- **picsall**: Some of both. ([link](https://www.threads.com/@picsall/post/Dggf81mGgwD))
+  - _Replying to: Did the sun do the work here, or is this rose just that red…_
 - **liverpool_jon**: I took pretty instantly. ([link](https://www.threads.com/@liverpool_jon/post/DggKfJ2CJUj))
   - Photo: Description: A cluster of bright red berries is in focus, accompanied by a dry, brown leaf with visible veins and edges, against a blurred background of sky and vegetation. Photograph read: The foreground subject is sharply rendered, with the berries and leaf clearly defined. The background is out of focus, showing a blue sky and indistinct plant stems. Lighting is bright and direct, casting subtle shadows on the berries and leaf. Photo type: Nature macro
   - Photo: Description: A cluster of bright red, spherical berries with a single water droplet hanging from the bottom of the central berry, reflecting a distorted view of the surroundings. Photograph read: The image is a close-up with shallow depth of field, showing the berries in sharp focus against a softly blurred background. Lighting is even and diffused, highlighting the glossy surface of the berries and the reflective quality of the droplet. The droplet’s reflection is clear but distorted, showing indistinct shapes. Photo type: Macro
