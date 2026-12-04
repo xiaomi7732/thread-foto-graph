@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (118)
+## Needs Reply (117)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **shiawasemainichi5**: Flower ([link](https://www.threads.com/@shiawasemainichi5/post/DgiwBpkE82J))
@@ -190,8 +190,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Square after square of skylight, each one fanning out like …_
 - **ulrike6417**: In einem Festspielhaus! ([link](https://www.threads.com/@ulrike6417/post/DgbnxFBDBhr))
   - _Replying to: Three rows of little lit squares glowing against the dark -…_
-- **the.quiet.lifeeee**:  ([link](https://www.threads.com/@the.quiet.lifeeee/post/DgbOK0eknfI))
-  - Photo: Description: A long, covered pedestrian walkway with a curved, arched metal and glass roof structure, leading toward a distant, bright opening. The walkway has metal railings and a paved surface with visible shadows cast by the roof’s geometry. Photograph read: The image is taken from a central perspective looking down the length of the walkway, with symmetrical framing. Light enters through the glass panels in the roof, casting geometric shadows on the floor. The structure’s repeating arches create a strong linear perspective. The image is in focus and well-lit, with no visible signs of motion blur or underexposure. Photo type: Architectural
 - **abbytabby13**: Taken while on the train from Durango to Silverton, CO... ([link](https://www.threads.com/@abbytabby13/post/DgiSnU4Fuo-))
   - _Replying to: A bridge of repeating rails over a river that never sits st…_
 - **cherylmorgan55**: In Florence Italy. The Laurentian Library. Michelangelo designed the foyer, this is the adjoining reading room . The floor is terracotta tiles. ([link](https://www.threads.com/@cherylmorgan55/post/Dgc5r84m6vE))
