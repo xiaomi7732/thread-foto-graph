@@ -21,8 +21,18 @@
         "",
         ""
       ],
-      "reply_count": 8,
+      "reply_count": 10,
       "replies": [
+        {
+          "username": "newblueday",
+          "text": "Thanks\u203c\ufe0f[the boat]",
+          "permalink": "https://www.threads.com/@newblueday/post/Dghu_SzEUx4",
+          "photos": [],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "saars.foto",
           "text": "@pattykl Your incense field opens the Red Thursday favorites - one figure in white standing in a sea of red. How long do the bundles stay laid out like that before they are gathered back up?",
@@ -62,7 +72,18 @@
           "needs_response": false,
           "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "newblueday",
+              "text": "I have been to the waterfront in New Bedford quite a few times, but I don\u2019t recall seeing the Rianda other than the day I shot the picture.",
+              "permalink": "https://www.threads.com/@newblueday/post/DghvfKckbOw",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "saars.foto",
