@@ -13,16 +13,6 @@
       "reply_count": 107,
       "replies": [
         {
-          "username": "tryan2thomas",
-          "text": "Thanks \ud83d\ude0a\ud83e\ude77",
-          "permalink": "https://www.threads.com/@tryan2thomas/post/Dgipm1OIACT",
-          "photos": [],
-          "needs_response": true,
-          "action": "like",
-          "hidden": false,
-          "replies": []
-        },
-        {
           "username": "posts.by.norman",
           "text": "",
           "permalink": "https://www.threads.com/@posts.by.norman/post/DgimnsJk1tE",
@@ -621,7 +611,18 @@
                   "needs_response": true,
                   "action": "like",
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "tryan2thomas",
+                      "text": "Thanks \ud83d\ude0a\ud83e\ude77",
+                      "permalink": "https://www.threads.com/@tryan2thomas/post/Dgipm1OIACT",
+                      "photos": [],
+                      "needs_response": true,
+                      "action": "like",
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 },
                 {
                   "username": "saars.foto",
