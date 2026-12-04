@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (115)
+## Needs Reply (116)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **jglass8**: I do love pansies! ([link](https://www.threads.com/@jglass8/post/DgiHm6Dmjq-))
+  - Photo: (photo pending description - will be described on a future run)
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgiGmpDACUp))
   - Photo: Description: The photograph shows a tree with bare, branching limbs bearing fluffy, white, cotton-like pods against a solid blue sky background. Photograph read: The composition features a low-angle view of the branches, with the white pods contrasting sharply against the blue sky. Lighting is even and bright, suggesting daylight. The rendering appears to be a digital capture with moderate resolution, showing some visible grain or compression artifacts. Photo type: Natural landscape
 - **johnpetriella**: Gerbera ([link](https://www.threads.com/@johnpetriella/post/DgiFdbDkdTl))
