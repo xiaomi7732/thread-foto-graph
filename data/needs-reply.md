@@ -8,9 +8,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **muppy007**:  ([link](https://www.threads.com/@muppy007/post/DgifjwhiNV6))
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cluster of white, bell-shaped flowers with green stems grows among green grass and scattered brown leaves on the ground. Photograph read: The image is a close-up with natural lighting, showing the flowers and surrounding foliage in detail. The composition is dense with overlapping stems and petals, and the background is softly out of focus. Photo type: Natural
+  - Photo: Description: A cluster of small white flowers with green stems grows among green grass and scattered brown leaves on the ground. Photograph read: The image is a close-up shot with natural, diffused lighting. The flowers and surrounding foliage are in focus, though the image lacks sharpness in fine details. The composition is dense, with the flowers filling most of the frame. Photo type: Natural
+  - Photo: Description: A close-up of a purple, spiky flower head with numerous thin, elongated petals radiating outward, set against a blurred green background. Photograph read: The image is a close-up with shallow depth of field, focusing on the flower head; lighting is even and natural, with no visible shadows or overexposure. The rendering preserves the flower’s texture and color, though the background is indistinct. Photo type: Macro
+    - Watch-outs: The flower head’s center is partially obscured by overlapping petals and minor discoloration; some petal tips appear wilted or damaged. The background is uniformly out of focus, limiting context and depth perception.
 - **kaarinanlangat**: Linnaea borealis, the twinflower, vanamo in Finnish blooms in June. A tiny little flower, very pretty in my opinion. ([link](https://www.threads.com/@kaarinanlangat/post/Dgia90-jQWe))
   - Photo: Description: A cluster of small, pinkish flowers with slender stems emerges from green foliage and moss, surrounded by tall, thin grass blades with visible water droplets; the background is softly out of focus. Photograph read: The image has a shallow depth of field, with the flowers in focus and the foreground and background blurred; natural daylight illuminates the scene, and the rendering preserves fine textures on the leaves and stems. Photo type: Nature portrait
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgiZ0JqExwL))
