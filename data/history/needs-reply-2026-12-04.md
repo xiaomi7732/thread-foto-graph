@@ -4,18 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (108)
+## Needs Reply (110)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
+  - Photo: (photo pending description - will be described on a future run)
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
   - Photo: Description: A hand holds a dried, fluffy plant head against a solid green background; the plant’s white, feathery structures are visible, with a thin stem and a central brownish node. Photograph read: The image is in focus with even lighting, showing fine texture of the plant fibers and hand details. The background is uniformly colored and out of focus, creating a shallow depth of field. The hand is partially covered by a purple sleeve. Photo type: Still life
 - **syldelteglia**: Jacarandá flowers in Rosario, my hometown. ([link](https://www.threads.com/@syldelteglia/post/DgiCoKknHwt))
   - Photo: Description: A grassy park area scattered with fallen purple flowers, with trees and distant park benches visible in the background. Photograph read: The image is taken from a low angle, with even, natural daylight illuminating the scene. The foreground is in focus, showing the texture of the grass and petals, while the background is slightly softer due to distance. No visible artifacts or distortion are present. Photo type: Natural
-- **soirnouf_passmoilsel**: «Un jour plus rien ne fanera - One day, nothing will ever fade. » Nimes Aqueduc 20261110 ([link](https://www.threads.com/@soirnouf_passmoilsel/post/DgiBD7YDTT1))
-  - Photo: Description: A black-and-white photograph shows a bouquet of paper roses arranged in a vase, with the flowers constructed from folded printed paper. The background is out of focus and indistinct. Photograph read: The image is in monochrome, with a shallow depth of field that renders the foreground flowers relatively sharp while the background and the vase’s base are blurred. Lighting appears even but subdued, with no strong directional highlights or shadows. Photo type: Still life
-    - Watch-outs: - The vase’s base is blurred and indistinct, obscuring its shape and material. - Text on the paper petals is partially legible but not fully readable due to low contrast and slight motion or focus blur.
 - **briansmithphotography67**: The flowers last a couple of days and the Cactus will bloom for 3-4 weeks. ([link](https://www.threads.com/@briansmithphotography67/post/DgiC0I3k8fK))
   - _Replying to: Soft white petals with a yellow heart, growing straight out…_
+- **achtung_wildwechsel**: Red at First sight ([link](https://www.threads.com/@achtung_wildwechsel/post/DgiDJqxCGqA))
+  - _Replying to: Purple flowers hiding inside all that red - what a find. We…_
 - **gingernuts65**: In my camera roll. Thanks. ([link](https://www.threads.com/@gingernuts65/post/DgiBUN4HH9m))
   - _Replying to: Where did you find this one - that teal glass behind it mak…_
 - **corwyn671**: Unbelievable ([link](https://www.threads.com/@corwyn671/post/DgiA3LVG0gK))
@@ -26,6 +27,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
 - **corwyn671**: A flower farm they have in San Diego once a year. ([link](https://www.threads.com/@corwyn671/post/DgiAxGzG86I))
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
+- **bevz123**: thanks! my neighbor’s flower pots 😅 ([link](https://www.threads.com/@bevz123/post/DgiDFa5khOT))
+  - _Replying to: I think the tight crop is a good call - pink petals, yellow…_
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
