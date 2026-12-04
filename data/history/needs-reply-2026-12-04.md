@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (130)
+## Needs Reply (131)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **misschrisbunny**: Taken at the Portland International Rose Test Garden July 2026 ([link](https://www.threads.com/@misschrisbunny/post/Dgii7IFkjg_))
+  - Photo: (photo pending description - will be described on a future run)
 - **julie.cameranz**: I'll join in. Three yellow Dandelion flowers, seemingly encased in rain drops on moss seed heads. Very tiny. ([link](https://www.threads.com/@julie.cameranz/post/DgiifojEwR-))
   - Photo: Description: Three translucent, teardrop-shaped droplets hang from thin stems, each containing a reflected image of a yellow flower. The background is a uniform, out-of-focus yellow. Photograph read: The droplets are in sharp focus, with clear reflections inside. Lighting is bright and even, illuminating the droplets and their reflections. The background is uniformly blurred, with no discernible texture or detail. Photo type: Macro
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgih491Ejdv))
