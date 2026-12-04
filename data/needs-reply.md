@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgiGmpDACUp))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a tree with bare, branching limbs bearing fluffy, white, cotton-like pods against a solid blue sky background. Photograph read: The composition features a low-angle view of the branches, with the white pods contrasting sharply against the blue sky. Lighting is even and bright, suggesting daylight. The rendering appears to be a digital capture with moderate resolution, showing some visible grain or compression artifacts. Photo type: Natural landscape
 - **johnpetriella**: Gerbera ([link](https://www.threads.com/@johnpetriella/post/DgiFdbDkdTl))
   - Photo: Description: A single yellow flower, likely a gerbera daisy, is shown against a solid black background, with a slender green stem curving downward from the flower’s base. Photograph read: The flower is illuminated from the front, casting soft shadows within its petals and highlighting the dark center. The background is uniformly black, creating high contrast. The image has a shallow depth of field, with the flower in focus and the stem slightly softer. No visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Studio macro
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgiD6w7AKBb))
