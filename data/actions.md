@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **julie.cameranz**: I'll join in. Three yellow Dandelion flowers, seemingly encased in rain drops on moss seed heads. Very tiny. ([link](https://www.threads.com/@julie.cameranz/post/DgiifojEwR-))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Three translucent, teardrop-shaped droplets hang from thin stems, each containing a reflected image of a yellow flower. The background is a uniform, out-of-focus yellow. Photograph read: The droplets are in sharp focus, with clear reflections inside. Lighting is bright and even, illuminating the droplets and their reflections. The background is uniformly blurred, with no discernible texture or detail. Photo type: Macro
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgih491Ejdv))
   - Photo: Description: A cluster of geraniums in various shades—deep red, magenta, pink, and reddish-orange—surrounded by green leaves, placed in a clear container on a dark surface near a window with a patterned curtain. Photograph read: The image is taken from a slightly elevated angle, with natural light illuminating the flowers from the side. The focus is generally sharp on the blooms and leaves, though some areas show minor softness. The background includes a window and curtain, with visible texture and pattern. Photo type: Natural
 - **wisemangirl2**:  ([link](https://www.threads.com/@wisemangirl2/post/DgihXOwEmTh))
