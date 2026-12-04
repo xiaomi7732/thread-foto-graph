@@ -21,7 +21,7 @@
         "",
         ""
       ],
-      "reply_count": 10,
+      "reply_count": 11,
       "replies": [
         {
           "username": "newblueday",
@@ -31,7 +31,18 @@
           "needs_response": true,
           "action": "reply",
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "pattykl",
+              "text": "\u2728\u2728\u2728\ud83d\udc4c\ud83c\udffb",
+              "permalink": "https://www.threads.com/@pattykl/post/DghwsfclXtP",
+              "photos": [],
+              "needs_response": true,
+              "action": "like",
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "saars.foto",
