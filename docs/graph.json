@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18112826069315892",
-      "label": "photograph, photo, red, visible",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a \u2026",
       "text": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a whole bed, whatever is still flowering near you. Mine is white pansies after the rain, droplets on the petals and purple blooms soft behind them. Show me ONE photo of a flower: a garden bed, a wildflower, a single stem in a jar. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,7 +10,7 @@
       "photos": [
         "Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
       ],
-      "reply_count": 119,
+      "reply_count": 125,
       "replies": [
         {
           "username": "posts.by.norman",
@@ -157,10 +157,21 @@
           "photos": [
             "Description: A close-up of a purple orchid with prominent petal veins and a central reproductive structure featuring speckled and striped patterns, set against a plain, light-colored background. Photograph read: The image is a macro shot with saturated colors and visible texture in the petals; lighting is even across the subject, with no apparent shadows or highlights indicating a specific light source. The rendering shows fine surface detail on the petals and reproductive parts, though some areas are slightly soft. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The veins alone would carry it, and then that speckled center steals the frame. Was this one blooming indoors?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiuiXNgeug",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "muppy007",
@@ -176,10 +187,21 @@
             "",
             "The flower head\u2019s center is partially obscured by overlapping petals and minor discoloration; some petal tips appear wilted or damaged. The background is uniformly out of focus, limiting context and depth perception."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "White bells in the leaf litter, then that purple burst - three small finds in one walk. Were they all in the same spot?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiukZvDxwH",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "kaarinanlangat",
@@ -188,10 +210,21 @@
           "photos": [
             "Description: A cluster of small, pinkish flowers with slender stems emerges from green foliage and moss, surrounded by tall, thin grass blades with visible water droplets; the background is softly out of focus. Photograph read: The image has a shallow depth of field, with the flowers in focus and the foreground and background blurred; natural daylight illuminates the scene, and the rendering preserves fine textures on the leaves and stems. Photo type: Nature portrait"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Tiny pink bells hiding in the grass - easy to walk straight past. June sounds like the right month to go looking for them.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiumFClGmj",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "bojonvelvet2.0",
@@ -203,10 +236,21 @@
           "watch_outs": [
             "The foreground bucket and tulips are underexposed, obscuring fine surface detail and texture. The bowl and its contents are partially in shadow, limiting visible detail of the avocado\u2019s skin and the orange\u2019s surface."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A bucket of red tulips by the window with the whole green lawn behind them - and the avocado in its bowl beside them. What a windowsill.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiunbSlQcI",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "jamesfine57",
@@ -218,10 +262,21 @@
           "watch_outs": [
             "Frost obscures fine petal texture on the main rose, especially along the edges. Background blur reduces detail in tree branches and sky, making them indistinct."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Frost on red petals with bare branches behind - those roses held on past their season. Was this the first frost of the year?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgiuo-CFXKo",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "brianroffe",
@@ -230,10 +285,21 @@
           "photos": [
             "Description: A cluster of small, light purple flowers with dark green, veined leaves grows amidst a bed of fallen autumn leaves in various shades of orange, red, and brown, with some green foliage interspersed. Photograph read: The image is a close-up, top-down view with natural, diffused lighting. The rendering is sharp on the central plant, but surrounding leaves and soil show some softness and minor texture loss. Color saturation is high, and contrast is moderate. Photo type: Naturalistic"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Pale purple cyclamen pushing up through all that autumn leaf litter - the marbled leaves are half the show. Did you find this one on a walk or in your own garden?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiuqYRmvnK",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "jari.j.heino",
@@ -1419,7 +1485,7 @@
     },
     {
       "id": "18115799873267424",
-      "label": "photograph, photo, red, visible",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pa\u2026",
       "text": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pattykl - red incense field @rajesh__dixit - roses and scissors @newblueday - red boat bow @sir_nicholas_de_mimsy - red phone box @mikapulk - lantern in Paris Beautiful work, all of you. Reel: https://www.instagram.com/reel/DghKETgvvNg/",
@@ -1603,7 +1669,7 @@
     },
     {
       "id": "18117205601130118",
-      "label": "photograph, photo, red, visible",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -4278,7 +4344,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, photo, red, visible",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -4421,7 +4487,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, red, visible",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -8576,7 +8642,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, red, visible",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -8748,7 +8814,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, red, visible",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
