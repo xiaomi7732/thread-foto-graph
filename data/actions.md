@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (133)
+## Needs Reply (123)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/DgimnsJk1tE))
@@ -49,14 +49,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A single, deep pink rose is centered against a solid black background, with its petals fully unfurled and layered. Photograph read: The rose is illuminated from the front, casting soft highlights on the outer petals and subtle shadows in the inner folds. The background is uniformly black, with no discernible texture or depth. The image has a shallow depth of field, with the rose in focus and the background completely out of focus. Photo type: Portrait
 - **steve.cozort**: Drove up the Lead Mine (Amish Community Area) and they have a number of flower nurseries and found the Strawflower there.. ([link](https://www.threads.com/@steve.cozort/post/DgiUbkZHc2W))
   - _Replying to: That orange center against all that yellow - and a little v…_
-- **auerbach_photos**: I was playing around and actually moved the camera during the shot. ([link](https://www.threads.com/@auerbach_photos/post/Dgifszso7dn))
-  - _Replying to: That sunflower caught mid-sway - the petals smear into pure…_
-- **flannelsandphotos**: I did get a few more shots, but this was the best one 😊 ([link](https://www.threads.com/@flannelsandphotos/post/DgiSD70o7QS))
-  - _Replying to: That bee parked right on the orange center is the whole pho…_
 - **lilik_chen**: In a pot. Nama bunga ini oxalis ([link](https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk))
   - _Replying to: The way those pale blooms glow against the dark green - and…_
-- **hannele.heikkinen**: After blooming – bay willow seed fluff. ([link](https://www.threads.com/@hannele.heikkinen/post/DgiTb_3AHl5))
-  - _Replying to: White puffs on bare branches against all that blue - are th…_
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
   - Photo: Description: A cluster of bright yellow flowers with green foliage grows in a bed of dark mulch, bordered by grass and a black irrigation pipe above, with a light-colored wooden edge visible at the bottom. Photograph read: The image is taken from a high angle, with even, diffuse lighting. The flowers are in focus, but the surrounding mulch and grass show no signs of blur or distortion. The composition is straightforward, with no visible lens aberrations or color banding. Photo type: Natural
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
@@ -71,23 +65,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
 - **corwyn671**: A flower farm they have in San Diego once a year. ([link](https://www.threads.com/@corwyn671/post/DgiAxGzG86I))
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
-- **abbytabby13**: Our porch rail and our red patio chair😉 ([link](https://www.threads.com/@abbytabby13/post/DgiSawylm6c))
-  - _Replying to: That dark center is doing all the work against the yellow. …_
-- **bumpy120**: The way the sun was hitting them. ❤️ ([link](https://www.threads.com/@bumpy120/post/DgihOeMHyn-))
-  - _Replying to: What made you stop for this little cluster - the pinkish-pu…_
-- **nanceharder81**: She's already gone. I already miss my gardens! ([link](https://www.threads.com/@nanceharder81/post/DgiTZMUkTK_))
-  - _Replying to: Bringing the last Purple Queen inside so it could bloom onc…_
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
-- **pattykl**: I am so very honored!! Thank you kindly for sharing my work. I am truly honored. Congrats to the others featured artists.✨✨❤️ ([link](https://www.threads.com/@pattykl/post/DghjesyFcYq))
-  - _Replying to: @pattykl Your incense field opens the Red Thursday favorite…_
-- **newblueday**: I have been to the waterfront in New Bedford quite a few times, but I don’t recall seeing the Rianda other than the day I shot the picture. ([link](https://www.threads.com/@newblueday/post/DghvfKckbOw))
-  - _Replying to: @newblueday The middle slide of the Red Thursday favorites …_
-- **sir_nicholas_de_mimsy**: No longer in use, it belongs to the recording studio behind. ([link](https://www.threads.com/@sir_nicholas_de_mimsy/post/DghQk7QAsPl))
-  - _Replying to: @sir_nicholas_de_mimsy Slide four of the Red Thursday favor…_
-- **mikapulk**: We were on our way to watch the Chinese New Year parade, and this solitary lantern was just hanging from a tree—though, naturally, there were also various clusters of lanterns set up along the streets. This particular one caught my eye precisely because it was so lonely; that’s exactly why I spotted it. ([link](https://www.threads.com/@mikapulk/post/DghNioCEY-o))
-  - _Replying to: @mikapulk Yours closes the Red Thursday favorites - one red…_
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **tearose68**:  ([link](https://www.threads.com/@tearose68/post/Dgh1H8gjcwO))
