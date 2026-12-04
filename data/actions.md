@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (125)
+## Needs Reply (127)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **ronaldstamant**:  ([link](https://www.threads.com/@ronaldstamant/post/DgigYAMFco8))
@@ -61,6 +61,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
 - **abbytabby13**: Our porch rail and our red patio chair😉 ([link](https://www.threads.com/@abbytabby13/post/DgiSawylm6c))
   - _Replying to: That dark center is doing all the work against the yellow. …_
+- **bumpy120**: The way the sun was hitting them. ❤️ ([link](https://www.threads.com/@bumpy120/post/DgihOeMHyn-))
+  - _Replying to: What made you stop for this little cluster - the pinkish-pu…_
 - **nanceharder81**: She's already gone. I already miss my gardens! ([link](https://www.threads.com/@nanceharder81/post/DgiTZMUkTK_))
   - _Replying to: Bringing the last Purple Queen inside so it could bloom onc…_
 
@@ -115,6 +117,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A vibrant green aurora illuminates the night sky above dark, silhouetted mountains and a partially frozen riverbed. The scene is set under a starry sky with a faint gradient near the horizon. Photograph read: The aurora is the dominant visual element, glowing against a deep blue to black sky. The foreground river and midground mountains are rendered in shadow, with minimal surface detail visible. The aurora’s light reflects faintly on the ice and water surface. Photo type: Night landscape
     - Watch-outs: - The aurora is overexposed relative to the surrounding sky, causing loss of detail in its brightest regions. - The foreground river and surrounding terrain are underexposed, obscuring texture and form.
   - _Replying to: Wiseman to Fairbanks, and the leaves did the glowing all on…_
+- **kelli_resende**: believe it was the rain that "carried" the leaves into the fountain. There are many trees in this spot. ([link](https://www.threads.com/@kelli_resende/post/DgihAgOCBc9))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: The fountain leaves are my favorite of the four - all that …_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
   - Photo: Description: Two orange-capped, trumpet-shaped fungi emerge from a mossy patch and leaf litter on forest floor ground, with one mushroom partially obscured by a leaf. Photograph read: The image is taken from a high angle, with natural, diffuse lighting. The fungi are in focus relative to the background, but the surrounding leaf litter and moss show some softness. No visible lens distortion or chromatic aberration is present. Photo type: Natural
   - _Replying to: The color does all the work there - hard to walk past. Than…_

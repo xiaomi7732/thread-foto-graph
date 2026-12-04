@@ -10,7 +10,7 @@
       "photos": [
         "Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
       ],
-      "reply_count": 99,
+      "reply_count": 100,
       "replies": [
         {
           "username": "ronaldstamant",
@@ -1099,7 +1099,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "bumpy120",
+                  "text": "The way the sun was hitting them. \u2764\ufe0f",
+                  "permalink": "https://www.threads.com/@bumpy120/post/DgihOeMHyn-",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -4159,7 +4170,7 @@
       "photos": [
         "Description: A close-up shot of a brass faucet handle attached to a wooden surface, with engraved text visible on the handle and water droplets on its surface. Photograph read: The image is a shallow depth-of-field macro shot with the faucet handle in focus, while the background and surrounding wood are blurred. Lighting is even and diffuse, with no harsh shadows or overexposed areas. The handle\u2019s engraved text and surface texture are legible. Photo type: Macro"
       ],
-      "reply_count": 351,
+      "reply_count": 352,
       "replies": [
         {
           "username": "ulrike6417",
@@ -5645,7 +5656,21 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "kelli_resende",
+                  "text": "believe it was the rain that \"carried\" the leaves into the fountain. There are many trees in this spot.",
+                  "permalink": "https://www.threads.com/@kelli_resende/post/DgihAgOCBc9",
+                  "photos": [
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)"
+                  ],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
