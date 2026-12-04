@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (117)
+## Needs Reply (118)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
+  - Photo: (photo pending description - will be described on a future run)
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
   - Photo: Description: Two light purple flowers with delicate, veined petals and a central cluster of stamens are in focus, set against a uniformly blurred green background with visible unopened flower buds nearby. Photograph read: The main subject is in focus with visible petal veins and stamen structure, but the background is uniformly out of focus. Lighting is even and diffused, with no harsh shadows or highlights. The rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Macro
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgiKyLJCLeh))
