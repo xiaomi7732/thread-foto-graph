@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (101)
+## Needs Reply (102)
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
@@ -20,6 +20,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @mikapulk Yours closes the Red Thursday favorites - one red…_
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **tearose68**:  ([link](https://www.threads.com/@tearose68/post/Dgh1H8gjcwO))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **virginie.bqtbdt**: It was a tiny red point moving on the leaf that spot my eyes. ([link](https://www.threads.com/@virginie.bqtbdt/post/DghQC9eDKVP))
   - _Replying to: That red abdomen is doing all the work here - a tiny lanter…_
 - **ulrike6417**: Diese Laterne ist eine von vielen bunten Laternen. Jedes Jahr zur Adventszeit gibt es den wunderschönen Laternenweg, und am Abend leuchten die Kerzen! ([link](https://www.threads.com/@ulrike6417/post/DggR367EThY))
