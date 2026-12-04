@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgih491Ejdv))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cluster of geraniums in various shades—deep red, magenta, pink, and reddish-orange—surrounded by green leaves, placed in a clear container on a dark surface near a window with a patterned curtain. Photograph read: The image is taken from a slightly elevated angle, with natural light illuminating the flowers from the side. The focus is generally sharp on the blooms and leaves, though some areas show minor softness. The background includes a window and curtain, with visible texture and pattern. Photo type: Natural
 - **wisemangirl2**:  ([link](https://www.threads.com/@wisemangirl2/post/DgihXOwEmTh))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A hydrangea bush with pink and green flower heads and reddish-orange leaves stands in front of a brick wall, with a window frame visible to the left. Photograph read: The image is in focus, with even, diffuse lighting. Colors are saturated and distinct, and the brick wall background shows clear texture and mortar lines. Branches and leaf veins are visible. Photo type: Natural
 - **ronaldstamant**:  ([link](https://www.threads.com/@ronaldstamant/post/DgigYAMFco8))
   - Photo: Description: A close-up of a purple orchid with prominent petal veins and a central reproductive structure featuring speckled and striped patterns, set against a plain, light-colored background. Photograph read: The image is a macro shot with saturated colors and visible texture in the petals; lighting is even across the subject, with no apparent shadows or highlights indicating a specific light source. The rendering shows fine surface detail on the petals and reproductive parts, though some areas are slightly soft. Photo type: Macro
 - **muppy007**:  ([link](https://www.threads.com/@muppy007/post/DgifjwhiNV6))
