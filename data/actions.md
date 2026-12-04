@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (102)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **ian_hanna**:  ([link](https://www.threads.com/@ian_hanna/post/DggbOgIDfYl))
@@ -39,6 +39,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: This is Pizza-his camp name. He has come from the Dominican…_
 - **silmarillioncollector**: It really is. ([link](https://www.threads.com/@silmarillioncollector/post/DgfuBltCFTt))
   - _Replying to: Slimbridge sounds like a place worth the trip. Thanks for s…_
+- **stickyshutterphotography**: There's only a two week window where the Virginia creeper turns red and it's not the same time every year. This is the preferred setup for this setting as you can't get a decent lineup from up on the bridge. ([link](https://www.threads.com/@stickyshutterphotography/post/DggdFlKCCqJ))
+  - _Replying to: A house wearing its autumn ivy like a coat - did you plan t…_
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **simonwildn**: That's a lovely ♥️ red ([link](https://www.threads.com/@simonwildn/post/Dgf_TP8ApwO))
@@ -111,6 +113,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Little green rosettes, one after another, all the way to th…_
 - **y_marjorie**: Yes, I’ve passed it several times without noticing it in our little old town. lol Reminder: keep your eyes open for all! Plus I’ve no idea how old it is I intend to find out!!! ([link](https://www.threads.com/@y_marjorie/post/DgdPuXxj3x0))
   - _Replying to: A whole little building tiled into the pavement - tower, ga…_
+- **mr.lubes**: That’s actually from freezing fog the night before. You can see the way all the frost points into the direction of the wind. If I remember, it was still pretty cold when I shot that one! 🥶 ([link](https://www.threads.com/@mr.lubes/post/DggePF1gDHq))
+  - _Replying to: Snow sitting on every wire, and the flag waving right throu…_
 - **documentingordinance**: Thanks! Honestly, no waiting — the sun was already in the right place when I got there. Pure luck. ([link](https://www.threads.com/@documentingordinance/post/DgdCDqsCG8M))
   - _Replying to: The pergola draws one grid above and the sun draws a second…_
 - **kaarinanlangat**: The kittens chose the spot themselves and actually it’s a kitchen light in this picture 😊. Funny place to sleep, in the middle of the floor but kittens are like that, they just doze off where ever they may be at the moment 🥰 ([link](https://www.threads.com/@kaarinanlangat/post/Dgc0SRsAlQq))
