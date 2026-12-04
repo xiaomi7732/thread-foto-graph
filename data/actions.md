@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **shiawasemainichi5**: Flower ([link](https://www.threads.com/@shiawasemainichi5/post/DgiwBpkE82J))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single pink camellia flower with a yellow center is in focus, hanging from a branch with sparse green leaves and bare twigs against a bright blue sky. Photograph read: The flower is the central subject with shallow depth of field, causing the background branches and sky to be softly blurred. Lighting is direct and bright, casting shadows on the petals and highlighting the flower’s texture. The image appears to be a close-up shot with natural outdoor conditions. Photo type: Nature portrait
 - **posts.by.norman**: Water from the fountain where the lotus was growing. ▓ ([link](https://www.threads.com/@posts.by.norman/post/DgivuBJEzNI))
   - _Replying to: Pale pink petals, a yellow heart, and that green seed pod w…_
 - **brianroffe**: Own garden. Thanks ([link](https://www.threads.com/@brianroffe/post/DgivzBKiLFc))
