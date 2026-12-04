@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (105)
+## Needs Reply (106)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **kimspettel**:  ([link](https://www.threads.com/@kimspettel/post/DgghHbrEaFx))
+  - Photo: (photo pending description - will be described on a future run)
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DggfR9fiHWP))
   - Photo: Description: A pair of scissors with orange and yellow handles rests atop a dense, uniform field of red roses. Photograph read: The image is a flat, top-down composition with even, diffuse lighting. The scissors are centrally positioned, with their metallic blades and handles clearly visible against the rose background. The roses fill the entire frame with consistent color and texture. Photo type: Still life
 - **ian_hanna**:  ([link](https://www.threads.com/@ian_hanna/post/DggbOgIDfYl))
