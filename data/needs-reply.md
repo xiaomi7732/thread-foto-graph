@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (132)
+## Needs Reply (133)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/DgimnsJk1tE))
+  - Photo: (photo pending description - will be described on a future run)
 - **just.anferny**:  ([link](https://www.threads.com/@just.anferny/post/DgikwzDkjYJ))
   - Photo: Description: A close-up photograph features a partially opened red rose in the foreground, with blurred red buds and green foliage in the background. Photograph read: The image uses shallow depth of field, rendering the main rose in focus while the background is softly blurred. Lighting appears even and diffused, with no harsh shadows or overexposed areas. The rendering preserves color saturation and texture on the focused petals. Photo type: Macro
 - **misschrisbunny**: Taken at the Portland International Rose Test Garden July 2026 ([link](https://www.threads.com/@misschrisbunny/post/Dgii7IFkjg_))
