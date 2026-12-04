@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (113)
+## Needs Reply (114)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **johnpetriella**: Gerbera ([link](https://www.threads.com/@johnpetriella/post/DgiFdbDkdTl))
+  - Photo: (photo pending description - will be described on a future run)
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgiD6w7AKBb))
   - Photo: Description: A cluster of pink geraniums with green leaves is in the foreground, set against a narrow alleyway paved with dark stones and white mortar, flanked by whitewashed buildings with a blue door and staircase. Photograph read: The foreground flowers are in focus, while the background alley and buildings are softly blurred. Bright sunlight illuminates the scene, casting distinct shadows and highlighting the textures of the walls and pavement. The composition leads the eye down the alley toward a staircase. Photo type: Aesthetic
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
