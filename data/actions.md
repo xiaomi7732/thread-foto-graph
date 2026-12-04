@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (129)
+## Needs Reply (130)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **julie.cameranz**: I'll join in. Three yellow Dandelion flowers, seemingly encased in rain drops on moss seed heads. Very tiny. ([link](https://www.threads.com/@julie.cameranz/post/DgiifojEwR-))
+  - Photo: (photo pending description - will be described on a future run)
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgih491Ejdv))
   - Photo: Description: A cluster of geraniums in various shades—deep red, magenta, pink, and reddish-orange—surrounded by green leaves, placed in a clear container on a dark surface near a window with a patterned curtain. Photograph read: The image is taken from a slightly elevated angle, with natural light illuminating the flowers from the side. The focus is generally sharp on the blooms and leaves, though some areas show minor softness. The background includes a window and curtain, with visible texture and pattern. Photo type: Natural
 - **wisemangirl2**:  ([link](https://www.threads.com/@wisemangirl2/post/DgihXOwEmTh))
