@@ -10,7 +10,7 @@
       "photos": [
         "Description: A festive holiday display featuring red and silver ornaments, greenery, and string lights arranged along a wooden ledge, with large leafy plants in the background and blurred figures of people in the distance. Photograph read: The composition is a shallow depth-of-field shot focusing on the holiday decorations, with the foreground elements sharp and the background softly blurred. Lighting is bright and even, highlighting the reflective surfaces of the ornaments and the texture of the foliage. The rendering is clear in the focused area, with no visible distortion or color aberration. Photo type: Commercial interior"
       ],
-      "reply_count": 221,
+      "reply_count": 222,
       "replies": [
         {
           "username": "kimspettel",
@@ -2567,7 +2567,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "craigjacksonimages",
+                  "text": "Wanted to isolate the flowers from a busy background. And have a closer view of the droplets",
+                  "permalink": "https://www.threads.com/@craigjacksonimages/post/DggljbPjWpT",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         }
