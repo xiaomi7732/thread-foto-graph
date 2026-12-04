@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (98)
+## Needs Reply (99)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **anouc90**:  ([link](https://www.threads.com/@anouc90/post/DggTx4xoFLn))
@@ -26,6 +26,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A cluster of red berries, covered in a crystalline frost, hangs from a thin, brown branch against a clear blue sky. Photograph read: The image is a close-up with shallow depth of field, focusing on the frosted berries. Lighting is bright and even, highlighting the texture of the ice crystals. The background is uniformly out of focus, and the foreground berries are sharp but not hyper-detailed. Photo type: Macro
     - Watch-outs: - The central berry is partially obscured by ice crystals, reducing surface detail visibility. - Background blur is uniform and does not obscure the subject, but the shallow depth of field limits context.
   - _Replying to: That droplet is about to fall, and the berries look ready t…_
+- **andresliciosa**: Was walking around Salzburg and came across this "love bridge" ([link](https://www.threads.com/@andresliciosa/post/DggYRYtGIEj))
+  - _Replying to: A heart-shaped lock with two names on it, hanging over the …_
 - **ulrike6417**: Diese Laterne ist eine von vielen bunten Laternen. Jedes Jahr zur Adventszeit gibt es den wunderschönen Laternenweg, und am Abend leuchten die Kerzen! ([link](https://www.threads.com/@ulrike6417/post/DggR367EThY))
   - _Replying to: That red lantern against the blue sky, with the whole valle…_
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgftpVPmOXP))
