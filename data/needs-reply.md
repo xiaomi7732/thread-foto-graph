@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (101)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **kimspettel**: I was taking photos from the fifth floor of the parking garage across the street. Scoping out a good parking spot for the Turkey Trot 5k. I looked around at the view and had to take some shots. Im glad you like it. I captured the YMCA building the same day. ([link](https://www.threads.com/@kimspettel/post/DggkOK5kS7n))
@@ -30,6 +30,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Sometimes the shot finds you while you are just trying to s…_
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
+- **suz_sharperphotos**: First visit. I was in Tokyo for a short work trip several years ago and read about this temple in some literature, so I had to visit. Sinsoji Temple, the oldest in Tokyo. The detailed architecture is stunning and the grounds were just as carefully designed. Truly a place of peace and reflection, and rich history. ([link](https://www.threads.com/@suz_sharperphotos/post/DggrkERACy1))
+  - _Replying to: So much red, and then the gold winks through it. Those litt…_
 - **2killamockingbird**: It really is a pleasure 🙏 ([link](https://www.threads.com/@2killamockingbird/post/DgffDcJgD6Y))
   - _Replying to: A tree you can wear is the best kind of Christmas dressing.…_
 - **craigjacksonimages**: Wanted to isolate the flowers from a busy background. And have a closer view of the droplets ([link](https://www.threads.com/@craigjacksonimages/post/DggljbPjWpT))
