@@ -4,9 +4,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (33)
+## Needs Like (34)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- suzanne_raimondi_gallagher: Love this! ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiTDcKI-Ax))
 - achtung_wildwechsel: 😃 ([link](https://www.threads.com/@achtung_wildwechsel/post/DgiKvZBiBbg))
 - paul.moorman91: Hotel gardens ([link](https://www.threads.com/@paul.moorman91/post/DgiBTgBFv8S))
 

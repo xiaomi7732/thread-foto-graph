@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (115)
+## Needs Reply (117)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
@@ -22,6 +22,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That bee parked right on the orange center is the whole pho…_
 - **lilik_chen**: In a pot. Nama bunga ini oxalis ([link](https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk))
   - _Replying to: The way those pale blooms glow against the dark green - and…_
+- **hannele.heikkinen**: After blooming – bay willow seed fluff. ([link](https://www.threads.com/@hannele.heikkinen/post/DgiTb_3AHl5))
+  - _Replying to: White puffs on bare branches against all that blue - are th…_
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
   - Photo: Description: A cluster of bright yellow flowers with green foliage grows in a bed of dark mulch, bordered by grass and a black irrigation pipe above, with a light-colored wooden edge visible at the bottom. Photograph read: The image is taken from a high angle, with even, diffuse lighting. The flowers are in focus, but the surrounding mulch and grass show no signs of blur or distortion. The composition is straightforward, with no visible lens aberrations or color banding. Photo type: Natural
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
@@ -38,6 +40,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
 - **abbytabby13**: Our porch rail and our red patio chair😉 ([link](https://www.threads.com/@abbytabby13/post/DgiSawylm6c))
   - _Replying to: That dark center is doing all the work against the yellow. …_
+- **nanceharder81**: She's already gone. I already miss my gardens! ([link](https://www.threads.com/@nanceharder81/post/DgiTZMUkTK_))
+  - _Replying to: Bringing the last Purple Queen inside so it could bloom onc…_
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
@@ -297,9 +301,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (33)
+## Needs Like (34)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- suzanne_raimondi_gallagher: Love this! ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiTDcKI-Ax))
 - achtung_wildwechsel: 😃 ([link](https://www.threads.com/@achtung_wildwechsel/post/DgiKvZBiBbg))
 - paul.moorman91: Hotel gardens ([link](https://www.threads.com/@paul.moorman91/post/DgiBTgBFv8S))
 

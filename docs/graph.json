@@ -10,7 +10,7 @@
       "photos": [
         "Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
       ],
-      "reply_count": 88,
+      "reply_count": 91,
       "replies": [
         {
           "username": "jari.j.heino",
@@ -319,7 +319,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "hannele.heikkinen",
+                  "text": "After blooming \u2013 bay willow seed fluff.",
+                  "permalink": "https://www.threads.com/@hannele.heikkinen/post/DgiTb_3AHl5",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -413,6 +424,16 @@
               "action": null,
               "hidden": false,
               "replies": [
+                {
+                  "username": "suzanne_raimondi_gallagher",
+                  "text": "Love this!",
+                  "permalink": "https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiTDcKI-Ax",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                },
                 {
                   "username": "saars.foto",
                   "text": "Red and white spilling over that little stand - the whole deck feels dressed up for summer. Do you replant it fresh every year?",
@@ -1020,7 +1041,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "nanceharder81",
+                  "text": "She's already gone. I already miss my gardens!",
+                  "permalink": "https://www.threads.com/@nanceharder81/post/DgiTZMUkTK_",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
