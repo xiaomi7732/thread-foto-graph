@@ -2,14 +2,11 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: bed, best, flower, threads
+## Topic: red, photograph, photo, visible
 
 - **Thread** [18112826069315892](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN): Flower Friday 🌼 Today's prompt is flowers - one bloom or a whole bed, whatever is still flowering near you. Mine is white pansies after the rain, droplets on the petals and purple blooms soft behind them. Show me ONE photo of a flower: a garden bed, a wildflower, a single stem in a jar. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro
   - All 1 reply already answered. ✅ ([full thread](threads/18112826069315892.md))
-
-## Topic: photograph, red, visible, read
-
 - **Thread** [18115799873267424](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB): Red Thursday favorites 🏆 5 reds that stopped my scroll: @pattykl - red incense field @rajesh__dixit - roses and scissors @newblueday - red boat bow @sir_nicholas_de_mimsy - red phone box @mikapulk - lantern in Paris Beautiful work, all of you. Reel: https://www.instagram.com/reel/DghKETgvvNg/
   - Photo: Description: A person wearing a conical hat and a white garment stands in a field of red incense bundles, holding a bundle in their arms, with the ground appearing blue or dark. Photograph read: The image is composed with the subject centered, surrounded by repeating red incense bundles. Lighting is even and bright, casting soft shadows. Rendering is sharp on the subject and incense, with no visible signs of motion blur, noise, or chromatic aberration. Photo type: Still life
   - Photo: Description: A pair of scissors with orange and yellow handles rests atop a dense field of red roses, viewed from a top-down perspective. Photograph read: The composition is centered on the scissors, with the roses filling the frame. Lighting is even and bright, revealing texture and color without harsh shadows or overexposure. The rendering is sharp enough to discern individual petals and handle details. Photo type: Still life
