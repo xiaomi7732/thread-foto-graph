@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (108)
+## Needs Reply (110)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **gingernuts65**:  ([link](https://www.threads.com/@gingernuts65/post/DgiAC-0HIX-))
+  - Photo: (photo pending description - will be described on a future run)
+- **paul.moorman91**: A few weeks ago in the Dominican ([link](https://www.threads.com/@paul.moorman91/post/Dgh_0zRFvQ5))
+  - Photo: (photo pending description - will be described on a future run)
 - **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/Dgh_YGum9wn))
   - Photo: Description: A vast field of orange and yellow flowers, arranged in distinct rows, stretches toward a distant treeline and buildings under an overcast sky. Photograph read: The image is composed with strong diagonal lines formed by the flower rows, under diffuse, even lighting. The foreground flowers are in focus, while the background is softly blurred. The color saturation is high, and the image has a natural, unedited appearance. Photo type: Agricultural landscape
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/Dgh_HxXFkY6))
