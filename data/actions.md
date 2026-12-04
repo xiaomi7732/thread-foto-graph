@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (117)
+## Needs Reply (120)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **flannelsandphotos**:  ([link](https://www.threads.com/@flannelsandphotos/post/DgiIv-MG0a4))
+  - Photo: (photo pending description - will be described on a future run)
+- **lilik_chen**:  ([link](https://www.threads.com/@lilik_chen/post/DgiIaXjk0_G))
+  - Photo: (photo pending description - will be described on a future run)
+- **karyngloden**:  ([link](https://www.threads.com/@karyngloden/post/DgiIMqFFgQF))
+  - Photo: (photo pending description - will be described on a future run)
 - **artiekay2**: So hard to choose just one to share with you. ([link](https://www.threads.com/@artiekay2/post/DgiH1B0kcoZ))
   - Photo: Description: A close-up of a large, deep purple clematis flower with a central cluster of fine, pale filaments, surrounded by green leaves and a blurred background of foliage and possibly small blue flowers. Photograph read: The image is a close-up with shallow depth of field, focusing sharply on the flower’s petals and center. Lighting is even and natural, illuminating the flower’s texture and color. The background is softly out of focus, with no visible signs of underexposure, overexposure, or missed focus. Photo type: Portrait
 - **jglass8**: I do love pansies! ([link](https://www.threads.com/@jglass8/post/DgiHm6Dmjq-))
