@@ -36,7 +36,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
   - Photo: Description: A hand holds a dried, fluffy plant head against a solid green background; the plant’s white, feathery structures are visible, with a thin stem and a central brownish node. Photograph read: The image is in focus with even lighting, showing fine texture of the plant fibers and hand details. The background is uniformly colored and out of focus, creating a shallow depth of field. The hand is partially covered by a purple sleeve. Photo type: Still life
 - **syldelteglia**: They do. ([link](https://www.threads.com/@syldelteglia/post/DgiL4ZmHFYU))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a tree with purple blossoms and green foliage against a cloudy sky, with a utility pole and distant buildings visible in the background. Photograph read: The image is taken from a low angle looking upward, with the tree branches and flowers filling most of the frame. Lighting is diffuse, suggesting an overcast day, and the image has a moderate level of detail with no obvious signs of motion blur or focus issues. Photo type: Natural
   - _Replying to: A whole purple carpet under the trees - Rosario in jacarand…_
 - **gingernuts65**: In my camera roll. Thanks. ([link](https://www.threads.com/@gingernuts65/post/DgiBUN4HH9m))
   - _Replying to: Where did you find this one - that teal glass behind it mak…_
