@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (98)
+## Needs Reply (99)
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
+- **pattykl**: I am so very honored!! Thank you kindly for sharing my work. I am truly honored. Congrats to the others featured artists.✨✨❤️ ([link](https://www.threads.com/@pattykl/post/DghjesyFcYq))
+  - _Replying to: @pattykl Your incense field opens the Red Thursday favorite…_
 - **sir_nicholas_de_mimsy**: No longer in use, it belongs to the recording studio behind. ([link](https://www.threads.com/@sir_nicholas_de_mimsy/post/DghQk7QAsPl))
   - _Replying to: @sir_nicholas_de_mimsy Slide four of the Red Thursday favor…_
 - **mikapulk**: We were on our way to watch the Chinese New Year parade, and this solitary lantern was just hanging from a tree—though, naturally, there were also various clusters of lanterns set up along the streets. This particular one caught my eye precisely because it was so lonely; that’s exactly why I spotted it. ([link](https://www.threads.com/@mikapulk/post/DghNioCEY-o))
