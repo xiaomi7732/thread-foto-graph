@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (104)
+## Needs Reply (105)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DggfR9fiHWP))
@@ -81,6 +81,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A smiling person with light-colored hair and a dark quilted hat is photographed against a graffiti-covered wall, with strands of hair partially obscuring their face. Photograph read: The image is in black and white, with a shallow depth of field that renders the background graffiti and foreground subject somewhat out of focus. Lighting appears to be natural and frontal, casting soft shadows on the subject’s face. The image has a grainy texture and moderate contrast. Photo type: Portrait
     - Watch-outs: The subject’s face is partially obscured by hair, reducing facial detail visibility. The background graffiti is indistinct due to shallow depth of field and low contrast, limiting readability of text and markings.
   - _Replying to: Rain from every direction and you still got the shot. Thank…_
+- **bonfires_and_birdsong**: Kinda both. I was working as a park naturalist & this trek was an in-service with the other naturalists in the park system ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgggncZoGrr))
+  - _Replying to: One white bud, beaded all over, standing up out of the leaf…_
 - **abnerabel125**: I’m glad you enjoyed the photo . ([link](https://www.threads.com/@abnerabel125/post/DgeEH-dFa3C))
   - _Replying to: A phone in the rain at Shore Acres, and the purple held any…_
 - **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
