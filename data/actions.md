@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (120)
+## Needs Reply (115)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **flannelsandphotos**:  ([link](https://www.threads.com/@flannelsandphotos/post/DgiIv-MG0a4))
@@ -32,14 +32,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A hand holds a dried, fluffy plant head against a solid green background; the plant’s white, feathery structures are visible, with a thin stem and a central brownish node. Photograph read: The image is in focus with even lighting, showing fine texture of the plant fibers and hand details. The background is uniformly colored and out of focus, creating a shallow depth of field. The hand is partially covered by a purple sleeve. Photo type: Still life
 - **syldelteglia**: Jacarandá flowers in Rosario, my hometown. ([link](https://www.threads.com/@syldelteglia/post/DgiCoKknHwt))
   - Photo: Description: A grassy park area scattered with fallen purple flowers, with trees and distant park benches visible in the background. Photograph read: The image is taken from a low angle, with even, natural daylight illuminating the scene. The foreground is in focus, showing the texture of the grass and petals, while the background is slightly softer due to distance. No visible artifacts or distortion are present. Photo type: Natural
-- **jessgperry**: It was a blackout curtain, so it didn’t need any coaxing ([link](https://www.threads.com/@jessgperry/post/DgiDuCTGzsk))
-  - _Replying to: That black background does all the work - the lily just glo…_
-- **soirnouf_passmoilsel**: No it’s a handmade one bought already made… a gift for my mother ([link](https://www.threads.com/@soirnouf_passmoilsel/post/DgiDy8HDZXC))
-  - _Replying to: Paper roses - the one bouquet that keeps its promise. Nothi…_
-- **briansmithphotography67**: The flowers last a couple of days and the Cactus will bloom for 3-4 weeks. ([link](https://www.threads.com/@briansmithphotography67/post/DgiC0I3k8fK))
-  - _Replying to: Soft white petals with a yellow heart, growing straight out…_
-- **achtung_wildwechsel**: Red at First sight ([link](https://www.threads.com/@achtung_wildwechsel/post/DgiDJqxCGqA))
-  - _Replying to: Purple flowers hiding inside all that red - what a find. We…_
 - **gingernuts65**: In my camera roll. Thanks. ([link](https://www.threads.com/@gingernuts65/post/DgiBUN4HH9m))
   - _Replying to: Where did you find this one - that teal glass behind it mak…_
 - **corwyn671**: Unbelievable ([link](https://www.threads.com/@corwyn671/post/DgiA3LVG0gK))
@@ -50,8 +42,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
 - **corwyn671**: A flower farm they have in San Diego once a year. ([link](https://www.threads.com/@corwyn671/post/DgiAxGzG86I))
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
-- **bevz123**: thanks! my neighbor’s flower pots 😅 ([link](https://www.threads.com/@bevz123/post/DgiDFa5khOT))
-  - _Replying to: I think the tight crop is a good call - pink petals, yellow…_
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
