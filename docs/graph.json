@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18112826069315892",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a \u2026",
       "text": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a whole bed, whatever is still flowering near you. Mine is white pansies after the rain, droplets on the petals and purple blooms soft behind them. Show me ONE photo of a flower: a garden bed, a wildflower, a single stem in a jar. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,7 +10,7 @@
       "photos": [
         "Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
       ],
-      "reply_count": 81,
+      "reply_count": 87,
       "replies": [
         {
           "username": "jari.j.heino",
@@ -19,10 +19,21 @@
           "photos": [
             "Description: Two white, heart-shaped flowers hang from a thin green stem against a dark background; the flowers are illuminated from behind, creating a silhouette effect with visible translucency. Photograph read: The image features a shallow depth of field, with the flowers in sharp focus and the background uniformly dark. Lighting is backlighting, causing the petals to appear luminous and translucent. The stem and flower structures are clearly rendered, with no visible motion blur or chromatic aberration. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The light coming through those white petals is the whole photo - two little hearts glowing in the dark. Was that evening light?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiSNrBGCLK",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "ulrike6417",
@@ -85,10 +96,21 @@
           "watch_outs": [
             "- Background blur obscures depth and context, making the flower\u2019s environment indistinct. - Slight over-saturation and visible rendering artifacts along petal edges reduce natural texture clarity."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That orange center against all that yellow - and a little visitor up on the petals too. Did this one find you, or did you go looking for strawflowers?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiSQ_9GFzJ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "auerbach_photos",
@@ -100,10 +122,21 @@
           "watch_outs": [
             "Whole-image blur obscures fine detail across the flower\u2019s petals and center. Background elements are indistinct, reducing context and subject clarity."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That sunflower caught mid-sway - the petals smear into pure gold. How did you get the movement to read like that?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiSP0sGLyu",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "flannelsandphotos",
@@ -127,7 +160,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "flannelsandphotos",
+                  "text": "I did get a few more shots, but this was the best one \ud83d\ude0a",
+                  "permalink": "https://www.threads.com/@flannelsandphotos/post/DgiSD70o7QS",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -354,10 +398,21 @@
               "photos": [
                 "Description: A potted arrangement of red and white flowers sits on a decorative metal stand on a light-colored wooden deck, with an American flag partially visible to the left and greenery in the background. Photograph read: The image is taken from a slightly elevated angle, with even, natural daylight illuminating the scene. The composition centers on the floral arrangement, with the deck railing and surrounding foliage framing the subject. The rendering is clear enough to distinguish individual flowers and the texture of the metal stand. Photo type: Natural daylight portrait"
               ],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "Red and white spilling over that little stand - the whole deck feels dressed up for summer. Do you replant it fresh every year?",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DgiSOphGHm8",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -823,7 +878,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "abbytabby13",
+                  "text": "Our porch rail and our red patio chair\ud83d\ude09",
+                  "permalink": "https://www.threads.com/@abbytabby13/post/DgiSawylm6c",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -977,7 +1043,7 @@
     },
     {
       "id": "18115799873267424",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pa\u2026",
       "text": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pattykl - red incense field @rajesh__dixit - roses and scissors @newblueday - red boat bow @sir_nicholas_de_mimsy - red phone box @mikapulk - lantern in Paris Beautiful work, all of you. Reel: https://www.instagram.com/reel/DghKETgvvNg/",
@@ -1117,7 +1183,7 @@
     },
     {
       "id": "18117205601130118",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -3792,7 +3858,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -3935,7 +4001,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -8076,7 +8142,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -8248,7 +8314,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",

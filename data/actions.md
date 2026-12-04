@@ -6,11 +6,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (117)
+## Needs Reply (115)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
-- **jari.j.heino**:  ([link](https://www.threads.com/@jari.j.heino/post/DgiOufjCLOG))
-  - Photo: Description: Two white, heart-shaped flowers hang from a thin green stem against a dark background; the flowers are illuminated from behind, creating a silhouette effect with visible translucency. Photograph read: The image features a shallow depth of field, with the flowers in sharp focus and the background uniformly dark. Lighting is backlighting, causing the petals to appear luminous and translucent. The stem and flower structures are clearly rendered, with no visible motion blur or chromatic aberration. Photo type: Macro
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
   - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
@@ -20,21 +18,14 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: Snow and ice obscure the flower’s petals, reducing visible detail on the bloom. Ice accumulation on the leaves partially masks their surface texture and color.
 - **jtreijnen**:  ([link](https://www.threads.com/@jtreijnen/post/DgiKo9GiGKK))
   - Photo: Description: A single, deep pink rose is centered against a solid black background, with its petals fully unfurled and layered. Photograph read: The rose is illuminated from the front, casting soft highlights on the outer petals and subtle shadows in the inner folds. The background is uniformly black, with no discernible texture or depth. The image has a shallow depth of field, with the rose in focus and the background completely out of focus. Photo type: Portrait
-- **steve.cozort**: The Everlasting Flower or Strawflower capture 9 April 2026 near Lead Mine Missouri ([link](https://www.threads.com/@steve.cozort/post/DgiKJMGEVWA))
-  - Photo: Description: A close-up of a yellow flower with a red center, possibly a strawflower, set against a blurred green and blue background; a small, unidentifiable insect is perched on one of the upper petals. Photograph read: The main subject is in focus with visible petal texture and color saturation, but the background is heavily blurred with indistinct green and blue tones. Lighting appears to be directional, creating highlights on the petals and casting shadows inward. The image has a stylized, saturated look with visible rendering artifacts along petal edges and in the background. Photo type: Stylized macro
-    - Watch-outs: - Background blur obscures depth and context, making the flower’s environment indistinct. - Slight over-saturation and visible rendering artifacts along petal edges reduce natural texture clarity.
-- **auerbach_photos**: A sunflower blowing in the wind. ([link](https://www.threads.com/@auerbach_photos/post/DgiKGzpFuTy))
-  - Photo: Description: The image shows a close-up of a yellow flower, likely a daisy or similar composite, with blurred petals and a dark center, set against a dark, indistinct background. Photograph read: The composition is dominated by vertical and diagonal streaks of yellow and green, with a dark central region. Lighting appears warm and diffuse, casting soft highlights on the flower’s structure. The rendering is uniformly blurred, with no sharp edges or defined textures visible. Photo type: Abstract
-    - Watch-outs: Whole-image blur obscures fine detail across the flower’s petals and center. Background elements are indistinct, reducing context and subject clarity.
+- **flannelsandphotos**: I did get a few more shots, but this was the best one 😊 ([link](https://www.threads.com/@flannelsandphotos/post/DgiSD70o7QS))
+  - _Replying to: That bee parked right on the orange center is the whole pho…_
 - **lilik_chen**: In a pot. Nama bunga ini oxalis ([link](https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk))
   - _Replying to: The way those pale blooms glow against the dark green - and…_
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgiGmpDACUp))
   - Photo: Description: The photograph shows a tree with bare, branching limbs bearing fluffy, white, cotton-like pods against a solid blue sky background. Photograph read: The composition features a low-angle view of the branches, with the white pods contrasting sharply against the blue sky. Lighting is even and bright, suggesting daylight. The rendering appears to be a digital capture with moderate resolution, showing some visible grain or compression artifacts. Photo type: Natural landscape
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
   - Photo: Description: A cluster of bright yellow flowers with green foliage grows in a bed of dark mulch, bordered by grass and a black irrigation pipe above, with a light-colored wooden edge visible at the bottom. Photograph read: The image is taken from a high angle, with even, diffuse lighting. The flowers are in focus, but the surrounding mulch and grass show no signs of blur or distortion. The composition is straightforward, with no visible lens aberrations or color banding. Photo type: Natural
-- **tryan2thomas**:  ([link](https://www.threads.com/@tryan2thomas/post/DgiLJwvIHJ_))
-  - Photo: Description: A potted arrangement of red and white flowers sits on a decorative metal stand on a light-colored wooden deck, with an American flag partially visible to the left and greenery in the background. Photograph read: The image is taken from a slightly elevated angle, with even, natural daylight illuminating the scene. The composition centers on the floral arrangement, with the deck railing and surrounding foliage framing the subject. The rendering is clear enough to distinguish individual flowers and the texture of the metal stand. Photo type: Natural daylight portrait
-  - _Replying to: Next year I’m planting more of these._
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
   - Photo: Description: A hand holds a dried, fluffy plant head against a solid green background; the plant’s white, feathery structures are visible, with a thin stem and a central brownish node. Photograph read: The image is in focus with even lighting, showing fine texture of the plant fibers and hand details. The background is uniformly colored and out of focus, creating a shallow depth of field. The hand is partially covered by a purple sleeve. Photo type: Still life
 - **gingernuts65**: In my camera roll. Thanks. ([link](https://www.threads.com/@gingernuts65/post/DgiBUN4HH9m))
@@ -47,6 +38,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
 - **corwyn671**: A flower farm they have in San Diego once a year. ([link](https://www.threads.com/@corwyn671/post/DgiAxGzG86I))
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
+- **abbytabby13**: Our porch rail and our red patio chair😉 ([link](https://www.threads.com/@abbytabby13/post/DgiSawylm6c))
+  - _Replying to: That dark center is doing all the work against the yellow. …_
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
