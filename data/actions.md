@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (118)
+## Needs Reply (119)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
@@ -190,6 +190,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Forty stories of grid, well kept. Thanks for sharing it._
 - **wisemangirl2**: I like to take pictures at twilight/ sunset, however the shadows tried to steal the show ([link](https://www.threads.com/@wisemangirl2/post/Dgc1TI2Ja47))
   - _Replying to: The railing shadows stripe the whole deck, straight down to…_
+- **ken.price.904**: I believe it was a combination of both. ([link](https://www.threads.com/@ken.price.904/post/DgiORRBIHFy))
+  - _Replying to: Green and blue swirls caught in every window, and the grid …_
 - **fotogirlheather**: Drs office / urgent care waiting room 🤣 ([link](https://www.threads.com/@fotogirlheather/post/DgeFmbDG8sB))
   - _Replying to: Square after square of skylight, each one fanning out like …_
 - **ulrike6417**: In einem Festspielhaus! ([link](https://www.threads.com/@ulrike6417/post/DgbnxFBDBhr))
