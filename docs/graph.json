@@ -10,7 +10,7 @@
       "photos": [
         "Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
       ],
-      "reply_count": 92,
+      "reply_count": 93,
       "replies": [
         {
           "username": "brianroffe",
@@ -120,7 +120,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "steve.cozort",
+                  "text": "Drove up the Lead Mine (Amish Community Area) and they have a number of flower nurseries and found the Strawflower there..",
+                  "permalink": "https://www.threads.com/@steve.cozort/post/DgiUbkZHc2W",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

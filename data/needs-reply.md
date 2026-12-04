@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (118)
+## Needs Reply (119)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **brianroffe**:  ([link](https://www.threads.com/@brianroffe/post/DgiT8K0CEER))
@@ -18,6 +18,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: Snow and ice obscure the flower’s petals, reducing visible detail on the bloom. Ice accumulation on the leaves partially masks their surface texture and color.
 - **jtreijnen**:  ([link](https://www.threads.com/@jtreijnen/post/DgiKo9GiGKK))
   - Photo: Description: A single, deep pink rose is centered against a solid black background, with its petals fully unfurled and layered. Photograph read: The rose is illuminated from the front, casting soft highlights on the outer petals and subtle shadows in the inner folds. The background is uniformly black, with no discernible texture or depth. The image has a shallow depth of field, with the rose in focus and the background completely out of focus. Photo type: Portrait
+- **steve.cozort**: Drove up the Lead Mine (Amish Community Area) and they have a number of flower nurseries and found the Strawflower there.. ([link](https://www.threads.com/@steve.cozort/post/DgiUbkZHc2W))
+  - _Replying to: That orange center against all that yellow - and a little v…_
 - **flannelsandphotos**: I did get a few more shots, but this was the best one 😊 ([link](https://www.threads.com/@flannelsandphotos/post/DgiSD70o7QS))
   - _Replying to: That bee parked right on the orange center is the whole pho…_
 - **lilik_chen**: In a pot. Nama bunga ini oxalis ([link](https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk))
