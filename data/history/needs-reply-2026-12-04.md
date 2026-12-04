@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (124)
+## Needs Reply (125)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **ronaldstamant**:  ([link](https://www.threads.com/@ronaldstamant/post/DgigYAMFco8))
+  - Photo: (photo pending description - will be described on a future run)
 - **muppy007**:  ([link](https://www.threads.com/@muppy007/post/DgifjwhiNV6))
   - Photo: Description: A cluster of white, bell-shaped flowers with green stems grows among green grass and scattered brown leaves on the ground. Photograph read: The image is a close-up with natural lighting, showing the flowers and surrounding foliage in detail. The composition is dense with overlapping stems and petals, and the background is softly out of focus. Photo type: Natural
   - Photo: Description: A cluster of small white flowers with green stems grows among green grass and scattered brown leaves on the ground. Photograph read: The image is a close-up shot with natural, diffused lighting. The flowers and surrounding foliage are in focus, though the image lacks sharpness in fine details. The composition is dense, with the flowers filling most of the frame. Photo type: Natural
