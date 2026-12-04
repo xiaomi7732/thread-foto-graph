@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (106)
+## Needs Reply (108)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/Dgh_YGum9wn))
+  - Photo: (photo pending description - will be described on a future run)
+- **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/Dgh_HxXFkY6))
+  - Photo: (photo pending description - will be described on a future run)
 - **bevz123**:  ([link](https://www.threads.com/@bevz123/post/Dgh--vlkozA))
   - Photo: Description: A close-up of a bright pink flower with yellow-tipped petals and a central cluster of orange stamens, set against a blurred green background of foliage. Photograph read: The flower is in focus with vivid color saturation, but the background is heavily blurred. Lighting appears even and natural, with no visible shadows or overexposure. The image has a shallow depth of field, with the main subject sharply rendered and the background indistinct. Photo type: Portrait
 - **bumpy120**:  ([link](https://www.threads.com/@bumpy120/post/Dgh-4fVlYS5))
