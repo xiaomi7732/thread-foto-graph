@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (111)
+## Needs Reply (114)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **shiawasemainichi5**: Flower ([link](https://www.threads.com/@shiawasemainichi5/post/DgiwBpkE82J))
+  - Photo: (photo pending description - will be described on a future run)
+- **posts.by.norman**: Water from the fountain where the lotus was growing. ▓ ([link](https://www.threads.com/@posts.by.norman/post/DgivuBJEzNI))
+  - _Replying to: Pale pink petals, a yellow heart, and that green seed pod w…_
+- **brianroffe**: Own garden. Thanks ([link](https://www.threads.com/@brianroffe/post/DgivzBKiLFc))
+  - _Replying to: Pale purple cyclamen pushing up through all that autumn lea…_
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
   - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))

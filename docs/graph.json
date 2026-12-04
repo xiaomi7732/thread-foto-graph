@@ -10,8 +10,20 @@
       "photos": [
         "Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
       ],
-      "reply_count": 125,
+      "reply_count": 128,
       "replies": [
+        {
+          "username": "shiawasemainichi5",
+          "text": "Flower",
+          "permalink": "https://www.threads.com/@shiawasemainichi5/post/DgiwBpkE82J",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "posts.by.norman",
           "text": "",
@@ -31,7 +43,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "posts.by.norman",
+                  "text": "Water from the fountain where the lotus was growing. \u2593",
+                  "permalink": "https://www.threads.com/@posts.by.norman/post/DgivuBJEzNI",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -297,7 +320,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "brianroffe",
+                  "text": "Own garden. Thanks",
+                  "permalink": "https://www.threads.com/@brianroffe/post/DgivzBKiLFc",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
