@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (131)
+## Needs Reply (132)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **just.anferny**:  ([link](https://www.threads.com/@just.anferny/post/DgikwzDkjYJ))
+  - Photo: (photo pending description - will be described on a future run)
 - **misschrisbunny**: Taken at the Portland International Rose Test Garden July 2026 ([link](https://www.threads.com/@misschrisbunny/post/Dgii7IFkjg_))
   - Photo: Description: Two roses with pink and yellow petals are in focus, set against a blurred green background with visible leaves. Photograph read: The roses are centrally framed with shallow depth of field, showing soft focus on the petals. Lighting is even and diffused, highlighting petal edges and subtle color gradients. Background is uniformly out of focus, with no discernible texture or detail. Photo type: Portrait
 - **julie.cameranz**: I'll join in. Three yellow Dandelion flowers, seemingly encased in rain drops on moss seed heads. Very tiny. ([link](https://www.threads.com/@julie.cameranz/post/DgiifojEwR-))
@@ -125,9 +127,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A vibrant green aurora illuminates the night sky above dark, silhouetted mountains and a partially frozen riverbed. The scene is set under a starry sky with a faint gradient near the horizon. Photograph read: The aurora is the dominant visual element, glowing against a deep blue to black sky. The foreground river and midground mountains are rendered in shadow, with minimal surface detail visible. The aurora’s light reflects faintly on the ice and water surface. Photo type: Night landscape
     - Watch-outs: - The aurora is overexposed relative to the surrounding sky, causing loss of detail in its brightest regions. - The foreground river and surrounding terrain are underexposed, obscuring texture and form.
   - _Replying to: Wiseman to Fairbanks, and the leaves did the glowing all on…_
-- **kelli_resende**: believe it was the rain that "carried" the leaves into the fountain. There are many trees in this spot. ([link](https://www.threads.com/@kelli_resende/post/DgihAgOCBc9))
-  - Photo: Description: A tree-lined pathway with autumnal foliage, featuring trees with sparse, orange and brown leaves overhead and fallen leaves scattered on a paved surface. A dark SUV is visible in the distance, parked near the path. Photograph read: The image is taken from a low angle looking down a path flanked by trees, with the canopy forming a natural arch. Lighting is diffuse, suggesting an overcast day. The rendering is clear enough to identify the trees, leaves, and distant vehicle, though the image lacks sharpness in fine textures. Photo type: Natural landscape
-  - Photo: Description: A red park bench sits in the foreground, facing a circular fountain with water cascading from a spherical top, surrounded by autumn leaves on a paved surface and grass; bare and leafy trees form the background under a pale sky. Photograph read: The image is taken from a frontal perspective with even, diffused lighting; the fountain and bench are in focus, with natural depth of field separating foreground, midground, and background; rendering is clear and detailed, with no visible distortion or color aberration. Photo type: Photographic
+- **kelli_resende**: I believe it was the rain that "carried" the leaves into the fountain. There are many trees in this spot. ([link](https://www.threads.com/@kelli_resende/post/DgiktW1iPTS))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
   - _Replying to: The fountain leaves are my favorite of the four - all that …_
 - **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
   - Photo: Description: Two orange-capped, trumpet-shaped fungi emerge from a mossy patch and leaf litter on forest floor ground, with one mushroom partially obscured by a leaf. Photograph read: The image is taken from a high angle, with natural, diffuse lighting. The fungi are in focus relative to the background, but the surrounding leaf litter and moss show some softness. No visible lens distortion or chromatic aberration is present. Photo type: Natural
