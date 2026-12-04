@@ -4,7 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (101)
+## Needs Reply (106)
+
+### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **bevz123**:  ([link](https://www.threads.com/@bevz123/post/Dgh--vlkozA))
+  - Photo: (photo pending description - will be described on a future run)
+- **bumpy120**:  ([link](https://www.threads.com/@bumpy120/post/Dgh-4fVlYS5))
+  - Photo: (photo pending description - will be described on a future run)
+- **consie18**:  ([link](https://www.threads.com/@consie18/post/Dgh-3R9HI4K))
+  - Photo: (photo pending description - will be described on a future run)
+- **nanceharder81**: The last flower in my Minnesota garden was from this Purple Queen I had just moved into the house. We're done with blooms until spring now. ([link](https://www.threads.com/@nanceharder81/post/Dgh-3JDkZD6))
+  - Photo: (photo pending description - will be described on a future run)
+- **kk.sur26**:  ([link](https://www.threads.com/@kk.sur26/post/Dgh-zM3IBHh))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
