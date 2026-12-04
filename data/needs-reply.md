@@ -4,17 +4,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (101)
+## Needs Reply (95)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
-- **kimspettel**: I was taking photos from the fifth floor of the parking garage across the street. Scoping out a good parking spot for the Turkey Trot 5k. I looked around at the view and had to take some shots. Im glad you like it. I captured the YMCA building the same day. ([link](https://www.threads.com/@kimspettel/post/DggkOK5kS7n))
-  - _Replying to: (photo reply, no text)_
-- **rajesh__dixit**: This was taken at a flower market. The vendor was setting up shop. He cut the strings of few other flowers, kept the scissor there and was arranging those flowers. I found this as a good minimal scene. So took it before he could resume and disturb the scene ([link](https://www.threads.com/@rajesh__dixit/post/Dggjf2SiM8m))
-  - _Replying to: A whole sea of red roses, and the scissors just floating in…_
-- **anouc90**: Thanks...a little of both 😎 ([link](https://www.threads.com/@anouc90/post/Dggk65koa-T))
-  - _Replying to: Mattie in that red sweater is the brightest thing on the wh…_
-- **nanceharder81**: It was there. ([link](https://www.threads.com/@nanceharder81/post/DggoCz5gC5f))
-  - _Replying to: One rose for the Voodoo Queen - did you bring it, or was it…_
 - **ulrike6417**: Diese Laterne ist eine von vielen bunten Laternen. Jedes Jahr zur Adventszeit gibt es den wunderschönen Laternenweg, und am Abend leuchten die Kerzen! ([link](https://www.threads.com/@ulrike6417/post/DggR367EThY))
   - _Replying to: That red lantern against the blue sky, with the whole valle…_
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgftpVPmOXP))
@@ -30,12 +22,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Sometimes the shot finds you while you are just trying to s…_
 - **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
   - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
-- **suz_sharperphotos**: First visit. I was in Tokyo for a short work trip several years ago and read about this temple in some literature, so I had to visit. Sinsoji Temple, the oldest in Tokyo. The detailed architecture is stunning and the grounds were just as carefully designed. Truly a place of peace and reflection, and rich history. ([link](https://www.threads.com/@suz_sharperphotos/post/DggrkERACy1))
-  - _Replying to: So much red, and then the gold winks through it. Those litt…_
 - **2killamockingbird**: It really is a pleasure 🙏 ([link](https://www.threads.com/@2killamockingbird/post/DgffDcJgD6Y))
   - _Replying to: A tree you can wear is the best kind of Christmas dressing.…_
-- **craigjacksonimages**: Wanted to isolate the flowers from a busy background. And have a closer view of the droplets ([link](https://www.threads.com/@craigjacksonimages/post/DggljbPjWpT))
-  - _Replying to: The droplets make the whole flower look lit from within. Wh…_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
 - **ulrike6417**: Auf meinen Terrassentisch! ([link](https://www.threads.com/@ulrike6417/post/DgedaqqkUwu))
