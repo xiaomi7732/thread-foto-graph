@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (102)
+## Needs Reply (103)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
+- **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DggfR9fiHWP))
+  - Photo: (photo pending description - will be described on a future run)
 - **ian_hanna**:  ([link](https://www.threads.com/@ian_hanna/post/DggbOgIDfYl))
   - Photo: Description: The photograph shows a close-up of a thorny shrub with vibrant red and orange leaves and small, round, reddish berries, set against a blurred background of green and yellow foliage. Photograph read: The image is composed of intersecting branches and leaves, with shallow depth of field rendering the background out of focus. Lighting appears even and diffused, without harsh shadows or highlights. The rendering preserves color saturation and texture of the foreground elements, though some fine details are indistinct due to the focus depth. Photo type: Nature documentary
 - **anouc90**:  ([link](https://www.threads.com/@anouc90/post/DggTx4xoFLn))
