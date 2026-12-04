@@ -10,8 +10,32 @@
       "photos": [
         "Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
       ],
-      "reply_count": 59,
+      "reply_count": 71,
       "replies": [
+        {
+          "username": "demidova_nadezda",
+          "text": "",
+          "permalink": "https://www.threads.com/@demidova_nadezda/post/DgiKyLJCLeh",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "jtreijnen",
+          "text": "",
+          "permalink": "https://www.threads.com/@jtreijnen/post/DgiKo9GiGKK",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "steve.cozort",
           "text": "The Everlasting Flower or Strawflower capture 9 April 2026 near Lead Mine Missouri",
@@ -52,10 +76,21 @@
           "watch_outs": [
             "The bee\u2019s wings are partially obscured by the flower\u2019s petals, limiting visibility of wing structure. The central disk of the flower is densely packed with florets, making individual details indistinct."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That bee parked right on the orange center is the whole photo. Did it stay still long enough for a second frame?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiKhntiQd4",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "lilik_chen",
@@ -64,10 +99,32 @@
           "photos": [
             "Description: The photograph shows several light purple flowers with five petals each, attached to green stems, with some buds still closed. The background is out of focus, featuring indistinct green and dark tones. Photograph read: The image has a shallow depth of field, with the flowers in the foreground relatively sharp while the background is blurred. Lighting appears natural and diffused, illuminating the petals evenly without harsh shadows or highlights. The rendering preserves color and form but lacks fine texture detail on the petals and stems. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The way those pale blooms glow against the dark green - and the buds still curling open beside them. Was this one growing wild or in a pot?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiKi3mlG3v",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": [
+                {
+                  "username": "lilik_chen",
+                  "text": "In a pot",
+                  "permalink": "https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
+            }
+          ]
         },
         {
           "username": "karyngloden",
@@ -76,10 +133,21 @@
           "photos": [
             "Description: A large, open pink hibiscus flower with deep magenta veins and a central stamen cluster is the main subject, surrounded by dark purple leaves and green buds in a sunlit outdoor setting. Photograph read: The flower is in sharp focus with bright, direct sunlight casting shadows across its petals and surrounding foliage. The background is softly blurred, and the image exhibits natural contrast between the brightly lit subject and darker leaves. Photo type: Natural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think getting in that close was the right call - the pink fades into that deep red center like a watercolor. How big was this bloom in real life?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiKkDXESQf",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "artiekay2",
@@ -88,10 +156,21 @@
           "photos": [
             "Description: A close-up of a large, deep purple clematis flower with a central cluster of fine, pale filaments, surrounded by green leaves and a blurred background of foliage and possibly small blue flowers. Photograph read: The image is a close-up with shallow depth of field, focusing sharply on the flower\u2019s petals and center. Lighting is even and natural, illuminating the flower\u2019s texture and color. The background is softly out of focus, with no visible signs of underexposure, overexposure, or missed focus. Photo type: Portrait"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Hard to choose - and then you land on this purple. What made this one win over the rest?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiKlExCeE7",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "jglass8",
@@ -100,10 +179,21 @@
           "photos": [
             "Description: The photograph shows a cluster of purple pansies with dark centers and yellow markings, surrounded by green foliage and some dried plant material on the ground. Photograph read: The image is a close-up with shallow depth of field, focusing on the central flower; surrounding blooms and background are softly blurred. Lighting appears natural and diffused, with no harsh shadows or overexposed areas. The rendering preserves color saturation and texture of the petals. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Same here - that deep purple against the yellow center is hard to walk past. Do yours come back on their own each year?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiKx2DlO0Y",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "hannele.heikkinen",
@@ -124,10 +214,21 @@
           "photos": [
             "Description: A single yellow flower, likely a gerbera daisy, is shown against a solid black background, with a slender green stem curving downward from the flower\u2019s base. Photograph read: The flower is illuminated from the front, casting soft shadows within its petals and highlighting the dark center. The background is uniformly black, creating high contrast. The image has a shallow depth of field, with the flower in focus and the stem slightly softer. No visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Studio macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The curve of that stem is what gets me - the flower leaning right into the frame. Was this one from your garden?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiKmYQkaOo",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "rajesh__dixit",
@@ -136,10 +237,21 @@
           "photos": [
             "Description: A cluster of pink geraniums with green leaves is in the foreground, set against a narrow alleyway paved with dark stones and white mortar, flanked by whitewashed buildings with a blue door and staircase. Photograph read: The foreground flowers are in focus, while the background alley and buildings are softly blurred. Bright sunlight illuminates the scene, casting distinct shadows and highlighting the textures of the walls and pavement. The composition leads the eye down the alley toward a staircase. Photo type: Aesthetic"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Pink geraniums, white walls, and that blue door - the whole alley feels like a postcard. Where in the world is this?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiKoLkEYYe",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "suzanne_raimondi_gallagher",
@@ -172,10 +284,21 @@
           "photos": [
             "Description: A grassy park area scattered with fallen purple flowers, with trees and distant park benches visible in the background. Photograph read: The image is taken from a low angle, with even, natural daylight illuminating the scene. The foreground is in focus, showing the texture of the grass and petals, while the background is slightly softer due to distance. No visible artifacts or distortion are present. Photo type: Natural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A whole purple carpet under the trees - Rosario in jacaranda season sounds like a good place to be. Do the trees over your street drop like this too?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiKpUwnHM1",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "saars.foto",
@@ -365,7 +488,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "achtung_wildwechsel",
+                          "text": "\ud83d\ude03",
+                          "permalink": "https://www.threads.com/@achtung_wildwechsel/post/DgiKvZBiBbg",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "like",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
