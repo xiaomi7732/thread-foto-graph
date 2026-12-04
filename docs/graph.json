@@ -17,7 +17,10 @@
           "text": "San Pedro Cactus Flower",
           "permalink": "https://www.threads.com/@briansmithphotography67/post/DgiAVDwk5y5",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A cactus flower with white and pink petals and a yellow center blooms from a green, spiny cactus stem. The background consists of the cactus\u2019s ridged surface and sharp spines. Photograph read: The image is a close-up with shallow depth of field, focusing on the flower. Lighting appears even, illuminating the petals and stamens. The background is softly blurred, and the edges of the flower show slight softness, but no visible motion blur or chromatic aberration. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "The flower\u2019s stamens are slightly out of focus, reducing detail in the center. The spines in the upper left corner are partially obscured by shadow, limiting visibility of their texture."
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +32,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@achtung_wildwechsel/post/DgiAPWBiI60",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up shows a cluster of small purple flowers emerging from a central point, surrounded by reddish and pinkish bracts and dried, beige leaf-like structures. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flowers and surrounding bracts. Lighting is even and natural, with no visible shadows or overexposure. The background is softly blurred, and the foreground elements are in focus, though some textures are fine and not sharply defined. Photo type: Macro"
           ],
           "needs_response": true,
           "action": "reply",
@@ -41,7 +44,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@nicolasmacpherson/post/DgiALYfFilK",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up of a purple thistle flower with spiky, radiating petals and a dark, textured center, set against a softly blurred green and brown background. Photograph read: The image features a shallow depth of field with the flower in focus, while the background is uniformly blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering preserves the flower\u2019s color and texture, though some fine details are soft. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "The flower\u2019s center is slightly out of focus, reducing the visibility of its detailed texture. The outer petals show soft edges due to shallow depth of field, limiting crispness of individual filaments."
           ],
           "needs_response": true,
           "action": "reply",

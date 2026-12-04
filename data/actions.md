@@ -10,11 +10,13 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **briansmithphotography67**: San Pedro Cactus Flower ([link](https://www.threads.com/@briansmithphotography67/post/DgiAVDwk5y5))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cactus flower with white and pink petals and a yellow center blooms from a green, spiny cactus stem. The background consists of the cactus’s ridged surface and sharp spines. Photograph read: The image is a close-up with shallow depth of field, focusing on the flower. Lighting appears even, illuminating the petals and stamens. The background is softly blurred, and the edges of the flower show slight softness, but no visible motion blur or chromatic aberration. Photo type: Macro
+    - Watch-outs: The flower’s stamens are slightly out of focus, reducing detail in the center. The spines in the upper left corner are partially obscured by shadow, limiting visibility of their texture.
 - **achtung_wildwechsel**:  ([link](https://www.threads.com/@achtung_wildwechsel/post/DgiAPWBiI60))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows a cluster of small purple flowers emerging from a central point, surrounded by reddish and pinkish bracts and dried, beige leaf-like structures. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flowers and surrounding bracts. Lighting is even and natural, with no visible shadows or overexposure. The background is softly blurred, and the foreground elements are in focus, though some textures are fine and not sharply defined. Photo type: Macro
 - **nicolasmacpherson**:  ([link](https://www.threads.com/@nicolasmacpherson/post/DgiALYfFilK))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up of a purple thistle flower with spiky, radiating petals and a dark, textured center, set against a softly blurred green and brown background. Photograph read: The image features a shallow depth of field with the flower in focus, while the background is uniformly blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering preserves the flower’s color and texture, though some fine details are soft. Photo type: Macro
+    - Watch-outs: The flower’s center is slightly out of focus, reducing the visibility of its detailed texture. The outer petals show soft edges due to shallow depth of field, limiting crispness of individual filaments.
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
