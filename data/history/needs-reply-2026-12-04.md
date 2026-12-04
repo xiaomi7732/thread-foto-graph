@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **brianroffe**:  ([link](https://www.threads.com/@brianroffe/post/DgiT8K0CEER))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cluster of small, light purple flowers with dark green, veined leaves grows amidst a bed of fallen autumn leaves in various shades of orange, red, and brown, with some green foliage interspersed. Photograph read: The image is a close-up, top-down view with natural, diffused lighting. The rendering is sharp on the central plant, but surrounding leaves and soil show some softness and minor texture loss. Color saturation is high, and contrast is moderate. Photo type: Naturalistic
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
   - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
