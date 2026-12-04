@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18112826069315892",
-      "label": "photograph, visible, photo, red",
+      "label": "photograph, red, visible, photo",
       "group": 0,
       "snippet": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a \u2026",
       "text": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a whole bed, whatever is still flowering near you. Mine is white pansies after the rain, droplets on the petals and purple blooms soft behind them. Show me ONE photo of a flower: a garden bed, a wildflower, a single stem in a jar. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,44 @@
       "photos": [
         "Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
       ],
-      "reply_count": 10,
+      "reply_count": 22,
       "replies": [
+        {
+          "username": "briansmithphotography67",
+          "text": "San Pedro Cactus Flower",
+          "permalink": "https://www.threads.com/@briansmithphotography67/post/DgiAVDwk5y5",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "achtung_wildwechsel",
+          "text": "",
+          "permalink": "https://www.threads.com/@achtung_wildwechsel/post/DgiAPWBiI60",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "nicolasmacpherson",
+          "text": "",
+          "permalink": "https://www.threads.com/@nicolasmacpherson/post/DgiALYfFilK",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "gingernuts65",
           "text": "",
@@ -19,10 +55,21 @@
           "photos": [
             "Description: A cluster of blue, bell-shaped flowers on a stem is in focus, with a blurred background of modern building facades and pavement. Photograph read: The main subject is in focus with visible petal texture and stamen details, while the background is softly out of focus. Lighting is even and diffused, casting no harsh shadows. Color saturation is elevated, particularly in blues and greens. Photo type: Aesthetic"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Where did you find this one - that teal glass behind it makes the blue pop even harder?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiAoBBIEIH",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "paul.moorman91",
@@ -31,10 +78,21 @@
           "photos": [
             "Description: A close-up of a vibrant red, spiky flower with layered petals, set against a blurred green and blue background with some foliage visible at the bottom. Photograph read: The main subject is in focus with visible texture and color saturation, but the background is significantly out of focus. Lighting appears even and natural, with no obvious shadows or overexposure. The rendering preserves the flower\u2019s form and color without visible compression or noise artifacts. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A few weeks ago in the Dominican and you came back with this - that red spike against the green is pure tropics. Was this growing wild or in a garden there?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiAsc_loZx",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "corwyn671",
@@ -43,10 +101,21 @@
           "photos": [
             "Description: A vast field of orange and yellow flowers, arranged in distinct rows, stretches toward a distant treeline and buildings under an overcast sky. Photograph read: The image is composed with strong diagonal lines formed by the flower rows, under diffuse, even lighting. The foreground flowers are in focus, while the background is softly blurred. The color saturation is high, and the image has a natural, unedited appearance. Photo type: Agricultural landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Rows of orange and yellow running all the way to the treeline - that field looks endless. Was this a flower farm you went looking for, or a lucky find on a drive?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiAbwEm1gp",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "abbytabby13",
@@ -55,10 +124,21 @@
           "photos": [
             "Description: A single sunflower with bright yellow petals and a dark, textured center is in focus, set against a blurred background of green foliage and indistinct white and red structures. Photograph read: The sunflower is centrally framed with shallow depth of field, causing the background to be out of focus. Lighting appears direct and strong, casting highlights on the petals and shadows in the center. The image has a natural color balance and no visible signs of digital artifacts or distortion. Photo type: Portrait"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That dark center is doing all the work against the yellow. What are the white and red shapes hiding in the blur behind it?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiAcu_G1KG",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "bevz123",
@@ -67,10 +147,21 @@
           "photos": [
             "Description: A close-up of a bright pink flower with yellow-tipped petals and a central cluster of orange stamens, set against a blurred green background of foliage. Photograph read: The flower is in focus with vivid color saturation, but the background is heavily blurred. Lighting appears even and natural, with no visible shadows or overexposure. The image has a shallow depth of field, with the main subject sharply rendered and the background indistinct. Photo type: Portrait"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think the tight crop is a good call - pink petals, yellow tips, and that burst of orange stamens fills the whole frame. Where did you find this one?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiAdrJm4et",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "bumpy120",
@@ -82,10 +173,21 @@
           "watch_outs": [
             "The flower cluster\u2019s center is partially obscured by overlapping petals and stems, reducing clarity of fine structure. The foreground leaf on the right is slightly out of focus, causing soft edges and reduced definition."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "What made you stop for this little cluster - the pinkish-purple against those reddish-brown leaves?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiAesQmyYx",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "consie18",
@@ -97,10 +199,21 @@
           "watch_outs": [
             "- The central disc is in focus but shows a small, dark, irregularly shaped area near the center, possibly a blemish or missing floret. - Several petals in the foreground and mid-ground are out of focus, reducing the clarity of petal edges and surface texture."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Water droplets on white petals with that dense yellow center - this one feels like it was waiting for you.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiAjAMm-HM",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "nanceharder81",
@@ -109,10 +222,21 @@
           "photos": [
             "Description: A close-up of a small, three-petaled purple flower with yellow stamens at its center, set against a dark, out-of-focus background. Photograph read: The flower is in focus with visible surface texture, but the background is uniformly dark and indistinct. Lighting appears to be direct and frontal, illuminating the petals evenly. The image has a shallow depth of field, with no visible signs of motion blur or sensor noise. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Bringing the last Purple Queen inside so it could bloom once more - that is a gardener who is not ready to say goodbye to the season. Did it open up even more once it was warm indoors? Minnesota winters are long - I hope it keeps you company until spring.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiAk8klDs_",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "kk.sur26",
@@ -124,10 +248,21 @@
           "watch_outs": [
             "The background contains indistinct, irregular white shapes that obscure context and reduce visual clarity. The dark background with scattered bright spots creates a high-contrast area that may limit detail visibility in surrounding regions."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A red hibiscus glowing against all that dark sparkle - it looks lit from within. Was the bokeh from lights behind it, or water catching the light?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiAmUBFlXr",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "saars.foto",
@@ -143,7 +278,7 @@
     },
     {
       "id": "18115799873267424",
-      "label": "photograph, visible, photo, red",
+      "label": "photograph, red, visible, photo",
       "group": 0,
       "snippet": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pa\u2026",
       "text": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pattykl - red incense field @rajesh__dixit - roses and scissors @newblueday - red boat bow @sir_nicholas_de_mimsy - red phone box @mikapulk - lantern in Paris Beautiful work, all of you. Reel: https://www.instagram.com/reel/DghKETgvvNg/",
@@ -283,7 +418,7 @@
     },
     {
       "id": "18117205601130118",
-      "label": "photograph, visible, photo, red",
+      "label": "photograph, red, visible, photo",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -2968,7 +3103,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, visible, photo, red",
+      "label": "photograph, red, visible, photo",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -3111,7 +3246,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, visible, photo, red",
+      "label": "photograph, red, visible, photo",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -7252,7 +7387,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, visible, photo, red",
+      "label": "photograph, red, visible, photo",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -7424,7 +7559,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, visible, photo, red",
+      "label": "photograph, red, visible, photo",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",

@@ -4,30 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (110)
+## Needs Reply (104)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
-- **gingernuts65**:  ([link](https://www.threads.com/@gingernuts65/post/DgiAC-0HIX-))
-  - Photo: Description: A cluster of blue, bell-shaped flowers on a stem is in focus, with a blurred background of modern building facades and pavement. Photograph read: The main subject is in focus with visible petal texture and stamen details, while the background is softly out of focus. Lighting is even and diffused, casting no harsh shadows. Color saturation is elevated, particularly in blues and greens. Photo type: Aesthetic
-- **paul.moorman91**: A few weeks ago in the Dominican ([link](https://www.threads.com/@paul.moorman91/post/Dgh_0zRFvQ5))
-  - Photo: Description: A close-up of a vibrant red, spiky flower with layered petals, set against a blurred green and blue background with some foliage visible at the bottom. Photograph read: The main subject is in focus with visible texture and color saturation, but the background is significantly out of focus. Lighting appears even and natural, with no obvious shadows or overexposure. The rendering preserves the flower’s form and color without visible compression or noise artifacts. Photo type: Macro
-- **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/Dgh_YGum9wn))
-  - Photo: Description: A vast field of orange and yellow flowers, arranged in distinct rows, stretches toward a distant treeline and buildings under an overcast sky. Photograph read: The image is composed with strong diagonal lines formed by the flower rows, under diffuse, even lighting. The foreground flowers are in focus, while the background is softly blurred. The color saturation is high, and the image has a natural, unedited appearance. Photo type: Agricultural landscape
-- **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/Dgh_HxXFkY6))
-  - Photo: Description: A single sunflower with bright yellow petals and a dark, textured center is in focus, set against a blurred background of green foliage and indistinct white and red structures. Photograph read: The sunflower is centrally framed with shallow depth of field, causing the background to be out of focus. Lighting appears direct and strong, casting highlights on the petals and shadows in the center. The image has a natural color balance and no visible signs of digital artifacts or distortion. Photo type: Portrait
-- **bevz123**:  ([link](https://www.threads.com/@bevz123/post/Dgh--vlkozA))
-  - Photo: Description: A close-up of a bright pink flower with yellow-tipped petals and a central cluster of orange stamens, set against a blurred green background of foliage. Photograph read: The flower is in focus with vivid color saturation, but the background is heavily blurred. Lighting appears even and natural, with no visible shadows or overexposure. The image has a shallow depth of field, with the main subject sharply rendered and the background indistinct. Photo type: Portrait
-- **bumpy120**:  ([link](https://www.threads.com/@bumpy120/post/Dgh-4fVlYS5))
-  - Photo: Description: A close-up of a cluster of small, pinkish-purple flowers with a dense, rounded inflorescence, surrounded by broad, reddish-brown leaves. Photograph read: The image is a close-up with shallow depth of field, showing the flower cluster in focus while the background and foreground leaves are blurred. Lighting appears warm and directional, casting highlights on the petals and leaves. The rendering has a slightly soft or painterly quality, with visible texture in the petals and leaves. Photo type: Macro
-    - Watch-outs: The flower cluster’s center is partially obscured by overlapping petals and stems, reducing clarity of fine structure. The foreground leaf on the right is slightly out of focus, causing soft edges and reduced definition.
-- **consie18**:  ([link](https://www.threads.com/@consie18/post/Dgh-3R9HI4K))
-  - Photo: Description: A close-up of a white daisy-like flower with a dense, yellow central disc composed of numerous small florets, and elongated white petals radiating outward. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center; the petals in the foreground and background are slightly out of focus. Lighting is even and diffused, with visible water droplets on some petals. The background is dark and indistinct. Photo type: Macro
-    - Watch-outs: - The central disc is in focus but shows a small, dark, irregularly shaped area near the center, possibly a blemish or missing floret. - Several petals in the foreground and mid-ground are out of focus, reducing the clarity of petal edges and surface texture.
-- **nanceharder81**: The last flower in my Minnesota garden was from this Purple Queen I had just moved into the house. We're done with blooms until spring now. ([link](https://www.threads.com/@nanceharder81/post/Dgh-3JDkZD6))
-  - Photo: Description: A close-up of a small, three-petaled purple flower with yellow stamens at its center, set against a dark, out-of-focus background. Photograph read: The flower is in focus with visible surface texture, but the background is uniformly dark and indistinct. Lighting appears to be direct and frontal, illuminating the petals evenly. The image has a shallow depth of field, with no visible signs of motion blur or sensor noise. Photo type: Macro
-- **kk.sur26**:  ([link](https://www.threads.com/@kk.sur26/post/Dgh-zM3IBHh))
-  - Photo: Description: A single, vivid red hibiscus flower is the central subject, with its petals and stamen visible against a dark background featuring scattered bright, irregular shapes and golden bokeh. Photograph read: The flower is illuminated from the front, creating strong contrast with the dark background. The background contains out-of-focus bright spots and irregular white shapes, suggesting water droplets or reflections. The rendering appears sharp on the flower’s surface, but the background elements are not in focus. Photo type: Artistic macro
-    - Watch-outs: The background contains indistinct, irregular white shapes that obscure context and reduce visual clarity. The dark background with scattered bright spots creates a high-contrast area that may limit detail visibility in surrounding regions.
+- **briansmithphotography67**: San Pedro Cactus Flower ([link](https://www.threads.com/@briansmithphotography67/post/DgiAVDwk5y5))
+  - Photo: (photo pending description - will be described on a future run)
+- **achtung_wildwechsel**:  ([link](https://www.threads.com/@achtung_wildwechsel/post/DgiAPWBiI60))
+  - Photo: (photo pending description - will be described on a future run)
+- **nicolasmacpherson**:  ([link](https://www.threads.com/@nicolasmacpherson/post/DgiALYfFilK))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
