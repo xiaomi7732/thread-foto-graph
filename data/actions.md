@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (112)
+## Needs Reply (115)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
+  - Photo: (photo pending description - will be described on a future run)
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgiKyLJCLeh))
   - Photo: Description: A pink flower, likely a red clover, is partially covered in a layer of snow and ice, with green leaves visible beneath and around it. Photograph read: The image is a close-up with natural lighting, showing the texture of the snow and ice on the flower and leaves. The focus is centered on the flower, with some background blur present. The snow appears granular and crystalline, and the leaves show surface ice accumulation. Photo type: Macro
     - Watch-outs: Snow and ice obscure the flower’s petals, reducing visible detail on the bloom. Ice accumulation on the leaves partially masks their surface texture and color.
@@ -20,12 +22,17 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **auerbach_photos**: A sunflower blowing in the wind. ([link](https://www.threads.com/@auerbach_photos/post/DgiKGzpFuTy))
   - Photo: Description: The image shows a close-up of a yellow flower, likely a daisy or similar composite, with blurred petals and a dark center, set against a dark, indistinct background. Photograph read: The composition is dominated by vertical and diagonal streaks of yellow and green, with a dark central region. Lighting appears warm and diffuse, casting soft highlights on the flower’s structure. The rendering is uniformly blurred, with no sharp edges or defined textures visible. Photo type: Abstract
     - Watch-outs: Whole-image blur obscures fine detail across the flower’s petals and center. Background elements are indistinct, reducing context and subject clarity.
-- **lilik_chen**: In a pot ([link](https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk))
+- **lilik_chen**: In a pot. Nama bunga ini oxalis ([link](https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk))
   - _Replying to: The way those pale blooms glow against the dark green - and…_
+- **artiekay2**: This one has a special meaning for me. Actually several did, too. I tried several time to raise a Clematis and finally succeeded. Then we moved. Oh, well. ([link](https://www.threads.com/@artiekay2/post/DgiLN0zEYWw))
+  - _Replying to: Hard to choose - and then you land on this purple. What mad…_
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgiGmpDACUp))
   - Photo: Description: The photograph shows a tree with bare, branching limbs bearing fluffy, white, cotton-like pods against a solid blue sky background. Photograph read: The composition features a low-angle view of the branches, with the white pods contrasting sharply against the blue sky. Lighting is even and bright, suggesting daylight. The rendering appears to be a digital capture with moderate resolution, showing some visible grain or compression artifacts. Photo type: Natural landscape
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
   - Photo: Description: A cluster of bright yellow flowers with green foliage grows in a bed of dark mulch, bordered by grass and a black irrigation pipe above, with a light-colored wooden edge visible at the bottom. Photograph read: The image is taken from a high angle, with even, diffuse lighting. The flowers are in focus, but the surrounding mulch and grass show no signs of blur or distortion. The composition is straightforward, with no visible lens aberrations or color banding. Photo type: Natural
+- **tryan2thomas**:  ([link](https://www.threads.com/@tryan2thomas/post/DgiLJwvIHJ_))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Next year I’m planting more of these._
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
   - Photo: Description: A hand holds a dried, fluffy plant head against a solid green background; the plant’s white, feathery structures are visible, with a thin stem and a central brownish node. Photograph read: The image is in focus with even lighting, showing fine texture of the plant fibers and hand details. The background is uniformly colored and out of focus, creating a shallow depth of field. The hand is partially covered by a purple sleeve. Photo type: Still life
 - **gingernuts65**: In my camera roll. Thanks. ([link](https://www.threads.com/@gingernuts65/post/DgiBUN4HH9m))
