@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18112826069315892",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a \u2026",
       "text": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a whole bed, whatever is still flowering near you. Mine is white pansies after the rain, droplets on the petals and purple blooms soft behind them. Show me ONE photo of a flower: a garden bed, a wildflower, a single stem in a jar. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -17,7 +17,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@flannelsandphotos/post/DgiIv-MG0a4",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A bumblebee is perched on the central disk of a pink coneflower, with additional coneflowers in the background. The bee\u2019s body and wings are visible, though partially obscured by the flower\u2019s petals. Photograph read: The image is a close-up with shallow depth of field, showing the foreground flower and bee in relative focus while the background is softly blurred. Lighting is even and natural, illuminating the flower\u2019s petals and the bee\u2019s fuzzy body. The rendering preserves texture and color without apparent distortion or noise. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "The bee\u2019s wings are partially obscured by the flower\u2019s petals, limiting visibility of wing structure. The central disk of the flower is densely packed with florets, making individual details indistinct."
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +32,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@lilik_chen/post/DgiIaXjk0_G",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows several light purple flowers with five petals each, attached to green stems, with some buds still closed. The background is out of focus, featuring indistinct green and dark tones. Photograph read: The image has a shallow depth of field, with the flowers in the foreground relatively sharp while the background is blurred. Lighting appears natural and diffused, illuminating the petals evenly without harsh shadows or highlights. The rendering preserves color and form but lacks fine texture detail on the petals and stems. Photo type: Macro"
           ],
           "needs_response": true,
           "action": "reply",
@@ -41,7 +44,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@karyngloden/post/DgiIMqFFgQF",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A large, open pink hibiscus flower with deep magenta veins and a central stamen cluster is the main subject, surrounded by dark purple leaves and green buds in a sunlit outdoor setting. Photograph read: The flower is in sharp focus with bright, direct sunlight casting shadows across its petals and surrounding foliage. The background is softly blurred, and the image exhibits natural contrast between the brightly lit subject and darker leaves. Photo type: Natural"
           ],
           "needs_response": true,
           "action": "reply",
@@ -635,7 +638,7 @@
     },
     {
       "id": "18115799873267424",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pa\u2026",
       "text": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pattykl - red incense field @rajesh__dixit - roses and scissors @newblueday - red boat bow @sir_nicholas_de_mimsy - red phone box @mikapulk - lantern in Paris Beautiful work, all of you. Reel: https://www.instagram.com/reel/DghKETgvvNg/",
@@ -775,7 +778,7 @@
     },
     {
       "id": "18117205601130118",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -3450,7 +3453,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -3593,7 +3596,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -7734,7 +7737,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -7906,7 +7909,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, photo, red, visible",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
