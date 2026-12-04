@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/Dgh_YGum9wn))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A vast field of orange and yellow flowers, arranged in distinct rows, stretches toward a distant treeline and buildings under an overcast sky. Photograph read: The image is composed with strong diagonal lines formed by the flower rows, under diffuse, even lighting. The foreground flowers are in focus, while the background is softly blurred. The color saturation is high, and the image has a natural, unedited appearance. Photo type: Agricultural landscape
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/Dgh_HxXFkY6))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single sunflower with bright yellow petals and a dark, textured center is in focus, set against a blurred background of green foliage and indistinct white and red structures. Photograph read: The sunflower is centrally framed with shallow depth of field, causing the background to be out of focus. Lighting appears direct and strong, casting highlights on the petals and shadows in the center. The image has a natural color balance and no visible signs of digital artifacts or distortion. Photo type: Portrait
 - **bevz123**:  ([link](https://www.threads.com/@bevz123/post/Dgh--vlkozA))
   - Photo: Description: A close-up of a bright pink flower with yellow-tipped petals and a central cluster of orange stamens, set against a blurred green background of foliage. Photograph read: The flower is in focus with vivid color saturation, but the background is heavily blurred. Lighting appears even and natural, with no visible shadows or overexposure. The image has a shallow depth of field, with the main subject sharply rendered and the background indistinct. Photo type: Portrait
 - **bumpy120**:  ([link](https://www.threads.com/@bumpy120/post/Dgh-4fVlYS5))
