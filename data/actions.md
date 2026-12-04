@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
   - Photo: Description: Two light purple flowers with delicate, veined petals and a central cluster of stamens are in focus, set against a uniformly blurred green background with visible unopened flower buds nearby. Photograph read: The main subject is in focus with visible petal veins and stamen structure, but the background is uniformly out of focus. Lighting is even and diffused, with no harsh shadows or highlights. The rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Macro
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgiKyLJCLeh))
