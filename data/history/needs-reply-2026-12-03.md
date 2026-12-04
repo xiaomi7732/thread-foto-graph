@@ -4,38 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (106)
+## Needs Reply (96)
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
-- **kimspettel**:  ([link](https://www.threads.com/@kimspettel/post/DgghHbrEaFx))
-  - Photo: Description: An aerial view shows a brick building with a large, colorful pinball-themed mural on its left side and a storefront with a blue awning labeled “PINBALL GARAGE” on the right. The storefront has glass windows and doors, with outdoor seating visible. Photograph read: The image is taken from a high angle, casting shadows from the building onto the pavement. Lighting is bright and direct, creating sharp contrasts. The rendering is clear, with no visible motion blur or chromatic aberration; edges are well-defined. Photo type: Aerial
-- **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DggfR9fiHWP))
-  - Photo: Description: A pair of scissors with orange and yellow handles rests atop a dense, uniform field of red roses. Photograph read: The image is a flat, top-down composition with even, diffuse lighting. The scissors are centrally positioned, with their metallic blades and handles clearly visible against the rose background. The roses fill the entire frame with consistent color and texture. Photo type: Still life
-- **ian_hanna**:  ([link](https://www.threads.com/@ian_hanna/post/DggbOgIDfYl))
-  - Photo: Description: The photograph shows a close-up of a thorny shrub with vibrant red and orange leaves and small, round, reddish berries, set against a blurred background of green and yellow foliage. Photograph read: The image is composed of intersecting branches and leaves, with shallow depth of field rendering the background out of focus. Lighting appears even and diffused, without harsh shadows or highlights. The rendering preserves color saturation and texture of the foreground elements, though some fine details are indistinct due to the focus depth. Photo type: Nature documentary
-- **anouc90**:  ([link](https://www.threads.com/@anouc90/post/DggTx4xoFLn))
-  - Photo: Description: A small, light-colored dog wearing a red sweater and harness is walking on a path covered with fallen leaves, with green foliage in the background. Photograph read: The image is taken from a slightly elevated angle, with the dog positioned toward the right side of the frame. The foreground leaves are in focus, while the dog and background are somewhat softer. Lighting appears natural and diffused, with no obvious shadows or highlights. The leash leads from the bottom right toward the dog. Photo type: Natural
-- **mikapulk**: At that time, there were Chinese New Year celebrations in Paris. Lanterns were scattered here and there, and this solitary one was hanging from a tree branch—as if it were waiting to be photographed. ([link](https://www.threads.com/@mikapulk/post/DggJyQUESME))
-  - _Replying to: Was it just hanging there when you walked by? One red lante…_
-- **coxcarl1**: Just a Random bridge in NE. Came with the flag😎 ([link](https://www.threads.com/@coxcarl1/post/DggOpjzhBaC))
-  - _Replying to: The red roof is the first thing I see, and the flag is the …_
-- **steve.cozort**: Every time I’m visit Portland I eat breakfast at Fullers…it’s been around for a long time and they also sell great T-Shirts.. ([link](https://www.threads.com/@steve.cozort/post/DggNsrWHZgc))
-  - _Replying to: That red neon does half the decorating on its own. Did it p…_
-- **dmoi2encore**: The bowl was filled first. ([link](https://www.threads.com/@dmoi2encore/post/DggSnaLDCqv))
-  - _Replying to: Bowl first or ornaments first - which came out of storage f…_
-- **kaarinanlangat**: This was an outdoor concert at night in the Finnish summer so it’s basically as light as daytime. The stage was draped in black so the colored lights stay back in the stage. She’s dancing on the edge so the natural light hits her. There was also purple and blue lights in some songs but I think the red is most dramatic. Most times she wears a long black and very dramatic dress to shows so this outfit was surprisingly girlish and fun 😊 ([link](https://www.threads.com/@kaarinanlangat/post/DggI3-NjSWz))
-  - _Replying to: I think the red wash is what makes this one - the white soc…_
-- **picsall**: Some of both. ([link](https://www.threads.com/@picsall/post/Dggf81mGgwD))
-  - _Replying to: Did the sun do the work here, or is this rose just that red…_
-- **liverpool_jon**: I took pretty instantly. ([link](https://www.threads.com/@liverpool_jon/post/DggKfJ2CJUj))
-  - Photo: Description: A cluster of bright red berries is in focus, accompanied by a dry, brown leaf with visible veins and edges, against a blurred background of sky and vegetation. Photograph read: The foreground subject is sharply rendered, with the berries and leaf clearly defined. The background is out of focus, showing a blue sky and indistinct plant stems. Lighting is bright and direct, casting subtle shadows on the berries and leaf. Photo type: Nature macro
-  - Photo: Description: A cluster of bright red, spherical berries with a single water droplet hanging from the bottom of the central berry, reflecting a distorted view of the surroundings. Photograph read: The image is a close-up with shallow depth of field, showing the berries in sharp focus against a softly blurred background. Lighting is even and diffused, highlighting the glossy surface of the berries and the reflective quality of the droplet. The droplet’s reflection is clear but distorted, showing indistinct shapes. Photo type: Macro
-    - Watch-outs: The droplet’s reflection is distorted and lacks recognizable detail, limiting the interpretability of the reflected scene. The uppermost berry shows a small dark blemish or imperfection, which is not otherwise masked or obscured.
-  - Photo: Description: A cluster of red berries, covered in a crystalline frost, hangs from a thin, brown branch against a clear blue sky. Photograph read: The image is a close-up with shallow depth of field, focusing on the frosted berries. Lighting is bright and even, highlighting the texture of the ice crystals. The background is uniformly out of focus, and the foreground berries are sharp but not hyper-detailed. Photo type: Macro
-    - Watch-outs: - The central berry is partially obscured by ice crystals, reducing surface detail visibility. - Background blur is uniform and does not obscure the subject, but the shallow depth of field limits context.
-  - _Replying to: That droplet is about to fall, and the berries look ready t…_
-- **andresliciosa**: Was walking around Salzburg and came across this "love bridge" ([link](https://www.threads.com/@andresliciosa/post/DggYRYtGIEj))
-  - _Replying to: A heart-shaped lock with two names on it, hanging over the …_
+- **kimspettel**: I was taking photos from the fifth floor of the parking garage across the street. Scoping out a good parking spot for the Turkey Trot 5k. I looked around at the view and had to take some shots. Im glad you like it. I captured the YMCA building the same day. ([link](https://www.threads.com/@kimspettel/post/DggkOK5kS7n))
+  - _Replying to: (photo reply, no text)_
+- **rajesh__dixit**: This was taken at a flower market. The vendor was setting up shop. He cut the strings of few other flowers, kept the scissor there and was arranging those flowers. I found this as a good minimal scene. So took it before he could resume and disturb the scene ([link](https://www.threads.com/@rajesh__dixit/post/Dggjf2SiM8m))
+  - _Replying to: A whole sea of red roses, and the scissors just floating in…_
 - **ulrike6417**: Diese Laterne ist eine von vielen bunten Laternen. Jedes Jahr zur Adventszeit gibt es den wunderschönen Laternenweg, und am Abend leuchten die Kerzen! ([link](https://www.threads.com/@ulrike6417/post/DggR367EThY))
   - _Replying to: That red lantern against the blue sky, with the whole valle…_
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgftpVPmOXP))
@@ -43,8 +18,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: This is Pizza-his camp name. He has come from the Dominican…_
 - **silmarillioncollector**: It really is. ([link](https://www.threads.com/@silmarillioncollector/post/DgfuBltCFTt))
   - _Replying to: Slimbridge sounds like a place worth the trip. Thanks for s…_
-- **stickyshutterphotography**: There's only a two week window where the Virginia creeper turns red and it's not the same time every year. This is the preferred setup for this setting as you can't get a decent lineup from up on the bridge. ([link](https://www.threads.com/@stickyshutterphotography/post/DggdFlKCCqJ))
-  - _Replying to: A house wearing its autumn ivy like a coat - did you plan t…_
 - **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
   - _Replying to: You were not kidding about that red sky - the whole treelin…_
 - **simonwildn**: That's a lovely ♥️ red ([link](https://www.threads.com/@simonwildn/post/Dgf_TP8ApwO))
@@ -221,6 +194,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Scales on scales, teal and red, behind a dark grid - a whol…_
 - **tallymountain**: I think it came from Turkey. ([link](https://www.threads.com/@tallymountain/post/DgbKSvfkhhZ))
   - _Replying to: A spiral of frilly little sutures, polished to a shine and …_
+- **kimspettel**: It looks like the YMCA inside actually. Offices and stuff built up. But the staircases and entryway are beautiful. There are displays of all the history in the lobby. I haven't explored it much but I just rejoined after 30 some years. ([link](https://www.threads.com/@kimspettel/post/Dggjvq8kVl5))
+  - _Replying to: Brick arches, blue triangles, and a red tile roof - 1914 do…_
 - **kimspettel**: Hamilton ohio YMCA 1914 ([link](https://www.threads.com/@kimspettel/post/DgaoISkGYg3))
   - _Replying to: (photo reply, no text)_
 - **cordazone**: This was in Little Italy in San Diego, Ca. A little fish restaurant in that area. ([link](https://www.threads.com/@cordazone/post/DgbBK5Ckk54))

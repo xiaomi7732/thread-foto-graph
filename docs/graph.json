@@ -10,7 +10,7 @@
       "photos": [
         "Description: A festive holiday display featuring red and silver ornaments, greenery, and string lights arranged along a wooden ledge, with large leafy plants in the background and blurred figures of people in the distance. Photograph read: The composition is a shallow depth-of-field shot focusing on the holiday decorations, with the foreground elements sharp and the background softly blurred. Lighting is bright and even, highlighting the reflective surfaces of the ornaments and the texture of the foliage. The rendering is clear in the focused area, with no visible distortion or color aberration. Photo type: Commercial interior"
       ],
-      "reply_count": 205,
+      "reply_count": 220,
       "replies": [
         {
           "username": "kimspettel",
@@ -19,10 +19,31 @@
           "photos": [
             "Description: An aerial view shows a brick building with a large, colorful pinball-themed mural on its left side and a storefront with a blue awning labeled \u201cPINBALL GARAGE\u201d on the right. The storefront has glass windows and doors, with outdoor seating visible. Photograph read: The image is taken from a high angle, casting shadows from the building onto the pavement. Lighting is bright and direct, creating sharp contrasts. The rendering is clear, with no visible motion blur or chromatic aberration; edges are well-defined. Photo type: Aerial"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "kimspettel",
+              "text": "I was taking photos from the fifth floor of the parking garage across the street. Scoping out a good parking spot for the Turkey Trot 5k. I looked around at the view and had to take some shots. Im glad you like it. I captured the YMCA building the same day.",
+              "permalink": "https://www.threads.com/@kimspettel/post/DggkOK5kS7n",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            },
+            {
+              "username": "saars.foto",
+              "text": "The mural looks like a pinball machine that jumped off the table and onto the brick - red and blue everywhere, and then that bright blue storefront right next door. Was it the mural or the sign that stopped you first?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dggi1iOlkG4",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "rajesh__dixit",
@@ -31,10 +52,32 @@
           "photos": [
             "Description: A pair of scissors with orange and yellow handles rests atop a dense, uniform field of red roses. Photograph read: The image is a flat, top-down composition with even, diffuse lighting. The scissors are centrally positioned, with their metallic blades and handles clearly visible against the rose background. The roses fill the entire frame with consistent color and texture. Photo type: Still life"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A whole sea of red roses, and the scissors just floating in the middle of it. What made you set them down right there?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dggi27FFwjV",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": [
+                {
+                  "username": "rajesh__dixit",
+                  "text": "This was taken at a flower market. The vendor was setting up shop. He cut the strings of few other flowers, kept the scissor there and was arranging those flowers. I found this as a good minimal scene. So took it before he could resume and disturb the scene",
+                  "permalink": "https://www.threads.com/@rajesh__dixit/post/Dggjf2SiM8m",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
+            }
+          ]
         },
         {
           "username": "ian_hanna",
@@ -43,10 +86,21 @@
           "photos": [
             "Description: The photograph shows a close-up of a thorny shrub with vibrant red and orange leaves and small, round, reddish berries, set against a blurred background of green and yellow foliage. Photograph read: The image is composed of intersecting branches and leaves, with shallow depth of field rendering the background out of focus. Lighting appears even and diffused, without harsh shadows or highlights. The rendering preserves color saturation and texture of the foreground elements, though some fine details are indistinct due to the focus depth. Photo type: Nature documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think getting in that close was the right call - the red leaves and berries tangle together so the whole frame glows. What drew you into that tangle in the first place?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dggi4WngGoc",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "anouc90",
@@ -55,10 +109,21 @@
           "photos": [
             "Description: A small, light-colored dog wearing a red sweater and harness is walking on a path covered with fallen leaves, with green foliage in the background. Photograph read: The image is taken from a slightly elevated angle, with the dog positioned toward the right side of the frame. The foreground leaves are in focus, while the dog and background are somewhat softer. Lighting appears natural and diffused, with no obvious shadows or highlights. The leash leads from the bottom right toward the dog. Photo type: Natural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Mattie in that red sweater is the brightest thing on the whole path - the brown leaves just make it pop. Was the sweater for the cold, or for the photo?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dggi5g1DQrJ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "virginie.bqtbdt",
@@ -188,10 +253,21 @@
                   "text": "At that time, there were Chinese New Year celebrations in Paris. Lanterns were scattered here and there, and this solitary one was hanging from a tree branch\u2014as if it were waiting to be photographed.",
                   "permalink": "https://www.threads.com/@mikapulk/post/DggJyQUESME",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A lantern waiting for its photograph - and it picked the right passerby. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dggi65tEV_x",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -222,10 +298,21 @@
                   "text": "Just a Random bridge in NE. Came with the flag\ud83d\ude0e",
                   "permalink": "https://www.threads.com/@coxcarl1/post/DggOpjzhBaC",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A random bridge that came with its own flag - hard to beat that. Thanks for the stop.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dggi8EEoF4_",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -259,10 +346,21 @@
                   "text": "Every time I\u2019m visit Portland I eat breakfast at Fullers\u2026it\u2019s been around for a long time and they also sell great T-Shirts..",
                   "permalink": "https://www.threads.com/@steve.cozort/post/DggNsrWHZgc",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A breakfast spot that has earned its regulars - and its neon. Thanks for the tip.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dggi9RUGvaI",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -350,10 +448,21 @@
                   "text": "The bowl was filled first.",
                   "permalink": "https://www.threads.com/@dmoi2encore/post/DggSnaLDCqv",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Bowl first, then the ornaments - the right order shows. Lovely.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dggi-aSGj7x",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -417,10 +526,21 @@
                   "text": "This was an outdoor concert at night in the Finnish summer so it\u2019s basically as light as daytime. The stage was draped in black so the colored lights stay back in the stage. She\u2019s dancing on the edge so the natural light hits her. There was also purple and blue lights in some songs but I think the red is most dramatic. Most times she wears a long black and very dramatic dress to shows so this outfit was surprisingly girlish and fun \ud83d\ude0a",
                   "permalink": "https://www.threads.com/@kaarinanlangat/post/DggI3-NjSWz",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Red really is the most dramatic of the lot - and that outfit made it sing. Thanks for the story.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dggi_VQm-LZ",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -477,10 +597,21 @@
                   "text": "Some of both.",
                   "permalink": "https://www.threads.com/@picsall/post/Dggf81mGgwD",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Some of both - the best kind of answer. That rose earns every bit of it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DggjAi2lDWf",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -520,10 +651,21 @@
                     "The droplet\u2019s reflection is distorted and lacks recognizable detail, limiting the interpretability of the reflected scene. The uppermost berry shows a small dark blemish or imperfection, which is not otherwise masked or obscured.",
                     "- The central berry is partially obscured by ice crystals, reducing surface detail visibility. - Background blur is uniform and does not obscure the subject, but the shallow depth of field limits context."
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Three takes on the same berries, and each one holds its red differently. Thanks for showing the set.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DggjBfrlCrM",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -746,10 +888,21 @@
                   "text": "Was walking around Salzburg and came across this \"love bridge\"",
                   "permalink": "https://www.threads.com/@andresliciosa/post/DggYRYtGIEj",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A love bridge in Salzburg - the lock found its spot. Thanks for sharing the walk.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DggjCTnGluX",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1164,10 +1317,21 @@
                   "text": "There's only a two week window where the Virginia creeper turns red and it's not the same time every year. This is the preferred setup for this setting as you can't get a decent lineup from up on the bridge.",
                   "permalink": "https://www.threads.com/@stickyshutterphotography/post/DggdFlKCCqJ",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Two weeks a year, and you caught the setup just right. Worth the wait.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DggjDXOFOLu",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -6892,7 +7056,7 @@
       "photos": [
         "Description: A close-up view of a light green perforated surface with numerous circular holes, covered in small water droplets, through which blurred outdoor elements are visible. Photograph read: The image is composed of a uniform grid of circular apertures. Lighting is even and diffused, with no harsh shadows or highlights. The surface texture and water droplets are visible, but the background seen through the holes is out of focus and indistinct. Photo type: Macro"
       ],
-      "reply_count": 544,
+      "reply_count": 545,
       "replies": [
         {
           "username": "meijering.jan",
@@ -10841,7 +11005,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "kimspettel",
+                  "text": "It looks like the YMCA inside actually. Offices and stuff built up. But the staircases and entryway are beautiful. There are displays of all the history in the lobby. I haven't explored it much but I just rejoined after 30 some years.",
+                  "permalink": "https://www.threads.com/@kimspettel/post/Dggjvq8kVl5",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "kimspettel",
