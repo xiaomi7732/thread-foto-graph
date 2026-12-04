@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (115)
+## Needs Reply (117)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **steve.cozort**: The Everlasting Flower or Strawflower capture 9 April 2026 near Lead Mine Missouri ([link](https://www.threads.com/@steve.cozort/post/DgiKJMGEVWA))
+  - Photo: (photo pending description - will be described on a future run)
+- **auerbach_photos**: A sunflower blowing in the wind. ([link](https://www.threads.com/@auerbach_photos/post/DgiKGzpFuTy))
+  - Photo: (photo pending description - will be described on a future run)
 - **flannelsandphotos**:  ([link](https://www.threads.com/@flannelsandphotos/post/DgiIv-MG0a4))
   - Photo: Description: A bumblebee is perched on the central disk of a pink coneflower, with additional coneflowers in the background. The bee’s body and wings are visible, though partially obscured by the flower’s petals. Photograph read: The image is a close-up with shallow depth of field, showing the foreground flower and bee in relative focus while the background is softly blurred. Lighting is even and natural, illuminating the flower’s petals and the bee’s fuzzy body. The rendering preserves texture and color without apparent distortion or noise. Photo type: Macro
     - Watch-outs: The bee’s wings are partially obscured by the flower’s petals, limiting visibility of wing structure. The central disk of the flower is densely packed with florets, making individual details indistinct.
