@@ -4,12 +4,18 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (105)
+## Needs Reply (108)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
+  - Photo: (photo pending description - will be described on a future run)
+- **syldelteglia**: Jacarandá flowers in Rosario, my hometown. ([link](https://www.threads.com/@syldelteglia/post/DgiCoKknHwt))
+  - Photo: (photo pending description - will be described on a future run)
 - **soirnouf_passmoilsel**: «Un jour plus rien ne fanera - One day, nothing will ever fade. » Nimes Aqueduc 20261110 ([link](https://www.threads.com/@soirnouf_passmoilsel/post/DgiBD7YDTT1))
   - Photo: Description: A black-and-white photograph shows a bouquet of paper roses arranged in a vase, with the flowers constructed from folded printed paper. The background is out of focus and indistinct. Photograph read: The image is in monochrome, with a shallow depth of field that renders the foreground flowers relatively sharp while the background and the vase’s base are blurred. Lighting appears even but subdued, with no strong directional highlights or shadows. Photo type: Still life
     - Watch-outs: - The vase’s base is blurred and indistinct, obscuring its shape and material. - Text on the paper petals is partially legible but not fully readable due to low contrast and slight motion or focus blur.
+- **briansmithphotography67**: The flowers last a couple of days and the Cactus will bloom for 3-4 weeks. ([link](https://www.threads.com/@briansmithphotography67/post/DgiC0I3k8fK))
+  - _Replying to: Soft white petals with a yellow heart, growing straight out…_
 - **gingernuts65**: In my camera roll. Thanks. ([link](https://www.threads.com/@gingernuts65/post/DgiBUN4HH9m))
   - _Replying to: Where did you find this one - that teal glass behind it mak…_
 - **corwyn671**: Unbelievable ([link](https://www.threads.com/@corwyn671/post/DgiA3LVG0gK))
