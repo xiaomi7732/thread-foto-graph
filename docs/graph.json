@@ -17,7 +17,10 @@
           "text": "The Everlasting Flower or Strawflower capture 9 April 2026 near Lead Mine Missouri",
           "permalink": "https://www.threads.com/@steve.cozort/post/DgiKJMGEVWA",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up of a yellow flower with a red center, possibly a strawflower, set against a blurred green and blue background; a small, unidentifiable insect is perched on one of the upper petals. Photograph read: The main subject is in focus with visible petal texture and color saturation, but the background is heavily blurred with indistinct green and blue tones. Lighting appears to be directional, creating highlights on the petals and casting shadows inward. The image has a stylized, saturated look with visible rendering artifacts along petal edges and in the background. Photo type: Stylized macro"
+          ],
+          "watch_outs": [
+            "- Background blur obscures depth and context, making the flower\u2019s environment indistinct. - Slight over-saturation and visible rendering artifacts along petal edges reduce natural texture clarity."
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +32,10 @@
           "text": "A sunflower blowing in the wind.",
           "permalink": "https://www.threads.com/@auerbach_photos/post/DgiKGzpFuTy",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image shows a close-up of a yellow flower, likely a daisy or similar composite, with blurred petals and a dark center, set against a dark, indistinct background. Photograph read: The composition is dominated by vertical and diagonal streaks of yellow and green, with a dark central region. Lighting appears warm and diffuse, casting soft highlights on the flower\u2019s structure. The rendering is uniformly blurred, with no sharp edges or defined textures visible. Photo type: Abstract"
+          ],
+          "watch_outs": [
+            "Whole-image blur obscures fine detail across the flower\u2019s petals and center. Background elements are indistinct, reducing context and subject clarity."
           ],
           "needs_response": true,
           "action": "reply",
