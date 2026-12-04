@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (115)
+## Needs Reply (118)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **shiawasemainichi5**: Flower ([link](https://www.threads.com/@shiawasemainichi5/post/DgiwBpkE82J))
@@ -15,6 +15,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: White bells in the leaf litter, then that purple burst - th…_
 - **brianroffe**: Own garden. Thanks ([link](https://www.threads.com/@brianroffe/post/DgivzBKiLFc))
   - _Replying to: Pale purple cyclamen pushing up through all that autumn lea…_
+- **jari.j.heino**: Late afternoon light. ([link](https://www.threads.com/@jari.j.heino/post/Dgiw47pCPpJ))
+  - _Replying to: The light coming through those white petals is the whole ph…_
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
   - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
@@ -42,9 +44,13 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
 - **corwyn671**: A flower farm they have in San Diego once a year. ([link](https://www.threads.com/@corwyn671/post/DgiAxGzG86I))
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
+- **kk.sur26**: Appreciate the kind words! Neither actually—it's just light peeking through the leaves behind it. I played around with selective color in Lightroom to isolate the red and create that dark, dramatic contrast😊▓ ([link](https://www.threads.com/@kk.sur26/post/DgixUxfk_Z6))
+  - _Replying to: A red hibiscus glowing against all that dark sparkle - it l…_
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
+- **mikapulk**: Many thanks for you too☀️ ([link](https://www.threads.com/@mikapulk/post/DgixTw_Bk31))
+  - _Replying to: That single lantern earned its portrait. Thanks for sharing…_
 
 ### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
 - **tearose68**:  ([link](https://www.threads.com/@tearose68/post/Dgh1H8gjcwO))
