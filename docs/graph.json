@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18112826069315892",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a \u2026",
       "text": "Flower Friday \ud83c\udf3c Today's prompt is flowers - one bloom or a whole bed, whatever is still flowering near you. Mine is white pansies after the rain, droplets on the petals and purple blooms soft behind them. Show me ONE photo of a flower: a garden bed, a wildflower, a single stem in a jar. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,41 @@
       "photos": [
         "Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
       ],
-      "reply_count": 26,
+      "reply_count": 32,
       "replies": [
+        {
+          "username": "saars.foto",
+          "text": "Red Thursday favorites are up - the day's best, featured here: https://www.threads.com/@saars.foto/post/DghKQ7dFvrB",
+          "permalink": "https://www.threads.com/@saars.foto/post/DgiB3R_lBNP",
+          "photos": [],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "jessgperry",
+          "text": "",
+          "permalink": "https://www.threads.com/@jessgperry/post/DgiBX2xmzDx",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That black background does all the work - the lily just glows against it. Was the backdrop really that dark, or did you coax it there in the edit?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiB0yemxsr",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
+        },
         {
           "username": "soirnouf_passmoilsel",
           "text": "\u00abUn jour plus rien ne fanera - One day, nothing will ever fade. \u00bb Nimes Aqueduc 20261110",
@@ -37,10 +70,21 @@
           "watch_outs": [
             "The flower\u2019s stamens are slightly out of focus, reducing detail in the center. The spines in the upper left corner are partially obscured by shadow, limiting visibility of their texture."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Soft white petals with a yellow heart, growing straight out of all those spines - the contrast is the whole photo. How long did the bloom last?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiBt9Bmk3z",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "achtung_wildwechsel",
@@ -49,10 +93,21 @@
           "photos": [
             "Description: A close-up shows a cluster of small purple flowers emerging from a central point, surrounded by reddish and pinkish bracts and dried, beige leaf-like structures. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flowers and surrounding bracts. Lighting is even and natural, with no visible shadows or overexposure. The background is softly blurred, and the foreground elements are in focus, though some textures are fine and not sharply defined. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Purple flowers hiding inside all that red - what a find. Were the red bracts what caught your eye first, or the purple?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiBvOEmrot",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "nicolasmacpherson",
@@ -64,10 +119,21 @@
           "watch_outs": [
             "The flower\u2019s center is slightly out of focus, reducing the visibility of its detailed texture. The outer petals show soft edges due to shallow depth of field, limiting crispness of individual filaments."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "All spikes and softness at once - that purple pompom against the green is a whole mood. What drew you to this one thistle over the rest?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgiBz1Um4P_",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "gingernuts65",
@@ -88,7 +154,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "gingernuts65",
+                  "text": "In my camera roll. Thanks.",
+                  "permalink": "https://www.threads.com/@gingernuts65/post/DgiBUN4HH9m",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -325,22 +402,12 @@
               "replies": []
             }
           ]
-        },
-        {
-          "username": "saars.foto",
-          "text": "Wet Wednesday favorites are up - the day's best, featured here: https://www.threads.com/@saars.foto/post/Dgem-X6nAna",
-          "permalink": "https://www.threads.com/@saars.foto/post/Dgh-SWfFcw0",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": []
         }
       ]
     },
     {
       "id": "18115799873267424",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pa\u2026",
       "text": "Red Thursday favorites \ud83c\udfc6 5 reds that stopped my scroll: @pattykl - red incense field @rajesh__dixit - roses and scissors @newblueday - red boat bow @sir_nicholas_de_mimsy - red phone box @mikapulk - lantern in Paris Beautiful work, all of you. Reel: https://www.instagram.com/reel/DghKETgvvNg/",
@@ -480,7 +547,7 @@
     },
     {
       "id": "18117205601130118",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere \u2026",
       "text": "Red Thursday \ud83d\udd34 Today's prompt is red - one color, anywhere you find it, and December is full of it. Mine is a Christmas garland, red baubles and berries strung with lights along a railing. Show me ONE photo with red in it: a door, a sign, a berry, a brake light at dusk. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -3165,7 +3232,7 @@
     },
     {
       "id": "18181807132443416",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @fallriverpostman - duckling droplet portrait @nicolasmacpherson - gorge waterfall spray @my_tiny_kingdom - holly web droplets @bojonvelvet2.0 - Golden Gate puddles @dgriffin980 - photographer in the rain Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgemw74v9vH/",
@@ -3308,7 +3375,7 @@
     },
     {
       "id": "18020059412973397",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is a brass faucet handle beaded with droplets, waiting out the weather on a wooden wall. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -7449,7 +7516,7 @@
     },
     {
       "id": "18106410329054479",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Renee Lee @longlook_photography - coneflower heart macro @adam.allgood.1 - oval stairwell spirals @dustbunnyinvasion - Cadillac grille dots @katybchnk - pool chairs reflected @florian.tuffskull - terminal ceiling geometry Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgcLTenzRM4/",
@@ -7621,7 +7688,7 @@
     },
     {
       "id": "18347169409276680",
-      "label": "photograph, photo, visible, red",
+      "label": "photograph, red, photo, visible",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a green perforated panel after the rain, a different blur of color inside every hole. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
