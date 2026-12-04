@@ -4,15 +4,21 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (110)
+## Needs Reply (113)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgiD6w7AKBb))
+  - Photo: (photo pending description - will be described on a future run)
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
   - Photo: Description: A cluster of bright yellow flowers with green foliage grows in a bed of dark mulch, bordered by grass and a black irrigation pipe above, with a light-colored wooden edge visible at the bottom. Photograph read: The image is taken from a high angle, with even, diffuse lighting. The flowers are in focus, but the surrounding mulch and grass show no signs of blur or distortion. The composition is straightforward, with no visible lens aberrations or color banding. Photo type: Natural
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
   - Photo: Description: A hand holds a dried, fluffy plant head against a solid green background; the plant’s white, feathery structures are visible, with a thin stem and a central brownish node. Photograph read: The image is in focus with even lighting, showing fine texture of the plant fibers and hand details. The background is uniformly colored and out of focus, creating a shallow depth of field. The hand is partially covered by a purple sleeve. Photo type: Still life
 - **syldelteglia**: Jacarandá flowers in Rosario, my hometown. ([link](https://www.threads.com/@syldelteglia/post/DgiCoKknHwt))
   - Photo: Description: A grassy park area scattered with fallen purple flowers, with trees and distant park benches visible in the background. Photograph read: The image is taken from a low angle, with even, natural daylight illuminating the scene. The foreground is in focus, showing the texture of the grass and petals, while the background is slightly softer due to distance. No visible artifacts or distortion are present. Photo type: Natural
+- **jessgperry**: It was a blackout curtain, so it didn’t need any coaxing ([link](https://www.threads.com/@jessgperry/post/DgiDuCTGzsk))
+  - _Replying to: That black background does all the work - the lily just glo…_
+- **soirnouf_passmoilsel**: No it’s a handmade one bought already made… a gift for my mother ([link](https://www.threads.com/@soirnouf_passmoilsel/post/DgiDy8HDZXC))
+  - _Replying to: Paper roses - the one bouquet that keeps its promise. Nothi…_
 - **briansmithphotography67**: The flowers last a couple of days and the Cactus will bloom for 3-4 weeks. ([link](https://www.threads.com/@briansmithphotography67/post/DgiC0I3k8fK))
   - _Replying to: Soft white petals with a yellow heart, growing straight out…_
 - **achtung_wildwechsel**: Red at First sight ([link](https://www.threads.com/@achtung_wildwechsel/post/DgiDJqxCGqA))
