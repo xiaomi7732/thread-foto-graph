@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (114)
+## Needs Reply (115)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgiGmpDACUp))
+  - Photo: (photo pending description - will be described on a future run)
 - **johnpetriella**: Gerbera ([link](https://www.threads.com/@johnpetriella/post/DgiFdbDkdTl))
   - Photo: Description: A single yellow flower, likely a gerbera daisy, is shown against a solid black background, with a slender green stem curving downward from the flower’s base. Photograph read: The flower is illuminated from the front, casting soft shadows within its petals and highlighting the dark center. The background is uniformly black, creating high contrast. The image has a shallow depth of field, with the flower in focus and the stem slightly softer. No visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Studio macro
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgiD6w7AKBb))
