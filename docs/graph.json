@@ -10,7 +10,7 @@
       "photos": [
         "Description: Two white flowers with water droplets on their petals are in focus, surrounded by blurred green and brown foliage and out-of-focus blue flowers in the background. Photograph read: The main subject is sharply rendered with visible water droplets, while the foreground and background are softly blurred. Lighting appears natural and directional, casting subtle shadows and highlights on the petals. The image has a shallow depth of field, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Macro"
       ],
-      "reply_count": 78,
+      "reply_count": 81,
       "replies": [
         {
           "username": "jari.j.heino",
@@ -213,10 +213,21 @@
                   "text": "This one has a special meaning for me. Actually several did, too. I tried several time to raise a Clematis and finally succeeded. Then we moved. Oh, well.",
                   "permalink": "https://www.threads.com/@artiekay2/post/DgiLN0zEYWw",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Finally getting a clematis to bloom is a real win. Thanks for sharing this one.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgiQnx9lL69",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -282,10 +293,21 @@
                   "text": "Thanks! No, it was part of an arrangement that also provided multiple other photo ops. I had some fun with it !",
                   "permalink": "https://www.threads.com/@johnpetriella/post/DgiM_DTGggC",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "One arrangement, a whole set of photos - that is a good day out. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgiQo-mmmc5",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -378,10 +400,21 @@
                   "photos": [
                     "Description: The photograph shows a tree with purple blossoms and green foliage against a cloudy sky, with a utility pole and distant buildings visible in the background. Photograph read: The image is taken from a low angle looking upward, with the tree branches and flowers filling most of the frame. Lighting is diffuse, suggesting an overcast day, and the image has a moderate level of detail with no obvious signs of motion blur or focus issues. Photo type: Natural"
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A purple carpet every jacaranda season is a lovely thing to come home to. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgiQqNgmGWj",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
