@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **okis17**:  ([link](https://www.threads.com/@okis17/post/Dgjmr6RG7ZK))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of a poinsettia plant, with large, vibrant red bracts surrounding a central cluster of small, green and yellow flower buds. Photograph read: The image is composed with the bracts radiating outward from the center, creating a radial pattern. Lighting is even across the subject, highlighting the texture and veins of the bracts. The central flower buds are in focus, with visible detail in their coloration and structure. Photo type: Macro
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
   - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
