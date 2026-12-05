@@ -28,7 +28,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **picsall**:  ([link](https://www.threads.com/@picsall/post/DgkuCwompWV))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a dense cluster of pale, fluffy flower heads on thin stems, with some green foliage and darker shadows interspersed. Photograph read: The composition is filled with overlapping plant elements; lighting is diffuse and even, with no strong directional highlights or shadows. The rendering appears soft and slightly out-of-focus, with no sharp edges or defined textures visible. Photo type: Unclear
+    - Watch-outs: Whole-image blur obscures fine detail across all elements. Low contrast reduces the visibility of texture and structure in the flower heads and stems.
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
   - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
