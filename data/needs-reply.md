@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (119)
+## Needs Reply (116)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **sallymorton9**: Taken today, 12/04📸: ([link](https://www.threads.com/@sallymorton9/post/DgjbPRWEQsm))
@@ -14,12 +14,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/DgjaLl_FBja))
   - Photo: Description: A bee with dark and light striped body and translucent wings is perched on the center of a flower, which has a greenish-yellow central disc and radiating orange anthers. Photograph read: The image has a soft, painterly rendering with visible brushstroke-like textures, suggesting a stylized or watercolor effect. Lighting is diffuse and even, with no harsh shadows or highlights. The focus is not sharp, but the subject is recognizable. Photo type: Stylized
     - Watch-outs: The bee’s fine wing venation and facial features are indistinct due to the soft rendering. The flower’s anthers and central disc lack crisp definition, appearing as blended color patches.
-- **shiawasemainichi5**: Thank you. Most of the leaves on this camellia tree had been eaten by insects, and there were hardly any left. However, it was still in bloom. Because it was such a tall tree, taking pictures of the flowers was quite difficult. ([link](https://www.threads.com/@shiawasemainichi5/post/DgjLcx-iKVi))
-  - _Replying to: One pink camellia with the whole blue sky to itself - the b…_
-- **misschrisbunny**: Late June/Early July is my favorite time to go. ([link](https://www.threads.com/@misschrisbunny/post/DgjRJJxD_Ys))
-  - _Replying to: Pink edges melting into yellow centers - those two could st…_
-- **ronaldstamant**: Yes, it was a gift for my mother in law ([link](https://www.threads.com/@ronaldstamant/post/DgjKQMLlVZN))
-  - _Replying to: The veins alone would carry it, and then that speckled cent…_
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
   - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
