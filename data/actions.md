@@ -6,9 +6,10 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (122)
+## Needs Reply (123)
 
 ### Flower Friday favorites 🏆 5 flowers that stopped my scroll:… ([thread](https://www.threads.com/@saars.foto/post/Dgjun1bm0zY))
+- **steve.cozort**: Thank you! Always love seeing and participating in your photo “contest”’ ([link](https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5))
 - **happygilmore912**: 💛🩷🧡❤️💜 Gorgeous photos 🙏 thank you and good morning 🌞 ([link](https://www.threads.com/@happygilmore912/post/DgkB4FHEZvM))
 - **kk.sur26**: Happy weekend @saars.foto 🙏 ([link](https://www.threads.com/@kk.sur26/post/DgjwKnlIDNZ))
   - _Replying to: Thank you so much! Really appreciate the kind mention—still…_
