@@ -6,7 +6,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (47)
+## Needs Reply (48)
+
+### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
+- **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Flower Friday favorites 🏆 5 flowers that stopped my scroll:… ([thread](https://www.threads.com/@saars.foto/post/Dgjun1bm0zY))
 - **steve.cozort**: Thank you! Always love seeing and participating in your photo “contest”’ ([link](https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5))
