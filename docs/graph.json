@@ -21,7 +21,7 @@
         "",
         "- The background is uniformly dark and indistinct, obscuring context and depth. - The flower\u2019s petals exhibit visible surface texture and minor specular highlights, but no fine structural details are discernible beyond the stamens."
       ],
-      "reply_count": 10,
+      "reply_count": 12,
       "replies": [
         {
           "username": "kk.sur26",
@@ -71,7 +71,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "posts.by.norman",
+                  "text": "Thank you, as well. It's always a pleasure.",
+                  "permalink": "https://www.threads.com/@posts.by.norman/post/Dgjw2Abk9VE",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -93,7 +104,18 @@
           "needs_response": false,
           "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "posts.by.norman",
+              "text": "Thanks a lot, Saar, for the selection. \u2593\u2593 Yes, the pod is from the same plant.",
+              "permalink": "https://www.threads.com/@posts.by.norman/post/DgjwqqxE544",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "saars.foto",
