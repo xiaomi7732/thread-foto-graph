@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (123)
+## Needs Reply (124)
 
 ### Flower Friday favorites 🏆 5 flowers that stopped my scroll:… ([thread](https://www.threads.com/@saars.foto/post/Dgjun1bm0zY))
 - **steve.cozort**: Thank you! Always love seeing and participating in your photo “contest”’ ([link](https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5))
@@ -157,6 +157,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Little green rosettes, one after another, all the way to th…_
 - **y_marjorie**: Yes, I’ve passed it several times without noticing it in our little old town. lol Reminder: keep your eyes open for all! Plus I’ve no idea how old it is I intend to find out!!! ([link](https://www.threads.com/@y_marjorie/post/DgdPuXxj3x0))
   - _Replying to: A whole little building tiled into the pavement - tower, ga…_
+- **mikepry**: The Top “A well-ordered life is like climbing a tower; the view halfway up is better than the view from the base, and it steadily becomes finer as the horizon expands.” - William Lyon ([link](https://www.threads.com/@mikepry/post/DgkZ1YuJaQ7))
+  - _Replying to: Row after row of curved railings, every one the same and no…_
 - **mr.lubes**: That’s actually from freezing fog the night before. You can see the way all the frost points into the direction of the wind. If I remember, it was still pretty cold when I shot that one! 🥶 ([link](https://www.threads.com/@mr.lubes/post/DggePF1gDHq))
   - _Replying to: Snow sitting on every wire, and the flag waving right throu…_
 - **documentingordinance**: Thanks! Honestly, no waiting — the sun was already in the right place when I got there. Pure luck. ([link](https://www.threads.com/@documentingordinance/post/DgdCDqsCG8M))
