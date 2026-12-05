@@ -10,8 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A large bird, likely a sandhill crane, stands on a sidewalk in front of a store entrance, with its head tilted upward toward a sign advertising glazed donuts. The sign is visible through the glass door, and a trash can is positioned to the left. Photograph read: The image is captured with a relatively sharp focus on the bird and the sign, though the overall image has a slightly grainy texture. Lighting is even and appears to be natural daylight, with no obvious shadows or overexposed areas. The glass reflects the bird’s silhouette, but the reflection is not sharp or detailed. Photo type: Documentary
+    - Watch-outs: - The bird’s feathers show some softness in texture, with fine details not sharply resolved, particularly on the wings and neck. - The glass surface reflects the bird’s silhouette, which is slightly blurred and lacks definition, obscuring the bird’s posture in the reflection.
+  - Photo: Description: A large bird, likely a sandhill crane, stands beside a black trash bin on a sidewalk, with its head lowered toward the bin’s opening. Behind it, a storefront window displays a sign advertising glazed donuts for $1 each, with “2 for $1” text and images of donuts. Photograph read: The image is taken from a slightly low angle, with even, diffuse daylight illuminating the scene. The bird and trash bin are in focus, while the background signage and window reflections are slightly less sharp. The image has moderate contrast and no visible color distortion or chromatic aberration. Photo type: Street photography
 
 ### Flower Friday favorites 🏆 5 flowers that stopped my scroll:… ([thread](https://www.threads.com/@saars.foto/post/Dgjun1bm0zY))
 - **steve.cozort**: Thank you! Always love seeing and participating in your photo “contest”’ ([link](https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5))
