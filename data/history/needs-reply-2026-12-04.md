@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **severn312**:  ([link](https://www.threads.com/@severn312/post/Dgi6uYADDR1))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A vibrant red rose is in focus, surrounded by green leaves and stems, with a textured tree trunk or pillar visible behind it. The background includes out-of-focus foliage and a building wall. Photograph read: The rose is the central subject, captured with moderate sharpness. Lighting is natural daylight, creating highlights on the petals and shadows in the folds. The background is softly blurred, and foreground leaves are slightly out of focus, indicating a shallow depth of field. Photo type: Portrait
+    - Watch-outs: The foreground leaves partially obscure the rose, reducing the view of its full form. The tree trunk behind the rose has visible texture but lacks fine detail due to proximity and depth-of-field blur.
 - **shiawasemainichi5**: Flower ([link](https://www.threads.com/@shiawasemainichi5/post/DgiwBpkE82J))
   - Photo: Description: A single pink camellia flower with a yellow center is in focus, hanging from a branch with sparse green leaves and bare twigs against a bright blue sky. Photograph read: The flower is the central subject with shallow depth of field, causing the background branches and sky to be softly blurred. Lighting is direct and bright, casting shadows on the petals and highlighting the flower’s texture. The image appears to be a close-up shot with natural outdoor conditions. Photo type: Nature portrait
 - **posts.by.norman**: Water from the fountain where the lotus was growing. ▓ ([link](https://www.threads.com/@posts.by.norman/post/DgivuBJEzNI))

@@ -17,7 +17,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@severn312/post/Dgi6uYADDR1",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A vibrant red rose is in focus, surrounded by green leaves and stems, with a textured tree trunk or pillar visible behind it. The background includes out-of-focus foliage and a building wall. Photograph read: The rose is the central subject, captured with moderate sharpness. Lighting is natural daylight, creating highlights on the petals and shadows in the folds. The background is softly blurred, and foreground leaves are slightly out of focus, indicating a shallow depth of field. Photo type: Portrait"
+          ],
+          "watch_outs": [
+            "The foreground leaves partially obscure the rose, reducing the view of its full form. The tree trunk behind the rose has visible texture but lacks fine detail due to proximity and depth-of-field blur."
           ],
           "needs_response": true,
           "action": "reply",
