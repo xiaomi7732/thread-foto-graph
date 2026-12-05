@@ -4,7 +4,7 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (36)
+## Needs Like (22)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - shiawasemainichi5: You're welcome. ([link](https://www.threads.com/@shiawasemainichi5/post/DgjkZ99k615))
@@ -35,20 +35,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - fernandez_kirsten: thanks very much ([link](https://www.threads.com/@fernandez_kirsten/post/DgeqwnKANOg))
 - d1xshooter: Truth ([link](https://www.threads.com/@d1xshooter/post/Dgc5kaDlVqB))
 - suchankovaza: Very Beautiful ([link](https://www.threads.com/@suchankovaza/post/Dgc77Y-jXvB))
-
-### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgaPrxsm3Qx))
-- poodletail: Yes. ([link](https://www.threads.com/@poodletail/post/Dgc1T7HO6Tw))
-- jpkittycat: 日本 ([link](https://www.threads.com/@jpkittycat/post/DgdwKM9E5qd))
-- abnerabel125: You’re welcome ([link](https://www.threads.com/@abnerabel125/post/Dgc8qF8G76i))
-- micoias:  ([link](https://www.threads.com/@micoias/post/Dga_K9wDQaj))
-- ladyelyza: Wow! ([link](https://www.threads.com/@ladyelyza/post/Dgav3XmkXeh))
-- globetoppers: (fibonacci sequence) ([link](https://www.threads.com/@globetoppers/post/DgbN4V-ABdl))
-- dustbunnyinvasion: I love this!! ([link](https://www.threads.com/@dustbunnyinvasion/post/Dga0mLYCc5d))
-- nitisharma2086: Wow! ([link](https://www.threads.com/@nitisharma2086/post/DgbeIm4IxLl))
-- mazpaz46: Ty ([link](https://www.threads.com/@mazpaz46/post/DgcJ4uGiHp5))
-- patteeshelia: Thank you ([link](https://www.threads.com/@patteeshelia/post/DgbLvTgEYji))
-- pattykl: 🫶🏻🫶🏻🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatmA4kmsW))
-- steve.cozort: Jacksonville Florida ([link](https://www.threads.com/@steve.cozort/post/DgaiA2Vneyk))
-- pattykl: 😳😳😳😳😳🫶🏻 ([link](https://www.threads.com/@pattykl/post/DgatkDAEh00))
-- kes_ward: 😊😊😊🙏🙏🙏 ([link](https://www.threads.com/@kes_ward/post/DgayPgHjRAq))
 
