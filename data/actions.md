@@ -6,7 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (117)
+## Needs Reply (118)
+
+### Flower Friday favorites 🏆 5 flowers that stopped my scroll:… ([thread](https://www.threads.com/@saars.foto/post/Dgjun1bm0zY))
+- **kk.sur26**: Happy weekend @saars.foto 🙏 ([link](https://www.threads.com/@kk.sur26/post/DgjwKnlIDNZ))
+  - _Replying to: Thank you so much! Really appreciate the kind mention—still…_
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **okis17**: I’m not sure. I just got this poinsettia for my Christmas decoration. Let’s see until after spring or summer. 😁 ([link](https://www.threads.com/@okis17/post/Dgjqrv_m1RP))

@@ -2,8 +2,18 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, red, visible
+## Topic: photograph, photo, visible, red
 
+- **Thread** [18393235264231833](https://www.threads.com/@saars.foto/post/Dgjun1bm0zY): Flower Friday favorites 🏆 5 flowers that stopped my scroll: @julie.cameranz - flowers in droplets @posts.by.norman - lotus on black @steve.cozort - yellow strawflower @kk.sur26 - red hibiscus glow @nanceharder81 - purple tradescantia macro Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgjuITzp3Ck/
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Reply by kk.sur26: Thank you so much! Really appreciate the kind mention—still learning and having fun capturing flowers along the way. 🌸😊 ([link](https://www.threads.com/@kk.sur26/post/DgjvSu7oEQH))
+    _(+1 more reply already answered under this, see archive)_
+    - **[NEEDS REPLY]** Reply by kk.sur26: Happy weekend @saars.foto 🙏 ([link](https://www.threads.com/@kk.sur26/post/DgjwKnlIDNZ))
+  _(+7 more replies elsewhere in this thread already answered, see [full thread](threads/18393235264231833.md))_
 - **Thread** [18120827855086196](https://www.threads.com/@saars.foto/post/DgjCUqGEpMj): Another discovery in my neighborhood and I am wondering, how many places did this camper have ever been. 😌
   - Photo: Description: A lime-green vintage van with a spare tire mounted on the front is parked on a wet road scattered with fallen leaves, with a person walking a small dog on a leash to the left and bare trees overhead. Photograph read: The image is taken from a frontal perspective with even, diffused lighting, likely from an overcast sky. The van is in focus, with visible surface wear and rust. The background and foreground are reasonably sharp, though the pavement and leaves show some texture. No lens distortion or chromatic aberration is evident. Photo type: Documentary
   - Photo: Description: A lime-green Volkswagen van with a roof rack is parked on a leaf-strewn asphalt surface, with a wooden fence and a dark house in the background, surrounded by trees. Photograph read: The image is taken in diffuse, overcast lighting with even exposure across the van and background. The van’s side profile is in focus, showing clear details like the door handle, window latches, and wheel hub. The background elements are slightly less sharp but still discernible. Photo type: Documentary
