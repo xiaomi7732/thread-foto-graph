@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (120)
+## Needs Reply (121)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **severn312**:  ([link](https://www.threads.com/@severn312/post/Dgi6uYADDR1))
@@ -39,6 +39,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That orange center against all that yellow - and a little v…_
 - **lilik_chen**: In a pot. Nama bunga ini oxalis ([link](https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk))
   - _Replying to: The way those pale blooms glow against the dark green - and…_
+- **jglass8**: No, too hot here in the desert. ([link](https://www.threads.com/@jglass8/post/DgjDF3xlFZZ))
+  - _Replying to: Same here - that deep purple against the yellow center is h…_
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
   - Photo: Description: A cluster of bright yellow flowers with green foliage grows in a bed of dark mulch, bordered by grass and a black irrigation pipe above, with a light-colored wooden edge visible at the bottom. Photograph read: The image is taken from a high angle, with even, diffuse lighting. The flowers are in focus, but the surrounding mulch and grass show no signs of blur or distortion. The composition is straightforward, with no visible lens aberrations or color banding. Photo type: Natural
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
