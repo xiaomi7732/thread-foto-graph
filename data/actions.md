@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (121)
+## Needs Reply (122)
 
 ### Flower Friday favorites 🏆 5 flowers that stopped my scroll:… ([thread](https://www.threads.com/@saars.foto/post/Dgjun1bm0zY))
 - **happygilmore912**: 💛🩷🧡❤️💜 Gorgeous photos 🙏 thank you and good morning 🌞 ([link](https://www.threads.com/@happygilmore912/post/DgkB4FHEZvM))
@@ -24,6 +24,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The yellow ones fading while the red and pink ones still bu…_
 - **amaginings**: It was pre-occupied with the flower. ([link](https://www.threads.com/@amaginings/post/DgjrppGB8ZH))
   - _Replying to: That bee buried right in the orange anthers - the green cen…_
+- **julie.cameranz**: Thank you. It's one flower reflected in 3 drops. Sometimes the reflections work your way. I just move the flower around until it's showing neatly in each drop. Bear in mind these are really tiny, so it's not difficult to line it all up. ([link](https://www.threads.com/@julie.cameranz/post/DgkDQalEpHz))
+  - _Replying to: Three dandelions tucked inside three droplets - how did you…_
 - **dianelynnturnbull**: Actually those are geranium flowers I stuck in a cup with a rooting prayer plant. The curly leaf is preparing to unfurl in celebration of the morning sun. That's theory anyway. ([link](https://www.threads.com/@dianelynnturnbull/post/Dgjo6gVEcUn))
   - _Replying to: Red, pink, and magenta all crowding one windowsill - and th…_
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
