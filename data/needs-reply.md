@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (112)
+## Needs Reply (115)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
+- **shiawasemainichi5**: Thank you. Most of the leaves on this camellia tree had been eaten by insects, and there were hardly any left. However, it was still in bloom. Because it was such a tall tree, taking pictures of the flowers was quite difficult. ([link](https://www.threads.com/@shiawasemainichi5/post/DgjLcx-iKVi))
+  - _Replying to: One pink camellia with the whole blue sky to itself - the b…_
+- **ronaldstamant**: Yes, it was a gift for my mother in law ([link](https://www.threads.com/@ronaldstamant/post/DgjKQMLlVZN))
+  - _Replying to: The veins alone would carry it, and then that speckled cent…_
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
   - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
@@ -76,6 +80,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **photosinnaturebynancy**: Poor Rudolph. More rain on the way! ([link](https://www.threads.com/@photosinnaturebynancy/post/DgeEjeslFNB))
   - _Replying to: Only a couple of days, and already beaded all over. Rudolph…_
+- **ali_through_the_looking_glass**: Lying on the couch, looking up at the window. iPhone 17 pro plus, on portrait mode. Rain and wind, with enough sunlight to sparkle through. ([link](https://www.threads.com/@ali_through_the_looking_glass/post/DgjLfnEHZMV))
+  - _Replying to: The branches going soft and strange, all light and blur. Ho…_
 - **travellady**: It’s the sunrise, taken from my apartment just after the rain ended. ([link](https://www.threads.com/@travellady/post/DggmSMum-_V))
   - _Replying to: I think waiting for that sunset was the call - the whole we…_
 - **lindascates2012**: It was beautiful up there. ([link](https://www.threads.com/@lindascates2012/post/DgeaXTzm7Y1))
