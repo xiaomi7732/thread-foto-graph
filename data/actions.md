@@ -6,9 +6,10 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (48)
+## Needs Reply (49)
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
+- **gregrookphoto**: One thing you should probably never say is the phrase beginning with "I have always wanted to shoot" when it ends with any kind of convenience or liquor store 😆 ([link](https://www.threads.com/@gregrookphoto/post/DgkokdGGBEc))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
   - Photo: Description: A large bird, likely a sandhill crane, stands on a sidewalk in front of a store entrance, with its head tilted upward toward a sign advertising glazed donuts. The sign is visible through the glass door, and a trash can is positioned to the left. Photograph read: The image is captured with a relatively sharp focus on the bird and the sign, though the overall image has a slightly grainy texture. Lighting is even and appears to be natural daylight, with no obvious shadows or overexposed areas. The glass reflects the bird’s silhouette, but the reflection is not sharp or detailed. Photo type: Documentary
     - Watch-outs: - The bird’s feathers show some softness in texture, with fine details not sharply resolved, particularly on the wings and neck. - The glass surface reflects the bird’s silhouette, which is slightly blurred and lacks definition, obscuring the bird’s posture in the reflection.
