@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (50)
+## Needs Reply (48)
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
@@ -21,10 +21,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Thank you so much! Really appreciate the kind mention—still…_
 - **posts.by.norman**: Thank you, as well. It's always a pleasure. ([link](https://www.threads.com/@posts.by.norman/post/Dgjw2Abk9VE))
   - _Replying to: Thank you for keeping crafting with me and sharing the grea…_
-- **posts.by.norman**: Thanks a lot, Saar, for the selection. ▓▓ Yes, the pod is from the same plant. ([link](https://www.threads.com/@posts.by.norman/post/DgjwqqxE544))
-  - _Replying to: @posts.by.norman Slide two of the Flower Friday favorites i…_
-- **steve.cozort**: So appreciative of you selecting my perspective of this flower!!! And I just captured its soul for moment..and left it for someone who could give it a good home.. ([link](https://www.threads.com/@steve.cozort/post/DgkcUvdHYu8))
-  - _Replying to: @steve.cozort The middle slide of the Flower Friday favorit…_
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **picsall**:  ([link](https://www.threads.com/@picsall/post/DgkuCwompWV))
@@ -152,10 +148,7 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (23)
-
-### Another discovery in my neighborhood and I am wondering, ho… ([thread](https://www.threads.com/@saars.foto/post/DgjCUqGEpMj))
-- maureenozerimages: Cool set ([link](https://www.threads.com/@maureenozerimages/post/Dgkx5HiDV4x))
+## Needs Like (22)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - shiawasemainichi5: You're welcome. ([link](https://www.threads.com/@shiawasemainichi5/post/DgjkZ99k615))

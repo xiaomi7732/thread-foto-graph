@@ -86,7 +86,7 @@
         "",
         "- The background is uniformly dark and indistinct, obscuring context and depth. - The flower\u2019s petals exhibit visible surface texture and minor specular highlights, but no fine structural details are discernible beyond the stamens."
       ],
-      "reply_count": 15,
+      "reply_count": 17,
       "replies": [
         {
           "username": "steve.cozort",
@@ -195,10 +195,21 @@
               "text": "Thanks a lot, Saar, for the selection. \u2593\u2593 Yes, the pod is from the same plant.",
               "permalink": "https://www.threads.com/@posts.by.norman/post/DgjwqqxE544",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "Thank you for sharing the nice photo!",
+                  "permalink": "https://www.threads.com/@saars.foto/post/Dgk1nHpGGMn",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -216,10 +227,21 @@
               "text": "So appreciative of you selecting my perspective of this flower!!! And I just captured its soul for moment..and left it for someone who could give it a good home..",
               "permalink": "https://www.threads.com/@steve.cozort/post/DgkcUvdHYu8",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "Thank you for playing along and share the nice work. \ud83d\udc4d The pleasure is mine!",
+                  "permalink": "https://www.threads.com/@saars.foto/post/Dgk1bJ9mHGr",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -278,17 +300,28 @@
         "Rust is visible on the white bumper and lower rear panel, affecting surface clarity. Stickers on the rear window are partially obscured by dirt and overlapping, reducing legibility of fine text.",
         ""
       ],
-      "reply_count": 1,
+      "reply_count": 2,
       "replies": [
         {
           "username": "maureenozerimages",
           "text": "Cool set",
           "permalink": "https://www.threads.com/@maureenozerimages/post/Dgkx5HiDV4x",
           "photos": [],
-          "needs_response": true,
-          "action": "like",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Thank you!",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgk1IKHmGGN",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         }
       ]
     },
