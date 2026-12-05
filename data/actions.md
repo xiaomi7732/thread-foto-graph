@@ -6,26 +6,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (121)
+## Needs Reply (111)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
-- **severn312**:  ([link](https://www.threads.com/@severn312/post/Dgi6uYADDR1))
-  - Photo: Description: A vibrant red rose is in focus, surrounded by green leaves and stems, with a textured tree trunk or pillar visible behind it. The background includes out-of-focus foliage and a building wall. Photograph read: The rose is the central subject, captured with moderate sharpness. Lighting is natural daylight, creating highlights on the petals and shadows in the folds. The background is softly blurred, and foreground leaves are slightly out of focus, indicating a shallow depth of field. Photo type: Portrait
-    - Watch-outs: The foreground leaves partially obscure the rose, reducing the view of its full form. The tree trunk behind the rose has visible texture but lacks fine detail due to proximity and depth-of-field blur.
-- **shiawasemainichi5**: Flower ([link](https://www.threads.com/@shiawasemainichi5/post/DgiwBpkE82J))
-  - Photo: Description: A single pink camellia flower with a yellow center is in focus, hanging from a branch with sparse green leaves and bare twigs against a bright blue sky. Photograph read: The flower is the central subject with shallow depth of field, causing the background branches and sky to be softly blurred. Lighting is direct and bright, casting shadows on the petals and highlighting the flower’s texture. The image appears to be a close-up shot with natural outdoor conditions. Photo type: Nature portrait
-- **posts.by.norman**: Water from the fountain where the lotus was growing. ▓ ([link](https://www.threads.com/@posts.by.norman/post/DgivuBJEzNI))
-  - _Replying to: Pale pink petals, a yellow heart, and that green seed pod w…_
-- **just.anferny**: it was right after a flash heavy rain and the bloom had water built up in the pedals :) ([link](https://www.threads.com/@just.anferny/post/Dgi1yQCEqxR))
-  - _Replying to: One rose open and showing off while the buds wait their tur…_
-- **muppy007**: Yes the white bells you called them we call them snow drops there early this year usually they don’t come up until February it because it’s been so mild here and the purple burst I saw a little further along. ([link](https://www.threads.com/@muppy007/post/DgiwoPkiCoG))
-  - _Replying to: White bells in the leaf litter, then that purple burst - th…_
-- **jamesfine57**: Yes it was. Early morning walk. ([link](https://www.threads.com/@jamesfine57/post/Dgi2vFqnzAS))
-  - _Replying to: Frost on red petals with bare branches behind - those roses…_
-- **brianroffe**: Own garden. Thanks ([link](https://www.threads.com/@brianroffe/post/DgivzBKiLFc))
-  - _Replying to: Pale purple cyclamen pushing up through all that autumn lea…_
-- **jari.j.heino**: Late afternoon light. ([link](https://www.threads.com/@jari.j.heino/post/Dgiw47pCPpJ))
-  - _Replying to: The light coming through those white petals is the whole ph…_
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
   - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
 - **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
@@ -39,8 +22,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That orange center against all that yellow - and a little v…_
 - **lilik_chen**: In a pot. Nama bunga ini oxalis ([link](https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk))
   - _Replying to: The way those pale blooms glow against the dark green - and…_
-- **jglass8**: No, too hot here in the desert. ([link](https://www.threads.com/@jglass8/post/DgjDF3xlFZZ))
-  - _Replying to: Same here - that deep purple against the yellow center is h…_
 - **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
   - Photo: Description: A cluster of bright yellow flowers with green foliage grows in a bed of dark mulch, bordered by grass and a black irrigation pipe above, with a light-colored wooden edge visible at the bottom. Photograph read: The image is taken from a high angle, with even, diffuse lighting. The flowers are in focus, but the surrounding mulch and grass show no signs of blur or distortion. The composition is straightforward, with no visible lens aberrations or color banding. Photo type: Natural
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
@@ -55,8 +36,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
 - **corwyn671**: A flower farm they have in San Diego once a year. ([link](https://www.threads.com/@corwyn671/post/DgiAxGzG86I))
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
-- **kk.sur26**: Appreciate the kind words! Neither actually—it's just light peeking through the leaves behind it. I played around with selective color in Lightroom to isolate the red and create that dark, dramatic contrast😊▓ ([link](https://www.threads.com/@kk.sur26/post/DgixUxfk_Z6))
-  - _Replying to: A red hibiscus glowing against all that dark sparkle - it l…_
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
@@ -312,10 +291,9 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (36)
+## Needs Like (35)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
-- rajesh__dixit: Mykonos, Greece ([link](https://www.threads.com/@rajesh__dixit/post/Dgi3glMgGFu))
 - suzanne_raimondi_gallagher: Love this! ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiTDcKI-Ax))
 - tryan2thomas: Thanks 😊🩷 ([link](https://www.threads.com/@tryan2thomas/post/Dgipm1OIACT))
 - achtung_wildwechsel: 😃 ([link](https://www.threads.com/@achtung_wildwechsel/post/DgiKvZBiBbg))
