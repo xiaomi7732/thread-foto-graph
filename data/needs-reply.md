@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (124)
+## Needs Reply (125)
 
 ### Flower Friday favorites 🏆 5 flowers that stopped my scroll:… ([thread](https://www.threads.com/@saars.foto/post/Dgjun1bm0zY))
 - **steve.cozort**: Thank you! Always love seeing and participating in your photo “contest”’ ([link](https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5))
@@ -15,6 +15,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Thank you for keeping crafting with me and sharing the grea…_
 - **posts.by.norman**: Thanks a lot, Saar, for the selection. ▓▓ Yes, the pod is from the same plant. ([link](https://www.threads.com/@posts.by.norman/post/DgjwqqxE544))
   - _Replying to: @posts.by.norman Slide two of the Flower Friday favorites i…_
+- **steve.cozort**: So appreciative of you selecting my perspective of this flower!!! And I just captured its soul for moment..and left it for someone who could give it a good home.. ([link](https://www.threads.com/@steve.cozort/post/DgkcUvdHYu8))
+  - _Replying to: @steve.cozort The middle slide of the Flower Friday favorit…_
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **okis17**: I’m not sure. I just got this poinsettia for my Christmas decoration. Let’s see until after spring or summer. 😁 ([link](https://www.threads.com/@okis17/post/Dgjqrv_m1RP))
