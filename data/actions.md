@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (47)
+## Needs Reply (45)
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
@@ -16,8 +16,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Flower Friday favorites 🏆 5 flowers that stopped my scroll:… ([thread](https://www.threads.com/@saars.foto/post/Dgjun1bm0zY))
 - **steve.cozort**: Thank you! Always love seeing and participating in your photo “contest”’ ([link](https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5))
-- **kk.sur26**: Happy weekend @saars.foto 🙏 ([link](https://www.threads.com/@kk.sur26/post/DgjwKnlIDNZ))
-  - _Replying to: Thank you so much! Really appreciate the kind mention—still…_
 - **posts.by.norman**: Thank you, as well. It's always a pleasure. ([link](https://www.threads.com/@posts.by.norman/post/Dgjw2Abk9VE))
   - _Replying to: Thank you for keeping crafting with me and sharing the grea…_
 
@@ -54,8 +52,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
 - **corwyn671**: A flower farm they have in San Diego once a year. ([link](https://www.threads.com/@corwyn671/post/DgiAxGzG86I))
   - _Replying to: Rows of orange and yellow running all the way to the treeli…_
-- **kk.sur26**: My pleasure and happy weekend▓ ([link](https://www.threads.com/@kk.sur26/post/DgjISEqoMFY))
-  - _Replying to: Light through the leaves and a careful edit - the red earns…_
 
 ### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
