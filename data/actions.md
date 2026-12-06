@@ -6,10 +6,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (30)
+## Needs Reply (28)
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
-- **pattykl**: Ordinary is beautiful too. ([link](https://www.threads.com/@pattykl/post/DgnMyp6m8Ew))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
   - Photo: Description: A large bird, likely a sandhill crane, stands on a sidewalk in front of a store entrance, with its head tilted upward toward a sign advertising glazed donuts. The sign is visible through the glass door, and a trash can is positioned to the left. Photograph read: The image is captured with a relatively sharp focus on the bird and the sign, though the overall image has a slightly grainy texture. Lighting is even and appears to be natural daylight, with no obvious shadows or overexposed areas. The glass reflects the bird’s silhouette, but the reflection is not sharp or detailed. Photo type: Documentary
     - Watch-outs: - The bird’s feathers show some softness in texture, with fine details not sharply resolved, particularly on the wings and neck. - The glass surface reflects the bird’s silhouette, which is slightly blurred and lacks definition, obscuring the bird’s posture in the reflection.
@@ -19,9 +18,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **steve.cozort**: Thank you! Always love seeing and participating in your photo “contest”’ ([link](https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5))
 - **posts.by.norman**: Thank you, as well. It's always a pleasure. ([link](https://www.threads.com/@posts.by.norman/post/Dgjw2Abk9VE))
   - _Replying to: Thank you for keeping crafting with me and sharing the grea…_
-
-### Another discovery in my neighborhood and I am wondering, ho… ([thread](https://www.threads.com/@saars.foto/post/DgjCUqGEpMj))
-- **suz_sharperphotos**: Nice! I bet this camper has been on some interesting adventures. ([link](https://www.threads.com/@suz_sharperphotos/post/DgnQbC2EdtG))
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **picsall**:  ([link](https://www.threads.com/@picsall/post/DgkuCwompWV))
