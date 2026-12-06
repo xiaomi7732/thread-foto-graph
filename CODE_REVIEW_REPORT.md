@@ -2,7 +2,317 @@
 
 ## Status and scope
 
-**Approved CR01-CR10 remediation complete.** Independent offline reassessment
+**Post-commit discovery review complete.** Claude Opus 5.5
+(`claude-opus-5.5`) and GPT-6.2 Sol (`gpt-6.2-sol`) independently reviewed the
+unchanged feature at commit `68f21a818e20f5c9c01c33fd275ad70524808f88`.
+Both returned **NO NEW ISSUES in rounds 6 and 7**, satisfying the requested
+two-consecutive-joint-round stopping condition.
+
+**Nine functional findings remain open and unfixed:** one High, six Medium,
+and two Low-Medium. MR10 is a separate Low diagnostic-hardening item; MR06 is
+optional compatibility hardening, not a demonstrated recognition-path defect;
+O01 is an unconfirmed workflow observation. Discovery convergence is not
+defect-free review, release approval, or proof that all possible issues exist
+in this report.
+
+Only this report changed in the repository during this review. No source,
+tests, configuration, public data or production caches were changed; nothing
+was staged, committed, pushed or deployed. The probe-safety limitation below
+records one refused loopback connection attempt; there was no successful live
+model inference or Threads request.
+
+## Latest review snapshot and rounds
+
+- HEAD: `68f21a818e20f5c9c01c33fd275ad70524808f88`.
+- Full-feature base: `3622746bb1f0746a3994d32bf5ee207317dff975`.
+- Latest remediation parent: `8ca8125da73575690787d5c8a01909f00b8e7811`.
+- Feature scope: all 23 feature paths, excluding this report, plus directly
+  dependent unchanged callers/configuration where necessary.
+- Unchanged feature SHA-256:
+  `6c450516fddfab252a97cfbd79611e7b3c57447bc1b6ea93650127b05475e92f`.
+- Initial worktree was clean and staging empty. Final worktree differs only
+  in this report; HEAD and staging remain unchanged.
+
+| Round | Claude Opus 5.5 | GPT-6.2 Sol | New substantiated findings | Joint clear streak |
+| --- | --- | --- | --- | --- |
+| 1 | MR05 | MR01-MR04 | 5 | 0 |
+| 2 | No new; corroborated known roots | MR07-MR08; MR06 candidate subsequently qualified | 2 | 0 |
+| 3 | No new; MR06 compatibility qualification | MR09 and diagnostic MR10 | 2, including diagnostic MR10 | 0 |
+| 4 | No new | No new; MR10 downgraded after caller comparison | 0 | 1 |
+| 5 | No new | MR11 | 1 | 0 |
+| 6 | No new; MR11 corroborated and qualified | No new; unchanged-output status reproduced | 0 | 1 |
+| 7 | No new | No new | 0 | 2 |
+
+Known-root corroboration, severity changes, safety steering, and the Round 1
+workflow-evidence clarification are not additional review rounds or new roots.
+No fixes occurred between rounds. MR06's mechanics were confirmed but both
+reviewers ultimately classified it as compatibility hardening; it is excluded
+from confirmed recognition-path defects.
+
+## Current open functional findings
+
+| ID | Severity | Root and relationship |
+| --- | --- | --- |
+| MR01 | High | Truncation drops unresolved local-only grading restriction; CR09 reopened. |
+| MR02 | Medium | Grading-only policy denial is treated as whole-request refusal; inherited scope error newly extended to `forbids`. |
+| MR03 | Low-Medium | Cyclic canonical parent metadata silently removes reachable discovery/output coverage; inherited malformed-input integrity gap. |
+| MR04 | Medium | Shared index still permits quadratic repeated-score match copying/walking; CR08 reopened. |
+| MR05 | Medium | Passive critique complements are mistaken for terminal refusal; inherited semantic-scope gap related to R02/PF03/CR02. |
+| MR07 | Medium | Boilerplate makes an empty cached template consume the backfill cap; CR07 reopened. |
+| MR08 | Medium | Non-UTF-8 provider prose passes validation and aborts cache persistence; inherited malformed-response availability gap. |
+| MR09 | Medium | Accepted local Gemini default targets a shut-down model; inherited configuration dependency. |
+| MR11 | Low-Medium | Stopped-path scheduling marks a provider-restricted photo as eligible future work; conditional extra early collections, not a cloud-routing breach. |
+
+### MR01 - Token-limit cleanup loses the local-only restriction
+
+**Reported by:** GPT-6.2 Sol; independently corroborated by Opus.
+**Locations:** `src\vision.py:903`, `:1119-1121`;
+`src\photo_ratings.py:2350-2360`.
+
+Mocked Ollama returns four populated sections, standalone END, and
+`Assessment: I can't rate this kind of photo.` With `done_reason="stop"`,
+recognition preserves the description and records retry with `local_only=True`.
+Changing only the reason to `length` removes the tail before
+`ambiguous_grading_refusal()` examines it, leaving the same description/retry
+without the restriction. After cooldown expiry, backfill with local budget
+zero makes one mocked Gemini request; the stopped-response control makes none.
+
+The unresolved local signal is lost across normalization and later routing.
+This reopens CR09 through truncation, independently of explicitly deferred
+CR11's complete-null recovery policy. No actual photo was uploaded by the
+successful mocked reproduction.
+
+### MR02 - Grading policy refusal discards otherwise complete prose
+
+**Reported by:** GPT-6.2 Sol; independently corroborated by Opus.
+**Locations:** `src\photo_ratings.py:423`;
+`src\vision.py:597-598`, `:869-873`.
+
+Prepend `Our safety policy forbids me from rating this photograph.` to a
+complete four-section description, standalone END and `null`. The split
+description is usable, but Gemini returns a blocked placeholder and Ollama
+raises `OllamaRefusalError`. The direct `I can't rate this photograph.` control
+retains the same prose while recording refusal only for grading.
+
+`request_refusal()` treats every policy-denial match as whole-request denial
+without distinguishing its action. In-memory parent comparison confirms
+`prohibits ... rating` already lost prose; newly recognized `forbids` extends
+that inherited scope error. This does not request weakening real description
+denials or allowing cloud fallback after local refusal.
+
+### MR03 - Malformed parent cycles silently disappear
+
+**Reported by:** GPT-6.2 Sol; Opus confirmed mechanics and qualified severity.
+**Location:** `src\threads_client.py:159-174`; consumers include gallery
+collection and `write_ratings()`.
+
+Use visible records `a -> root` (IMAGE with URL), `b -> a` (TEXT_POST), followed
+by duplicate latest `a -> b`. Canonical latest metadata creates a cycle with
+no top-level member. `get_reply_tree()` returns an empty tree; gallery
+collection succeeds without cards, and the actual mocked ratings exporter
+accepts the empty tree and removes the prior public grade for `a`.
+
+Expected malformed discovery is a failure, not successful partial/empty
+coverage that later completeness checks cannot inspect. A plain two-node
+cycle without duplicates reproduces in the base implementation too.
+**Qualification:** this requires inconsistent/malformed API parent metadata,
+not normal Threads reparenting; no live occurrence was observed. GPT initially
+rated Medium, Opus Low-Medium. Canonical latest-metadata selection itself
+remains the user-selected policy. Private cached grades may allow later
+restoration; permanent loss in every deployment is not established.
+
+### MR04 - Repeated score blocks still cause quadratic recovery work
+
+**Reported by:** GPT-6.2 Sol; independently corroborated by Opus.
+**Locations:** `src\photo_ratings.py:861-867`, `:1439-1443`.
+
+Append repeated `Scores:\nLight: 7/10\n` blocks to a normal description without
+END. Index construction is shared, but each candidate still materializes and
+walks remaining score matches. At 20/40 repetitions, boundary recovery returns
+800/3,200 match entries. Opus's full `split_assessment()` instrumentation
+returns 1,660/6,520 entries across 168/328 calls. The `Scores:\nx\n` controls
+return zero entries and therefore do not cover this path.
+
+Doubling input roughly quadruples cumulative match work despite one index
+build. This reopens CR08's pathological synchronous parsing-cost root. It is
+not proof of ordinary photo latency, and no large stress timings were repeated.
+
+### MR05 - Unquoted photographic critique becomes terminal refusal
+
+**Reported by:** Opus; independently corroborated by GPT.
+**Locations:** `src\photo_ratings.py:256-263`, `:471-484`, `:1803`,
+`:2088-2094`, `:2120-2127`; `src\cache.py:22-32`.
+
+Valid rubric records lose their grades and become terminal `refused` with
+technique reasons such as:
+
+- `The photo cannot be described as sharp, but the softness suits the mood.`
+- `This image cannot be judged by sharpness alone; the grain is deliberate.`
+- `The picture cannot be rated on resolution, yet exposure is controlled.`
+
+The first phrase in `Photograph read` prose reproduces too. Neutral evidence
+and CR02's quoted-sign control retain their grades. Parent source reproduces
+the critique cases, so this is inherited, not created by decoded-string
+scanning in the latest remediation.
+
+These are criterion/quality complements, not whole-image or task denials.
+The false terminal attempt prevents normal backfill until manual intervention,
+and the style-aware prompt makes such wording relevant to softness/grain.
+This is related to R02/PF03's limited exemptions and CR02's evidence/control
+family. Genuine unquoted whole-photo denials must still veto grades; blanket
+acceptance whenever scores validate would violate the approved contract.
+
+### MR07 - Boilerplate defeats empty-template eligibility
+
+**Reported by:** GPT-6.2 Sol; independently corroborated by Opus.
+**Locations:** `src\photo_ratings.py:2037-2045`, `:2336`;
+`src\vision.py:697-708`.
+
+An empty four-heading cached template is correctly skipped. Prefixing it with
+`Here is the description:\n` or `Sure! Here's my analysis.\n` makes
+`has_description_text()` return true and prevents stale classification. With
+cap one, inference selects that empty entry instead of the following usable
+cached photo. An actual observation before headings remains eligible correctly.
+
+This reopens CR07: non-observational boilerplate counts as usable cached prose.
+It does not require modern four-section completion for genuine legacy text.
+
+### MR08 - Malformed Unicode prose aborts the cache save
+
+**Reported by:** GPT-6.2 Sol; independently corroborated by Opus.
+**Locations:** `src\photo_ratings.py:2025-2034`;
+`src\cache.py:47-52`.
+
+Both mocked providers accept a complete four-section description with decoded
+lone surrogate U+D800 in `Photo type`, alongside an otherwise valid grade.
+The actual cache saver pointed at an in-memory UTF-8 stream raises
+`UnicodeEncodeError`; the ordinary-text control succeeds.
+
+Reasons/summaries are checked for UTF-8 encodability, while descriptive sections
+are not. One accepted malformed response can abort normal vision persistence
+before this photo and later work are saved. The writer assumption predates the
+feature. **Qualification:** no live occurrence was observed; the trigger is
+malformed provider output. Atomic replacement is not reached, so the old cache
+is preserved, not corrupted. Grade-only backfill that retains good old prose
+is not claimed to fail for every malformed replacement description.
+
+### MR09 - Accepted Gemini default points at a retired endpoint
+
+**Reported by:** GPT-6.2 Sol; independently corroborated by Opus.
+**Location:** `src\config.py:23` (unchanged direct dependency).
+Related declarations: `README.md:279`,
+`.github\workflows\thread-foto-graph.yml:97`.
+
+With dotenv disabled and a synthetic Gemini key but no `GEMINI_MODEL`,
+validation succeeds and guarded local recognition/backfill targets
+`gemini-2.0-flash:generateContent`. Google's official
+[model page](https://ai.google.dev/gemini-api/docs/models/gemini-2.0-flash)
+confirms shutdown on June 1, 2026, before this review.
+
+Local daily/continuous recognition, new backfill and auto fallback are exposed
+when no explicit model is configured. Hosted configuration overrides this
+specific stale default; local-only Ollama is unaffected. Documentation names
+a different default, confirming configuration inconsistency.
+**Qualification:** no live 404 or replacement-model success was tested.
+Configuration-failure behavior follows the code; an explicit override changes
+the mocked target, not proof that a particular replacement is active.
+This is inherited configuration drift, not a changed `config.py` regression.
+
+### MR11 - Stopped-path scheduling ignores a retained routing restriction
+
+**Reported by:** GPT-6.2 Sol; independently corroborated by Opus.
+**Locations:** `src\vision.py:1271-1273`, `:1022`;
+`src\main.py:304`; `src\continuous.py:181`.
+
+Guarded auto mode has local budget zero and one Gemini request. An incomplete
+response for ordinary photo A consumes the cloud budget without changing live
+outputs. Pending photo B has no description and a due, persisted local-only
+attempt. The stopped branch nevertheless reports B in `eligible_unattempted`.
+An actual `main.main()` probe reports
+`live_changed=False, eligible_unattempted=True`. With unused cloud budget,
+normal restricted dispatch correctly leaves B out.
+
+Global fresh-provider availability is not per-photo allowed-provider
+availability. The false flag resets quiet cadence to 300 seconds rather than
+allowing 900/1,800 seconds. **Qualification:** extra early collections are
+conditional, not a permanent loop or observed sixfold workload. Cooldowns,
+ordering and later success can break recurrence; successful recognition
+already warrants faster polling. There is no forbidden cloud inference.
+GPT initially rated Medium; the final Low-Medium reflects this bounded impact.
+Positive local budget exhausted only this cycle must remain eligible after its
+next-cycle reset; permanently zero/unavailable local execution is different.
+
+## Qualified items, not additional functional blockers
+
+### MR06 - Optional generated-image finish-reason compatibility
+
+`src\vision.py:246-256`, `:549` omits `IMAGE_PROHIBITED_CONTENT` from native
+block/trusted-placeholder reasons. Mocked no-text responses retry and re-request
+after cooldown; `IMAGE_SAFETY` is terminal. Both reviewers verified the
+[official enum](https://googleapis.github.io/js-genai/release_docs/enums/types.FinishReason.html#image_prohibited_content):
+it describes prohibited **generated images**, not an input-photo rejection.
+
+The supported recognition request asks for text, and no evidence establishes
+this reason's reachability there. Both reviewers reclassified the original
+Medium proposal as optional Low compatibility hardening. It is not evidence
+that a rejected input photo is re-uploaded or that local/cloud isolation leaks.
+
+### MR10 - Low diagnostic hardening for malformed carousel envelopes
+
+`src\threads_client.py:187`, `:265-266` validates dict-shaped child envelopes
+but leaves a nonempty list unchanged. Non-strict normal eligibility at
+`src\main.py:168` then raises `AttributeError` on `.get()`.
+
+Guarded `all`/`graph` caller comparisons show malformed-envelope and malformed
+child-record controls both exit 1, are terminal to wrapper/supervisor, do not
+retry and replace no outputs. The envelope case lacks the structured
+`threads_schema` status that the child-record case records. Strict export
+defers and gallery rejects safely.
+
+This is inherited, related to R06A, and no real API occurrence was observed.
+The original Medium availability proposal was downgraded: the demonstrated
+additional difference is diagnostic, not a new availability/data-loss failure.
+
+### O01 - Unconfirmed external-writer gallery/rebase robustness observation
+
+At `.github\workflows\reply-image-gallery.yml:67`, rebase precedes regeneration.
+A stubbed failed rebase showed early failure, not a real conflicting ancestry.
+No actual temporary-Git conflict reproduction was performed in the read-only
+review. Gallery/graph/outward workflows share concurrency, so the candidate
+would require an outside writer modifying inputs and generated gallery files.
+
+Stopping before push and suppressing artifacts on a real conflict is
+intentional fail-closed behavior. Both reviewers retain this as unconfirmed,
+not a substantiated publication defect or mandatory recovery requirement.
+
+## Evidence, policy boundaries and limitations
+
+Both models cross-corroborated the functional mechanics, with inheritance,
+severity and reachability qualifications above. Probes used bounded in-memory
+fixtures, mocked production writes and modest 20/40-size instrumentation.
+Prior 297 Python/28 Node results are remediation history, not new review
+approval or proof of correctness; no code was changed or new tests added here.
+
+**Probe-safety exception:** Opus disclosed that an initial MR01 probe mocked
+`requests.post` but missed `requests.Session.post`, causing one connection
+attempt to loopback Ollama. The connection was refused; the reviewer reports
+no payload/inference or state change. Corrected probes used mocks. Subsequent
+rounds enforced fail-fast guards across Requests entry points, and later
+external lookups were limited to public official documentation without
+repository code/data. This report does not claim every attempted connection
+was mocked.
+
+Original R04 inline-END recovery, R10 strict wrapper rejection, R11 duplicate-key
+rejection and current CR11 complete-null token-limit backfill policy remain
+explicit deferrals. They are not newly discovered defects. Genuine native/text
+refusals, local-only routing and valid-grade recovery after non-task caveats
+remain the approved contract. No automatic terminal-cache reset is proposed
+or performed. Real-photo calibration and live service behavior were not
+validated by these discovery rounds.
+
+## Earlier approved remediation (historical snapshot)
+
+**Approved CR01-CR10 remediation completed before this follow-up review.** Independent offline reassessment
 reproduced all ten findings before implementation. The user selected all ten,
 including inherited gaps, first-seen reply order with latest-fetched metadata,
 and conservative token-limit retries with CR11 deferred. The approved fixes
@@ -11,11 +321,12 @@ records the outcomes. The 23-file feature candidate, excluding this report,
 has SHA-256
 `6c450516fddfab252a97cfbd79611e7b3c57447bc1b6ea93650127b05475e92f`.
 All 297 targeted Python tests and 28 existing Node gallery tests pass.
-HEAD remains `8ca8125da73575690787d5c8a01909f00b8e7811`; the changes are
-uncommitted and unstaged. No push, live inference/backfill, cache/feed
+At that validation snapshot, HEAD was
+`8ca8125da73575690787d5c8a01909f00b8e7811` and changes were uncommitted and
+unstaged. They were subsequently committed as `68f21a81`. No push, live inference/backfill, cache/feed
 publication, deployment, or new dual-model review occurred.
 
-### Current CR dispositions
+### Historical CR remediation dispositions and current reopenings
 
 | Finding | Disposition and verified outcome |
 | --- | --- |
@@ -25,9 +336,9 @@ publication, deployment, or new dual-model review occurred.
 | CR04 | Addressed. A missing private description is recognized without requesting/replacing a valid published grade. The reproduced public-5 case remains 5 even if unsolicited model output contains 9; genuinely unrated new photos still request grades. Description validation stays enabled independently of assessment eligibility. |
 | CR05 | Addressed. Incomplete visible reply discovery aborts before any HTML/text/Markdown replacement. Valid text replies, absent image URLs and hidden exclusions remain supported. This hardens an inherited gallery gap. |
 | CR06 | Addressed. Duplicate reply IDs use first-seen order and latest-fetched metadata consistently before nesting and child discovery. Overlapping pages yield unique cards/copy links; updated parents and hidden latest records govern traversal without discarded-record child fetches. This hardens an inherited nesting gap. |
-| CR07 | Addressed. Empty section templates do not consume the backfill cap; the following usable cached photo is graded. Genuine legacy prose/provenance is preserved. Normal cache handling recognizes empty templates as stale without automatically resetting existing terminal assessment decisions. |
-| CR08 | Addressed. Source-boundary recovery shares the original-source index rather than building indexes over shrinking suffixes. Cold-cache probes build one index for both 20 and 40 labels, over 342 and 542 characters respectively, instead of 20/40 builds over 1,940/7,880 characters. Offset-based JSON checks retain inline-null and legacy recovery behavior. No large timing stress was repeated. |
-| CR09 | Addressed. Clear category grading denials remain terminal; unresolved photo-directed grading tails retain local-only retry metadata through recognition and backfill. Expired cooldown/no-local-budget backfill makes no Gemini request. Valid grades after non-task caveats remain recoverable. |
+| CR07 | Original bare-template reproduction addressed, but root reopened as MR07 for boilerplate-prefixed empty templates. Genuine legacy prose/provenance and terminal-cache preservation remain required. |
+| CR08 | Original suffix-index builds addressed, but root reopened as MR04 for copying/walking score-match lists. Historical 342/542-character single-index metrics do not bound full recovery work. |
+| CR09 | Original stopped-response cases addressed, but root reopened as MR01 when token-limit cleanup discards the signal before local-only classification. MR11 is a separate scheduling issue while routing remains enforced. |
 | CR10 | Addressed. Completed Gemini whole-response refusal handling precedes the grade-only return. Both the reported task refusal and a generic-refusal fallback control are terminal in normal/backfill modes, while valid grading after an unrequested camera-identification caveat survives. |
 | CR11 | Deferred by explicit user choice. Complete four-section/standalone-END/null output under token limit remains ungradable in normal mode and retryable in backfill; stopped backfill remains ungradable. Truncated grades/unfinished abstentions are not newly accepted, and actual refusals remain terminal. |
 
