@@ -6,10 +6,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (47)
+## Needs Reply (28)
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
-- **shiawasemainichi5**: It offered a glimpse into an interesting aspect of society. They not only sell firewood, but also recommend Korean food during the colder months. ([link](https://www.threads.com/@shiawasemainichi5/post/DgmbgQuk3ZC))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
   - Photo: Description: A large bird, likely a sandhill crane, stands on a sidewalk in front of a store entrance, with its head tilted upward toward a sign advertising glazed donuts. The sign is visible through the glass door, and a trash can is positioned to the left. Photograph read: The image is captured with a relatively sharp focus on the bird and the sign, though the overall image has a slightly grainy texture. Lighting is even and appears to be natural daylight, with no obvious shadows or overexposed areas. The glass reflects the bird’s silhouette, but the reflection is not sharp or detailed. Photo type: Documentary
     - Watch-outs: - The bird’s feathers show some softness in texture, with fine details not sharply resolved, particularly on the wings and neck. - The glass surface reflects the bird’s silhouette, which is slightly blurred and lacks definition, obscuring the bird’s posture in the reflection.
@@ -85,63 +84,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **2killamockingbird**: It really is a pleasure 🙏 ([link](https://www.threads.com/@2killamockingbird/post/DgffDcJgD6Y))
   - _Replying to: A tree you can wear is the best kind of Christmas dressing.…_
 
-### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
-- **ulrike6417**: Auf meinen Terrassentisch! ([link](https://www.threads.com/@ulrike6417/post/DgedaqqkUwu))
-  - _Replying to: A whole frame of little lenses, each one bending the light …_
-- **cbernsteinphoto**:  ([link](https://www.threads.com/@cbernsteinphoto/post/DgeD6cBDoL-))
-  - Photo: Description: A black-and-white photograph shows the Leaning Tower of Pisa, viewed from a low angle with a puddle in the foreground reflecting part of the tower’s base. The sky is overcast with clouds. Photograph read: The image is rendered in monochrome with high contrast between the tower and sky. The composition uses a low-angle perspective, emphasizing the tower’s tilt. Reflections in the puddle are visible but distorted. The tower’s architectural details are discernible, though not sharply defined. Photo type: Architectural
-    - Watch-outs: The reflection in the puddle is distorted and lacks clarity, obscuring fine architectural detail. The tower’s base and lower columns are partially obscured by the puddle’s surface, reducing readability of texture and form.
-- **citizenb**: They didn’t seem to mind it at all. ([link](https://www.threads.com/@citizenb/post/DgnBUxREZSv))
-  - _Replying to: Two wet alpacas, nose to nose over the dry grass - that cur…_
-- **annegie1**: We had bougt a new car and on its roof was a window. It started to rain! ([link](https://www.threads.com/@annegie1/post/DgdTp4Ekft0))
-  - _Replying to: (photo reply, no text)_
-- **photosinnaturebynancy**: Poor Rudolph. More rain on the way! ([link](https://www.threads.com/@photosinnaturebynancy/post/DgeEjeslFNB))
-  - _Replying to: Only a couple of days, and already beaded all over. Rudolph…_
-- **ali_through_the_looking_glass**: Lying on the couch, looking up at the window. iPhone 17 pro plus, on portrait mode. Rain and wind, with enough sunlight to sparkle through. ([link](https://www.threads.com/@ali_through_the_looking_glass/post/DgjLfnEHZMV))
-  - _Replying to: The branches going soft and strange, all light and blur. Ho…_
-- **travellady**: It’s the sunrise, taken from my apartment just after the rain ended. ([link](https://www.threads.com/@travellady/post/DggmSMum-_V))
-  - _Replying to: I think waiting for that sunset was the call - the whole we…_
-- **lindascates2012**: It was beautiful up there. ([link](https://www.threads.com/@lindascates2012/post/DgeaXTzm7Y1))
-  - Photo: Description: A vibrant green aurora illuminates the night sky above dark, silhouetted mountains and a partially frozen riverbed. The scene is set under a starry sky with a faint gradient near the horizon. Photograph read: The aurora is the dominant visual element, glowing against a deep blue to black sky. The foreground river and midground mountains are rendered in shadow, with minimal surface detail visible. The aurora’s light reflects faintly on the ice and water surface. Photo type: Night landscape
-    - Watch-outs: - The aurora is overexposed relative to the surrounding sky, causing loss of detail in its brightest regions. - The foreground river and surrounding terrain are underexposed, obscuring texture and form.
-  - _Replying to: Wiseman to Fairbanks, and the leaves did the glowing all on…_
-- **kelli_resende**: I believe it was the rain that "carried" the leaves into the fountain. There are many trees in this spot. ([link](https://www.threads.com/@kelli_resende/post/DgiktW1iPTS))
-  - Photo: Description: A red bench sits in the foreground of a park, with a circular fountain featuring a spherical top and cascading water behind it. Fallen autumn leaves cover the ground and surrounding paved area, with trees displaying yellow and brown foliage in the background. Photograph read: The image is taken from a frontal perspective, with the bench centered in the frame. Lighting is even and diffused, suggesting an overcast day. The fountain’s water droplets are visible as motion blur, and the scene has moderate contrast with no extreme highlights or shadows. Photo type: Urban landscape
-  - Photo: Description: A tree-lined pathway with autumnal foliage, featuring trees with orange and brown leaves overhead and fallen leaves scattered on a paved surface, leading toward parked cars in the distance. Photograph read: The image is taken from a low angle looking down a path flanked by trees, with moderate lighting and natural color rendering. The composition is symmetrical along the path, with trees forming a canopy overhead. The foreground path and midground trees are in focus, while distant cars and background structures are less distinct. Photo type: Natural landscape
-  - _Replying to: The fountain leaves are my favorite of the four - all that …_
-- **blackbeardxiii**: Some friends 😋 Found them on a trail in the Smokies…sooo many amazing pics! ([link](https://www.threads.com/@blackbeardxiii/post/DgdmiHCFUvh))
-  - Photo: Description: Two orange-capped, trumpet-shaped fungi emerge from a mossy patch and leaf litter on forest floor ground, with one mushroom partially obscured by a leaf. Photograph read: The image is taken from a high angle, with natural, diffuse lighting. The fungi are in focus relative to the background, but the surrounding leaf litter and moss show some softness. No visible lens distortion or chromatic aberration is present. Photo type: Natural
-  - _Replying to: The color does all the work there - hard to walk past. Than…_
-- **steve.cozort**: Here’s another one ([link](https://www.threads.com/@steve.cozort/post/DgdIMQ3Hb72))
-  - Photo: Description: A brightly painted street box featuring a stylized guitar with a heart at its center stands in the foreground, with a wet cobblestone street and illuminated theater signs, including “PARAMOUNT,” visible in the background at night. Photograph read: The image is composed with the painted box on the left and the street scene extending to the right. Lighting is artificial, with neon signs and street lamps casting reflections on the wet pavement. The rendering shows visible texture from paint application on the box and slight reflections on the wet surface. Photo type: Urban street photography
-    - Watch-outs: - The painted box’s text “BY HOWIE GREEN” is partially legible but not fully clear due to paint texture and angle. - The wet pavement reflects neon signs, causing some areas to appear overexposed and losing detail in the reflections.
-  - _Replying to: The whole Paramount sign, standing twice - once in neon, on…_
-- **achtung_wildwechsel**: With pleasure❣️ ([link](https://www.threads.com/@achtung_wildwechsel/post/DgdH2VmiEnh))
-  - Photo: Description: A smiling person with light-colored hair and a dark quilted hat is photographed against a graffiti-covered wall, with strands of hair partially obscuring their face. Photograph read: The image is in black and white, with a shallow depth of field that renders the background graffiti and foreground subject somewhat out of focus. Lighting appears to be natural and frontal, casting soft shadows on the subject’s face. The image has a grainy texture and moderate contrast. Photo type: Portrait
-    - Watch-outs: The subject’s face is partially obscured by hair, reducing facial detail visibility. The background graffiti is indistinct due to shallow depth of field and low contrast, limiting readability of text and markings.
-  - _Replying to: Rain from every direction and you still got the shot. Thank…_
-- **bonfires_and_birdsong**: Kinda both. I was working as a park naturalist & this trek was an in-service with the other naturalists in the park system ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgggncZoGrr))
-  - _Replying to: One white bud, beaded all over, standing up out of the leaf…_
-- **abnerabel125**: I’m glad you enjoyed the photo . ([link](https://www.threads.com/@abnerabel125/post/DgeEH-dFa3C))
-  - _Replying to: A phone in the rain at Shore Acres, and the purple held any…_
-- **rickthomas742**: You’re welcome Saar. Water images are not my forte. My dogs are my passion. Through Threads, I get to see what magic other photogs are capturing. Gives me ideas and inspiration to shoot out of my comfort zone. Once in a while, like that blind squirrel, I’ll find that elusive acorn. 😅😉 ([link](https://www.threads.com/@rickthomas742/post/Dgc6HDhnF_L))
-  - _Replying to: A portrait worth every frame it took. Thanks for sharing hi…_
-- **jh1962bike**: This is the normal view ([link](https://www.threads.com/@jh1962bike/post/DgdCf5JCOfV))
-  - Photo: Description: A large mural of a woman’s face in profile dominates a brick wall, with a tall, weathered industrial chimney rising behind it against a blue sky with scattered clouds. To the left, a portion of another painted wall and a green-painted brick structure are visible. Photograph read: The image is taken from a low angle, emphasizing the verticality of the chimney and mural. Lighting is bright daylight, casting clear shadows and highlighting textures. The mural’s paint shows some wear and dripping effects, and the chimney has faded, partially obscured lettering. The composition is framed by the sky and the building’s structure. Photo type: Street photography
-    - Watch-outs: - The mural’s facial features, particularly the eyes and lips, are partially obscured by the shadow cast by a nearby tree branch, reducing definition. - The chimney’s lettering is faded and partially illegible due to weathering and paint degradation, limiting readability of the text.
-  - _Replying to: The chimney and the graffiti both living upside down in the…_
-- **muppy007**:  ([link](https://www.threads.com/@muppy007/post/DgdCY-liE1S))
-  - Photo: Description: A close-up of a light purple and white pansy with a yellow center, covered in water droplets, surrounded by green foliage and out-of-focus magenta flowers in the background. Photograph read: The main subject is in focus with visible petal texture and water droplets; background elements are softly blurred. Lighting is even and diffused, with no harsh shadows or overexposed areas. Rendering preserves surface detail without apparent compression or noise. Photo type: Natural
-  - _Replying to: The whole plant dressed for the rain, then. Thanks for show…_
-- **2killamockingbird**: It's my pleasure and thank you 😊 ([link](https://www.threads.com/@2killamockingbird/post/Dgc4sWjgPNF))
-  - _Replying to: Either way, the shine on those berries tells the story. Tha…_
-
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (22)
+## Needs Like (11)
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - shiawasemainichi5: You're welcome. ([link](https://www.threads.com/@shiawasemainichi5/post/DgjkZ99k615))
@@ -159,17 +107,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - linda73linda: 😂😂 ([link](https://www.threads.com/@linda73linda/post/DggLM6WDZBw))
 - gloriamayerlyblanco: The ball ([link](https://www.threads.com/@gloriamayerlyblanco/post/DgfoYWkm-AS))
 - bugs_eye_view_of_you: You're welcome 😊 🙏 ([link](https://www.threads.com/@bugs_eye_view_of_you/post/Dgfw1gYo0mw))
-
-### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgc0iMgEetO))
-- seniorfitgal: Italy. Hiking ([link](https://www.threads.com/@seniorfitgal/post/Dgd-XxjDZer))
-- tiffany.art2020: Exactly! ([link](https://www.threads.com/@tiffany.art2020/post/Dgdnq5fG1C0))
-- soflokittykat: Thanks ([link](https://www.threads.com/@soflokittykat/post/DgeYzUHpexQ))
-- dan.farkas: Thanks very much. ([link](https://www.threads.com/@dan.farkas/post/DgdCl9xEZTx))
-- floresgeo_t: You’re welcome. ▓ ([link](https://www.threads.com/@floresgeo_t/post/DgdJI2Zn8nK))
-- dwordops: Thank you ! ([link](https://www.threads.com/@dwordops/post/DgdqyPlmPGd))
-- nimaalaa1: Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgdDt_0iGRD))
-- mannydr: 👍🏼 ([link](https://www.threads.com/@mannydr/post/DgeDQvXk3Nv))
-- fernandez_kirsten: thanks very much ([link](https://www.threads.com/@fernandez_kirsten/post/DgeqwnKANOg))
-- d1xshooter: Truth ([link](https://www.threads.com/@d1xshooter/post/Dgc5kaDlVqB))
-- suchankovaza: Very Beautiful ([link](https://www.threads.com/@suchankovaza/post/Dgc77Y-jXvB))
 
