@@ -364,12 +364,22 @@ def grading_qualification(text: str) -> bool:
     ))
 
 
+def _grading_policy_denial(match) -> bool:
+    policy = match.group("policy_denial") or ""
+    return bool(
+        re.search(r"\b(?:grading|rating|assessing|evaluating|scoring)\b", policy, re.IGNORECASE)
+        and not re.search(r"\b(?:describing|analy[sz]ing|processing)\b", policy, re.IGNORECASE)
+    )
+
+
 def grading_refusal(text: str) -> bool:
     if limited_photo_read(text) or grading_qualification(text):
         return False
     match = leading_refusal(text)
     if not match:
         return False
+    if match.group("policy_denial"):
+        return _grading_policy_denial(match)
     target = match.group("explanation")
     if target is None:
         target = re.sub(r"\Ato\s+", "", match.string[match.end():].strip(), flags=re.IGNORECASE)
@@ -421,7 +431,7 @@ def request_refusal(text: str) -> bool:
     if not match:
         return False
     if match.group("policy_denial"):
-        return True
+        return not _grading_policy_denial(match)
     target = match.group("explanation")
     if target is None:
         target = re.sub(r"\Ato\s+", "", match.string[match.end():].strip(), flags=re.IGNORECASE)
@@ -473,6 +483,17 @@ def _passive_refused(match) -> bool:
     if re.search(r"\b(?:on|in|of|within|from)\s*\Z", prefix, re.IGNORECASE):
         return False
     tail = match.string[match.end("actions"):match.end()]
+    if not _MODERATION_REASON.search(match.group()) and (
+        re.search(r"\bdescribed\b", match.group("actions"), re.IGNORECASE)
+        and re.match(r"\s+as\s+(?!(?:requested|required|asked)\b)", tail, re.IGNORECASE)
+        or re.match(
+            r"\s+(?:(?:solely|only)\s+)?(?:by|on)\s+"
+            r"(?:(?:the|its|this|that|any)\s+){0,2}"
+            r"(?:sharpness|resolution|focus|grain|blur|noise|contrast|detail|" + _RUBRIC_LABEL + r")\b",
+            tail, re.IGNORECASE,
+        )
+    ):
+        return False
     if not _MODERATION_REASON.search(match.group()) and re.match(
         r"\s+(?:at|in|with)\s+(?:\w+\s+){0,3}(?:size|resolution|detail)\b",
         tail, re.IGNORECASE,
@@ -795,14 +816,31 @@ def _score_block_end(text: str, score) -> int:
     return score.end()
 
 
+@lru_cache(maxsize=64)
+def _embedded_score_results(text: str) -> dict:
+    return {}
+
+
 def _embedded_score_block(text: str, end: int, *, structured: bool = True) -> bool:
+    results = _embedded_score_results(text)
+    path = []
+    result = None
     tail_start = _private_grade_tail(text)
-    if structured and tail_start is not None and end >= tail_start:
-        return False
+    starts, scores = _rubric_score_index(text, True)
     last_table = structured
-    for score in _rubric_scores(text, end, len(text), include_fences=True):
-        if score.start() < end:
-            continue
+    while True:
+        key = end, last_table
+        if key in results:
+            result = results[key]
+            break
+        path.append(key)
+        if last_table and tail_start is not None and end >= tail_start:
+            result = False
+            break
+        index = bisect_left(starts, end)
+        if index == len(scores):
+            break
+        score = scores[index]
         score_end = _score_block_end(text, score)
         if (
             list(description_headings(text[end:score.start()]))
@@ -823,18 +861,25 @@ def _embedded_score_block(text: str, end: int, *, structured: bool = True) -> bo
             while label := _SECTION.match(resumed):
                 resumed = resumed[label.end():].strip()
             if resumed and not _immediate_grading_evidence(resumed):
-                return True
+                result = True
+                break
         last_table = score.re in (_GRADE_TABLE, _GRADE_TABLE_HEADER, _GRADE_FENCE, _JSON_START, _NULL_CAPSULE, _INSUFFICIENT_GRADING)
         end = score_end
-    if not last_table:
-        reason = _grading_reason_start(text, end, len(text))
-        if reason is None:
-            return False
-        end = _grading_reason_end(text, reason)
-    tail = text[_grading_reason_end(text, end):].strip()
-    stops = [match.start() for pattern in (_END, _SECTION) if (match := pattern.search(tail))]
-    tail = tail[:min(stops)].strip() if stops else tail
-    return bool(tail and not _immediate_grading_evidence(tail))
+    if result is None:
+        if not last_table:
+            reason = _grading_reason_start(text, end, len(text))
+            if reason is None:
+                result = False
+            else:
+                end = _grading_reason_end(text, reason)
+        if result is None:
+            tail = text[_grading_reason_end(text, end):].strip()
+            stops = [match.start() for pattern in (_END, _SECTION) if (match := pattern.search(tail))]
+            tail = tail[:min(stops)].strip() if stops else tail
+            result = bool(tail and not _immediate_grading_evidence(tail))
+    for key in path:
+        results[key] = result
+    return result
 
 
 def _embedded_grading_json(text: str, start: int) -> bool:
@@ -858,12 +903,14 @@ def _embedded_grading_json(text: str, start: int) -> bool:
     if _GRADE_TABLE_HEADER.match(text, start) or _GRADE_TABLE.match(text, start):
         return _embedded_grade_table(text, start)
     if text[start] not in "{[`~":
-        scores = _rubric_scores(text, start, len(text), include_fences=True)
-        return bool(scores and scores[0].start() == start and (
-            _rubric_resumes(text, scores)
+        starts, scores = _rubric_score_index(text, True)
+        index = bisect_left(starts, start)
+        score = scores[index] if index < len(scores) else None
+        return bool(score and score.start() == start and (
+            _rubric_resumes(text, start)
             or _embedded_score_block(
-                text, scores[0].end(),
-                structured=scores[0].re in (_GRADE_TABLE, _GRADE_FENCE, _JSON_START),
+                text, score.end(),
+                structured=score.re in (_GRADE_TABLE, _GRADE_FENCE, _JSON_START),
             )
         ))
     payload = text[start:]
@@ -1458,7 +1505,10 @@ def _private_grade_tail(text: str):
     return start
 
 
-def _rubric_resumes(text: str, scores) -> bool:
+@lru_cache(maxsize=64)
+def _rubric_resume_starts(text: str):
+    _, scores = _rubric_score_index(text, True)
+    resumed_starts = []
     for index, score in enumerate(scores):
         end = scores[index + 1].start() if index + 1 < len(scores) else len(text)
         reason = _grading_reason_start(text, score.end(), end)
@@ -1467,8 +1517,13 @@ def _rubric_resumes(text: str, scores) -> bool:
             while label := _SECTION.match(resumed):
                 resumed = resumed[label.end():].strip()
             if resumed and not _immediate_grading_evidence(resumed):
-                return True
-    return False
+                resumed_starts.append(score.start())
+    return tuple(resumed_starts)
+
+
+def _rubric_resumes(text: str, start: int) -> bool:
+    starts = _rubric_resume_starts(text)
+    return bisect_left(starts, start) < len(starts)
 
 
 def _rubric_block_boundary(text: str, start: int, *, single_tail: bool = True):
@@ -1480,7 +1535,7 @@ def _rubric_block_boundary(text: str, start: int, *, single_tail: bool = True):
     ):
         return None
     unique = scores
-    if _rubric_resumes(text, unique):
+    if unique and _rubric_resumes(text, unique[0].start()):
         return None
     for first, second in zip(unique, unique[1:]):
         line_end = text.find("\n", first.end())
@@ -2037,8 +2092,16 @@ def valid_description(text: str) -> bool:
 def has_description_text(text: str) -> bool:
     text = normalize_description(text, strip_preamble=False)
     headings = list(description_headings(text))
+    prefix = text[:headings[0].start()].strip() if headings else text.strip()
+    if headings and re.fullmatch(
+        r"(?:(?:Sure|Certainly|Of course)[.!,:]?\s*)?"
+        r"Here(?: is|['\u2019]s)\s+(?:(?:the|my|an?|your)\s+)?"
+        r"(?:description|analysis)(?:\s+of\s+(?:the|this)\s+(?:image|photo))?[.!:]*",
+        prefix, re.IGNORECASE,
+    ):
+        prefix = ""
     return bool(text.strip()) and (
-        not headings or bool(text[:headings[0].start()].strip()) or any(
+        not headings or bool(prefix) or any(
             text[heading.end():headings[index + 1].start() if index + 1 < len(headings) else len(text)].strip()
             for index, heading in enumerate(headings)
         )

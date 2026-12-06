@@ -569,6 +569,16 @@ class LocalTransportTests(unittest.TestCase):
 
 
 class VisionConfigTests(unittest.TestCase):
+    def test_gemini_unset_default_and_explicit_override(self):
+        for explicit, expected in ((None, "gemini-3.5-flash-lite"), ("chosen-model", "chosen-model")):
+            env = {"VISION_PROVIDER": "gemini", "GEMINI_API_KEY": "offline-test-key"}
+            if explicit is not None:
+                env["GEMINI_MODEL"] = explicit
+            with self.subTest(explicit=explicit), patch.dict(os.environ, env, clear=True), patch("dotenv.load_dotenv"):
+                values = runpy.run_path(vision.config.__file__)
+                values["validate_vision"]()
+            self.assertEqual(values["GEMINI_MODEL"], expected)
+
     def test_local_budget_defaults_to_unlimited_but_preserves_explicit_caps(self):
         for raw, expected in ((None, None), ("", None), ("  ", None), ("0", 0), ("200", 200)):
             with self.subTest(raw=raw):

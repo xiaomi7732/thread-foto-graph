@@ -608,6 +608,12 @@ def describe_image(
         return (
             without_truncated_grades(text, grade_only=True) if finish_reason == "MAX_TOKENS" else text
         ), post_attempts
+    if not _encodable_description(description):
+        if assessment_status(text) == "refused":
+            return f"{DESCRIPTION_UNAVAILABLE_PREFIX} blocked by Gemini)", post_attempts
+        exc = IncompleteDescriptionError("Gemini description was not UTF-8 encodable")
+        exc.gemini_request_attempts = post_attempts
+        raise exc
     if validate_description and not valid_description(description):
         exc = IncompleteDescriptionError(
             "Gemini response had no complete description", truncated=finish_reason == "MAX_TOKENS",
@@ -827,7 +833,15 @@ def _is_request_refusal(text: str) -> bool:
     ))
 
 
-def describe_local(image_data: tuple[str, str], deadline: float, *, assess: bool = False, restricted: bool = False, allow_grade_only: bool = False, require_description: bool = False) -> str:
+def _encodable_description(text: str) -> bool:
+    try:
+        text.encode("utf-8")
+    except UnicodeError:
+        return False
+    return True
+
+
+def describe_local(image_data: tuple[str, str], deadline: float, *, assess: bool = False, restricted: bool = False, allow_grade_only: bool = False, require_description: bool = False, assessment_context: dict | None = None) -> str:
     with requests.Session() as session:
         # Local image payloads must not inherit ambient proxies or credentials.
         session.trust_env = False
@@ -868,6 +882,8 @@ def describe_local(image_data: tuple[str, str], deadline: float, *, assess: bool
             done_reason = "length"
         if validate_description:
             description, _ = split_assessment(description)
+        if assess and assessment_context is not None:
+            assessment_context["local_only"] = ambiguous_grading_refusal(text)
         normalized = description.replace("\u2019", "'").replace("\u2018", "'")
         match = None if validate_description else _LOCAL_SECTIONS.fullmatch(normalized)
         if _is_request_refusal(text) or (
@@ -880,6 +896,12 @@ def describe_local(image_data: tuple[str, str], deadline: float, *, assess: bool
             raise OllamaAmbiguousRefusalError("Ollama returned incomplete refusal-like prose")
         if assess and allow_grade_only and data.get("done") is True:
             return without_truncated_grades(text, grade_only=True) if done_reason == "length" else text
+        if not _encodable_description(description):
+            if assessment_status(text) == "refused":
+                raise OllamaRefusalError("Ollama declined grading with unusable prose")
+            if assess and ambiguous_grading_refusal(text):
+                raise OllamaAmbiguousRefusalError("Ollama returned a grading refusal with unusable prose")
+            raise OllamaResponseError("Ollama description was not UTF-8 encodable")
         if validate_description and done_reason == "length" and not complete_description(text) and (
             assessment_status(text) == "refused"
         ):
@@ -951,7 +973,7 @@ class VisionRun:
     def media_ready(self, media_id: str) -> bool:
         return self.retry is None or not self.retry.cooling("media", media_id)
 
-    def fresh_available(self, media_id: str) -> bool:
+    def fresh_available(self, media_id: str, *, local_only: bool = False) -> bool:
         if not self.media_ready(media_id) or self.cooling("image_host"):
             return False
         local = (
@@ -963,7 +985,7 @@ class VisionRun:
             (self.provider == "gemini" or (self.provider == "auto" and bool(config.GEMINI_API_KEY)))
             and self.gemini_budget > 0 and not self.cooling("gemini")
         )
-        return local or gemini
+        return local or (gemini and not local_only)
 
     def provider_failed(self, provider: str, exc, reason: str, *, quota=False) -> None:
         if self.retry is not None:
@@ -1019,7 +1041,7 @@ class VisionRun:
             return text, entry
         if self.last_failure is not None:
             self.retry.fail("media", media_id, self.last_failure)
-        elif self.fresh_available(media_id) and (not local_only or self.can_local()):
+        elif self.fresh_available(media_id, local_only=local_only):
             self.eligible_unattempted.add(media_id)
         # Keep transient failures stable in published output; causes stay private.
         return None, None
@@ -1075,12 +1097,14 @@ class VisionRun:
                 fallback_reason = self.local_reason = "ollama_memory_pressure"
             else:
                 self.local_requests += 1
+                assessment_context = {}
                 try:
                     text = describe_local(
                         image_data, self.deadline, **({"assess": True} if self.assess else {}),
                         **({"restricted": True} if local_only else {}),
                         **({"allow_grade_only": True} if self.assess and allow_grade_only else {}),
                         **({"require_description": True} if self.require_description and not self.assess else {}),
+                        **({"assessment_context": assessment_context} if self.assess else {}),
                     )
                 except OllamaRefusalError:
                     self.local_failures = 0
@@ -1117,7 +1141,7 @@ class VisionRun:
                     self.provider_succeeded("ollama")
                     print(f"Vision: ollama / {config.OLLAMA_MODEL}", flush=True)
                     entry = make_entry(text, "ollama", config.OLLAMA_MODEL, assess=self.assess)
-                    if self.assess and ambiguous_grading_refusal(text):
+                    if self.assess and (assessment_context.get("local_only") or ambiguous_grading_refusal(text)):
                         entry["assessment_attempt"]["local_only"] = True
                     return text, entry
         elif self.provider == "auto":
@@ -1269,7 +1293,7 @@ def describe_images(
                 # this from "no photo" via the list entry existing at all.
                 descriptions.append(None)
                 state.pending.add(media_id)
-                if state.retry is not None and state.fresh_available(media_id):
+                if state.retry is not None and state.fresh_available(media_id, local_only=local_only(cache.get(media_id))):
                     state.eligible_unattempted.add(media_id)
                 continue
 

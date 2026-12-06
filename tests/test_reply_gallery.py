@@ -97,6 +97,44 @@ class ReplyGalleryTests(unittest.TestCase):
         self.assertEqual([item["id"] for item in tree[0]["replies"]], ["photo"])
         self.assertEqual([item["id"] for item in threads_client.iter_visible_replies(tree)], ["parent", "photo"])
 
+    def test_parent_cycles_fail_before_gallery_or_rating_replacement(self):
+        from src import continuous
+        from tests.test_photo_ratings import assessment
+
+        a = {**self.photo, "id": "a", "replied_to": {"id": "root"}}
+        b = {"id": "b", "media_type": "TEXT_POST", "replied_to": {"id": "a"}}
+        for records in (
+            [a, b, {**a, "replied_to": {"id": "b"}}],
+            [{**a, "replied_to": {"id": "b"}}, b],
+            [{**a, "replied_to": {"id": "a"}}],
+        ):
+            with self.subTest(records=records), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                (root / "docs").mkdir()
+                (root / "data").mkdir()
+                (root / "docs" / "graph.json").write_text(json.dumps({"nodes": [self.node]}), encoding="utf-8")
+                rating_path = root / "data" / "photo-ratings.json"
+                rating_path.write_text(json.dumps({"version": 1, "ratings": {"a": assessment()}}), encoding="utf-8")
+                previous_rating = rating_path.read_bytes()
+                outputs = [root / "docs" / "reply-images.html", root / "docs" / "reply-images.txt",
+                           root / "data" / "reply-images.md"]
+                for output in outputs:
+                    output.write_text("previous gallery", encoding="utf-8")
+                with patch.object(reply_gallery, "ROOT_DIR", root), \
+                     patch.object(reply_gallery.config, "require"), \
+                     patch.object(reply_gallery, "load_cache", return_value={}), \
+                     patch.object(reply_gallery, "load_styles", return_value={}), \
+                     patch.object(reply_gallery.threads_client, "get_conversation", return_value=records):
+                    with self.assertRaises(continuous.CycleFailure) as failure:
+                        reply_gallery.main()
+                self.assertEqual(failure.exception.reason, "threads_schema")
+                self.assertEqual(rating_path.read_bytes(), previous_rating)
+                for output in outputs:
+                    self.assertEqual(output.read_text(encoding="utf-8"), "previous gallery")
+        orphan = {**self.photo, "replied_to": {"id": "deleted-parent"}}
+        self.assertEqual([item["id"] for item in self.collect([orphan])[0]["photos"]], ["photo"])
+        self.assertEqual(self.collect([{**a, "hide_status": "HIDDEN", "replied_to": {"id": "a"}}])[0]["photos"], [])
+
     def test_all_visible_images_including_answered_nested_and_carousel(self):
         replies = [
             self.photo,

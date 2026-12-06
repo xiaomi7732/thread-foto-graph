@@ -152,6 +152,20 @@ def _nest_replies(root_id: str, flat_replies: list[dict]) -> list[dict]:
     reply (e.g. the thread owner replying to a specific commenter).
     """
     by_id = {reply["id"]: reply for reply in flat_replies}
+    from .topic_graph import _is_hidden
+
+    checked = set()
+    for media_id in by_id:
+        chain = set()
+        parent = media_id
+        while parent in by_id and parent != root_id and parent not in checked:
+            if _is_hidden(by_id[parent]):
+                break
+            if parent in chain:
+                raise continuous.CycleFailure(1, "threads_schema")
+            chain.add(parent)
+            parent = (by_id[parent].get("replied_to") or {}).get("id")
+        checked.update(chain)
     for reply in by_id.values():
         reply.setdefault("replies", [])
 

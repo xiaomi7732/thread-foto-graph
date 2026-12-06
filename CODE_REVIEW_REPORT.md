@@ -2,20 +2,73 @@
 
 ## Status and scope
 
+**Approved nine-finding remediation complete.** The user selected
+MR01/MR02/MR03/MR04/MR05/MR07/MR08/MR09/MR11, excluding MR06/MR10/O01.
+The scoped changes address the recorded reproductions while preserving native
+refusals, explicit policy deferrals, legacy recovery and existing cached data.
+No new dual-model review or live inference/backfill was performed.
+
+Validation passed **308 targeted Python tests**, **15 additional graph/action
+feed tests**, and **28 existing Node gallery tests**, with whitespace checks.
+HTTP validation used fail-fast Requests guards and exact mocked transports;
+the transport-preparation test used its mocked `Session.send`, with real
+adapter sends forbidden. No live service or production-cache writes occurred.
+
+The feature/dependency snapshot now includes **25 paths**: the original 23 plus
+the newly changed `src\config.py` and `tests\test_vision.py`. Its SHA-256,
+excluding this report, is
+`aa081657118156923dd47b101ff7f0f034d87bfc40f68c16a0f030acfc0ebd4b`.
+HEAD remains `61246bded657cb96f0a4d7a73ea356001e5234d4`. Four source files,
+three existing test files and this report are modified; nothing is staged,
+committed, pushed, deployed or published by this remediation.
+
+### Current MR remediation dispositions
+
+| Finding | Outcome and directly verified controls |
+| --- | --- |
+| MR01 | Addressed. Local parsing records raw ambiguous-refusal routing metadata before length cleanup and carries it privately to the caller without changing the text return contract. Stop/length recognition and grade-only backfill retain local-only retries; no-local-budget later backfill makes no Gemini request. |
+| MR02 | Addressed. Policy actions denying grading are distinct from description/whole-request denial. Complete prose survives `forbids`/`prohibits` grading policies with terminal grading refusal; real description denial still blocks locally without cloud fallback. |
+| MR03 | Addressed. Canonical parent-chain validation rejects visible cycles before nesting accepts discovery. Duplicate-latest, two-node and self-cycle controls fail with `threads_schema`; prior gallery/index files survive. Acyclic latest metadata, legitimate orphans and hidden exclusions remain supported. |
+| MR04 | Addressed. Candidate recovery uses indexed first-match access, cached resumption positions and shared suffix outcomes rather than copying/walking every remaining match list. Full split at 20/40 real score blocks materializes 60/120 matches instead of the historical 1,660/6,520; reason-inspection growth is also bounded by the focused regression. Legacy/null/fence/source-boundary controls pass. |
+| MR05 | Addressed. Passive photographic classification/criterion complements retain valid grades and descriptive prose. Actual unquoted whole-photo denials, affirmative/native refusals and moderation-based controls still veto grades; this is not blanket acceptance of all scored responses. |
+| MR07 | Addressed. Recognizable model boilerplate before empty sections is not usable cached prose and cannot consume the backfill cap. Actual observations before headings and free-form legacy prose remain eligible. |
+| MR08 | Addressed. Provider acceptance rejects non-UTF-8 new descriptive content before cache persistence, without rejecting valid prose solely for bad grading metadata. Existing cache entries and following-photo progress survive. Grade-only backfill retains good old prose with valid scores instead of a malformed replacement. Encoding rejection does not bypass genuine or ambiguous local refusal routing. |
+| MR09 | Addressed. Unset `GEMINI_MODEL` now defaults to `gemini-3.5-flash-lite`, matching existing documentation/example/hosted settings and the user-confirmed choice. Explicit overrides are preserved; no user's `.env` is edited. Configuration controls run with dotenv disabled and no API request. |
+| MR11 | Addressed. Future-work checks respect per-photo allowed providers while using configured next-cycle budgets. Permanently zero local budget cannot make a local-only photo urgent; a positive local budget exhausted this cycle remains eligible after reset. Routing is still enforced independently. |
+
+Regression evidence is in the new scoped cases in
+`tests.test_photo_ratings.CurrentReviewRegressionTests`,
+`tests.test_vision.VisionConfigTests` and
+`tests.test_reply_gallery.ReplyGalleryTests`, plus the existing main/vision/
+continuous/parser suites. Separate topic-graph tests cover shared description
+boundaries consumed by graph and action feeds. Output-preservation/progress
+tests write only to temporary directories; model and Threads responses are mocks.
+
+The default model's
+[official Gemini API documentation](https://aistudio.google.com/docs/models/gemini-3.5-flash-lite)
+lists the identifier as stable, with image input and text output. This verifies
+the published contract, not a successful live call or photographic calibration.
+No automatic historical terminal-cache reset is added. MR06/MR10/O01 remain
+excluded, and original R04/R10/R11/current CR11 policies remain unchanged.
+The seven discovery rounds below are historical evidence about the earlier
+frozen code, not review approval of these newly modified files.
+
+## Previous post-commit discovery review (historical)
+
 **Post-commit discovery review complete.** Claude Opus 5.5
 (`claude-opus-5.5`) and GPT-6.2 Sol (`gpt-6.2-sol`) independently reviewed the
 unchanged feature at commit `68f21a818e20f5c9c01c33fd275ad70524808f88`.
 Both returned **NO NEW ISSUES in rounds 6 and 7**, satisfying the requested
 two-consecutive-joint-round stopping condition.
 
-**Nine functional findings remain open and unfixed:** one High, six Medium,
+**Nine functional findings were open and unfixed at review completion:** one High, six Medium,
 and two Low-Medium. MR10 is a separate Low diagnostic-hardening item; MR06 is
 optional compatibility hardening, not a demonstrated recognition-path defect;
 O01 is an unconfirmed workflow observation. Discovery convergence is not
 defect-free review, release approval, or proof that all possible issues exist
 in this report.
 
-Only this report changed in the repository during this review. No source,
+Only this report changed in the repository during that review. No source,
 tests, configuration, public data or production caches were changed; nothing
 was staged, committed, pushed or deployed. The probe-safety limitation below
 records one refused loopback connection attempt; there was no successful live
@@ -49,7 +102,12 @@ No fixes occurred between rounds. MR06's mechanics were confirmed but both
 reviewers ultimately classified it as compatibility hardening; it is excluded
 from confirmed recognition-path defects.
 
-## Current open functional findings
+## Functional findings from the frozen review snapshot
+
+The descriptions, locations and failure outcomes in this section refer to
+the reviewed `68f21a81` snapshot. Current scoped remediation dispositions are
+recorded above; the original observations are retained without rewriting their
+evidence as a new review result.
 
 | ID | Severity | Root and relationship |
 | --- | --- | --- |
