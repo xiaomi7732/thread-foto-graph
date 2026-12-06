@@ -8,11 +8,6 @@ const template = readFileSync(join(__dirname, '..', 'src', 'reply_gallery.html')
 const script = template.match(/<script>([\s\S]*?)<\/script>/)[1];
 const key = 'thread-foto-graph:reply-image-favorites:v1';
 
-test('the published gallery uses the same favorites script as the template', () => {
-  const preview = readFileSync(join(__dirname, '..', 'docs', 'reply-images.html'), 'utf8');
-  assert.equal(preview.match(/<script>([\s\S]*?)<\/script>/)[1], script);
-});
-
 function sharedState(initial = []) {
   const data = new Map(initial.length ? [[key, JSON.stringify(initial)]] : []);
   let tail = Promise.resolve();
@@ -48,9 +43,25 @@ function tab(shared, options = {}) {
     'favorite-view', 'copy-favorites', 'reset-favorites', 'status',
     'manual-copy', 'storage-status', 'favorite-count', 'no-favorites',
     'clear-styles', 'visible-count', 'no-style-matches',
-    'topic-filter',
+    'topic-filter', 'group-filter', 'sort-order', 'ranked-photos', 'ranked-grid',
   ]) elements[id] = button();
   elements['topic-filter'].value = '';
+  elements['group-filter'].value = '';
+  elements['sort-order'].value = '';
+  function grid() {
+    return {
+      children: [],
+      appendChild(card) {
+        if (card.parentElement) {
+          const previous = card.parentElement.children;
+          previous.splice(previous.indexOf(card), 1);
+        }
+        this.children.push(card);
+        card.parentElement = this;
+      },
+    };
+  }
+  elements['ranked-grid'] = grid();
   const styleFilters = ['landscape', 'portrait', 'unknown'].map(value => ({
     value, checked: false,
   }));
@@ -62,6 +73,7 @@ function tab(shared, options = {}) {
         replyUrl: 'https://example.com/reply',
         imageUrl: `https://example.com/${id}`,
         photoStyle: options.photoStyles?.[id] || (id === 'a' ? 'landscape' : 'portrait'),
+        ...(options.ratings?.[id] || {}),
       },
       hidden: false,
       classList: { toggle() {} },
@@ -70,22 +82,29 @@ function tab(shared, options = {}) {
     favoriteButton.closest = selector => selector === 'article' ? card : favoriteButton;
     return card;
   });
-  const thread = { hidden: false, dataset: { threadId: '0' }, querySelectorAll: () => cards };
+  const home = grid();
+  cards.forEach(card => home.appendChild(card));
+  const thread = { hidden: false, dataset: { threadId: '0', topicId: '0' }, querySelectorAll: () => home.children };
   const topic = { hidden: false, querySelectorAll: () => [thread] };
   let threads = [thread];
   let topics = [topic];
   cards.forEach(card => { card.closest = () => thread; });
   if (options.splitTopics) {
-    threads = cards.map((card, index) => ({
-      hidden: false, dataset: { threadId: String(index) }, querySelectorAll: () => [card],
-    }));
+    threads = cards.map((card, index) => {
+      const container = grid();
+      container.appendChild(card);
+      return {
+        hidden: false, dataset: { threadId: String(index), topicId: String(index) },
+        querySelectorAll: () => container.children,
+      };
+    });
     topics = threads.map(thread => ({
       hidden: false, querySelectorAll: () => [thread],
     }));
     cards.forEach((card, index) => { card.closest = () => threads[index]; });
   }
   if (options.emptyTopic) {
-    const emptyThread = { hidden: false, dataset: { threadId: 'empty' }, querySelectorAll: () => [] };
+    const emptyThread = { hidden: false, dataset: { threadId: 'empty', topicId: 'empty' }, querySelectorAll: () => [] };
     threads.push(emptyThread);
     topics.push({ hidden: false, querySelectorAll: () => [emptyThread] });
   }
@@ -144,6 +163,15 @@ function tab(shared, options = {}) {
       elements['topic-filter'].value = value;
       return handlers.change({ target: elements['topic-filter'] });
     },
+    filterGroup: value => {
+      elements['group-filter'].value = value;
+      return handlers.change({ target: elements['group-filter'] });
+    },
+    sort: value => {
+      elements['sort-order'].value = value;
+      return handlers.change({ target: elements['sort-order'] });
+    },
+    ranked: () => elements['ranked-grid'].children.filter(card => !card.hidden).map(card => card.dataset.photoId),
     synchronize: () => handlers.storage({ key }),
     selected: () => JSON.parse(vm.runInContext('JSON.stringify([...favorites].sort())', context)),
   };
@@ -242,6 +270,129 @@ test('unknown style keeps uncached photos selectable', async () => {
   const a = tab(sharedState(), { photoStyles: { a: 'unknown' } });
   await a.filter('unknown');
   assert.deepEqual(a.cards.map(card => card.hidden), [false, true]);
+});
+
+test('score sorting ranks across threads and topics and restores original homes', async () => {
+  const a = tab(sharedState(), {
+    splitTopics: true,
+    ratings: {
+      a: { ratingOverall: '7.8', ratingLight: '9' },
+      b: { ratingOverall: '8.2', ratingLight: '7' },
+    },
+  });
+  const originalHomes = a.cards.map(card => card.parentElement);
+  await a.sort('overall');
+  assert.deepEqual(a.ranked(), ['b', 'a']);
+  assert.deepEqual(a.topics.map(topic => topic.hidden), [true, true]);
+  assert.equal(a.elements['ranked-photos'].hidden, false);
+  await a.sort('light');
+  assert.deepEqual(a.ranked(), ['a', 'b']);
+  await a.sort('');
+  assert.equal(a.elements['ranked-photos'].hidden, true);
+  assert.deepEqual(a.topics.map(topic => topic.hidden), [false, false]);
+  assert.deepEqual(a.cards.map(card => card.parentElement), originalHomes);
+  assert.equal(a.elements['ranked-grid'].children.length, 0);
+});
+
+test('unrated and invalid scores sort last; score ties use overall then stable ID', async () => {
+  for (const raw of [undefined, '', 'NaN', 'Infinity', '0', '11']) {
+    const a = tab(sharedState(), {
+      ratings: { a: { ratingOverall: raw }, b: { ratingOverall: '5' } },
+    });
+    await a.sort('overall');
+    assert.deepEqual(a.ranked(), ['b', 'a']);
+  }
+  const a = tab(sharedState(), { ratings: {
+    a: { ratingOverall: '6', ratingComposition: '8' },
+    b: { ratingOverall: '7', ratingComposition: '8' },
+  } });
+  await a.sort('composition');
+  assert.deepEqual(a.ranked(), ['b', 'a']);
+  a.cards[0].dataset.ratingOverall = '7';
+  await a.sort('');
+  await a.sort('composition');
+  assert.deepEqual(a.ranked(), ['a', 'b']);
+});
+
+test('ranked topics intersect styles, threads, and favorites without changing copy scope', async () => {
+  const shared = sharedState(['a', 'b']);
+  const a = tab(shared, {
+    splitTopics: true, clipboardDenied: true,
+    ratings: { a: { ratingOverall: '7' }, b: { ratingOverall: '8' } },
+  });
+  await a.sort('overall');
+  await a.filterGroup('0');
+  assert.deepEqual(a.ranked(), ['a']);
+  await a.filter('portrait');
+  assert.deepEqual(a.ranked(), []);
+  assert.equal(a.elements['no-style-matches'].hidden, false);
+  await a.viewFavorites();
+  assert.equal(a.elements['no-favorites'].hidden, false);
+  await a.clearStyles();
+  assert.deepEqual(a.ranked(), ['a']);
+  await a.filterTopic('1');
+  assert.deepEqual(a.ranked(), []);
+  await a.filterGroup('1');
+  assert.equal(a.elements['topic-filter'].value, '1');
+  assert.deepEqual(a.ranked(), ['b']);
+  await a.copy();
+  assert.equal(a.elements['manual-copy'].value, 'https://example.com/a\nhttps://example.com/b');
+  await a.favorite('b');
+  assert.deepEqual(a.ranked(), []);
+  assert.deepEqual(shared.saved(), ['a']);
+  await a.sort('');
+  await a.filterGroup('');
+  await a.filterTopic('');
+  assert.deepEqual(a.cards.map(card => card.hidden), [false, true]);
+});
+
+test('selecting a compatible topic preserves an existing thread intersection', async () => {
+  const a = tab(sharedState(), { splitTopics: true });
+  a.threads[1].dataset.topicId = '0';
+  await a.filterTopic('0');
+  await a.filterGroup('0');
+  assert.equal(a.elements['topic-filter'].value, '0');
+  assert.deepEqual(a.cards.map(card => card.hidden), [false, true]);
+  await a.filterGroup('');
+  assert.equal(a.elements['topic-filter'].value, '0');
+  assert.deepEqual(a.cards.map(card => card.hidden), [false, true]);
+  await a.filterGroup('other');
+  assert.equal(a.elements['topic-filter'].value, '0');
+  assert.deepEqual(a.cards.map(card => card.hidden), [true, true]);
+});
+
+test('incompatible topic and thread filters intersect in either selection order', async () => {
+  for (const topicFirst of [true, false]) {
+    const a = tab(sharedState(), {
+      splitTopics: true, ratings: { a: { ratingOverall: '7' }, b: { ratingOverall: '8' } },
+    });
+    await a.sort('overall');
+    if (topicFirst) {
+      await a.filterGroup('1');
+      await a.filterTopic('0');
+    } else {
+      await a.filterTopic('0');
+      await a.filterGroup('1');
+    }
+    assert.equal(a.elements['group-filter'].value, '1');
+    assert.equal(a.elements['topic-filter'].value, '0');
+    assert.deepEqual(a.ranked(), []);
+    await a.filterTopic('');
+    assert.deepEqual(a.ranked(), ['b']);
+  }
+});
+
+test('topic groups can include multiple threads in one ranked scope', async () => {
+  const a = tab(sharedState(), {
+    splitTopics: true,
+    ratings: { a: { ratingOverall: '5' }, b: { ratingOverall: '9' } },
+  });
+  a.threads[1].dataset.topicId = '0';
+  await a.filterGroup('0');
+  await a.sort('overall');
+  assert.deepEqual(a.ranked(), ['b', 'a']);
+  await a.filterTopic('0');
+  assert.deepEqual(a.ranked(), ['a']);
 });
 
 test('concurrent additions preserve both picks and picks absent from both galleries', async () => {

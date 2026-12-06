@@ -86,6 +86,7 @@ jobs:
           # Hosted backup cannot reach the box's loopback Ollama endpoint.
           VISION_PROVIDER: gemini
           PHOTO_STYLES_PUBLISHER: "1"
+          PHOTO_RATINGS_PUBLISHER: "1"
           # Variables: everything else (not sensitive on its own, just
           # config) -- set these under Settings -> Secrets and variables ->
           # Actions -> Variables. `||` supplies the same defaults config.py

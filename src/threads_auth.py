@@ -24,12 +24,15 @@ REFRESH_URL = "https://graph.threads.net/refresh_access_token"
 REFRESH_MARGIN_DAYS = 10
 
 
-def _refresh(current_token: str) -> dict:
+def _refresh(current_token: str, *, deadline: float | None = None) -> dict:
+    timeout = 30 if deadline is None else min(30, deadline - time.monotonic())
+    if timeout <= 0:
+        raise TimeoutError("Threads token refresh deadline exceeded")
     try:
         resp = requests.get(
             REFRESH_URL,
             params={"grant_type": "th_refresh_token", "access_token": current_token},
-            timeout=30,
+            timeout=timeout,
         )
     except (requests.Timeout, requests.ConnectionError) as exc:
         if continuous.enabled():
@@ -39,7 +42,7 @@ def _refresh(current_token: str) -> dict:
         continuous.check_threads_response(resp)
     resp.raise_for_status()
     data = resp.json()
-    if continuous.enabled() and (
+    if (continuous.enabled() or deadline is not None) and (
         not isinstance(data, dict) or not isinstance(data.get("access_token"), str)
         or not data["access_token"] or continuous.finite_seconds(data.get("expires_in")) in (None, 0)
     ):
@@ -47,7 +50,9 @@ def _refresh(current_token: str) -> dict:
     return data  # {"access_token": ..., "token_type": "bearer", "expires_in": seconds}
 
 
-def get_valid_access_token() -> str:
+def get_valid_access_token(*, deadline: float | None = None) -> str:
+    if deadline is not None and time.monotonic() >= deadline:
+        raise TimeoutError("Threads token acquisition deadline exceeded")
     stored = token_store.load_token()
 
     if stored is None:
@@ -64,7 +69,7 @@ def get_valid_access_token() -> str:
     seconds_remaining = stored["expires_at"] - time.time()
 
     if seconds_remaining < REFRESH_MARGIN_DAYS * 24 * 60 * 60:
-        data = _refresh(access_token)
+        data = _refresh(access_token, **({"deadline": deadline} if deadline is not None else {}))
         access_token = data["access_token"]
         expires_at = time.time() + data["expires_in"]
         token_store.save_token(access_token, expires_at)

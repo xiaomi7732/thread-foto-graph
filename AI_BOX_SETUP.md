@@ -329,7 +329,7 @@ vision/token caches:
 ```bash
 git stash push --include-untracked -m "AI box smoke outputs before publishing" -- \
   data/needs-reply.md data/needs-like.md data/actions.md data/topics.md \
-  data/threads data/history data/photo-styles.json docs/graph.json
+  data/threads data/history data/photo-styles.json data/photo-ratings.json docs/graph.json
 git status --short
 ```
 

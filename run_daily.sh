@@ -46,7 +46,7 @@ run_git() {
 }
 
 generated_outputs=(data/needs-reply.md data/needs-like.md data/actions.md data/topics.md \
-  data/threads data/history data/photo-styles.json docs/graph.json)
+  data/threads data/history data/photo-styles.json data/photo-ratings.json docs/graph.json)
 recovery_paths=("${generated_outputs[@]}" src run_daily.sh run_daily.ps1 run_continuous.sh requirements.txt)
 
 if "$publish"; then
@@ -101,6 +101,7 @@ if "$publish"; then
 fi
 
 export PHOTO_STYLES_PUBLISHER=1
+export PHOTO_RATINGS_PUBLISHER=1
 export PIPELINE_RUN_ID="${CONTINUOUS_CYCLE_ID:-$$-$RANDOM-$RANDOM}"
 phase=pipeline
 pipeline_deadline=$("$python" -m src.continuous pipeline-deadline "${PIPELINE_TIMEOUT_SECONDS:-3000}")

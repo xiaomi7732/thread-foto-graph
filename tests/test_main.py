@@ -12,6 +12,16 @@ from src.vision_retry import VisionRetry
 
 
 class MainIterationTests(unittest.TestCase):
+    def test_rating_success_log_matches_actual_export_result(self):
+        for written in (False, True):
+            with self.subTest(written=written), \
+                 patch.dict(os.environ, {"PHOTO_RATINGS_PUBLISHER": "1"}), \
+                 patch("builtins.print") as log:
+                self.export_ratings.return_value = written
+                main.render_outputs(self.threads, {}, {}, {})
+                messages = [call.args[0] for call in log.call_args_list]
+                self.assertEqual("Wrote data/photo-ratings.json." in messages, written)
+
     def setUp(self):
         self.threads = [
             {"id": "thread-1", "media_type": "IMAGE", "media_url": "url-1", "replies": []}
@@ -46,6 +56,8 @@ class MainIterationTests(unittest.TestCase):
         self.enterContext(patch.object(main.photo_styles, "load_styles", return_value={}))
         self.enterContext(patch.dict(os.environ, {"PHOTO_STYLES_PUBLISHER": "1", "PIPELINE_RUN_ID": "test-run"}))
         self.export_styles = self.enterContext(patch.object(main.photo_styles, "write_styles"))
+        self.enterContext(patch.object(main.photo_ratings, "load_ratings", return_value={}))
+        self.export_ratings = self.enterContext(patch.object(main.photo_ratings, "write_ratings"))
 
     def stop_patches(self):
         for patcher in reversed(self.patches):
@@ -206,6 +218,8 @@ class ContinuousMainTests(unittest.TestCase):
         self.enterContext(patch.object(main, "load_cache", return_value=self.cache))
         self.enterContext(patch.object(main, "save_cache"))
         self.enterContext(patch.object(main.photo_styles, "STYLE_PATH", self.root / "data" / "photo-styles.json"))
+        self.enterContext(patch.object(main.photo_ratings, "RATINGS_PATH", self.root / "data" / "photo-ratings.json"))
+        self.enterContext(patch.dict(os.environ, {"PHOTO_RATINGS_PUBLISHER": "1"}))
         paths = {
             "NEEDS_REPLY_MD_PATH": self.root / "data" / "needs-reply.md",
             "NEEDS_LIKE_MD_PATH": self.root / "data" / "needs-like.md",
@@ -273,6 +287,44 @@ class ContinuousMainTests(unittest.TestCase):
         self.assertIn(
             "Clipped sky.",
             (self.root / "docs" / "graph.json").read_text(encoding="utf-8"),
+        )
+
+    def test_photo_walks_ignore_hidden_ancestors_and_keep_visible_siblings(self):
+        self.cache["visible"] = "A mountain landscape."
+        self.collect.return_value = [{
+            "id": "root", "text": "Mountain", "media_type": "TEXT_POST", "replies": [{
+                "id": "hidden", "media_type": "TEXT_POST", "hide_status": "HIDDEN", "replies": [{
+                    "id": "album", "media_type": "CAROUSEL_ALBUM", "children": {
+                        "data": [{"media_type": "IMAGE"}],
+                        "paging": {"next": main.threads_client.BASE_URL + "/album/children"},
+                    }, "replies": [{
+                        "id": "hidden-photo", "media_type": "IMAGE", "media_url": "https://example.com/hidden",
+                    }],
+                }],
+            }, {
+                "id": "visible", "username": "other", "media_type": "IMAGE",
+                "media_url": "https://example.com/visible",
+            }],
+        }]
+        with patch.object(main.vision, "fetch_image") as fetch, \
+             patch.object(main.vision, "describe_local") as local, \
+             patch.object(VisionRetry, "prune") as prune:
+            self.assertEqual(main.main("graph"), 0)
+            prune.assert_not_called()
+            self.assertEqual(main.main("all"), 0)
+            prune.assert_called_once_with({"visible"})
+        fetch.assert_not_called()
+        local.assert_not_called()
+        self.assertEqual(set(self.cache), {"visible"})
+        tree = self.collect.return_value[0]["replies"]
+        self.assertEqual([item["id"] for item in main.threads_client.iter_visible_replies(tree)], ["visible"])
+        self.assertCountEqual(
+            [item["id"] for item in main.threads_client.iter_replies(tree)],
+            ["hidden", "album", "hidden-photo", "visible"],
+        )
+        self.assertIn(
+            "A mountain landscape.",
+            (self.root / "data" / "needs-reply.md").read_text(encoding="utf-8"),
         )
 
     def test_collection_time_counts_toward_the_vision_deadline(self):
@@ -404,6 +456,44 @@ class ContinuousMainTests(unittest.TestCase):
         self.assertEqual(main.main(), 1)
         self.collect.assert_not_called()
         self.assertFalse((self.root / "docs" / "graph.json").exists())
+
+    def test_corrupt_public_rating_index_stops_before_collection_and_rendering(self):
+        path = self.root / "data" / "photo-ratings.json"
+        path.parent.mkdir()
+        path.write_text('{"version":1,"ratings":{"photo":null}}')
+        self.assertEqual(main.main(), 1)
+        self.collect.assert_not_called()
+        self.assertFalse((self.root / "docs" / "graph.json").exists())
+
+    def test_legacy_wrapper_defers_rating_index_until_capability_is_present(self):
+        path = self.root / "data" / "photo-ratings.json"
+        path.parent.mkdir()
+        path.write_bytes(b'{"version": 1, "ratings": {}}\n')
+        before = path.read_bytes()
+        with patch.dict(os.environ, {"GIT_TERMINAL_PROMPT": "0", "PHOTO_RATINGS_PUBLISHER": ""}):
+            self.assertEqual(main.main(), 0)
+            self.assertEqual(path.read_bytes(), before)
+        self.assertEqual(main.main(), 0)
+        self.assertNotEqual(path.read_bytes(), before)
+
+    def test_only_visible_reply_photos_are_requested_for_assessment(self):
+        self.collect.return_value = [{
+            "id": "root", "media_type": "IMAGE", "media_url": "https://example.com/root",
+            "replies": [
+                {"id": "visible", "media_type": "IMAGE", "media_url": "https://example.com/visible"},
+                {"id": "hidden", "hide_status": "HIDDEN", "replies": [
+                    {"id": "hidden-child", "media_type": "IMAGE"},
+                ]},
+            ],
+        }]
+        requested = []
+        def describe(items, cache, budget, *args, state=None, **kwargs):
+            requested.append(set(state.assessment_media_ids))
+            return (0, False, 0, 0, 0)
+        with patch.object(main.vision, "describe_images", side_effect=describe):
+            self.assertEqual(main.main(), 0)
+        self.assertTrue(requested)
+        self.assertTrue(all(ids == {"visible"} for ids in requested))
 
     def test_legacy_auto_updating_wrapper_leaves_new_index_untouched(self):
         path = self.root / "data" / "photo-styles.json"

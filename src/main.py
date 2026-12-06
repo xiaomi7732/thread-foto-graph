@@ -3,7 +3,7 @@
 Intended to run on a schedule (see README for Task Scheduler setup). After
 this script finishes, the caller (scheduled wrapper) commits & pushes
 data/needs-reply.md, data/needs-like.md, data/actions.md, data/topics.md,
-data/photo-styles.json and docs/graph.json so GitHub Pages and Muse
+data/photo-styles.json, data/photo-ratings.json and docs/graph.json so GitHub Pages and Muse
 can read them.
 """
 from __future__ import annotations
@@ -16,7 +16,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import config, threads_client, topic_graph, vision, continuous, photo_styles
+from . import config, threads_client, topic_graph, vision, continuous, photo_styles, photo_ratings
 from .cache import load_cache, save_cache
 from .vision_retry import VisionRetry
 
@@ -24,7 +24,7 @@ from .vision_retry import VisionRetry
 SNAPSHOT_PATH = Path(__file__).resolve().parent.parent / "cache" / "graph-snapshot.json"
 
 
-def render_outputs(threads, cache, previous_styles):
+def render_outputs(threads, cache, previous_styles, previous_ratings):
     graph = topic_graph.build_topic_graph(threads)
     if (
         os.environ.get("GIT_TERMINAL_PROMPT") == "0"
@@ -34,6 +34,11 @@ def render_outputs(threads, cache, previous_styles):
     else:
         photo_styles.write_styles(threads, cache, previous_styles)
         print("Wrote data/photo-styles.json.", flush=True)
+    if os.environ.get("GIT_TERMINAL_PROMPT") != "0" or os.environ.get("PHOTO_RATINGS_PUBLISHER") == "1":
+        if photo_ratings.write_ratings(threads, cache, previous_ratings):
+            print("Wrote data/photo-ratings.json.", flush=True)
+    else:
+        print("Photo-rating export deferred until an updated publisher wrapper starts.", flush=True)
     print(
         f"Wrote data/needs-reply.md, data/needs-like.md, data/actions.md, "
         f"data/topics.md, data/history/ and docs/graph.json "
@@ -74,6 +79,7 @@ def run(stage: str = "all") -> int:
 
     cache = load_cache()
     previous_styles = photo_styles.load_styles()
+    previous_ratings = photo_ratings.load_ratings()
     snapshot = None
     if stage == "vision":
         with SNAPSHOT_PATH.open(encoding="utf-8") as source:
@@ -100,7 +106,7 @@ def run(stage: str = "all") -> int:
         cached_only = vision.VisionRun(stop_calls=True, deadline=vision_deadline)
         for thread in threads:
             vision.describe_images(
-                [thread, *threads_client.iter_replies(thread.get("replies", []))],
+                list(threads_client.iter_visible_replies([thread])),
                 cache, 0, state=cached_only,
             )
         continuous.atomic_json(SNAPSHOT_PATH, {
@@ -108,7 +114,7 @@ def run(stage: str = "all") -> int:
             "run_id": os.environ.get("PIPELINE_RUN_ID"), "vision_deadline": vision_deadline,
             "threads": threads, "before_outputs": before_outputs,
         })
-        render_outputs(threads, cache, previous_styles)
+        render_outputs(threads, cache, previous_styles, previous_ratings)
         print("Graph ready using cached descriptions; image recognition is deferred.", flush=True)
         return 0
 
@@ -159,6 +165,7 @@ def run(stage: str = "all") -> int:
             threads = threads_client.collect_threads_with_replies(
                 config.LOOKBACK_DAYS, config.MAX_ROOT_THREADS
             )
+        state.assessment_media_ids = set(photo_ratings.eligible_photos(threads))
         if mode:
             continuous.canonical_threads(threads)
         print(f"Found {len(threads)} root thread(s).", flush=True)
@@ -170,7 +177,8 @@ def run(stage: str = "all") -> int:
 
         for i, thread in enumerate(threads, start=1):
             # Root post photo (vision.describe_images expects a list of media items)
-            find_new_uncached_photos([thread])
+            root_items = [] if topic_graph._is_hidden(thread) else [thread]
+            find_new_uncached_photos(root_items)
             (
                 made,
                 stop_calls,
@@ -178,7 +186,7 @@ def run(stage: str = "all") -> int:
                 consecutive_image_fetch_failures,
                 consecutive_non_retryable_failures,
             ) = vision.describe_images(
-                [thread],
+                root_items,
                 cache,
                 budget - requests_made,
                 persist_progress,
@@ -208,7 +216,7 @@ def run(stage: str = "all") -> int:
                     return dt.datetime.min.replace(tzinfo=dt.timezone.utc)
 
             all_replies = sorted(
-                threads_client.iter_replies(thread.get("replies", [])),
+                threads_client.iter_visible_replies(thread.get("replies", [])) if root_items else [],
                 key=_reply_sort_key,
                 reverse=True,
             )
@@ -280,12 +288,11 @@ def run(stage: str = "all") -> int:
         flush=True,
     )
 
-    render_outputs(threads, cache, previous_styles)
+    render_outputs(threads, cache, previous_styles, previous_ratings)
     if mode:
         media_ids = {
             photo["id"]
-            for thread in threads
-            for item in [thread, *threads_client.iter_replies(thread.get("replies", []))]
+            for item in threads_client.iter_visible_replies(threads)
             for photo in threads_client.photo_items(item)
         }
         state.retry.prune(media_ids)

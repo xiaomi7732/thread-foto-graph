@@ -48,31 +48,34 @@ jobs:
         run: python -m src.reply_gallery
 
       - name: Publish gallery
+        id: publish
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/reply-images.html docs/reply-images.txt data/reply-images.md
-          if git diff --cached --quiet; then
-            echo "No gallery changes."
-            exit 0
+          if ! git diff --cached --quiet; then
+            git commit -m "Update reply image gallery"
           fi
-          git commit -m "Update reply image gallery"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             inputs_changed=false
-            if ! git diff --quiet HEAD origin/main -- docs/graph.json data/photo-styles.json; then
+            if ! git diff --quiet HEAD origin/main -- docs/graph.json data/photo-styles.json data/photo-ratings.json; then
               inputs_changed=true
             fi
             git rebase origin/main
             if [ "$inputs_changed" = true ]; then
-              echo "Topics or photo styles changed upstream; regenerating the gallery before publishing."
+              echo "Topics, styles, or ratings changed upstream; regenerating the gallery before publishing."
               python -m src.reply_gallery
               git add docs/reply-images.html docs/reply-images.txt data/reply-images.md
               if ! git diff --cached --quiet; then
                 git commit -m "Refresh reply image gallery for updated topics"
               fi
+            fi
+            if git diff --quiet origin/main HEAD -- docs/reply-images.html docs/reply-images.txt data/reply-images.md; then
+              echo "No gallery changes."
+              exit 0
             fi
             if git push origin HEAD:main; then
               exit 0
@@ -90,7 +93,7 @@ jobs:
           key: thread-foto-graph-cache-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Upload gallery
-        if: always() && steps.generate.outcome == 'success'
+        if: always() && steps.generate.outcome == 'success' && steps.publish.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
           name: reply-image-gallery

@@ -4,6 +4,8 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .photo_ratings import assessment_status, failed_attempt, split_assessment, with_provenance
+
 CACHE_PATH = Path(__file__).resolve().parent.parent / "cache" / "media_cache.json"
 
 
@@ -12,14 +14,23 @@ def description_text(entry: object) -> str | None:
     return value if isinstance(value, str) else None
 
 
-def make_entry(description: str, provider: str, model: str, fallback_reason: str | None = None) -> dict:
-    return {
+def make_entry(
+    description: str, provider: str, model: str, fallback_reason: str | None = None, *, assess: bool = False,
+) -> dict:
+    raw = description
+    description, assessment = split_assessment(description) if assess else (description, None)
+    entry = {
         "description": description,
         "provider": provider,
         "model": model,
         "described_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "fallback_reason": fallback_reason,
     }
+    if assessment is not None:
+        entry["assessment"] = with_provenance(assessment, provider, model)
+    elif assess:
+        entry["assessment_attempt"] = failed_attempt(assessment_status(raw))
+    return entry
 
 
 def load_cache() -> dict:

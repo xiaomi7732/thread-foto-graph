@@ -919,14 +919,18 @@ the next edit or Reset, rather than silently disappearing after storage recovers
 
 The workflow commits `data/reply-images.md` plus
 `docs/reply-images.html` / `docs/reply-images.txt`, and uploads a
-`reply-image-gallery` artifact. The run summary links to the published page
+`reply-image-gallery` artifact only after generation and publishing succeed.
+Incomplete visible carousel discovery stops generation without replacing the
+existing gallery. Upstream topic, style, and rating changes are checked even
+when the initial render is unchanged. Failed publishing runs do not upload
+a potentially stale gallery artifact. The run summary links to the published page
 and Markdown. It reuses the existing `THREADS_ACCESS_TOKEN` and `GH_PATH`
 secrets, writer concurrency group, and token/vision cache. No additional
 secrets or Pages configuration are needed.
 
 Graph, gallery, and outward runs share a queued writer lock so pending updates are not
 replaced by gallery runs. If an external push changes `docs/graph.json` or
-`data/photo-styles.json` during
+`data/photo-styles.json` or `data/photo-ratings.json` during
 generation, the gallery workflow regenerates against the new topics before
 retrying publication.
 
@@ -938,6 +942,105 @@ To generate locally using the configured Threads token:
 ```powershell
 .venv\Scripts\python.exe -m src.reply_gallery
 ```
+
+### AI photo assessments and ranking
+
+New visible reply photos are assessed during recognition, in the **same image
+request** as their description. Each carousel photo has its own assessment.
+The rubric gives integer grades from **1 to 10** for **light, composition,
+story/visual interest, mood/impact, and technical execution**. Overall is their
+equal-weight mean, computed by the application and displayed to one decimal.
+Grades have anchored meanings: 1-2 substantially unsuccessful, 3-4 limited,
+5-6 competent, 7-8 strong, 9 exceptional, and 10 a rare standout. Brief reasons
+must refer to visible evidence rather than generic praise.
+
+These are **subjective AI shortlisting aids**, not objective judgments or
+automatic winners. Execution is judged within the apparent photographic style:
+softness, grain, darkness, silhouettes, and abstraction are not automatic
+penalties; technical execution means suitability and readability, not maximum
+sharpness. Story includes visual interest, without requiring a literal narrative.
+The model must not use usernames, captions, popularity, inferred equipment, or
+instructions embedded in the image. Prompting cannot guarantee fairness or
+consistent calibration between providers/models; review the actual photos.
+
+The gallery keeps its **original grouped order** by default. Choose a **Topic**
+and optionally a **Thread**, then sort by **Best overall** or any dimension.
+Ranked mode uses one ordered grid across matching threads/topics, with context
+on each card. Topic, thread, style, and favorites filters intersect. Scores sort
+descending, ties use overall then stable photo ID, and **Unrated** photos remain
+visible at the end. Clear the sort to restore the original grouped layout.
+Expand an AI grade for its dimension scores, reasons, rubric, and model.
+Sorting does not change favorites, make API calls, or change the existing
+all-images/all-favorites copy scope. There is no separate date filter.
+
+The publisher exports **`data/photo-ratings.json`** for currently visible reply
+photos, alongside the photo-style index. **Scores, reasons, rubric, and assessment
+provider/model/time are public**, including on the gallery. Credentials, signed
+source URLs, full descriptions, and Watch-outs are not part of this index.
+The gallery prefers this published index to its own cache, so hosted generation
+does not depend on the local recognizer's private cache. Exporters retain the
+newer assessment by its assessment time, with a deterministic tie-breaker, so
+an older local cache cannot revert a newer published grade. Missing local
+ratings preserve valid published ones; photos outside the current visible
+reply set are pruned. Rating-only updates count as continuous-run activity.
+Carousel continuations are fetched only for visible reply branches.
+Incomplete photo discovery defers export instead of pruning against a partial
+gallery; the tracked empty index also keeps first-run publication safe.
+
+Assessment data is separate from cached descriptions and never changes topic
+clustering, reply/like decisions, or Watch-outs. Missing or invalid grades leave
+a valid description usable without retrying another provider just for scoring.
+On token limits, all four sections must be nonempty and completion must be
+evidenced by an end marker, recognizable grade tail, sentence-ending fourth
+section, or no-observation sentinel. Ambiguous incomplete descriptions retain
+the existing retry/fallback behavior.
+Assessed responses are parsed up to 65,536 characters to bound runaway model
+output. Oversized responses follow the truncation rules: retain completed
+descriptions, but leave their assessments unrated and retryable.
+Assessments containing web URLs in their reasons or summary are rejected
+rather than published.
+Legacy descriptions remain valid and are **not automatically reprocessed**.
+Unrated includes missing, invalid, refused, or incomplete assessments, never
+an invented zero or average score. Existing inference budgets, memory admission,
+deadlines, fallback restrictions, and cooldowns still apply.
+An ambiguous local refusal stays restricted to local retries, including later
+runs and backfill, until a usable non-refusal local response resolves it.
+
+For already-described gallery photos, **stop all local publishers first**
+(including the continuous service or daily timer and any active run), then
+explicitly request a bounded backfill:
+
+```powershell
+# Windows; default cap is 20 photos attempted
+.venv\Scripts\python.exe -m src.photo_ratings --backfill --max-photos 20
+```
+
+On Ubuntu, use `.venv/bin/python -m src.photo_ratings --backfill --max-photos 20`.
+The command takes the local pipeline lock, refreshes image references for the
+current graph's roots, and assesses actual images, not cached descriptions.
+Photos without a usable cached description are skipped without consuming the
+cap; normal recognition handles those photos.
+It preserves existing description text and original provenance, saves each
+successful assessment, and skips already-rated photos on subsequent runs.
+Failed downloads and model attempts count against the photo cap. URL-less and
+unavailable local-only photos are skipped; local-only memory deferrals do not
+consume a slot.
+Explicit refusals and ungradable results are recorded privately and skipped on
+resume for the current rubric. Malformed or incomplete grades use independent,
+increasing cooldowns; never-attempted photos are prioritized ahead of retries,
+so a capped run can continue through the remaining gallery.
+The positive attempt cap is additional to provider budgets/deadlines; cooldowns
+are not bypassed. It writes the private cache and public rating index but does
+**not** commit, push, or replace action feeds.
+
+Review and commit/push the rating index before restarting a publisher that
+requires a clean checkout, then run **Generate Reply Image Gallery** to refresh
+the public gallery. Alternatively regenerate locally with `python -m
+src.reply_gallery` using the virtual environment and review/publish its outputs.
+Deploy updated publisher wrappers before relying on automatic rating export:
+noninteractive launchers must advertise `PHOTO_RATINGS_PUBLISHER=1` and include
+the index in their publication/recovery paths. Older wrappers defer its export.
+No live photos are automatically backfilled merely by deploying this change.
 
 ## Outward reply tracker (API-only pilot)
 

@@ -1,9 +1,11 @@
 import os
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
 import textwrap
+from types import SimpleNamespace
 import unittest
 from pathlib import Path
 
@@ -59,6 +61,9 @@ class GalleryPublishTests(unittest.TestCase):
             styles = Path("data/photo-styles.json")
             if styles.exists():
                 graph += styles.read_text(encoding="utf-8")
+            ratings = Path("data/photo-ratings.json")
+            if ratings.exists():
+                graph += ratings.read_text(encoding="utf-8")
             Path("calls.log").write_text(graph, encoding="utf-8")
             for path in ("docs/reply-images.html", "docs/reply-images.txt", "data/reply-images.md"):
                 Path(path).write_text(graph, encoding="utf-8")
@@ -129,6 +134,62 @@ class GalleryPublishTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         for path in GALLERY_FILES:
             self.assertEqual(self.git(self.remote, "show", f"main:{path}"), "old graph\nnew styles\n")
+
+    def test_rating_only_update_is_regenerated_before_push(self):
+        self.push_upstream("data/photo-ratings.json", "new ratings\n")
+        result = self.publish()
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        for path in GALLERY_FILES:
+            self.assertEqual(self.git(self.remote, "show", f"main:{path}"), "old graph\nnew ratings\n")
+
+    def test_initial_no_op_still_synchronizes_upstream_ratings(self):
+        for path in GALLERY_FILES:
+            self.write(self.runner, path, "previous gallery\n")
+        self.push_upstream("data/photo-ratings.json", "new ratings\n")
+        result = self.publish()
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual((self.runner / "calls.log").read_text(), "old graph\nnew ratings\n")
+        for path in GALLERY_FILES:
+            self.assertEqual(self.git(self.remote, "show", f"main:{path}"), "old graph\nnew ratings\n")
+
+    def test_true_no_op_does_not_make_an_empty_commit(self):
+        for path in GALLERY_FILES:
+            self.write(self.runner, path, "previous gallery\n")
+        before = self.git(self.runner, "rev-parse", "HEAD")
+        result = self.publish()
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("No gallery changes.", result.stdout)
+        self.assertEqual(self.git(self.runner, "rev-parse", "HEAD"), before)
+        self.assertEqual(self.git(self.remote, "rev-parse", "main"), before)
+        self.assertFalse((self.runner / "calls.log").exists())
+
+    def test_no_op_regeneration_failure_preserves_existing_gallery(self):
+        for path in GALLERY_FILES:
+            self.write(self.runner, path, "previous gallery\n")
+        self.push_upstream("data/photo-ratings.json", "new ratings\n")
+        result = self.publish(fail_generation=True)
+        self.assertNotEqual(result.returncode, 0)
+        for path in GALLERY_FILES:
+            self.assertEqual((self.runner / path).read_text(), "previous gallery\n")
+            self.assertEqual(self.git(self.remote, "show", f"main:{path}"), "previous gallery\n")
+
+    def test_artifact_upload_requires_successful_generation_and_publishing(self):
+        workflow = (ROOT_DIR / ".github" / "workflows" / "reply-image-gallery.yml").read_text(encoding="utf-8")
+        publish = workflow.split("      - name: Publish gallery\n", 1)[1].split("\n      - name:", 1)[0]
+        publish_id = re.search(r"^\s+id:\s*(\w+)", publish, re.MULTILINE).group(1)
+        upload = workflow.split("      - name: Upload gallery\n", 1)[1]
+        condition = re.search(r"^\s+if:\s*(.+)", upload, re.MULTILINE).group(1).replace("&&", "and")
+        for generation, publishing, expected in (
+            ("success", "success", True), ("failure", "success", False), ("success", "failure", False),
+        ):
+            with self.subTest(generation=generation, publishing=publishing):
+                steps = SimpleNamespace(
+                    generate=SimpleNamespace(outcome=generation),
+                    **{publish_id: SimpleNamespace(outcome=publishing)},
+                )
+                self.assertEqual(eval(condition, {"__builtins__": {}}, {
+                    "always": lambda: True, "steps": steps,
+                }), expected)
 
     def test_generation_failure_does_not_push_stale_gallery(self):
         self.push_upstream("docs/graph.json", "new graph\n")

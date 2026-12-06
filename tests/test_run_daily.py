@@ -93,7 +93,7 @@ class LinuxRunnerTests(unittest.TestCase):
         for path in (
             "data/needs-reply.md", "data/needs-like.md", "data/actions.md",
             "data/topics.md", "data/threads/.gitkeep", "data/history/.gitkeep",
-            "docs/graph.json", "data/photo-styles.json",
+            "docs/graph.json", "data/photo-styles.json", "data/photo-ratings.json",
         ):
             self.write(path, "")
         self.git("add", ".")
@@ -137,6 +137,10 @@ if [[ -n "${TEST_CHANGE:-}" && "$stage" != graph ]]; then
 fi
 if [[ -n "${TEST_STYLES:-}" && "$stage" != graph ]]; then
   printf '%s' "$TEST_STYLES" > data/photo-styles.json
+fi
+if [[ -n "${TEST_RATINGS:-}" && "$stage" != graph ]]; then
+  [[ "${PHOTO_RATINGS_PUBLISHER:-}" == 1 ]] || exit 44
+  printf '%s' "$TEST_RATINGS" > data/photo-ratings.json
 fi
 """)
 
@@ -229,6 +233,13 @@ fi
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         changed = self.git("diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD").stdout.splitlines()
         self.assertEqual(changed, ["data/photo-styles.json"])
+        self.assertEqual(self.git("rev-parse", "origin/main").stdout.strip(), self.head())
+
+    def test_rating_only_change_is_published_without_the_private_cache(self):
+        result = self.run_script("--publish", TEST_RATINGS='{"version":1,"ratings":{}}')
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        changed = self.git("diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD").stdout.splitlines()
+        self.assertEqual(changed, ["data/photo-ratings.json"])
         self.assertEqual(self.git("rev-parse", "origin/main").stdout.strip(), self.head())
 
     @unittest.skipUnless(os.name == "nt" and (shutil.which("pwsh") or shutil.which("powershell")),

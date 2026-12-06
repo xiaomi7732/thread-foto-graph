@@ -87,6 +87,16 @@ class CycleContractTests(unittest.TestCase):
             styles.write_text('{"version":1,"styles":{"photo":"Macro"}}')
             self.assertNotEqual(continuous.live_hashes(root), before)
 
+    def test_rating_only_updates_are_live_activity(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "data").mkdir()
+            ratings = root / "data" / "photo-ratings.json"
+            ratings.write_text('{"version":1,"ratings":{}}')
+            before = continuous.live_hashes(root)
+            ratings.write_text('{"version":1,"ratings":{"photo":"updated assessment"}}')
+            self.assertNotEqual(continuous.live_hashes(root), before)
+
     @patch.dict(os.environ, {"CONTINUOUS_CYCLE_ID": "test"})
     def test_collection_and_refresh_classification_and_schema_validation(self):
         with patch.object(threads_auth, "get_valid_access_token", return_value="private"):

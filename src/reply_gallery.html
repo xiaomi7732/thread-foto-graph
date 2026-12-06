@@ -18,6 +18,11 @@
     .styles-toolbar { margin: 16px 0; }
     .styles-toolbar label { display: inline-block; margin: 4px 12px 4px 0; }
     .photo-style { color: #555; font-size: 0.9em; }
+    .photo-rating { margin: 8px 0; font-size: 0.9em; }
+    .photo-rating summary { cursor: pointer; font-weight: bold; }
+    .photo-rating ul { padding-left: 20px; }
+    .ranking-context { display: none; font-size: 0.85em; }
+    #ranked-grid .ranking-context { display: block; }
     .thumbnail { display: flex; align-items: center; justify-content: center; height: 180px; background: #f4f4f4; }
     .thumbnail img { max-width: 100%; max-height: 180px; object-fit: contain; }
     .caption { max-height: 5em; overflow: auto; white-space: pre-wrap; }
@@ -31,12 +36,34 @@
   <p>{{NOTE}}</p>
   <p>Click a thumbnail to open that image; use Reply to open its conversation. Markdown copies include linked thumbnails, not image files. Image links can expire; rerun the gallery action to refresh them. If an image URL is missing, copies use its reply link instead.</p>
   <p>
-    <label for="topic-filter">Topic</label>
-    <select id="topic-filter">
+    <label for="group-filter">Topic</label>
+    <select id="group-filter">
       <option value="">All topics</option>
+      {{GROUP_OPTIONS}}
+    </select>
+    <label for="topic-filter">Thread</label>
+    <select id="topic-filter">
+      <option value="">All threads</option>
       {{TOPIC_OPTIONS}}
     </select>
+    <label for="sort-order">Sort</label>
+    <select id="sort-order">
+      <option value="">Original grouped order</option>
+      <option value="overall">Best overall</option>
+      <option value="light">Best light</option>
+      <option value="composition">Best composition</option>
+      <option value="story">Best story / visual interest</option>
+      <option value="mood">Best mood / impact</option>
+      <option value="technique">Best technical execution</option>
+    </select>
   </p>
+  <p>AI assessments are subjective shortlist aids, not objective judgments. Overall is the
+    equal-weight mean of five 1&ndash;10 grades; expand a grade for visual evidence.
+    5&ndash;6 is competent, 7&ndash;8 strong, 9 exceptional, and 10 a rare standout.
+    Execution is judged within photographic style: softness, grain, or darkness are not
+    automatic penalties. Models can disagree or be wrong. Compare the actual images.
+    Sorting ranks across all matching threads/topics; unrated photos stay last.
+    Filters intersect, and all copy buttons keep their existing all-images/all-favorites scope.</p>
   <fieldset class="styles-toolbar">
     <legend>Photo styles</legend>
     {{STYLE_FILTERS}}
@@ -55,7 +82,8 @@
   <p id="status" role="status" aria-live="polite"></p>
   <textarea id="manual-copy" aria-label="Copy manually" hidden readonly></textarea>
   <p id="no-favorites" hidden>No favorites in this gallery. Choose Show all images to start picking.</p>
-  <p id="no-style-matches" hidden>No images match the selected photo styles in the selected topic. Choose Show all styles or All topics to clear the filters.</p>
+  <p id="no-style-matches" hidden>No images match the selected topic, thread, or photo styles. Clear the filters to see more photos.</p>
+  <section id="ranked-photos" hidden aria-label="Ranked photos"><h2>Ranked photos</h2><div id="ranked-grid" class="grid"></div></section>
   <main>{{CONTENT}}</main>
   <script>
     const storageKey = 'thread-foto-graph:reply-image-favorites:v1';
@@ -63,7 +91,15 @@
     const pendingFavoriteChanges = [];
     const cards = [...document.querySelectorAll('article[data-reply-url]')];
     const topics = [...document.querySelectorAll('.gallery-topic')];
+    const threads = [...document.querySelectorAll('.gallery-thread')];
+    const homes = new Map(cards.map(card => [card, {
+      grid: card.parentElement, thread: card.closest('.gallery-thread'),
+    }]));
     const topicFilter = document.getElementById('topic-filter');
+    const groupFilter = document.getElementById('group-filter');
+    const sortOrder = document.getElementById('sort-order');
+    const rankedPhotos = document.getElementById('ranked-photos');
+    const rankedGrid = document.getElementById('ranked-grid');
     const styleFilters = [...document.querySelectorAll('.style-filter')];
     const clearStyles = document.getElementById('clear-styles');
     const favoriteView = document.getElementById('favorite-view');
@@ -75,6 +111,28 @@
     let storageError = false;
     let favoritesOnly = false;
     let savingFavorites = false;
+    let appliedOrder = '';
+
+    function ratingScore(card, dimension) {
+      const raw = card.dataset['rating' + dimension[0].toUpperCase() + dimension.slice(1)];
+      const score = raw === undefined || raw === '' ? NaN : Number(raw);
+      return Number.isFinite(score) && score >= 1 && score <= 10 ? score : -1;
+    }
+
+    function applyOrder() {
+      const ranking = sortOrder.value !== '';
+      rankedPhotos.hidden = !ranking;
+      if (appliedOrder === sortOrder.value) return ranking;
+      appliedOrder = sortOrder.value;
+      const ordered = [...cards];
+      if (ranking) {
+        ordered.sort((a, b) => ratingScore(b, sortOrder.value) - ratingScore(a, sortOrder.value) ||
+          ratingScore(b, 'overall') - ratingScore(a, 'overall') ||
+          (a.dataset.photoId < b.dataset.photoId ? -1 : a.dataset.photoId > b.dataset.photoId ? 1 : 0));
+      }
+      ordered.forEach(card => (ranking ? rankedGrid : homes.get(card).grid).appendChild(card));
+      return ranking;
+    }
 
     function readSavedFavorites() {
       const raw = window.localStorage.getItem(storageKey);
@@ -157,12 +215,15 @@
     function updateFavorites() {
       const selectedStyles = new Set(styleFilters.filter(input => input.checked).map(input => input.value));
       const selectedTopic = topicFilter.value;
+      const selectedGroup = groupFilter.value;
       const filtering = favoritesOnly || selectedStyles.size > 0;
       const selectedCards = cards.filter(card => favorites.has(card.dataset.photoId));
       cards.forEach(card => {
         const selected = favorites.has(card.dataset.photoId);
         card.classList.toggle('favorite', selected);
-        card.hidden = (selectedTopic !== '' && card.closest('.gallery-thread').dataset.threadId !== selectedTopic) ||
+        const thread = homes.get(card).thread;
+        card.hidden = (selectedTopic !== '' && thread.dataset.threadId !== selectedTopic) ||
+          (selectedGroup !== '' && thread.dataset.topicId !== selectedGroup) ||
           (favoritesOnly && !selected) ||
           (selectedStyles.size > 0 && !selectedStyles.has(card.dataset.photoStyle || 'unknown'));
         const button = card.querySelector('.favorite-toggle');
@@ -170,13 +231,15 @@
         button.textContent = selected ? 'Favorited' : 'Favorite';
         button.setAttribute('aria-disabled', String(savingFavorites));
       });
-      document.querySelectorAll('.gallery-thread').forEach(thread => {
+      const ranking = applyOrder();
+      threads.forEach(thread => {
         thread.hidden = (selectedTopic !== '' && thread.dataset.threadId !== selectedTopic) ||
-          (filtering && ![...thread.querySelectorAll('article')].some(card => !card.hidden));
+          (selectedGroup !== '' && thread.dataset.topicId !== selectedGroup) ||
+          (filtering && !cards.some(card => homes.get(card).thread === thread && !card.hidden));
       });
       topics.forEach(topic => {
-        topic.hidden = (selectedTopic !== '' || filtering) &&
-          ![...topic.querySelectorAll('.gallery-thread')].some(thread => !thread.hidden);
+        topic.hidden = ranking || ((selectedTopic !== '' || selectedGroup !== '' || filtering) &&
+          ![...topic.querySelectorAll('.gallery-thread')].some(thread => !thread.hidden));
       });
       document.getElementById('favorite-count').textContent =
         `${selectedCards.length} favorite${selectedCards.length === 1 ? '' : 's'}` +
@@ -185,11 +248,11 @@
       document.getElementById('visible-count').textContent = `${visibleCount} of ${cards.length} images shown`;
       clearStyles.disabled = selectedStyles.size === 0;
       document.getElementById('no-style-matches').hidden =
-        favoritesOnly || selectedStyles.size === 0 || visibleCount > 0;
+        favoritesOnly || (selectedStyles.size === 0 && selectedGroup === '' && selectedTopic === '' && !ranking) || visibleCount > 0;
       const noFavorites = document.getElementById('no-favorites');
       noFavorites.hidden = !favoritesOnly || visibleCount > 0;
       noFavorites.textContent = selectedCards.length > 0
-        ? 'No favorites match the selected topic or photo styles. Choose All topics and Show all styles to see your picks.'
+        ? 'No favorites match the selected topic, thread, or photo styles. Clear the filters to see your picks.'
         : 'No favorites in this gallery. Choose Show all images to start picking.';
       favoriteView.setAttribute('aria-pressed', String(favoritesOnly));
       favoriteView.textContent = favoritesOnly ? 'Show all images' : 'Show favorites';
@@ -257,7 +320,7 @@
       }
     });
     document.addEventListener('change', event => {
-      if (event.target !== topicFilter && !styleFilters.includes(event.target)) return;
+      if (![topicFilter, groupFilter, sortOrder].includes(event.target) && !styleFilters.includes(event.target)) return;
       clearCopyState();
       updateFavorites();
     });

@@ -1,4 +1,5 @@
 import json
+import re
 import tempfile
 import unittest
 from html import escape
@@ -86,6 +87,83 @@ class ReplyGalleryTests(unittest.TestCase):
             html,
         )
         self.assertIn(f'href="{self.photo["permalink"]}"', markdown)
+
+    def test_overlapping_carousel_pages_keep_one_card_and_copy_link_per_photo(self):
+        one = {"id": "one", "media_type": "IMAGE", "media_url": "https://example.com/one"}
+        two = {"id": "two", "media_type": "IMAGE", "media_url": "https://example.com/two"}
+        video = {"id": "video", "media_type": "VIDEO"}
+        album = {"id": "album", "media_type": "CAROUSEL_ALBUM", "children": {
+            "data": [one, video], "paging": {"next": reply_gallery.threads_client.BASE_URL + "/children"},
+        }}
+        with patch.object(reply_gallery.threads_client, "get_conversation", return_value=[album]), \
+             patch.object(reply_gallery.threads_client, "_get", return_value={"data": [one, video, two]}):
+            threads = reply_gallery.collect_gallery({"nodes": [self.node]})
+        self.assertEqual([photo["id"] for photo in threads[0]["photos"]], ["one", "two"])
+        self.assertEqual([photo["number"] for photo in threads[0]["photos"]], [1, 2])
+        html, _ = reply_gallery.render_gallery(threads, "now")
+        self.assertEqual(html.count("data-photo-id="), 2)
+        self.assertIn(
+            'data-copy="https://example.com/one\nhttps://example.com/two" data-kind="all-links"',
+            html,
+        )
+
+    def test_incomplete_carousel_preserves_all_existing_gallery_outputs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            paths = [root / "docs" / "reply-images.html", root / "docs" / "reply-images.txt",
+                     root / "data" / "reply-images.md"]
+            for path in paths:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(b"previous complete gallery")
+            (root / "docs" / "graph.json").write_text(json.dumps({"nodes": [self.node]}), encoding="utf-8")
+            album = {"id": "album", "media_type": "CAROUSEL_ALBUM", "children": {
+                "data": [self.photo], "paging": {"next": False},
+            }}
+            with patch.object(reply_gallery, "ROOT_DIR", root), \
+                 patch.object(reply_gallery.config, "require"), \
+                 patch.object(reply_gallery, "load_cache", return_value={}), \
+                 patch.object(reply_gallery, "load_styles", return_value={}), \
+                 patch.object(reply_gallery.photo_ratings, "load_ratings", return_value={}), \
+                 patch.object(reply_gallery.threads_client, "get_conversation", return_value=[album]):
+                with self.assertRaisesRegex(ValueError, "Incomplete photo discovery"):
+                    reply_gallery.main()
+            self.assertTrue(all(path.read_bytes() == b"previous complete gallery" for path in paths))
+
+    def test_hidden_incomplete_carousel_does_not_block_gallery(self):
+        threads = self.collect([
+            {"id": "hidden", "media_type": "CAROUSEL_ALBUM", "hide_status": "HIDDEN", "children": {}},
+            {**self.photo, "id": "hidden-child", "replied_to": {"id": "hidden"}},
+            self.photo,
+        ])
+        self.assertEqual([photo["id"] for photo in threads[0]["photos"]], ["photo"])
+
+    def test_cursor_cycle_preserves_all_existing_gallery_outputs(self):
+        client = reply_gallery.threads_client
+        cursor = client.BASE_URL + "/album/children?after=one"
+        album = {"id": "album", "media_type": "CAROUSEL_ALBUM", "children": {
+            "data": [self.photo], "paging": {"next": cursor},
+        }}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            paths = [root / "docs" / "reply-images.html", root / "docs" / "reply-images.txt",
+                     root / "data" / "reply-images.md"]
+            for path in paths:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(b"previous complete gallery")
+            (root / "docs" / "graph.json").write_text(json.dumps({"nodes": [self.node]}), encoding="utf-8")
+            with patch.object(reply_gallery, "ROOT_DIR", root), \
+                 patch.object(reply_gallery.config, "require"), \
+                 patch.object(reply_gallery, "load_cache", return_value={}), \
+                 patch.object(reply_gallery, "load_styles", return_value={}), \
+                 patch.object(reply_gallery.photo_ratings, "load_ratings", return_value={}), \
+                 patch.object(client, "_get", side_effect=[
+                     {"data": [album]}, {"data": [self.photo], "paging": {"next": cursor}},
+                     AssertionError("Repeated request"),
+                 ]) as get:
+                with self.assertRaises(client.continuous.CycleFailure):
+                    reply_gallery.main()
+            self.assertEqual(get.call_count, 2)
+            self.assertTrue(all(path.read_bytes() == b"previous complete gallery" for path in paths))
 
     def test_cached_styles_support_legacy_and_structured_entries_without_inference(self):
         for entry in (
@@ -256,7 +334,8 @@ class ReplyGalleryTests(unittest.TestCase):
             {**threads[0], "id": "different-topic", "group": 7, "photos": []},
         ])
         html, _ = reply_gallery.render_gallery(threads, "now")
-        self.assertIn('<label for="topic-filter">Topic</label>', html)
+        self.assertIn('<label for="topic-filter">Thread</label>', html)
+        self.assertIn('<label for="group-filter">Topic</label>', html)
         self.assertIn('<option value="">All topics</option>', html)
         self.assertEqual(html.count('<optgroup label="Nature &amp; &quot;&lt;trees&gt;&quot;">'), 2)
         self.assertIn('<option value="root" title="Show your photos">Show your photos</option>', html)
@@ -356,6 +435,12 @@ class ReplyGalleryTests(unittest.TestCase):
             ):
                 self.assertEqual(reply_gallery.main(), 0)
             self.assertTrue((root / "docs" / "reply-images.html").is_file())
+            template = (Path(reply_gallery.__file__).with_name("reply_gallery.html")).read_text(encoding="utf-8")
+            published = (root / "docs" / "reply-images.html").read_text(encoding="utf-8")
+            self.assertEqual(
+                re.search(r"<script>([\s\S]*?)</script>", template).group(1),
+                re.search(r"<script>([\s\S]*?)</script>", published).group(1),
+            )
             self.assertIn('data-photo-style="landscape"', (
                 root / "docs" / "reply-images.html"
             ).read_text(encoding="utf-8"))

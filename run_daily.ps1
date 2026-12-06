@@ -7,14 +7,15 @@ $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
 $env:PHOTO_STYLES_PUBLISHER = "1"
+$env:PHOTO_RATINGS_PUBLISHER = "1"
 $env:PIPELINE_RUN_ID = [guid]::NewGuid().ToString()
 $env:GIT_TERMINAL_PROMPT = "0"
 
 function Publish-Outputs {
-    git add data/needs-reply.md data/needs-like.md data/actions.md data/topics.md data/threads data/history data/photo-styles.json docs/graph.json
+    git add data/needs-reply.md data/needs-like.md data/actions.md data/topics.md data/threads data/history data/photo-styles.json data/photo-ratings.json docs/graph.json
     if ($LASTEXITCODE -ne 0) { throw "Could not stage generated output." }
     $generated = @("data/needs-reply.md", "data/needs-like.md", "data/actions.md",
-        "data/topics.md", "data/threads/", "data/history/", "data/photo-styles.json", "docs/graph.json")
+        "data/topics.md", "data/threads/", "data/history/", "data/photo-styles.json", "data/photo-ratings.json", "docs/graph.json")
     $staged = @(git diff --cached --name-only)
     if ($LASTEXITCODE -ne 0) { throw "Could not inspect staged paths." }
     foreach ($path in $staged) {
