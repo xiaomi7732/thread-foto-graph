@@ -165,7 +165,10 @@ def run(stage: str = "all") -> int:
             threads = threads_client.collect_threads_with_replies(
                 config.LOOKBACK_DAYS, config.MAX_ROOT_THREADS
             )
-        state.assessment_media_ids = set(photo_ratings.eligible_photos(threads))
+        state.description_media_ids = set(photo_ratings.eligible_photos(threads))
+        state.assessment_media_ids = state.description_media_ids - {
+            media_id for media_id, rating in previous_ratings.items() if photo_ratings.validate(rating)
+        }
         if mode:
             continuous.canonical_threads(threads)
         print(f"Found {len(threads)} root thread(s).", flush=True)

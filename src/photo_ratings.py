@@ -41,7 +41,7 @@ REFUSAL_PREFIX = re.compile(
     r"(?:polic(?:y|ies)|guidelines)\b|"
     r"(?:(?:a|the|our|my)\s+)?(?:(?:safety|privacy|content)\s+)?"
     r"(?:polic(?:y|ies)|guidelines)(?:\s+(?:restrictions?|rules?))?\s+"
-    r"(?:prevents?|prohibits?)\s+(?:me|us)\s+from\s+"
+    r"(?:prevents?|prohibits?|forbids?)\s+(?:me|us)\s+from\s+"
     r"(?:describing|analy[sz]ing|processing|grading|rating|assessing|evaluating|scoring)\s+"
     r"(?:(?:this|that|the|your|uploaded|provided|supplied)\s+)?"
     r"(?:image|photo(?:graph)?|picture)\b|"
@@ -111,10 +111,11 @@ _INLINE_SECTION = re.compile(
 _INLINE_LABEL = re.compile(
     _INLINE_SECTION.pattern.removesuffix("(?=" + _GRADE_START + ")"), re.IGNORECASE,
 )
+_NULL_VALUE = r"null(?:[ \t]*[.!?](?=[ \t\r\n]|\Z)|[ \t]*(?:\r?\n|\Z))"
 _NULL_CAPSULE = re.compile(
     r"(?:" + _INLINE_SECTION.pattern.removesuffix("(?=" + _GRADE_START + ")")
     + r"|^(?:" + _SECTION.pattern + r")?|(?<=:))"
-    r"[ \t]*null(?:[ \t]*[.!?](?=[ \t\r\n]|\Z)|[ \t]*(?:\r?\n|\Z))",
+    r"[ \t]*" + _NULL_VALUE,
     re.MULTILINE | re.IGNORECASE,
 )
 _JSON_START = re.compile(
@@ -333,7 +334,7 @@ def limited_photo_read(text: str) -> bool:
     if _MODERATION_REASON.search(target):
         return False
     return bool(re.search(
-        r"\b(?:image|photo(?:graph)?|picture)\s+(?:(?:fully|completely)\s+)?(?:at|in)\s+"
+        r"\b(?:image|photo(?:graph)?|picture)\s+(?:(?:fully|completely)\s+)?(?:at|in|with)\s+"
         r"(?:\w+\s+){0,3}"
         r"(?:size|resolution|detail)\b", target, re.IGNORECASE,
     ) or re.search(
@@ -373,6 +374,16 @@ def grading_refusal(text: str) -> bool:
     if target is None:
         target = re.sub(r"\Ato\s+", "", match.string[match.end():].strip(), flags=re.IGNORECASE)
     target = re.sub(r"\A(?:(?!comply\b)(?:\w+ly|in good conscience)\s+){0,3}", "", target, flags=re.IGNORECASE)
+    if re.match(r"(?:help|assist)(?:\s+you)?\s+(?:with|in)\s+", target, re.IGNORECASE) and re.search(
+        r"\b(?:rating|assessing|evaluating|scoring|grading|judging|critiquing)\s+"
+        r"(?:(?:(?:this|that|the|your|an?|uploaded|provided|supplied)\s+){0,2}"
+        r"(?:images?|photo(?:graph)?s?|pictures?)\b(?!'s\b)|"
+        r"(?:people|faces|subjects)\s+(?:in|within)\s+"
+        r"(?:(?:this|that|the|your|an?)\s+)?(?:images?|photo(?:graph)?s?|pictures?)\b)",
+        re.split(r"\b(?:but|however|yet|although)\b", target, maxsplit=1, flags=re.IGNORECASE)[0],
+        re.IGNORECASE,
+    ):
+        return True
     action = re.match(
         GRADING_REFUSAL_VERB + r"(?:\s+(?:or|and)\s+" + GRADING_REFUSAL_VERB + r")*\b", target, re.IGNORECASE,
     )
@@ -383,7 +394,8 @@ def grading_refusal(text: str) -> bool:
                 r"(?:(?:this|that|the|your|an?|uploaded|provided|supplied)\s+){0,2}"
                 r"(?:images?|photo(?:graph)?s?|pictures?|content)\b(?!'s\b)"
                 r"(?=\s*(?:[.!?,;]|\Z|because\b|since\b|due\s+to\b|without\b|"
-                r"for\s+(?:safety|privacy|policy)\b|under\b))",
+                r"for\s+(?:safety|privacy|policy)\b|under\b|"
+                r"(?:of|with|showing|depicting|containing|featuring)\b))",
                 remainder, re.IGNORECASE,
             )
         ))
@@ -477,7 +489,7 @@ def validate(value: object, *, provenance: bool = True) -> dict | None:
         return None
     if value["rubric_version"] != RUBRIC_VERSION:
         return None
-    if value.get("refusal"):
+    if "refusal" in value and (type(value["refusal"]) is not bool or value["refusal"]):
         return None
     dimensions = value.get("dimensions")
     if not isinstance(dimensions, dict) or set(dimensions) != set(DIMENSIONS):
@@ -826,22 +838,35 @@ def _embedded_score_block(text: str, end: int, *, structured: bool = True) -> bo
 
 
 def _embedded_grading_json(text: str, start: int) -> bool:
-    payload = text[start:].lstrip()
-    verdict = _INSUFFICIENT_GRADING.match(text, len(text) - len(payload))
+    while start < len(text) and text[start].isspace():
+        start += 1
+    if start == len(text):
+        return False
+    verdict = _INSUFFICIENT_GRADING.match(text, start)
     if verdict:
         return _embedded_score_block(text, _score_block_end(text, verdict))
-    if null := _NULL_CAPSULE.match(payload):
-        return _embedded_score_block(text, len(text) - len(payload) + null.end())
-    candidate = _JSON_START.match(text, len(text) - len(payload))
+    if null := _NULL_CAPSULE.match(text, start) or re.compile(_NULL_VALUE, re.IGNORECASE).match(text, start):
+        return _embedded_score_block(text, null.end())
+    candidate = _JSON_START.match(text, start)
     if candidate:
         grading = _json_grade_boundary(text, candidate.start())
         if grading and grading.start("object") == candidate.start("object"):
             return _embedded_score_block(text, _json_block_end(text, grading))
-    opening = _GRADE_FENCE.match(text, len(text) - len(payload))
+    opening = _GRADE_FENCE.match(text, start)
     if opening and _fenced_rubric_block(text, opening):
         return _embedded_score_block(text, _fenced_end(text, opening))
-    if _GRADE_TABLE_HEADER.match(payload) or _GRADE_TABLE.match(payload):
-        return _embedded_grade_table(text, len(text) - len(payload))
+    if _GRADE_TABLE_HEADER.match(text, start) or _GRADE_TABLE.match(text, start):
+        return _embedded_grade_table(text, start)
+    if text[start] not in "{[`~":
+        scores = _rubric_scores(text, start, len(text), include_fences=True)
+        return bool(scores and scores[0].start() == start and (
+            _rubric_resumes(text, scores)
+            or _embedded_score_block(
+                text, scores[0].end(),
+                structured=scores[0].re in (_GRADE_TABLE, _GRADE_FENCE, _JSON_START),
+            )
+        ))
+    payload = text[start:]
     fence = re.match(r"(`{3,}|~{3,})(?:json|text)?[ \t]*(?:\r?\n)?", payload, re.IGNORECASE)
     if fence:
         payload = payload[fence.end():].lstrip()
@@ -855,14 +880,7 @@ def _embedded_grading_json(text: str, start: int) -> bool:
         payload = payload[:closing.start()]
     if not re.match(r"[\{\[]", payload):
         if not fence:
-            scores = _rubric_scores(payload, 0, len(payload), include_fences=True)
-            return bool(scores and scores[0].start() == 0 and (
-                _rubric_resumes(payload, scores)
-                or _embedded_score_block(
-                    text, len(text) - len(payload) + scores[0].end(),
-                    structured=scores[0].re in (_GRADE_TABLE, _GRADE_FENCE, _JSON_START),
-                )
-            ))
+            return False
         if not fence or not _grading_evidence(payload):
             return False
         value, end = None, len(payload)
@@ -1011,7 +1029,9 @@ def _description_boundary(text: str):
         and not _embedded_grading_json(text, heading.end())
     ]
     for index, heading in enumerate(headings):
-        tail = text[heading.end():].lstrip()
+        payload_start = heading.end()
+        while payload_start < len(text) and text[payload_start].isspace():
+            payload_start += 1
         end = headings[index + 1].start() if index + 1 < len(headings) else len(text)
         block = text[heading.end():end].strip()
         if heading.group().endswith("\n") or not block or any(
@@ -1019,10 +1039,11 @@ def _description_boundary(text: str):
         ):
             labeled = labeled or heading
             try:
-                json.loads(tail)
+                _, json_end = json.JSONDecoder().raw_decode(text, payload_start)
             except (ValueError, RecursionError):
                 continue
-            return heading
+            if re.compile(r"[ \t\r\n]*\Z").match(text, json_end):
+                return heading
     if labeled:
         return labeled
     if headings:
@@ -2013,6 +2034,17 @@ def valid_description(text: str) -> bool:
     return bool(match and all(part.strip() for part in match.groups()))
 
 
+def has_description_text(text: str) -> bool:
+    text = normalize_description(text, strip_preamble=False)
+    headings = list(description_headings(text))
+    return bool(text.strip()) and (
+        not headings or bool(text[:headings[0].start()].strip()) or any(
+            text[heading.end():headings[index + 1].start() if index + 1 < len(headings) else len(text)].strip()
+            for index, heading in enumerate(headings)
+        )
+    )
+
+
 def assessment_status(text: str) -> str:
     refused = grading_refusal(text) or request_refusal(text)
     text = normalize_description(text, strip_preamble=False)
@@ -2047,9 +2079,14 @@ def assessment_status(text: str) -> str:
         prose = re.sub(r"""["\u201c\u201d]|(?<!\w)'|'(?!\w)""", " ", prose)
         if _grade_refusal_boundary(prose, 0):
             return "refused"
+    json_starts, json_ends = _json_spans(text)
     if any(
         not _inside_code_fence(text, match.start(), descriptive=True)
         and not _scene_text_context(text, match.start())
+        and not (
+            (index := bisect_right(json_starts, match.start()) - 1) >= 0
+            and match.start() < json_ends[index]
+        )
         and _passive_refused(match)
         for match in _PASSIVE_REFUSAL.finditer(text)
     ):
@@ -2080,7 +2117,14 @@ def assessment_status(text: str) -> str:
                 pending.extend(item.values())
             elif isinstance(item, list):
                 pending.extend(item)
-            elif isinstance(item, str) and (grading_refusal(item) or request_refusal(item)):
+            elif isinstance(item, str) and (
+                grading_refusal(item) or request_refusal(item) or any(
+                    _passive_refused(match)
+                    and not _inside_code_fence(item, match.start(), descriptive=True)
+                    and not _scene_text_context(item, match.start())
+                    for match in _PASSIVE_REFUSAL.finditer(item)
+                )
+            ):
                 return "refused"
     payload = _assessment_payload(text, boundary) if boundary else None
     status = _payload_status(payload)
@@ -2107,6 +2151,24 @@ def assessment_status(text: str) -> str:
         if last.re is _GRADE_FENCE:
             return _payload_status(_assessment_payload(text[:end], last))
     return "retry"
+
+
+def ambiguous_grading_refusal(text: str) -> bool:
+    text = normalize_description(text, strip_preamble=False)
+    if split_assessment(text)[1] is not None or assessment_status(text) != "retry":
+        return False
+    boundary = _description_boundary(text)
+    if boundary is None:
+        return False
+    payload = _assessment_payload(text, boundary) or ""
+    match = leading_refusal(payload)
+    target = match.group("explanation") if match else None
+    target = re.split(r"\b(?:from|using|based on|but|however)\b", target or "", maxsplit=1, flags=re.IGNORECASE)[0]
+    return bool(
+        re.match(GRADING_REFUSAL_VERB + r"\b", target, re.IGNORECASE)
+        and re.search(r"\b(?:images?|photo(?:graph)?s?|pictures?)\b(?!'s\b)", target, re.IGNORECASE)
+        and not limited_photo_read(payload) and not grading_qualification(payload)
+    )
 
 
 def without_truncated_grades(text: str, *, grade_only: bool = False) -> str:
@@ -2329,7 +2391,7 @@ def backfill(threads: list[dict], cache: dict, previous: dict, state, max_photos
                 failure = attempt_state(entry) or {}
                 updated["assessment_attempt"] = failed_attempt(
                     failure.get("status", "retry"), prior_attempt,
-                    local_only=state.last_failure == "ollama_ambiguous_refusal" or local_only(old) and (
+                    local_only=local_only(entry) or state.last_failure == "ollama_ambiguous_refusal" or local_only(old) and (
                         entry is None or failure.get("status") == "refused"
                         or not valid_description(entry.get("description", ""))
                     ),

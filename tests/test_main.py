@@ -1,14 +1,58 @@
 import copy
+import json
 import os
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from src import main, continuous, topic_graph
 from src.vision_retry import VisionRetry
+
+
+class PublishedRatingRecognitionTests(unittest.TestCase):
+    def test_missing_description_does_not_regrade_a_published_photo(self):
+        from src import photo_ratings, vision
+        from tests.test_photo_ratings import DESCRIPTION, assessment, photo
+
+        for published, cached in ((True, False), (True, True), (False, False)):
+            with self.subTest(published=published, cached=cached):
+                old = photo_ratings.validate(assessment(**{key: 5 for key in photo_ratings.DIMENSIONS}))
+                old["assessed_at"] = "2000-01-01T00:00:00Z"
+                previous = {"photo": old} if published else {}
+                store = {"photo": DESCRIPTION} if cached else {}
+                response = Mock(status_code=200)
+                response.json.return_value = {"candidates": [{
+                    "finishReason": "STOP", "content": {"parts": [{"text":
+                        DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + json.dumps(
+                            assessment(**{key: 9 for key in photo_ratings.DIMENSIONS}),
+                        )
+                    }]},
+                }]}
+                threads = [{"id": "root", "media_type": "TEXT_POST", "replies": [photo()]}]
+                with patch.object(main.config, "require"), patch.object(main.config, "validate_vision"), \
+                     patch.object(main.continuous, "enabled", return_value=False), \
+                     patch.multiple(main.config, VISION_PROVIDER="gemini", MAX_ITERATIONS=1,
+                                    MAX_VISION_REQUESTS_PER_RUN=1, GEMINI_API_KEY="offline-test-key"), \
+                     patch.object(main, "load_cache", return_value=store), patch.object(main, "save_cache"), \
+                     patch.object(main.photo_styles, "load_styles", return_value={}), \
+                     patch.object(main.photo_ratings, "load_ratings", return_value=previous), \
+                     patch.object(main.threads_client, "collect_threads_with_replies", return_value=threads), \
+                     patch.object(main, "render_outputs", side_effect=lambda items, saved, styles, old:
+                                  photo_ratings.write_ratings(items, saved, old)), \
+                     patch.object(continuous, "atomic_json") as write, \
+                     patch.object(vision, "fetch_image", return_value=("image/jpeg", "encoded")), \
+                     patch.object(vision.time, "sleep"), \
+                     patch.object(vision.requests, "post", return_value=response) as post:
+                    self.assertEqual(main.run(), 0)
+                self.assertEqual(post.call_count, 0 if cached else 1)
+                if not cached:
+                    self.assertEqual("Assessment:" in json.dumps(post.call_args.kwargs["json"]), not published)
+                    self.assertEqual(store["photo"]["description"], DESCRIPTION)
+                    self.assertEqual(photo_ratings.from_entry(store["photo"]) is not None, not published)
+                self.assertEqual(write.call_args.args[1]["ratings"]["photo"]["overall"], 5 if published else 9)
 
 
 class MainIterationTests(unittest.TestCase):

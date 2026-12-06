@@ -36,11 +36,73 @@ class ReplyGalleryTests(unittest.TestCase):
         fetch.assert_called_once_with("root")
         return threads
 
+    def test_malformed_visible_reply_preserves_all_previous_gallery_outputs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "docs").mkdir()
+            (root / "data").mkdir()
+            (root / "docs" / "graph.json").write_text(json.dumps({"nodes": [self.node]}), encoding="utf-8")
+            outputs = [root / "docs" / "reply-images.html", root / "docs" / "reply-images.txt",
+                       root / "data" / "reply-images.md"]
+            for output in outputs:
+                output.write_text("previous gallery", encoding="utf-8")
+            malformed = {"id": "photo", "media_url": self.photo["media_url"]}
+            with patch.object(reply_gallery, "ROOT_DIR", root), \
+                 patch.object(reply_gallery.config, "require"), \
+                 patch.object(reply_gallery, "load_cache", return_value={}), \
+                 patch.object(reply_gallery, "load_styles", return_value={}), \
+                 patch.object(reply_gallery.photo_ratings, "load_ratings", return_value={}), \
+                 patch.object(reply_gallery.threads_client, "get_conversation", return_value=[malformed]):
+                with self.assertRaisesRegex(ValueError, "Incomplete photo discovery"):
+                    reply_gallery.main()
+            for output in outputs:
+                self.assertEqual(output.read_text(encoding="utf-8"), "previous gallery")
+        threads = self.collect([{"id": "text", "media_type": "TEXT_POST"}, {**self.photo, "media_url": None}])
+        self.assertEqual([item["id"] for item in threads[0]["photos"]], ["photo"])
+        self.assertEqual(threads[0]["photos"][0]["url"], "")
+
+    def test_overlapping_reply_pages_keep_first_order_and_latest_metadata(self):
+        from src import threads_client
+
+        updated = {**self.photo, "username": "updated", "media_url": "https://example.com/updated"}
+        second = {**self.photo, "id": "second", "media_url": "https://example.com/second"}
+        with patch.object(threads_client, "_get", side_effect=[
+            {"data": [self.photo], "paging": {"next": threads_client.BASE_URL + "/root/conversation?after=one"}},
+            {"data": [updated, second]},
+        ]) as fetch:
+            threads = reply_gallery.collect_gallery({"nodes": [self.node]})
+        self.assertEqual(fetch.call_count, 2)
+        self.assertEqual([item["id"] for item in threads[0]["photos"]], ["photo", "second"])
+        self.assertEqual(threads[0]["photos"][0]["username"], "updated")
+        html, _ = reply_gallery.render_gallery(threads, "now")
+        self.assertEqual(html.count('data-photo-id="photo"'), 1)
+        copies = re.findall(r'data-copy="([^"]*)" data-kind="all-links"', html)
+        self.assertTrue(copies)
+        self.assertTrue(all(links.count(updated["media_url"]) == 1 for links in copies))
+
+    def test_latest_parent_and_hidden_metadata_control_nesting_and_child_fetches(self):
+        from src import threads_client
+
+        old_parent = {"id": "parent", "media_type": "TEXT_POST", "username": "old"}
+        latest_parent = {**old_parent, "username": "new"}
+        child = {**self.photo, "replied_to": {"id": "parent"}}
+        hidden_album = {"id": "album", "media_type": "CAROUSEL_ALBUM", "children": {
+            "data": [], "paging": {"next": threads_client.BASE_URL + "/album/children?after=one"},
+        }}
+        replies = [old_parent, child, latest_parent, hidden_album, {**hidden_album, "hide_status": "HIDDEN"}]
+        with patch.object(threads_client, "get_conversation", return_value=replies), \
+             patch.object(threads_client, "_get", side_effect=AssertionError("Hidden child fetch")):
+            tree = threads_client.get_reply_tree("root")
+        self.assertEqual(tree[0]["username"], "new")
+        self.assertEqual([item["id"] for item in tree[0]["replies"]], ["photo"])
+        self.assertEqual([item["id"] for item in threads_client.iter_visible_replies(tree)], ["parent", "photo"])
+
     def test_all_visible_images_including_answered_nested_and_carousel(self):
         replies = [
             self.photo,
             {
                 "id": "answer",
+                "media_type": "TEXT_POST",
                 "username": "owner",
                 "replied_to": {"id": "photo"},
             },

@@ -24,9 +24,9 @@ from . import config, threads_client, continuous
 from .cache import description_text, make_entry
 from .local_memory import LocalMemoryGuard
 from .photo_ratings import (
-    DESCRIPTION_END, GRADING_REFUSAL_VERB, NO_WATCH_OUTS, assessment_status, attempt_state,
+    DESCRIPTION_END, GRADING_REFUSAL_VERB, NO_WATCH_OUTS, ambiguous_grading_refusal, assessment_status, attempt_state,
     complete_description, detail_uncertainty, failed_attempt, grading_refusal,
-    leading_refusal, limited_photo_read, local_only,
+    has_description_text, leading_refusal, limited_photo_read, local_only,
     description_headings, normalize_description, request_refusal, split_assessment, valid_description,
     whole_image_refusal, without_truncated_grades,
 )
@@ -596,16 +596,19 @@ def describe_image(
         finish_reason = "MAX_TOKENS"
     if validate_description and _is_request_refusal(text):
         return f"{DESCRIPTION_UNAVAILABLE_PREFIX} blocked by Gemini)", post_attempts
-    description, _ = split_assessment(text) if validate_description else (text, None)
+    description, rating = split_assessment(text) if validate_description else (text, None)
+    if validate_description and not valid_description(description) and (
+        assessment_status(text) == "refused" or (
+            finish_reason != "MAX_TOKENS" and _is_local_refusal(text)
+            and (not (assess and allow_grade_only) or not rating)
+        )
+    ):
+        return f"{DESCRIPTION_UNAVAILABLE_PREFIX} blocked by Gemini)", post_attempts
     if assess and allow_grade_only:
         return (
             without_truncated_grades(text, grade_only=True) if finish_reason == "MAX_TOKENS" else text
         ), post_attempts
     if validate_description and not valid_description(description):
-        if assessment_status(text) == "refused":
-            return f"{DESCRIPTION_UNAVAILABLE_PREFIX} blocked by Gemini)", post_attempts
-        if finish_reason != "MAX_TOKENS" and _is_local_refusal(text):
-            return f"{DESCRIPTION_UNAVAILABLE_PREFIX} blocked by Gemini)", post_attempts
         exc = IncompleteDescriptionError(
             "Gemini response had no complete description", truncated=finish_reason == "MAX_TOKENS",
         )
@@ -694,10 +697,14 @@ def _is_stale_cached_placeholder(value: object) -> bool:
        successful description (round 12B review finding) before the fix
        that stopped new ones from being cached. A pre-existing empty
        entry would otherwise be trusted as a real cache hit forever.
+     4. An empty section template without a terminal assessment decision.
     """
+    terminal = (attempt_state(value) or {}).get("status") in {"refused", "ungradable"}
     value = description_text(value)
     if not value or not value.strip():
         return True
+    if not has_description_text(value):
+        return not terminal
     if value == NO_DESCRIPTION_TEXT:
         return True
     match = _STALE_BLOCK_PLACEHOLDER_RE.match(value)
@@ -928,6 +935,7 @@ class VisionRun:
     assessment_media_ids: set[str] = field(default_factory=set)
     assess: bool = False
     require_description: bool = False
+    description_media_ids: set[str] = field(default_factory=set)
 
     def retry_key(self, provider: str) -> str:
         model = config.OLLAMA_MODEL if provider == "ollama" else config.GEMINI_MODEL
@@ -1108,7 +1116,10 @@ class VisionRun:
                     self.local_reason = None
                     self.provider_succeeded("ollama")
                     print(f"Vision: ollama / {config.OLLAMA_MODEL}", flush=True)
-                    return text, make_entry(text, "ollama", config.OLLAMA_MODEL, assess=self.assess)
+                    entry = make_entry(text, "ollama", config.OLLAMA_MODEL, assess=self.assess)
+                    if self.assess and ambiguous_grading_refusal(text):
+                        entry["assessment_attempt"]["local_only"] = True
+                    return text, entry
         elif self.provider == "auto":
             fallback_reason = (
                 "ollama_cooldown" if self.cooling("ollama")
@@ -1267,8 +1278,10 @@ def describe_images(
             grade_ready = not prior_attempt or (
                 prior_attempt["status"] == "retry" and prior_attempt["next_at"] <= time.time()
             )
-            state.require_description = media_id in state.assessment_media_ids
-            state.assess = state.require_description and grade_ready
+            state.require_description = (
+                media_id in state.description_media_ids or media_id in state.assessment_media_ids
+            )
+            state.assess = media_id in state.assessment_media_ids and grade_ready
             before_photo = state.gemini_requests
             before_local = state.local_requests
             restriction = {"local_only": True} if local_only(cache.get(media_id)) else {}
@@ -1284,7 +1297,7 @@ def describe_images(
                 if prior_attempt and not entry.get("assessment"):
                     current_attempt = attempt_state(entry)
                     entry["assessment_attempt"] = (
-                        failed_attempt(current_attempt["status"], prior_attempt)
+                        failed_attempt(current_attempt["status"], prior_attempt, local_only=local_only(entry))
                         if current_attempt else {key: value for key, value in prior_attempt.items() if key != "local_only"}
                     )
                 if restriction and not entry.get("assessment") and (

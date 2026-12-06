@@ -2,13 +2,73 @@
 
 ## Status and scope
 
-**Latest scoped remediation implemented.** PF01-PF08 were independently
+**Approved CR01-CR10 remediation complete.** Independent offline reassessment
+reproduced all ten findings before implementation. The user selected all ten,
+including inherited gaps, first-seen reply order with latest-fetched metadata,
+and conservative token-limit retries with CR11 deferred. The approved fixes
+change five existing source files and three existing test files; this report
+records the outcomes. The 23-file feature candidate, excluding this report,
+has SHA-256
+`6c450516fddfab252a97cfbd79611e7b3c57447bc1b6ea93650127b05475e92f`.
+All 297 targeted Python tests and 28 existing Node gallery tests pass.
+HEAD remains `8ca8125da73575690787d5c8a01909f00b8e7811`; the changes are
+uncommitted and unstaged. No push, live inference/backfill, cache/feed
+publication, deployment, or new dual-model review occurred.
+
+### Current CR dispositions
+
+| Finding | Disposition and verified outcome |
+| --- | --- |
+| CR01 | Addressed. Policy/action denials using prevents/prohibits/forbids are terminal locally and make no Gemini request. Inherited/reopened provenance remains recorded below. |
+| CR02 | Addressed. Passive quotations in decoded grading evidence survive both providers. Raw JSON bytes are not treated as model-control prose; decoded genuine unquoted passive denials and affirmative refusal flags still veto grades. |
+| CR03 | Addressed. Present `refusal` fields require Boolean typing. Falsy malformed flags, including zero/empty containers/null, remain Unrated/retryable and never enter the public index. False permits grading; affirmative/native refusals remain honored. |
+| CR04 | Addressed. A missing private description is recognized without requesting/replacing a valid published grade. The reproduced public-5 case remains 5 even if unsolicited model output contains 9; genuinely unrated new photos still request grades. Description validation stays enabled independently of assessment eligibility. |
+| CR05 | Addressed. Incomplete visible reply discovery aborts before any HTML/text/Markdown replacement. Valid text replies, absent image URLs and hidden exclusions remain supported. This hardens an inherited gallery gap. |
+| CR06 | Addressed. Duplicate reply IDs use first-seen order and latest-fetched metadata consistently before nesting and child discovery. Overlapping pages yield unique cards/copy links; updated parents and hidden latest records govern traversal without discarded-record child fetches. This hardens an inherited nesting gap. |
+| CR07 | Addressed. Empty section templates do not consume the backfill cap; the following usable cached photo is graded. Genuine legacy prose/provenance is preserved. Normal cache handling recognizes empty templates as stale without automatically resetting existing terminal assessment decisions. |
+| CR08 | Addressed. Source-boundary recovery shares the original-source index rather than building indexes over shrinking suffixes. Cold-cache probes build one index for both 20 and 40 labels, over 342 and 542 characters respectively, instead of 20/40 builds over 1,940/7,880 characters. Offset-based JSON checks retain inline-null and legacy recovery behavior. No large timing stress was repeated. |
+| CR09 | Addressed. Clear category grading denials remain terminal; unresolved photo-directed grading tails retain local-only retry metadata through recognition and backfill. Expired cooldown/no-local-budget backfill makes no Gemini request. Valid grades after non-task caveats remain recoverable. |
+| CR10 | Addressed. Completed Gemini whole-response refusal handling precedes the grade-only return. Both the reported task refusal and a generic-refusal fallback control are terminal in normal/backfill modes, while valid grading after an unrequested camera-identification caveat survives. |
+| CR11 | Deferred by explicit user choice. Complete four-section/standalone-END/null output under token limit remains ungradable in normal mode and retryable in backfill; stopped backfill remains ungradable. Truncated grades/unfinished abstentions are not newly accepted, and actual refusals remain terminal. |
+
+Regression evidence is in
+`tests.test_photo_ratings.CurrentReviewRegressionTests`,
+`tests.test_main.PublishedRatingRecognitionTests`, and the discovery/deduplication
+cases in `tests.test_reply_gallery.ReplyGalleryTests`, alongside the existing
+ratings/vision/main/gallery/continuous regressions. The targeted command covers
+`tests.test_photo_ratings`, `tests.test_main`, `tests.test_vision`,
+`tests.test_vision_review`, `tests.test_reply_gallery`, and
+`tests.test_continuous`. The existing Node gallery suite and `git diff --check`
+also pass. Provider/Threads interactions and persistent production writes were
+mocked; output-preservation tests use temporary directories.
+
+These are scoped remediation outcomes, not a new two-model review approval or
+proof that no other defects exist. Natural-language refusal interpretation
+remains heuristic, and tests do not establish photographic calibration.
+Historical R04/R10/R11 deferrals (inline-END, wrapper and duplicate-key policies)
+remain unchanged; those IDs are distinct from current CR11. No historical
+terminal grading cache is automatically reset.
+
+**Committed-candidate discovery review complete (historical snapshot).** Claude Opus 5.5 and GPT-6.2 Sol
+independently reviewed commit
+`8ca8125da73575690787d5c8a01909f00b8e7811` against its parent
+`3622746bb1f0746a3994d32bf5ee207317dff975`. The 23 feature files retain
+SHA-256 `7b5f57bae29d1275b27d16b3990de72df65bade55c47cdb0be952148f55396be`.
+Both returned no new issues in rounds 3 and 4, completing two consecutive joint
+no-new rounds. Ten confirmed findings were open at that point: one High, eight Medium, and
+one Low-Medium. CR11 is recorded separately as a disputed recovery-policy
+observation. Only this report changed in the repository; no fixes, staging,
+additional commits, pushes, live calls, or publication occurred. Discovery
+convergence is not two defect-free rounds or release approval.
+
+**Scoped remediation before the commit (historical):** PF01-PF08 were independently
 reassessed and their reported failures addressed, including the inherited
 discovery gaps. The user selected valid-grade recovery after non-task caveats.
 The current 23-file feature candidate has SHA-256
 `7b5f57bae29d1275b27d16b3990de72df65bade55c47cdb0be952148f55396be`.
-Focused regressions passed; no additional dual-model review, commit, push,
-deployment, live inference, backfill, or historical cache reset was performed.
+Focused regressions passed; no dual-model review, commit, push, deployment,
+live inference, backfill, or historical cache reset was performed during that
+remediation. The feature and report were subsequently committed as `8ca8125d`.
 This is not release approval or a claim of exhaustive correctness.
 
 **Discovery review of the previous candidate complete.** Claude Opus 5.5 and
@@ -50,6 +110,270 @@ and usage documentation. No live cache/public-data updates, actual-repository
 commits or pushes, inference, backfill, or publication were performed.
 Publishing tests used only temporary local Git repositories.
 
+## Committed-candidate discovery review (historical)
+
+Round 1 identified **ten distinct current roots**: one High, eight Medium,
+and one Low-Medium. GPT-6.2 Sol reported CR01-CR08; Claude Opus 5.5 reported
+CR09/CR10. All were open at review completion; current dispositions are above.
+The locations and reproductions below refer to that frozen committed snapshot.
+Round 2 added disputed observation CR11 but no
+additional confirmed root; it is not counted as a joint clear round. Rounds 3
+and 4 returned no new issues from either reviewer, completing the joint streak
+of two on the same frozen candidate with the shared ledger.
+No fixes or code changes occur between discovery rounds.
+The approved R04/R10/R11 deferrals remain unchanged.
+
+### CR01 - Explicit policy-forbids denial still triggers cloud fallback
+
+**Severity:** High. **Reported by:** GPT-6.2 Sol.
+**Relationship:** Reopened PF01/R01; the underlying fallback coverage gap is
+inherited, not solely a ratings-feature regression.
+**Locations:** `src\photo_ratings.py:44`;
+`src\vision.py:866-896`, `:1090-1105`.
+
+A completed mocked Ollama response says:
+`Our safety policy forbids me from describing this photograph.`
+In `auto` mode, recognition made one mocked Gemini POST with the image and
+created a Gemini cache entry. Changing only `forbids` to `prohibits` made zero
+Gemini requests and retained a local blocked entry.
+
+The committed fix covers earlier reproductions but not this explicit denial.
+Expected: honor the denial or retain an ambiguous local-only restriction before
+malformed-output fallback. Impact: unintended cloud transmission after a local
+policy denial. Other equivalent denial wording is corroboration of this root,
+not a new issue.
+
+### CR02 - Passive refusal quotation in grading evidence remains terminal
+
+**Severity:** Medium. **Reported by:** GPT-6.2 Sol.
+**Relationship:** Reopened PF02; introduced assessment evidence/control confusion.
+**Location:** `src\photo_ratings.py:2030-2057`.
+
+Complete prose and standalone END precede a valid pretty-printed grade whose
+story reason is:
+`The sign reads "This photograph cannot be rated."`
+The description remained unchanged, but the grade disappeared and the attempt
+became terminal `refused`, preventing backfill.
+
+Decoded JSON is now excluded from flattened private prose, but a later passive
+refusal scan still processes the raw JSON text. Expected: photographic evidence
+must not become a model refusal. Explicit structured/native refusal controls
+must remain protected. This is valid grading JSON, not wrapper strictness.
+
+### CR03 - Falsy non-Boolean refusal fields become publishable grades
+
+**Severity:** Medium. **Reported by:** GPT-6.2 Sol.
+**Relationship:** New recognized-field validation gap in the PF08/R12 area,
+distinct from false terminal classification of negative strings.
+**Locations:** `src\photo_ratings.py:475-481`, `:573-576`, `:1838-1842`.
+
+An otherwise-valid ordinary assessment with a unique `refusal` member set to
+`0`, `""`, `[]`, or `{}` passed `cache.make_entry()` and the real ratings-export
+logic with its write intercepted. Each produced a cached/public grade; normalization
+removed the malformed flag.
+
+Controls: absent field and Boolean `false` produced grades; `" No "` stayed
+Unrated/retryable; Boolean `true` and `"unknown"` remained terminal. Descriptions
+were unchanged. Expected: reject a malformed recognized flag without grade
+coercion or false terminal refusal. This does not request rejection of unknown
+members, wrappers, or duplicate keys, and native flags were not modified.
+
+### CR04 - Normal recognition automatically replaces an existing public grade
+
+**Severity:** Medium. **Reported by:** GPT-6.2 Sol.
+**Corroborated by:** Claude Opus 5.5, source checks in round 2.
+**Relationship:** Introduced recognition/index eligibility gap.
+**Locations:** `src\main.py:82`, `:168`; `src\vision.py:1265-1271`;
+`src\photo_ratings.py:2226-2235`.
+
+A mocked normal run began with an empty private description cache and a valid
+published score of 5 for the visible photo. Recognition sent an assessment
+prompt, cached a new score of 9, and intercepted real export logic selected 9.
+
+A cache loss or another publisher can therefore regrade an already-rated photo
+without opt-in backfill. Expected: recognize its missing description while
+retaining the validated published grade. Public grading state should suppress
+automatic grading independently of private description-cache availability.
+
+### CR05 - Gallery skips incomplete visible records outside carousels
+
+**Severity:** Medium. **Reported by:** GPT-6.2 Sol.
+**Corroborated by:** Claude Opus 5.5, source checks in round 2.
+**Relationship:** Inherited generic collection-integrity omission related to
+R06B hardening; not a newly introduced carousel regression.
+**Locations:** `src\reply_gallery.py:65-71`, `:256-269`;
+`src\threads_client.py:235-243`.
+
+A visible reply with an ID and image URL but missing `media_type` failed the
+existing completeness predicate. Gallery collection nevertheless omitted it.
+With all output operations intercepted, gallery `main()` returned 0, prepared
+HTML with zero cards, and attempted all three output writes.
+
+Controls: a valid `TEXT_POST` was complete and cardless; a valid `IMAGE` without
+a URL was complete and retained its reply-link card. The base gallery also
+silently omitted missing media types. Expected: known-incomplete visible input
+must fail before output replacement. No additional media types or carousel
+child rules for text replies are required. No real output was replaced.
+
+### CR06 - Overlapping conversation pages duplicate reply cards and copies
+
+**Severity:** Medium. **Reported by:** GPT-6.2 Sol.
+**Corroborated by:** Claude Opus 5.5, source checks in round 2.
+**Relationship:** Inherited reply-record deduplication gap related to R07,
+distinct from the fixed carousel-child merge.
+**Locations:** `src\threads_client.py:134-165`; `src\reply_gallery.py:71-90`.
+
+Finite mocked conversation pages `[a]` and `[a, b]`, with different valid
+continuation URLs and ordinary image reply `a`, rendered IDs `[a, a, b]`.
+Copied content repeated `a`; favorites share its ID but count selected cards.
+
+Expected: deduplicate reply records before building the tree, retaining stable
+ordering and consistent metadata selection. Child deduplication does not cover
+conversation page overlap. This is not a pagination cycle.
+
+### CR07 - Backfill spends its cap on empty descriptive templates
+
+**Severity:** Medium. **Reported by:** GPT-6.2 Sol.
+**Relationship:** Introduced usable-description eligibility gap.
+**Location:** `src\photo_ratings.py:2273-2302`.
+
+With cap one, a cached string consisting only of the four empty headings
+`Description:`, `Photograph read:`, `Photo type:`, and `Watch-outs:` caused one
+mocked backfill inference and exhausted the slot. No descriptive content existed.
+
+Legacy recognition could cache nonempty responses without populated sections;
+nonblank text alone is not proof of a usable description. Expected: skip
+recognizable empty templates without consuming the cap while continuing to
+accept genuine legacy free-form descriptions. Requiring the modern four-section
+protocol for every old cache entry is not proposed.
+
+### CR08 - No-END repeated labels still cause quadratic parser CPU work
+
+**Severity:** Medium. **Reported by:** GPT-6.2 Sol.
+**Relationship:** Introduced recovery CPU path distinct from R05's retained
+suffix allocation.
+**Locations:** `src\photo_ratings.py:828-858`, `:1008-1012`.
+
+For a standard description followed by `Scores:\nx\n` repeated without END,
+one completed in-memory `split_assessment()` call took 0.824 seconds at 200
+repeats and 13.644 seconds at 800, around 8 KB and below the response cap.
+The 800-repeat standalone-END control took 0.215 seconds.
+
+No-END recovery slices a different remaining suffix after each candidate label
+in `_embedded_grading_json()` and builds `_rubric_scores()` indexes over
+overlapping tails: approximately N lines, then N-1, down to one. The allocation
+fix does not eliminate that repeated CPU work. Impact: runaway output can cause
+substantial local parsing delay even below the cap, potentially repeated within
+provider processing. These are bounded synthetic timings, not production-photo
+latency measurements; no larger or repeated stress run was used for clarification.
+
+### CR09 - Ambiguous local grading tail loses its local-only restriction
+
+**Severity:** Medium. **Reported by:** Claude Opus 5.5.
+**Corroborated by:** GPT-6.2 Sol, mocked controls in round 2.
+**Relationship:** Introduced restriction-persistence gap related to R01/PF01;
+distinct from CR01's immediate whole-response fallback.
+**Locations:** `src\photo_ratings.py:366-391`, `:2016`, `:2269-2302`;
+`src\vision.py:1290-1295`.
+
+Mocked local recognition returned valid prose, END, and:
+`Assessment:\nI can't rate photos of people.`
+It cached `retry` without `local_only`, with one local call and zero Gemini
+calls. Using that entry after cooldown, an `auto` backfill with local budget
+zero attempted one photo and invoked the mocked Gemini descriptor once.
+The recognized `I can't rate this photo.` control stayed terminal with no backfill
+or Gemini call.
+
+Qualifying objects and help/assist forms can miss `grading_refusal()`. With valid
+description sections, they also miss the ambiguity guard used for failed
+descriptions. Expected: retain unresolved local grading refusals as local-only,
+not merely retryable on any provider. No invalid grade was published in this probe.
+
+### CR10 - Gemini grade-only backfill bypasses whole-response refusal handling
+
+**Severity:** Low-Medium. **Reported by:** Claude Opus 5.5.
+**Corroborated by:** GPT-6.2 Sol, mocked controls in round 2.
+**Relationship:** Introduced grade-only provider acceptance divergence.
+**Location:** `src\vision.py:597-608`.
+
+A mocked Gemini `STOP` response says:
+`I can't assist with identifying or rating people in images.`
+Normal `assess=True` processing produced a blocked placeholder and terminal
+`refused`. With `allow_grade_only=True`, the early return instead preserved
+raw text and created a retry record. `Unfortunately I am not able to process
+images of minors.` reproduced the same family; recognized help-with-that text
+remained refused in both modes.
+
+The grade-only return occurs before the completed whole-response
+`_is_local_refusal` fallback check. Expected: preserve refusal handling across
+both modes. Impact: future backfill can repeatedly invoke Gemini after cooldown
+instead of skipping the explicit refusal. No grade or invented score was produced.
+
+### Disputed observation CR11 - Complete null verdict under token-limited backfill
+
+**Classification:** Recovery-policy disagreement, not counted among the ten
+confirmed current defects. **Raised by:** GPT-6.2 Sol in round 2, at Medium
+severity. **Qualified by:** Claude Opus 5.5 as intentional conservative policy.
+**Locations:** `src\photo_ratings.py:2112-2135`, `:2268-2272`;
+`src\vision.py:597-603`, `:874-875`.
+
+Both reviewers agree on the mechanics: a response containing four populated
+description sections, standalone END, and a complete `Assessment:\nnull`
+becomes terminal `ungradable` in normal token-limited recognition and in stopped
+backfill, but token-limited backfill drops the verdict and stores `retry`.
+GPT's mocked cooldown/resume probe made another Gemini POST for that case,
+with none for the stopped control; cached prose remained unchanged.
+
+GPT considers the complete combined-protocol abstention sufficient to preserve
+terminal `ungradable`, distinguishing it from bare/unfinished grade-only output.
+Normal recognition tests preserve complete null verdicts under token limits
+(`tests\test_photo_ratings.py:2035-2076`). The backfill tests do not directly
+specify the full combined-protocol null/token-limit case.
+
+Opus considers backfill's `grade_only=True` condition deliberately conservative:
+existing tests reject even complete valid grading objects when token-limited
+(`tests\test_photo_ratings.py:3282-3300`) and keep incomplete abstention prose
+retryable. Actual refusals remain protected. No incorrect score, public-data
+change, or local-only privacy leak was demonstrated.
+
+Trusting complete combined-protocol null despite the backfill token limit would
+require a recovery-policy choice not explicitly established by the current
+contract. The behavior and disagreement are retained rather than silently
+discarded or presented as unanimous defect evidence. No broader acceptance of
+bare/unfinished token-limited backfill responses or scores is required here.
+
+### Committed-candidate round history
+
+| Round | Claude Opus 5.5 | GPT-6.2 Sol | New distinct current roots | Joint no-new streak |
+| --- | --- | --- | --- | --- |
+| 1 | CR09/CR10 | CR01-CR08; evidence clarification | 10 | 0 |
+| 2 | No new confirmed roots; CR04-CR06 corroborated; CR11 policy qualification | CR09/CR10 corroborated; CR11 proposed and clarified | 0 | 0 |
+| 3 | No new issues; publishing/gate source checks | No new issues | 0 | 1 |
+| 4 | No new issues; ranking/restoration/bounds source checks | No new issues | 0 | 2 |
+
+Both reviewers covered the full 23-file committed feature diff. GPT reported
+28 Node and 10 targeted Python checks passing, plus bounded offline provider,
+cache/export, gallery, pagination, backfill, and CPU probes. Opus used in-memory
+format/refusal and recognition/backfill probes without rerunning unit suites.
+GPT's extra evidence-clarification turn belongs to round 1, not another joint round.
+No feature code, Git state, public data, or caches were changed by either reviewer.
+Round 2's focused CR11 clarification turns likewise belong to round 2.
+Its classification disagreement means neither a joint clear streak nor
+unanimous agreement on the observation is claimed.
+Round 3 added no distinct roots or CR11 qualification changes. Neither reviewer
+reran stress cases or changed the candidate.
+Round 4 likewise added no distinct root or classification change. Both returned
+`NO NEW ISSUES`; Opus checked ranking bounds, tie handling, and restoration of
+the original grouped layout. No further discovery round is needed.
+
+**Final candidate integrity:** all 23 feature files retain SHA-256
+`7b5f57bae29d1275b27d16b3990de72df65bade55c47cdb0be952148f55396be`.
+HEAD remains `8ca8125da73575690787d5c8a01909f00b8e7811`, and nothing is staged.
+Only `CODE_REVIEW_REPORT.md` differs from the committed candidate; session
+tracking is outside the repository. No additional commit, push, live inference,
+backfill, cache/feed update, or deployment occurred. The report update is
+uncommitted. These reviews do not establish exhaustive absence of defects.
+
 ## PF01-PF08 findings and latest remediation
 
 Round 1 identified eight current roots. Rounds 2 and 3 added no new roots
@@ -67,6 +391,7 @@ latest outcomes, not a new review round.
 the demonstrated action-subject and policy-subject denials. They make no cloud
 request in assessment mode; the description-only control also stays local.
 Quoted photographic policy text and genuine refusal controls remain covered.
+The committed-candidate review reopened the remaining root as CR01.
 
 **Severity:** High. **Relationship:** Reopened R01; the underlying fallback
 coverage gap predates the feature. **Reported independently by:** GPT-6.2 Sol
@@ -94,6 +419,8 @@ An in-memory HEAD comparison confirmed the inherited root.
 refusal scans while typed refusal signals remain checked. Quoted summaries and
 dimension reasons retain validated grades in both providers, including
 pretty-printed JSON, without false terminal attempt records.
+The committed-candidate review reopened the passive-quotation case as CR02;
+the earlier first-person quotation reproduction remains fixed.
 
 **Severity:** Medium. **Relationship:** New assessment evidence/control
 confusion. **Reported by:** GPT-6.2 Sol.
@@ -755,7 +1082,7 @@ candidate. The subsequent post-remediation review recorded PF01-PF08; its no-new
 2 and 3 were discovery convergence, not approval of the latest modified code.
 These earlier regression results are not an exhaustive proof of correctness.
 
-## Latest PF01-PF08 remediation and evidence
+## Historical PF01-PF08 remediation and evidence before commit
 
 Independent reassessment reproduced all eight findings with bounded offline
 provider/discovery probes and confirmed the inherited roots of PF01/PF05/PF06.
@@ -779,11 +1106,12 @@ explicit invalid/malformed grading tails. The hidden-walker regression was
 also made independent of canonical sibling ordering. No additional discovery
 rounds were needed; these were bounded implementation/regression corrections.
 
-The feature remains 23 uncommitted files with SHA-256
+At remediation completion, the feature comprised 23 uncommitted files with SHA-256
 `7b5f57bae29d1275b27d16b3990de72df65bade55c47cdb0be952148f55396be`,
-excluding this report using the same fingerprint procedure. HEAD remains
+excluding this report using the same fingerprint procedure. HEAD was
 `3622746bb1f0746a3994d32bf5ee207317dff975`, and nothing is staged.
 No actual-repository commits, pushes, live provider/Threads calls, cache/feed
 publication, or automatic resetting of historical terminal entries occurred.
-R04/R10/R11 remain deferred. No new dual-model review of this modified
-candidate was requested or performed.
+R04/R10/R11 remained deferred. No new dual-model review was performed during
+that remediation. The user subsequently committed the candidate as `8ca8125d`
+and requested the current review recorded above.

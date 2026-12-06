@@ -152,11 +152,11 @@ def _nest_replies(root_id: str, flat_replies: list[dict]) -> list[dict]:
     reply (e.g. the thread owner replying to a specific commenter).
     """
     by_id = {reply["id"]: reply for reply in flat_replies}
-    for reply in flat_replies:
+    for reply in by_id.values():
         reply.setdefault("replies", [])
 
     top_level = []
-    for reply in flat_replies:
+    for reply in by_id.values():
         parent_id = (reply.get("replied_to") or {}).get("id")
         if parent_id and parent_id != root_id and parent_id in by_id:
             by_id[parent_id]["replies"].append(reply)

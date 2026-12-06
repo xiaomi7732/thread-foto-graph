@@ -66,8 +66,8 @@ def collect_gallery(
             for reply in items:
                 if topic_graph._is_hidden(reply):
                     continue
-                if reply.get("media_type") == "CAROUSEL_ALBUM" and not threads_client.photo_discovery_complete(reply):
-                    raise ValueError(f"Incomplete photo discovery for carousel {reply['id']}")
+                if not threads_client.photo_discovery_complete(reply):
+                    raise ValueError(f"Incomplete photo discovery for reply {reply.get('id')}")
                 for index, photo in enumerate(threads_client.photo_items(reply), start=1):
                     media_url = photo.get("media_url")
                     if not media_url:
