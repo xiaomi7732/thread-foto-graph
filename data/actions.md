@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (45)
+## Needs Reply (46)
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
@@ -18,6 +18,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **steve.cozort**: Thank you! Always love seeing and participating in your photo “contest”’ ([link](https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5))
 - **posts.by.norman**: Thank you, as well. It's always a pleasure. ([link](https://www.threads.com/@posts.by.norman/post/Dgjw2Abk9VE))
   - _Replying to: Thank you for keeping crafting with me and sharing the grea…_
+- **nanceharder81**: Maybe 2cm across. It blooms on a plant I was gifted many years ago. She goes out in the summer, and indoors (to go dormant) in the winter. If you have great indoors light they grow and bloom year around. Not at my house though. Thanks for the recognition! ([link](https://www.threads.com/@nanceharder81/post/DglkEB-EQlo))
+  - _Replying to: @nanceharder81 Yours closes the Flower Friday favorites - t…_
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **picsall**:  ([link](https://www.threads.com/@picsall/post/DgkuCwompWV))
