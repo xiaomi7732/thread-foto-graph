@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (29)
+## Needs Reply (30)
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - **pattykl**: Ordinary is beautiful too. ([link](https://www.threads.com/@pattykl/post/DgnMyp6m8Ew))
@@ -19,6 +19,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **steve.cozort**: Thank you! Always love seeing and participating in your photo “contest”’ ([link](https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5))
 - **posts.by.norman**: Thank you, as well. It's always a pleasure. ([link](https://www.threads.com/@posts.by.norman/post/Dgjw2Abk9VE))
   - _Replying to: Thank you for keeping crafting with me and sharing the grea…_
+
+### Another discovery in my neighborhood and I am wondering, ho… ([thread](https://www.threads.com/@saars.foto/post/DgjCUqGEpMj))
+- **suz_sharperphotos**: Nice! I bet this camper has been on some interesting adventures. ([link](https://www.threads.com/@suz_sharperphotos/post/DgnQbC2EdtG))
 
 ### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
 - **picsall**:  ([link](https://www.threads.com/@picsall/post/DgkuCwompWV))
