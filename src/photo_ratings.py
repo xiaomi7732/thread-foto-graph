@@ -2153,7 +2153,8 @@ def _assessment_label_start(text: str, heading) -> int:
 
 
 def _literal_label_observation(text: str, heading) -> bool:
-    body = text[heading.end():].split("\n", 1)[0]
+    line_end = text.find("\n", heading.end())
+    body = text[heading.end():line_end if line_end >= 0 else len(text)]
     body = re.split(r"[.!?](?:\s|\Z)", body, maxsplit=1)[0]
     return bool(not re.match(_GRADE_START, body.lstrip(), re.IGNORECASE) and re.search(
         r"\b(?:is|are|has been|have been)\s+(?:(?:partly|partially|slightly|mostly)\s+)?"
@@ -2265,14 +2266,19 @@ def assessment_status(text: str) -> str:
         if _payload_status(payload) == "refused":
             return "refused"
     object_starts = {match.start("object") for match in _JSON_START.finditer(text)}
-    for heading in _assessment_labels(text, 0):
-        if watch_outs and heading.start() >= watch_outs.start():
-            continue
+    label_end = watch_outs.start() if watch_outs else len(text)
+    for heading in (
+        heading for pattern in (_SECTION, _INLINE_LABEL)
+        for heading in pattern.finditer(text, 0, label_end)
+    ):
         object_start = heading.end()
         while object_start < len(text) and text[object_start].isspace():
             object_start += 1
-        if text[object_start:object_start + 1] in ("{", "[") and not _inside_code_fence(
-            text, object_start,
+        if (
+            text[object_start:object_start + 1] in ("{", "[")
+            and not _inside_code_fence(text, object_start)
+            and not _scene_text_context(text, object_start)
+            and not _literal_label_observation(text, heading)
         ):
             object_starts.add(object_start)
     for object_start in sorted(object_starts):

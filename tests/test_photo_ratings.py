@@ -1267,6 +1267,29 @@ class CurrentReviewRegressionTests(unittest.TestCase):
         self.assertIsNotNone(ratings.from_entry(entry))
 
 
+    def test_refusal_label_candidates_do_not_copy_remaining_response_per_label(self):
+        helper = ratings._literal_label_observation
+        copied = [0]
+
+        class Measured(str):
+            def __getitem__(self, key):
+                result = super().__getitem__(key)
+                if isinstance(key, slice) and sys._getframe(1).f_code is helper.__code__:
+                    copied[0] += len(result)
+                return result
+
+        costs = []
+        for count in (20, 40):
+            text = DESCRIPTION.replace("Watch-outs:", "Assessment: preliminary.\n" * count + "Watch-outs:")
+            text += "\n<END_DESCRIPTION>\nAssessment:\nnull"
+            copied[0] = 0
+            with patch.object(ratings, "_literal_label_observation",
+                              side_effect=lambda source, heading: helper(Measured(source), heading)):
+                self.assertEqual(ratings.assessment_status(text), "ungradable")
+            costs.append(copied[0])
+        self.assertLessEqual(costs[1], max(1, 2.5 * costs[0]))
+
+
 class RatingContractTests(unittest.TestCase):
     def test_computes_mean_and_rejects_bad_scores_missing_dimensions_and_versions(self):
         value = assessment(light=9, composition=8, story=6, mood=9, technique=7)

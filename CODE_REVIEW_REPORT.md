@@ -2,25 +2,25 @@
 
 ## Status and scope
 
-**Practical cycle in progress: batch 1 validated, awaiting review.** This run
+**Practical cycle in progress: batch 2 validated, awaiting review.** This run
 resumes FR01/FR02 with authority to fix, check, document and commit; never push.
 Reviewers are Claude Opus 5.5 (`claude-opus-5.5`) and GPT-6.2 Sol
 (`gpt-6.2-sol`). No practical-convergence claim is made yet.
 
-Limits: **1/10 fix batches**, at most **3 joint rounds per source snapshot**,
-and **2/3 validation attempts used in batch 1**. S0 used one round; the changed
-S1 candidate has not yet been reviewed. The clear streak is **0/2**.
+Limits: **2/10 fix batches**, at most **3 joint rounds per source snapshot**.
+Batch 1 used 2/3 validation attempts; batch 2 used 1/3. S0 and S1 each used one
+joint round; changed S2 awaits review. The clear streak is **0/2**.
 Report edits/commits do not reset budgets or manufacture snapshots.
 
 Scope: resume the existing photo-feature report and direct consumers, not the
 separately committed skill files. Initial HEAD was `5e703017`, initial source
 was the 25-path `0f564e2e` feature; worktree/staging were clean.
 S0 fingerprint was `16d4bfadcf78ab4bd8c62d40ba412276a4f461562b635597fe0c7b816c23a29d`.
-Validated S1 fingerprint (same 25 paths excluding report/skill) is
-`ce12e4a67bd4e76436ac78b7b0b015bb6d95b7c30032727e31a68d715e906351`.
+Validated S2 fingerprint (same 25 paths excluding report/skill) is
+`afe0faf7851a9076e2be6713613f53b724ed5677fa51c9b52fc572854cd59ece`.
 
 Batch 1 changes only the relevant vision/parser helpers, existing ratings
-tests and this report. **347 Python tests and 29 Node tests pass** with guarded
+tests and this report. Batch 1 passed **347 Python tests and 29 Node tests** with guarded
 offline transports. The first Python attempt caught a new fence-exclusion gap
 and an overly broad test failure count; those were corrected before validation.
 No live inference/backfill, production cache/data writes, reset or deployment.
@@ -33,6 +33,8 @@ backlog; they remain described below.
 | --- | --- | --- | --- |
 | S0 (source `0f564e2e`) | R1, both reviewers independent | FR01/FR02 confirmed; no additional roots. FR02 remedy refined to preserve existing structured-flag semantics and object-position exclusions. | 0 |
 | S1 | Batch 1 | FR01/FR02 fixed-awaiting-review; 347 Python/29 Node pass, whitespace clean. | 0 |
+| S1 (`69119490`) | R1 | Both models verify FR01/FR02; GPT finds a new CR08 helper-path cost regression. | 0 |
+| S2 | Batch 2 | Bound literal-label inspection to its physical line and prefilter non-JSON label candidates; 348 Python tests pass, whitespace clean. | 0 |
 
 FR01 correction floors the existing same-call media failure by the new
 local-only grading retry, only when assessment was dispatched; no second
@@ -48,6 +50,29 @@ object-position scene checks and outer-fence exclusion protect poster/quoted/
 fenced examples. Compact/spaced cache/export, negative aliases and valid
 interleaved grades are covered. This is bounded protocol repair, not a broader
 natural-language recovery policy.
+
+FR02 parity is intentionally scoped outside descriptive pre-Watch-outs code
+fences: the newly added compact candidate preserves the existing compact
+fence exclusion. The older spaced JSON route may still refuse the same fenced
+example. That pre-existing inconsistency is not silently resolved by this run.
+
+### CR08 - Batch 1 literal-label inspection cost
+
+`fixed-awaiting-review` in S2. While verifying FR02, GPT measured the new
+all-label pass calling `_literal_label_observation` on every label, even when
+no JSON followed. Its full-suffix slice copied 12,476/44,936 characters for
+20/40 `Assessment: preliminary.` labels; S0 copied 8 in that targeted status
+probe. Both verdicts remained ungradable. This is a new helper-path regression
+in the CR08 repeated-work family, not the explicitly deferred AR03 completion
+scan and not a production-latency claim.
+
+Batch 2 bounds that helper to the physical line and checks the raw
+pre-Watch-outs range and JSON character before source filtering/decoding.
+The new operation regression exercises cumulative copied characters at 20/40
+labels; compact/spaced affirmative, poster/quoted/fenced, negative-alias and
+interleaved-grade controls still pass in the 348-test gate. No global
+boundary/grammar policy is changed. The previous FR01/FR02 substantive
+corrections were independently verified by both models on S1.
 
 ## Previous frozen discovery candidate and rounds
 
@@ -78,8 +103,8 @@ campaign or large stress test was used, and no fixes occurred between rounds.
 
 | ID | Severity | Root | Practical disposition |
 | --- | --- | --- | --- |
-| FR01 | Medium | A later ambiguous failure lets grading and media cooldowns diverge again after the late-path media-count reset. | `fixed-awaiting-review` in S1; original reproduction and historical controls below. |
-| FR02 | Medium | Compact `Assessment:{"refusal":true}` before Watch-outs is removed as interleaved metadata but does not veto a later valid grade. | `fixed-awaiting-review` in S1; proposal refined by S0 review to reuse existing decoder semantics and object-position exclusions. |
+| FR01 | Medium | A later ambiguous failure lets grading and media cooldowns diverge again after the late-path media-count reset. | `verified-fixed` by both reviewers on S1; retained as a control for S2. |
+| FR02 | Medium | Compact `Assessment:{"refusal":true}` before Watch-outs is removed as interleaved metadata but does not veto a later valid grade. | Substantive veto `verified-fixed` on S1; S2 performance/source-plumbing follow-up awaits review. |
 
 The detailed reproductions/proposals below are historical evidence from the
 unchanged `0f564e2e` candidate, not descriptions of the S1 outcome. Keep each
