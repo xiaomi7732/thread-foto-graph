@@ -2,6 +2,236 @@
 
 ## Status and scope
 
+**Practical-fix review of `a1d0f2a2` complete.** Claude Opus 5.5
+(`claude-opus-5.5`) and GPT-6.2 Sol (`gpt-6.2-sol`) independently reviewed
+the frozen feature and this report. Both returned **NO NEW ISSUES in rounds
+2 and 3**, completing the requested two consecutive joint no-new rounds.
+
+**Three new substantiated roots remain unresolved: one High and two Medium.**
+AR01 has a concrete retry-tracked-path remedy, but no universal drop-in fix
+covering direct mode without a recovery-policy tradeoff was established.
+AR02 is a seeded legacy/manual/corruption-state recovery gap, not demonstrated
+ordinary-run data loss. AR03 is deterministic repeated parser work with a
+practical but nontrivial remedy; no safe one-line shortcut was established.
+The existing PR03 language limitation remains unchanged and is not recounted
+as a new issue.
+
+Only this report changed in the repository. No code, tests, configuration,
+production cache/data, staging, commits, pushes, deployment or live inference/
+backfill were changed or performed. All suggestions are **unimplemented and
+unvalidated**, with opposing historical controls and residual risks below.
+No regression-free or release-approval claim follows from discovery convergence.
+
+## Latest frozen candidate and rounds
+
+- HEAD: `a1d0f2a2a529f02af45900583e21dbb9877424df`.
+- Latest parent: `08895321e64fc8300c3a18d51c24c69386f0b80c`.
+- Full-feature base: `3622746bb1f0746a3994d32bf5ee207317dff975`.
+- Scope: all 25 feature/dependency paths, excluding this report, and directly
+  dependent consumers as needed. Report remediation claims were verified as
+  scoped evidence, not assumed proof of correctness.
+- Unchanged feature SHA-256:
+  `2753033eab5f18a23d9b92ae28042fc626c8e3ba702555da095d0f3c920c4e11`.
+- Initial worktree/staging clean. Final report-only diff, unchanged HEAD,
+  empty staging.
+
+| Round | Claude Opus 5.5 | GPT-6.2 Sol | New distinct roots | Joint clear streak |
+| --- | --- | --- | --- | --- |
+| 1 | AR01 | AR02/AR03 | 3 | 0 |
+| 2 | No new; corroborated roots and retry API semantics | No new; real retry sequence and provider-handler controls | 0 | 1 |
+| 3 | No new; direct-mode/recovery-policy risks qualified | No new; identical-metadata direct-mode probe and remedy limits | 0 | 2 |
+
+Known-root variants, corroboration and remedy qualifications were not additional
+findings. Probes used fail-fast Requests entry/session/adapter guards, precise
+provider/fetch/clock mocks and intercepted production writes. Real in-memory
+`VisionRetry` behavior was exercised with persistence mocked; it was not
+replaced by an always-not-cooling mock for AR01. No real service was contacted.
+
+## Current AR findings and practical-fix assessment
+
+| ID | Severity | Finding | Practical disposition |
+| --- | --- | --- | --- |
+| AR01 | High | Late private grading retry is saved after per-media success cleared cooldown; an early description-only retry can remove the restriction. | Retry-tracked fix is bounded; direct-mode coverage changes recovery timing and needs a policy decision. |
+| AR02 | Medium | Missing-prose repair can regrade or erase a valid private-only cached grade. | Accepted but seeded legacy/manual/corrupt state; preserving the grade independently of stale prose is a recovery-policy choice. |
+| AR03 | Medium | Token-limit no-END completion repeatedly scans overlapping grading-evidence tails. | Deterministic source-offset/shared-evidence correction is practical but involved; shortcuts risk supported recovery. |
+
+### AR01 - Grade retry and media cooldown diverge after a late success
+
+**Reported by:** Opus; GPT independently reproduced the three-run sequence.
+**Locations:** `src\vision.py:1038-1041`, `:1290-1294`, `:1324-1337`;
+retry API `src\vision_retry.py:56-64`.
+**Relationship:** gap in the latest PR01 correction; its initial metadata
+preservation works, but older description-only resolution now reaches that
+new description-less retry record without the expected media cooldown.
+
+Guarded sequence using real in-memory retry tracking:
+
+1. A local response arrives across the deadline with complete prose, END and
+   `I can't rate this kind of photo.` The caller saves only local-only retry
+   metadata, as intended, with grade `next_at=1060`. However,
+   `describe_retryable()` already recorded media success and removed its
+   cooldown; no late media failure replaces it.
+2. Recognition at `1030`, before grade retry is due, makes one description-only
+   local request. Usable prose resolves the generic restriction and clears
+   `local_only`, without actually retrying the grading request.
+3. Backfill at `1061` with local budget zero makes one mocked Gemini call and
+   stores its grade.
+
+The on-time ambiguous-exception control records a media cooldown and makes
+neither the early local call nor the later Gemini call. Current tests that
+force `next_at=0` or mock every cooldown false do not exercise this ordering.
+
+**Reachability qualification:** this requires a deadline crossing followed by
+recognition before the grading attempt's `next_at`. A long/overdue continuous
+cycle can make a quick next cycle plausible, and manual reruns can also do it;
+an overdue cycle does not always restart immediately. This is not a claim that
+every late response or normal cycle leaks routing restrictions.
+
+**Practical remedy alternatives, not equivalent guarantees:**
+
+- **Narrow retry-tracked correction:** after recording the late private retry,
+  record a media failure for `ollama_ambiguous_refusal` with the new assessment
+  `next_at` as the `retry_at` floor. The current API chooses the later of
+  normal backoff and that floor, not an exact replacement. Because success
+  already popped the media record, its counter restarts at one; the existing
+  success pop and new failure can cause two retry-file writes. Provider health,
+  cache-save/progress count and actual request count need not change.
+- **Classify before committing media success:** record one accepted outcome
+  and preserve the existing media count rather than resetting it. This can
+  avoid success-then-failure persistence, but changes shared acceptance logic
+  used by on-time recognition and backfill, with wider regression exposure.
+
+Neither retry-tracked alternative alone covers direct runs without
+`VisionRetry`. A shared dispatch gate could defer description-less/stale,
+local-only assessment retries until `next_at`, covering both modes. But guarded
+direct-mode comparison found that older local-description ambiguity produces
+the same metadata. Such a gate would also delay that intended prose recovery,
+possibly up to the grade-backoff cap, and change MR11 urgency accounting.
+It is a policy choice, not a required drop-in fix.
+
+**Required controls:** real retry tracking across all three runs; ordinary late
+unrestricted output still saves nothing/adds no cooldown; terminal refusals
+unchanged; one assessment-attempt increment and one progress/cache-save
+callback; no provider-health downgrade; pending/no false urgent work before
+due; no later zero-local-budget Gemini call; due permitted local resolution
+still clears the restriction. Daily/direct mode must be explicitly tested or
+documented as residual scope.
+
+Do not globally keep `local_only` after every description-only success: that
+would regress older restrictions intentionally resolved by valid local prose.
+No alternative was implemented or validated here, and no universal
+regression-free correction is claimed.
+
+### AR02 - Stale description repair does not protect a private-only grade
+
+**Reported by:** GPT; Opus confirmed mechanism and qualified reachability.
+**Locations:** `src\main.py:169`; `src\vision.py:1283-1295`, `:1343`.
+**Relationship:** inherited private-cache gap in CR04's published-grade
+protection, not introduced by the latest cleanup changes.
+
+A guarded actual `main.run()` probe seeds a reply's private entry with an
+empty description and a validated grade of 5, with no public score. Normal
+recognition includes the photo in assessment candidates; stale-entry self-heal
+deletes the entry, and the response replaces it:
+
+| Response/control | Result |
+| --- | --- |
+| Usable prose plus valid grade 9 | Requested reassessment; export changes from private 5 to 9. |
+| Usable prose plus invalid grade | Valid private grade is removed; export has no rating. |
+| Published-only grade 5, missing private prose | Correctly requests description without grading and retains 5. |
+| New unrated photo | Correctly requests description plus grading. |
+
+**Reachability qualification:** the cache reader accepts the seed and its grade
+passes validation, but neither reviewer established a current normal writer
+that produces valid grade plus stale/empty prose. Normal acceptance validates
+prose, and backfill skips stale old descriptions before merging grades.
+This is a legacy/manual/corruption-state recovery gap, not evidence that
+ordinary successful runs erase grades.
+
+**Conditional practical remedy:** if recovery policy trusts a validated grade
+independently of stale prose, both of these are necessary:
+- Exclude validated private grades as well as published grades from automatic
+  assessment candidates.
+- Capture and merge the validated grade with its assessment provenance across
+  stale-entry deletion/replacement; suppressing the prompt alone still loses
+  the grade when the whole entry is replaced.
+
+Only the validated assessment/provenance should be retained, not arbitrary
+stale attempt flags. Invalid grades must not suppress assessment, and public/
+private timestamp/canonical tie selection must remain unchanged. Preserve
+late-result policy, real refusal routing and explicit backfill behavior.
+
+Preserving scores paired with untrustworthy prose from an older bug or corrupt
+cache has a recovery-policy tradeoff. Documenting this limitation is reasonable
+if such state is not trusted; the suggested merge is not a full cache migration.
+No remedy or policy choice was implemented/approved by this review.
+
+### AR03 - Completion checks rescan overlapping grading-evidence tails
+
+**Reported by:** GPT; Opus corroborated counters, and GPT exercised the
+Ollama response handler.
+**Location:** `src\photo_ratings.py:2048-2058`, especially the per-heading
+`_grading_evidence(text[match.end():])` call in `complete_description()`.
+**Relationship:** remaining CR08 parser-cost-family completion path, distinct
+from the corrected wrapped-reason implementation.
+
+Four populated descriptive sections contain an unfinished Watch-outs sentence,
+then 20 or 40 misleading `Scores:\nx` blocks without END. Both cases correctly
+remain incomplete, but the heading loop repeatedly copies/reclassifies each
+overlapping suffix:
+
+| Measurement path | 20 labels | 40 labels |
+| --- | --- | --- |
+| Core cumulative suffix characters supplied to grading evidence | 1,922 | 7,842 |
+| Guarded Ollama provider-processing cumulative characters | 3,844 | 15,684 |
+
+Input grows by roughly a factor of two (about 350 to 550 characters in the
+reported fixture). These counts establish repeated work, not live inference
+latency, retained peak memory or parser-wide complexity. The existing response
+character cap bounds total input but does not remove this scaling.
+
+**Practical remedy direction:** operate on source offsets and reusable grading
+evidence over the original response instead of per-heading suffix copies and
+rescans. A deterministic correction is feasible but more involved than a
+one-line replacement. Removing the slice alone leaves overlapping scans.
+Stopping at the first heading/next line can break supported later genuine
+grading after misleading labels.
+
+**Required controls:** later valid no-END grading recovery, genuine standalone
+END, genuinely incomplete prose, fences/photographed labels, wrapped reasons,
+source/anchor behavior and the earlier index/match/reason work regressions.
+The provider controls with END or later genuine no-END grade preserved prose
+while dropping the truncated grade. Replacing slices with offsets must retain
+those semantics, not broaden completion.
+
+No safe shortcut or implemented/validated fix was established. Use modest
+actual evidence-scan counters rather than tight timing thresholds; do not
+claim universal parser linearity from fixing this one path.
+
+## Practical recommendations and retained limitations
+
+Prioritize AR01's retry-tracked ordering/cooldown inconsistency, with an explicit
+decision about direct-mode residual behavior rather than a blanket change to
+local description recovery. Treat AR03 as bounded parser work requiring the
+full historical completion controls. For AR02, first decide whether validated
+grades in stale/corrupt legacy records should be recovered; otherwise document
+the state as unsupported recovery rather than silently promising protection.
+
+All suggestions are unimplemented/unvalidated. The report distinguishes
+deterministic mechanisms from policy choices and identifies concrete ways a
+naive correction could regress behavior. Neither model's logical scrutiny can
+guarantee that a future implementation is regression-free. Historical 341
+Python/29 Node results belong to the previous remediation, not new approval
+or evidence of live service behavior.
+
+PR03's known photographic-style limitation remains visible and unchanged;
+SR03's private-tail contradiction precedence remains undecided/unchanged.
+Original R04/R10/R11/current CR11, optional generated-image MR06, diagnostic
+MR10 and unconfirmed workflow O01 keep their dispositions. No automatic
+terminal-cache reset or new fix is authorized by the two-clear-round gate.
+
+## Prior PR01/PR02/PR04 remediation (historical snapshot)
+
 **Approved PR01/PR02/PR04 remediation complete.** The three selected state/
 normalization issues have bounded corrections and focused regressions.
 **PR03 remains unchanged as a documented language limitation**, not marked
@@ -18,15 +248,17 @@ production cache/feed operation occurred.
 Two existing source files, the existing ratings test file and this report
 changed. The unchanged 25-path scope now has feature SHA-256, excluding report:
 `2753033eab5f18a23d9b92ae28042fc626c8e3ba702555da095d0f3c920c4e11`.
-HEAD remains `08895321e64fc8300c3a18d51c24c69386f0b80c`; changes are
-unstaged and uncommitted. No new dependency, inference request type, review
+At that validation snapshot HEAD was
+`08895321e64fc8300c3a18d51c24c69386f0b80c`; changes were
+unstaged and uncommitted and subsequently committed as `a1d0f2a2`.
+No new dependency, inference request type, review
 loop, cache migration/reset, deployment, commit or push was added/performed.
 
-### Current PR dispositions
+### Historical PR dispositions and latest qualification
 
 | Finding | Outcome and checked opposing controls |
 | --- | --- |
-| PR01 | Addressed. Normal/backfill deadline branches preserve recognized private local-only retry state through the existing ambiguous-failure persistence path, while discarding late prose/grades. Request/attempt counters and progress/save callbacks occur once; old backfill prose/provider/model remain intact. Later local-budget-zero retries make no Gemini call, description-less records do not become false urgent work, ordinary late unrestricted output still saves nothing, terminal refusal handling is unchanged, and a later in-time local grade can resolve the restriction. |
+| PR01 | Recorded late metadata preservation cases addressed. AR01 reopens the tracked next-run ordering path: cleared media cooldown permits a description-only retry before the grade is due, which the historical forced-due/always-not-cooling tests did not cover. Late content discard and the original metadata controls remain effective. |
 | PR02 | Addressed. Raw ambiguity scanning can inspect an ungradable verdict only in the completed local grade-only length context where cleanup will return retry. Ambiguous-plus-null retains local-only retry; null-only length remains unrestricted retry, stopped null remains ungradable, explicit denial remains refused, and normal non-grade-only null behavior stays unchanged. Existing invalid-object, valid-following-grade, source and caveat controls pass. |
 | PR03 | Unchanged known Medium regression/limitation. No style vocabulary or token policy was modified; minimalist/high-key examples retain their recorded false-refusal behavior. No general low-risk language fix is claimed. |
 | PR04 | Addressed. Both new scanners use the existing one-codepoint apostrophe mapping in same-length matching views. Original JSON/source text and exclusion offsets remain unchanged. ASCII/U+2018/U+2019 routing and subjectivity cases agree; photographed/JSON evidence is preserved, genuine curly/native/affirmative/comma-list denials still veto, and subjectivity with invalid/absent grade remains nonpublishable. |
