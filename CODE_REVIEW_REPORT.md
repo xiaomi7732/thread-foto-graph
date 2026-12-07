@@ -2,6 +2,180 @@
 
 ## Status and scope
 
+**Practical-fix review of `0f564e2e` complete.** Claude Opus 5.5
+(`claude-opus-5.5`) and GPT-6.2 Sol (`gpt-6.2-sol`) independently reviewed
+the frozen changes and report. Both returned **NO NEW ISSUES in rounds 2 and
+3**, satisfying the requested two consecutive joint no-new rounds.
+
+**Two Medium findings remain open and unfixed:** FR01 reopens the tracked
+cooldown consistency root after another ambiguous failure; FR02 bypasses
+explicit refusal veto for compact interleaved JSON before Watch-outs.
+Both have bounded practical remedy candidates with historical opposing
+controls, but all suggestions remain **unimplemented and unvalidated**.
+No guarantee of no regressions or release approval is implied.
+
+Only this report changed in the repository. No code, tests, configuration,
+production cache/data, staging, commits, pushes, deployment or live inference/
+backfill were changed or performed. Previously selected residuals and policy
+limitations remain visible and are not recounted as new findings.
+
+## Latest frozen candidate and rounds
+
+- HEAD: `0f564e2e7a5163565103c592de65b9c67e162542`.
+- Latest parent: `7bdbb1a0b88dad67e64ef3632f611056c3e9e83d`.
+- Full-feature base: `3622746bb1f0746a3994d32bf5ee207317dff975`.
+- Scope: all 25 feature/dependency paths, excluding this report, and directly
+  dependent consumers as needed. Historical passing tests were not treated as
+  proof that the full issue family was closed.
+- Unchanged feature SHA-256:
+  `16d4bfadcf78ab4bd8c62d40ba412276a4f461562b635597fe0c7b816c23a29d`.
+- Initial worktree/staging clean. Final report-only diff, unchanged HEAD,
+  empty staging.
+
+| Round | Claude Opus 5.5 | GPT-6.2 Sol | New distinct roots | Joint clear streak |
+| --- | --- | --- | --- | --- |
+| 1 | FR01 | FR02 | 2 | 0 |
+| 2 | No new; both roots corroborated | No new; real retry sequence corroborated | 0 | 1 |
+| 3 | No new; remedy scope/save risks checked | No new; label/source controls checked | 0 | 2 |
+
+Known-root variants, corroboration and remedy qualifications were not new
+findings. Probes used real in-memory retry behavior with persistence mocked,
+fixed clocks, exact provider/fetch/write mocks and fail-fast Requests
+entry/session/adapter guards. No real service was contacted, no broad fuzz
+campaign or large stress test was used, and no fixes occurred between rounds.
+
+## Current FR findings and practical remedies
+
+| ID | Severity | Root | Practical disposition |
+| --- | --- | --- | --- |
+| FR01 | Medium | A later ambiguous failure lets grading and media cooldowns diverge again after the late-path media-count reset. | Align the existing single media failure with the same actual grading retry without another failure/count increment; scope carefully. |
+| FR02 | Medium | Compact `Assessment:{"refusal":true}` before Watch-outs is removed as interleaved metadata but does not veto a later valid grade. | Bounded JSON decode after an already-recognized non-scene label; no global JSON-boundary relaxation. |
+
+### FR01 - Repeated failure reopens the retry-tracked cooldown gap
+
+**Reported by:** Opus; GPT independently reproduced with real `VisionRetry`.
+**Locations:** `src\vision.py:1047`, `:1347-1363`.
+**Relationship:** incomplete tracked AR01 remedy, not the explicitly unchanged
+direct-mode residual and not a regression from the parent, which handled the
+initial late response worse.
+
+Guarded sequence beginning with one already-due private grading attempt:
+
+| Step | Grading state | Media state / result |
+| --- | --- | --- |
+| Late local ambiguous response at `1000` | Attempt 2, next `1120`, local-only | Count 1, next `1120`; latest correction works for this step. |
+| Another ambiguous exception, in time at `1121` | Attempt 3, next `1361`, local-only | Count 2, next only `1241`; ordinary failure call has no grade floor. |
+| Recognition at `1242` | Grade still not due | One local description-only request runs; usable prose clears the generic restriction. |
+| Backfill at `1362`, local budget zero | Grade due, restriction gone | One mocked Gemini request; cloud grade stored. |
+
+The late-path reset leaves media and grading attempt counters at different
+levels. A later inherited, unfloored `describe_retryable` failure computes its
+deadline only from the media count. The previous tests went from late result
+to successful due resolution, not through another ambiguous failure.
+No actual image was sent to a service in these reproductions.
+
+**Feasibility:** a deterministic, bounded metadata-consistency correction is
+plausible. After the same actual grading call records its local-only failed
+grading attempt and one media failure, raise that existing media record's
+deadline to the new grading `next_at` if needed. Do not call `fail()` again or
+increment its count. Save only if the deadline extends. Alternatively, supply
+the floor to the existing single failure call; retain the current late-path
+floor in either design.
+
+**Scope matters:** require that assessment was actually requested at dispatch,
+that this call recorded the relevant media failure, and that the new grading
+attempt is local-only. The generic `ollama_ambiguous_refusal` reason plus
+`local_only` alone does not distinguish older description-only recovery.
+Applying the floor indiscriminately could delay unrelated prose recovery,
+reversing the historical AR01 policy boundary.
+
+**Historical regression risks and required controls:**
+- Reproduce the full late -> in-time ambiguous failure -> before-due -> due
+  sequence with real retry tracking, not an always-not-cooling mock.
+- Keep media count at 2 in the shown second failure, one grading-attempt
+  increment, unchanged provider records, request/progress/cache-save counts
+  and existing late-content rejection.
+- Before grade is due, no description-only request clears the restriction;
+  due zero-local-budget backfill makes no Gemini call, and a due permitted
+  local grade can still resolve it.
+- Test equal deadlines under a fixed clock, deadline extension, first and
+  repeated attempts, old description-only recovery and direct mode unchanged.
+  Separate real-clock reads can differ slightly, so do not promise that every
+  first attempt requires no additional retry-file write.
+
+This proposal is unimplemented/unvalidated. It preserves the intended tracked
+grading retry policy; it is not a universal fix for direct-mode ambiguity or
+all description-recovery timing.
+
+### FR02 - Compact interleaved refusal JSON loses its veto
+
+**Reported by:** GPT; independently reproduced by Opus with both providers.
+**Locations:** `src\photo_ratings.py:132`, `:2253-2260`.
+**Relationship:** inherited feature bug, not caused by the latest retry commit
+and distinct from SR03's completed-prose contradiction policy.
+
+Use the first three descriptive sections, then this own-line payload:
+`Assessment:{"refusal":true}`, then `Watch-outs: None observed.`, standalone
+END and a valid grading record.
+
+| Separator after the interleaved `Assessment:` | Status / cache / export on both providers |
+| --- | --- |
+| None | Status retry; valid later grade cached and exported. |
+| One space | Terminal refused; no grade cached or exported. |
+
+In both cases the retained description is the same clean, usable four-section
+prose. The compact flag is stripped as private grading metadata but ignored for
+veto: the label-payload refusal scan begins after Watch-outs, while the
+fallback JSON pattern requires whitespace before `{`.
+
+**Feasibility:** a bounded typed-parser correction is practical. For recognized
+assessment labels before Watch-outs, reuse fence/scene/literal-observation
+exclusions and decode complete JSON at the first nonblank position after the
+label. Only a top-level object with Boolean `refusal: true` should trigger this
+new explicit veto. Use each distinct label's known block bounds/source offsets;
+do not repeatedly decode arbitrary remaining suffixes.
+
+**Historical regression risks and required controls:**
+- Compact/spaced explicit-true forms must agree on both providers and actual
+  cache/export; good descriptive prose must be retained.
+- Photographed text, JSON examples in descriptive fences and literal
+  assessment-label observations remain data, not model control. A six-case
+  offline check confirmed that existing label/source filters can identify the
+  compact case while excluding those controls; that does not validate the
+  proposed implementation.
+- Boolean false and existing negative aliases retain their validation/retry
+  behavior; do not coerce malformed flags into grades or new refusals.
+- Valid interleaved grades remain recoverable, and original completion/source
+  ordering behavior stays unchanged.
+- Bound decoding to the label block and count actual work; avoid introducing
+  another repeated-full-suffix path in the AR03/CR08 performance family.
+
+Do not relax the global JSON boundary or add natural-language keyword lists.
+Nested/prose-embedded refusal variants remain best-effort; this narrow typed
+fix does not promise universal refusal recovery. The suggestion remains
+unimplemented/unvalidated and is not guaranteed regression-free.
+
+## Retained limitations and practical recommendation
+
+Both current roots have bounded correction candidates, but they require
+separately approved implementation and historical opposing controls. FR01
+needs actual assessment-call scope and consistent counters/deadlines, not just
+another late-only floor. FR02 needs a targeted recognized-label decode, not
+global parser permissiveness.
+
+Direct-mode AR01, AR02's seeded stale-private-grade recovery policy, AR03's
+known completion-evidence scan cost, PR03's open-vocabulary style limitation
+and SR03's private-tail prose policy remain unchanged and unresolved where
+previously documented. They are not new discoveries in this review.
+
+Original R04/R10/R11/current CR11, optional generated-image MR06, diagnostic
+MR10 and unconfirmed workflow O01 keep their recorded dispositions. No
+automatic historical terminal-cache reset is proposed. Historical 344 Python/
+29 Node results belong to the preceding implementation, not a fresh approval
+of these unimplemented remedies or proof of live grading calibration.
+
+## Prior retry-tracked AR01 correction (historical snapshot)
+
 **Approved retry-tracked AR01 correction complete.** Only the selected late
 normal-recognition path was changed. When late local-only retry metadata is
 saved, a media cooldown is now recorded using that new grading attempt's
@@ -23,15 +197,17 @@ service, production cache/feed update or historical cache reset occurred.
 Only `src\vision.py`, the existing ratings test file and this report changed.
 The 25-path feature snapshot excluding report has SHA-256
 `16d4bfadcf78ab4bd8c62d40ba412276a4f461562b635597fe0c7b816c23a29d`.
-HEAD remains `7bdbb1a0b88dad67e64ef3632f611056c3e9e83d`; changes are
-unstaged and uncommitted. No new dependency, parser change, discovery-review
+At that validation snapshot HEAD was
+`7bdbb1a0b88dad67e64ef3632f611056c3e9e83d`; changes were
+unstaged and uncommitted and subsequently committed as `0f564e2e`.
+No new dependency, parser change, discovery-review
 loop, deployment, commit or push was added/performed.
 
-### Current scoped outcome and retained limitations
+### Historical scoped outcome and latest reopening
 
 | Item | Disposition |
 | --- | --- |
-| AR01 retry-tracked path | Addressed for the reviewed sequence. Late metadata creates one grading retry and one media failure with the grade deadline floor. Recognition before due stays pending without false urgent work, due zero-local recognition/backfill makes no Gemini call, and a due in-time local grade can resolve the restriction. |
+| AR01 retry-tracked path | Original late-to-successful-resolution sequence addressed. FR01 reopens tracked consistency when a later in-time ambiguous failure lets media/grading deadlines diverge again after the count reset; the historical single-late controls remain effective. |
 | AR01 direct mode | Unchanged residual limitation. Without `VisionRetry`, a before-due local description can still resolve the generic restriction. No shared dispatch gate was added, because it would delay older description recovery and change scheduling policy. |
 | AR02 | Unchanged documented legacy/manual/corruption-state private-grade recovery gap. No policy to trust/recover a grade independently of stale prose or cache migration was selected. |
 | AR03 | Unchanged repeated no-END completion-evidence scans. No parser optimization or shortcut was selected; prior cumulative-work evidence remains a limitation, not a latency claim. |
