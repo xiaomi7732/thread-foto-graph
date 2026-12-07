@@ -2264,11 +2264,22 @@ def assessment_status(text: str) -> str:
         payload = text[heading.end():end]
         if _payload_status(payload) == "refused":
             return "refused"
-    for match in _JSON_START.finditer(text):
-        if _inside_code_fence(text, match.start("object"), descriptive=True) or _scene_text_context(text, match.start("object")):
+    object_starts = {match.start("object") for match in _JSON_START.finditer(text)}
+    for heading in _assessment_labels(text, 0):
+        if watch_outs and heading.start() >= watch_outs.start():
+            continue
+        object_start = heading.end()
+        while object_start < len(text) and text[object_start].isspace():
+            object_start += 1
+        if text[object_start:object_start + 1] in ("{", "[") and not _inside_code_fence(
+            text, object_start,
+        ):
+            object_starts.add(object_start)
+    for object_start in sorted(object_starts):
+        if _inside_code_fence(text, object_start, descriptive=True) or _scene_text_context(text, object_start):
             continue
         try:
-            value, _ = json.JSONDecoder().raw_decode(text, match.start("object"))
+            value, _ = json.JSONDecoder().raw_decode(text, object_start)
         except (ValueError, RecursionError):
             continue
         pending = [value]

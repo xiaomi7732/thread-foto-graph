@@ -1361,6 +1361,14 @@ def describe_images(
                         "media", media_id, "ollama_ambiguous_refusal",
                         retry_at=cache[media_id]["assessment_attempt"]["next_at"],
                     )
+                elif state.assess and state.retry is not None and state.last_failure is not None and (
+                    local_only(cache[media_id])
+                ):
+                    media_retry = state.retry.data["media"].get(media_id)
+                    next_at = cache[media_id]["assessment_attempt"]["next_at"]
+                    if media_retry is not None and media_retry["next_at"] < next_at:
+                        media_retry["next_at"] = next_at
+                        state.retry.save()
                 if on_progress is not None:
                     on_progress()
             attempted_media_ids[media_id] = description

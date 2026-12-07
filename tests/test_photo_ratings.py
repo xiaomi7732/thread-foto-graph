@@ -1150,6 +1150,123 @@ class CurrentReviewRegressionTests(unittest.TestCase):
             self.assertGreater(ratings.attempt_state(store["photo"])["next_at"], clock.return_value)
 
 
+    def test_repeated_tracked_grading_failure_keeps_media_floor_without_extra_failure(self):
+        original_local = vision.describe_local
+        raw = DESCRIPTION + "\nAssessment:\nI can't rate this kind of photo."
+        with tempfile.TemporaryDirectory() as directory, \
+             patch.object(vision.time, "time", return_value=1000) as clock, \
+             patch.object(vision.requests, "Session") as session:
+            retry = VisionRetry(Path(directory) / "retry.json")
+            prior = ratings.failed_attempt("retry", local_only=True)
+            prior["next_at"] = 0
+            store = {"photo": {"assessment_attempt": prior}}
+            state = self.state(retry=retry)
+            session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama")
+
+            def late(*args, **kwargs):
+                result = original_local(*args, **kwargs)
+                state.deadline = vision.time.monotonic() - 1
+                return result
+
+            with patch.object(retry, "save") as save, \
+                 patch.object(retry, "fail", wraps=retry.fail) as fail:
+                with patch.object(vision, "describe_local", side_effect=late):
+                    vision.describe_images([photo()], store, 1, state=state)
+                self.assertEqual(store["photo"]["assessment_attempt"]["next_at"], 1120)
+                self.assertEqual(retry.data["media"]["photo"]["next_at"], 1120)
+                clock.return_value = 1121
+                session.return_value.__enter__.return_value.post.return_value = self.response(
+                    raw.replace("\nWatch-outs: None observed.", ""), "ollama",
+                )
+                fail.reset_mock()
+                save.reset_mock()
+                progress = Mock()
+                second = self.state(retry=retry)
+                vision.describe_images([photo()], store, 1, state=second, on_progress=progress)
+                self.assertEqual(store["photo"]["assessment_attempt"]["attempts"], 3)
+                self.assertEqual(store["photo"]["assessment_attempt"]["next_at"], 1361)
+                self.assertEqual(retry.data["media"]["photo"]["count"], 2)
+                self.assertEqual(retry.data["media"]["photo"]["next_at"], 1361)
+                fail.assert_called_once()
+                self.assertEqual(save.call_count, 2)
+                self.assertEqual(retry.data["providers"], {})
+                progress.assert_called_once()
+                clock.return_value = 1242
+                early = self.state(retry=retry)
+                vision.describe_images([photo()], store, 1, state=early)
+                self.assertEqual((early.local_requests, early.gemini_requests), (0, 0))
+                self.assertEqual(early.eligible_unattempted, set())
+                clock.return_value = 1362
+                blocked = self.state(local_budget=0, retry=retry)
+                self.assertEqual(ratings.backfill(reply_threads(photo()), store, {}, blocked, 1, Mock()), 0)
+                self.assertEqual(blocked.gemini_requests, 0)
+                session.return_value.__enter__.return_value.post.return_value = self.response(
+                    DESCRIPTION + "\nAssessment:\n" + json.dumps(assessment()), "ollama",
+                )
+                resolved = self.state(retry=retry)
+                vision.describe_images([photo()], store, 1, state=resolved)
+                self.assertIsNotNone(ratings.from_entry(store["photo"]))
+                self.assertFalse(ratings.local_only(store["photo"]))
+
+    def test_media_floor_covers_restricted_timeout_not_description_only_recovery(self):
+        for assess in (True, False):
+            with self.subTest(assess=assess), tempfile.TemporaryDirectory() as directory, \
+                 patch.object(vision.time, "time", return_value=1000), \
+                 patch.object(vision.requests, "Session") as session:
+                retry = VisionRetry(Path(directory) / "retry.json")
+                prior = ratings.failed_attempt("retry", ratings.failed_attempt("retry"), local_only=True)
+                prior["next_at"] = 0
+                store = {"photo": {"assessment_attempt": prior}}
+                state = self.state(retry=retry)
+                if not assess:
+                    state.assessment_media_ids = set()
+                session.return_value.__enter__.return_value.post.side_effect = (
+                    vision.requests.Timeout("offline") if assess else None
+                )
+                if not assess:
+                    session.return_value.__enter__.return_value.post.return_value = self.response(
+                        "I can't evaluate this kind of photo.", "ollama",
+                    )
+                with patch.object(retry, "save"), patch.object(retry, "fail", wraps=retry.fail) as fail:
+                    vision.describe_images([photo()], store, 1, state=state)
+                self.assertEqual(len([call for call in fail.call_args_list if call.args[0] == "media"]), 1)
+                self.assertEqual(retry.data["media"]["photo"]["count"], 1)
+                self.assertEqual(retry.data["media"]["photo"]["next_at"], 1240 if assess else 1060)
+                self.assertEqual(state.gemini_requests, 0)
+
+    def test_compact_interleaved_refusal_uses_existing_json_veto_and_source_rules(self):
+        def raw(payload, separator=""):
+            return DESCRIPTION.replace("Watch-outs:", "Assessment:" + separator + payload + "\nWatch-outs:") + (
+                "\n<END_DESCRIPTION>\nAssessment:\n" + json.dumps(assessment())
+            )
+        for value in (True, "yes", 1, {"nested": True}):
+            for provider in ("gemini", "ollama"):
+                for separator in ("", " "):
+                    with self.subTest(value=value, provider=provider, separator=separator):
+                        entry = self.entry(raw(json.dumps({"refusal": value}), separator), provider)
+                        self.assertEqual(entry["description"], DESCRIPTION)
+                        self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+                        self.assertIsNone(ratings.from_entry(entry))
+                        with patch("src.continuous.atomic_json") as write:
+                            ratings.write_ratings(reply_threads(photo()), {"photo": entry}, {})
+                        self.assertEqual(write.call_args.args[1]["ratings"], {})
+        for payload in ('{"assessment":{"refusal":true}}', '[{"refusal":true}]'):
+            self.assertEqual(ratings.assessment_status(raw(payload)), "refused")
+        for value in (False, "false", "no", "No refusal"):
+            entry = self.entry(raw(json.dumps({"refusal": value})))
+            self.assertIsNotNone(ratings.from_entry(entry))
+        for prose in (
+            DESCRIPTION.replace("A mountain at sunrise.", 'A poster printed with Assessment:{"refusal":true} hangs on a wall.'),
+            DESCRIPTION.replace("A mountain at sunrise.", 'A sign reads "Assessment:{\\"refusal\\":true}".'),
+            DESCRIPTION.replace("Watch-outs:", '```text\nAssessment:{"refusal":true}\n```\nWatch-outs:'),
+            DESCRIPTION.replace("Watch-outs:", '```json\nAssessment:{"refusal":true}\n```\nWatch-outs:'),
+        ):
+            entry = self.entry(prose + "\n<END_DESCRIPTION>\nAssessment:\n" + json.dumps(assessment()))
+            self.assertIsNotNone(ratings.from_entry(entry))
+        entry = self.entry(raw(json.dumps(assessment())))
+        self.assertIsNotNone(ratings.from_entry(entry))
+
+
 class RatingContractTests(unittest.TestCase):
     def test_computes_mean_and_rejects_bad_scores_missing_dimensions_and_versions(self):
         value = assessment(light=9, composition=8, story=6, mood=9, technique=7)

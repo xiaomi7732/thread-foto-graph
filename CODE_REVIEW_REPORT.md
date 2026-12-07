@@ -2,24 +2,54 @@
 
 ## Status and scope
 
-**Practical-fix review of `0f564e2e` complete.** Claude Opus 5.5
-(`claude-opus-5.5`) and GPT-6.2 Sol (`gpt-6.2-sol`) independently reviewed
-the frozen changes and report. Both returned **NO NEW ISSUES in rounds 2 and
-3**, satisfying the requested two consecutive joint no-new rounds.
+**Practical cycle in progress: batch 1 validated, awaiting review.** This run
+resumes FR01/FR02 with authority to fix, check, document and commit; never push.
+Reviewers are Claude Opus 5.5 (`claude-opus-5.5`) and GPT-6.2 Sol
+(`gpt-6.2-sol`). No practical-convergence claim is made yet.
 
-**Two Medium findings remain open and unfixed:** FR01 reopens the tracked
-cooldown consistency root after another ambiguous failure; FR02 bypasses
-explicit refusal veto for compact interleaved JSON before Watch-outs.
-Both have bounded practical remedy candidates with historical opposing
-controls, but all suggestions remain **unimplemented and unvalidated**.
-No guarantee of no regressions or release approval is implied.
+Limits: **1/10 fix batches**, at most **3 joint rounds per source snapshot**,
+and **2/3 validation attempts used in batch 1**. S0 used one round; the changed
+S1 candidate has not yet been reviewed. The clear streak is **0/2**.
+Report edits/commits do not reset budgets or manufacture snapshots.
 
-Only this report changed in the repository. No code, tests, configuration,
-production cache/data, staging, commits, pushes, deployment or live inference/
-backfill were changed or performed. Previously selected residuals and policy
-limitations remain visible and are not recounted as new findings.
+Scope: resume the existing photo-feature report and direct consumers, not the
+separately committed skill files. Initial HEAD was `5e703017`, initial source
+was the 25-path `0f564e2e` feature; worktree/staging were clean.
+S0 fingerprint was `16d4bfadcf78ab4bd8c62d40ba412276a4f461562b635597fe0c7b816c23a29d`.
+Validated S1 fingerprint (same 25 paths excluding report/skill) is
+`ce12e4a67bd4e76436ac78b7b0b015bb6d95b7c30032727e31a68d715e906351`.
 
-## Latest frozen candidate and rounds
+Batch 1 changes only the relevant vision/parser helpers, existing ratings
+tests and this report. **347 Python tests and 29 Node tests pass** with guarded
+offline transports. The first Python attempt caught a new fence-exclusion gap
+and an overly broad test failure count; those were corrected before validation.
+No live inference/backfill, production cache/data writes, reset or deployment.
+Known user-selected residuals remain unchanged and outside this run's practical
+backlog; they remain described below.
+
+### Practical-cycle checkpoint log
+
+| Snapshot | Round / batch | Outcome | Clear streak |
+| --- | --- | --- | --- |
+| S0 (source `0f564e2e`) | R1, both reviewers independent | FR01/FR02 confirmed; no additional roots. FR02 remedy refined to preserve existing structured-flag semantics and object-position exclusions. | 0 |
+| S1 | Batch 1 | FR01/FR02 fixed-awaiting-review; 347 Python/29 Node pass, whitespace clean. | 0 |
+
+FR01 correction floors the existing same-call media failure by the new
+local-only grading retry, only when assessment was dispatched; no second
+failure/count increment, save only when extending, existing late floor retained.
+Tests exercise late -> repeated in-time ambiguity -> before-due -> due retry/
+local resolution, restricted timeout, and description-only exclusion.
+
+FR02 correction adds deduplicated JSON starts immediately after recognized
+pre-Watch-outs labels to the existing decode/walk. It preserves current spaced
+payload semantics, including affirmative/nested flags, rather than inventing a
+Boolean-only compact policy. Global JSON boundaries remain unchanged. Actual
+object-position scene checks and outer-fence exclusion protect poster/quoted/
+fenced examples. Compact/spaced cache/export, negative aliases and valid
+interleaved grades are covered. This is bounded protocol repair, not a broader
+natural-language recovery policy.
+
+## Previous frozen discovery candidate and rounds
 
 - HEAD: `0f564e2e7a5163565103c592de65b9c67e162542`.
 - Latest parent: `7bdbb1a0b88dad67e64ef3632f611056c3e9e83d`.
@@ -44,12 +74,16 @@ fixed clocks, exact provider/fetch/write mocks and fail-fast Requests
 entry/session/adapter guards. No real service was contacted, no broad fuzz
 campaign or large stress test was used, and no fixes occurred between rounds.
 
-## Current FR findings and practical remedies
+## FR root ledger and original evidence
 
 | ID | Severity | Root | Practical disposition |
 | --- | --- | --- | --- |
-| FR01 | Medium | A later ambiguous failure lets grading and media cooldowns diverge again after the late-path media-count reset. | Align the existing single media failure with the same actual grading retry without another failure/count increment; scope carefully. |
-| FR02 | Medium | Compact `Assessment:{"refusal":true}` before Watch-outs is removed as interleaved metadata but does not veto a later valid grade. | Bounded JSON decode after an already-recognized non-scene label; no global JSON-boundary relaxation. |
+| FR01 | Medium | A later ambiguous failure lets grading and media cooldowns diverge again after the late-path media-count reset. | `fixed-awaiting-review` in S1; original reproduction and historical controls below. |
+| FR02 | Medium | Compact `Assessment:{"refusal":true}` before Watch-outs is removed as interleaved metadata but does not veto a later valid grade. | `fixed-awaiting-review` in S1; proposal refined by S0 review to reuse existing decoder semantics and object-position exclusions. |
+
+The detailed reproductions/proposals below are historical evidence from the
+unchanged `0f564e2e` candidate, not descriptions of the S1 outcome. Keep each
+root's evidence here rather than copying the report into every round.
 
 ### FR01 - Repeated failure reopens the retry-tracked cooldown gap
 
