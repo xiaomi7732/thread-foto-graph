@@ -1321,10 +1321,12 @@ def describe_images(
                 description, entry = state.describe(photo["media_url"], **restriction)
             else:
                 description, entry = state.describe_retryable(media_id, photo["media_url"], **restriction)
+            late_local_only = False
             if state.assess and time.monotonic() >= state.deadline:
                 state.stop_calls = True
                 if (attempt_state(entry) or {}).get("status") != "refused":
-                    if local_only(entry):
+                    late_local_only = local_only(entry)
+                    if late_local_only:
                         state.last_failure = "ollama_ambiguous_refusal"
                     description, entry = None, None
             if entry is not None:
@@ -1354,6 +1356,11 @@ def describe_images(
                         local_only=bool(restriction) or state.last_failure == "ollama_ambiguous_refusal",
                     ),
                 }
+                if late_local_only and state.retry is not None:
+                    state.retry.fail(
+                        "media", media_id, "ollama_ambiguous_refusal",
+                        retry_at=cache[media_id]["assessment_attempt"]["next_at"],
+                    )
                 if on_progress is not None:
                     on_progress()
             attempted_media_ids[media_id] = description

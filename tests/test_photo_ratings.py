@@ -990,6 +990,166 @@ class CurrentReviewRegressionTests(unittest.TestCase):
             self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
 
 
+    def test_tracked_late_retry_blocks_early_prose_recovery_until_grade_due(self):
+        raw = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\nI can't rate this kind of photo."
+        original_local = vision.describe_local
+        for existing_media in (False, True):
+            for prior_attempts in (0, 2):
+                with self.subTest(existing_media=existing_media, prior_attempts=prior_attempts), \
+                     tempfile.TemporaryDirectory() as directory, \
+                     patch.object(vision.time, "time", return_value=1000) as clock, \
+                     patch.object(vision.requests, "Session") as session:
+                    retry = VisionRetry(Path(directory) / "retry.json")
+                    if existing_media:
+                        retry.data["media"]["photo"] = {
+                            "count": 4, "next_at": 999, "reason": "ollama_ambiguous_refusal",
+                        }
+                    prior = None
+                    for _ in range(prior_attempts):
+                        prior = ratings.failed_attempt("retry", prior)
+                    store = {}
+                    if prior:
+                        prior["next_at"] = 0
+                        store["photo"] = {"assessment_attempt": prior}
+                    session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama")
+                    state = self.state(retry=retry)
+                    progress = Mock()
+
+                    def late_local(*args, **kwargs):
+                        result = original_local(*args, **kwargs)
+                        state.deadline = vision.time.monotonic() - 1
+                        return result
+
+                    with patch.object(retry, "save") as save, \
+                         patch.object(retry, "fail", wraps=retry.fail) as fail:
+                        with patch.object(vision, "describe_local", side_effect=late_local):
+                            vision.describe_images([photo()], store, 1, state=state, on_progress=progress)
+                        attempt = ratings.attempt_state(store["photo"])
+                        self.assertEqual(attempt["attempts"], prior_attempts + 1)
+                        self.assertEqual(retry.data["media"]["photo"]["count"], 1)
+                        self.assertEqual(retry.data["media"]["photo"]["reason"], "ollama_ambiguous_refusal")
+                        self.assertGreaterEqual(retry.data["media"]["photo"]["next_at"], attempt["next_at"])
+                        fail.assert_called_once_with(
+                            "media", "photo", "ollama_ambiguous_refusal", retry_at=attempt["next_at"],
+                        )
+                        self.assertEqual(save.call_count, 2 if existing_media else 1)
+                        self.assertEqual(retry.data["providers"], {})
+                        self.assertEqual(state.local_requests, 1)
+                        self.assertEqual(state.gemini_requests, 0)
+                        self.assertIsNone(cache.description_text(store["photo"]))
+                        self.assertTrue(ratings.local_only(store["photo"]))
+                        progress.assert_called_once()
+
+                        clock.return_value = (1000 + attempt["next_at"]) / 2
+                        early = self.state(retry=retry)
+                        vision.describe_images([photo()], store, 1, state=early)
+                        self.assertEqual(early.local_requests, 0)
+                        self.assertEqual(early.gemini_requests, 0)
+                        self.assertEqual(early.pending, {"photo"})
+                        self.assertEqual(early.eligible_unattempted, set())
+                        self.assertTrue(ratings.local_only(store["photo"]))
+                        self.assertEqual(session.return_value.__enter__.return_value.post.call_count, 1)
+
+                        clock.return_value = retry.data["media"]["photo"]["next_at"] + 1
+                        no_local = self.state(local_budget=0, retry=retry)
+                        vision.describe_images([photo()], store, 1, state=no_local)
+                        self.assertEqual(no_local.gemini_requests, 0)
+                        self.assertTrue(ratings.local_only(store["photo"]))
+                        self.assertEqual(ratings.backfill(
+                            reply_threads(photo()), store, {}, no_local, 1, Mock(),
+                        ), 0)
+                        self.assertEqual(no_local.gemini_requests, 0)
+                        self.assertEqual(fail.call_count, 1)
+                        self.assertEqual(ratings.attempt_state(store["photo"])["attempts"], prior_attempts + 1)
+
+                        session.return_value.__enter__.return_value.post.return_value = self.response(
+                            DESCRIPTION + "\nAssessment:\n" + json.dumps(assessment()), "ollama",
+                        )
+                        resolved = self.state(retry=retry)
+                        vision.describe_images([photo()], store, 1, state=resolved)
+                        self.assertIsNotNone(ratings.from_entry(store["photo"]))
+                        self.assertFalse(ratings.local_only(store["photo"]))
+                        self.assertNotIn("photo", retry.data["media"])
+                        self.assertEqual(resolved.local_requests, 1)
+                        self.assertEqual(resolved.gemini_requests, 0)
+
+    def test_late_cooldown_does_not_duplicate_exception_failures_or_affect_other_results(self):
+        original_local = vision.describe_local
+        ambiguous = DESCRIPTION.replace("\nWatch-outs: None observed.", "") + (
+            "\n<END_DESCRIPTION>\nAssessment:\nI can't rate this kind of photo."
+        )
+        for kind in ("ordinary", "terminal", "exception"):
+            raw = (
+                ambiguous if kind == "exception" else DESCRIPTION + "\nAssessment:\n" + (
+                    '{"refusal":true}' if kind == "terminal" else json.dumps(assessment())
+                )
+            )
+            with self.subTest(kind=kind), tempfile.TemporaryDirectory() as directory, \
+                 patch.object(vision.time, "time", return_value=1000), \
+                 patch.object(vision.requests, "Session") as session:
+                retry = VisionRetry(Path(directory) / "retry.json")
+                state = self.state(retry=retry)
+                session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama")
+                store = {}
+                progress = Mock()
+
+                def late_local(*args, **kwargs):
+                    try:
+                        return original_local(*args, **kwargs)
+                    finally:
+                        state.deadline = vision.time.monotonic() - 1
+
+                with patch.object(retry, "save") as save, \
+                     patch.object(retry, "fail", wraps=retry.fail) as fail, \
+                     patch.object(vision, "describe_local", side_effect=late_local):
+                    vision.describe_images([photo()], store, 1, state=state, on_progress=progress)
+                self.assertEqual(retry.data["providers"], {})
+                self.assertEqual(state.local_requests, 1)
+                self.assertEqual(state.gemini_requests, 0)
+                if kind == "exception":
+                    self.assertTrue(ratings.local_only(store["photo"]))
+                    self.assertEqual(ratings.attempt_state(store["photo"])["attempts"], 1)
+                    self.assertEqual(fail.call_count, 1)
+                    self.assertEqual(save.call_count, 1)
+                    progress.assert_called_once()
+                elif kind == "ordinary":
+                    self.assertEqual(store, {})
+                    fail.assert_not_called()
+                    save.assert_not_called()
+                    progress.assert_not_called()
+                else:
+                    self.assertEqual(ratings.attempt_state(store["photo"])["status"], "refused")
+                    fail.assert_not_called()
+                    progress.assert_called_once()
+
+    def test_direct_mode_early_description_recovery_policy_is_unchanged(self):
+        raw = DESCRIPTION + "\nAssessment:\nI can't rate this kind of photo."
+        original_local = vision.describe_local
+        with patch.object(vision.time, "time", return_value=1000) as clock, \
+             patch.object(vision.requests, "Session") as session:
+            session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama")
+            state = self.state()
+            store = {}
+
+            def late_local(*args, **kwargs):
+                result = original_local(*args, **kwargs)
+                state.deadline = vision.time.monotonic() - 1
+                return result
+
+            with patch.object(vision, "describe_local", side_effect=late_local):
+                vision.describe_images([photo()], store, 1, state=state)
+            self.assertTrue(ratings.local_only(store["photo"]))
+            clock.return_value = 1030
+            session.return_value.__enter__.return_value.post.return_value = self.response(DESCRIPTION, "ollama")
+            early = self.state()
+            vision.describe_images([photo()], store, 1, state=early)
+            self.assertEqual(early.local_requests, 1)
+            self.assertEqual(early.gemini_requests, 0)
+            self.assertEqual(store["photo"]["description"], DESCRIPTION)
+            self.assertFalse(ratings.local_only(store["photo"]))
+            self.assertGreater(ratings.attempt_state(store["photo"])["next_at"], clock.return_value)
+
+
 class RatingContractTests(unittest.TestCase):
     def test_computes_mean_and_rejects_bad_scores_missing_dimensions_and_versions(self):
         value = assessment(light=9, composition=8, story=6, mood=9, technique=7)

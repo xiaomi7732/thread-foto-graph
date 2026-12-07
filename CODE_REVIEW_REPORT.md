@@ -2,12 +2,72 @@
 
 ## Status and scope
 
+**Approved retry-tracked AR01 correction complete.** Only the selected late
+normal-recognition path was changed. When late local-only retry metadata is
+saved, a media cooldown is now recorded using that new grading attempt's
+`next_at` as a floor. This prevents the reviewed early description-only retry
+from clearing the restriction in retry-tracked runs. Late prose/grades are
+still discarded; provider health and due valid local resolution are unchanged.
+
+**Scope is intentionally limited:** direct mode without `VisionRetry`, AR02,
+AR03, PR03 and SR03 remain unchanged as detailed below. This is not a universal
+AR01 fix or an implementation of any unselected recovery/language policy.
+
+Validation passed **344 Python tests** and **29 Node gallery tests**, plus
+whitespace checks. The core tracked-sequence test was then strengthened with
+an explicit due-backfill check and passed in isolation without further source
+changes. Tests used real in-memory retry behavior with mocked persistence,
+fixed clock/provider/fetch mocks and fail-fast HTTP transport guards. No live
+service, production cache/feed update or historical cache reset occurred.
+
+Only `src\vision.py`, the existing ratings test file and this report changed.
+The 25-path feature snapshot excluding report has SHA-256
+`16d4bfadcf78ab4bd8c62d40ba412276a4f461562b635597fe0c7b816c23a29d`.
+HEAD remains `7bdbb1a0b88dad67e64ef3632f611056c3e9e83d`; changes are
+unstaged and uncommitted. No new dependency, parser change, discovery-review
+loop, deployment, commit or push was added/performed.
+
+### Current scoped outcome and retained limitations
+
+| Item | Disposition |
+| --- | --- |
+| AR01 retry-tracked path | Addressed for the reviewed sequence. Late metadata creates one grading retry and one media failure with the grade deadline floor. Recognition before due stays pending without false urgent work, due zero-local recognition/backfill makes no Gemini call, and a due in-time local grade can resolve the restriction. |
+| AR01 direct mode | Unchanged residual limitation. Without `VisionRetry`, a before-due local description can still resolve the generic restriction. No shared dispatch gate was added, because it would delay older description recovery and change scheduling policy. |
+| AR02 | Unchanged documented legacy/manual/corruption-state private-grade recovery gap. No policy to trust/recover a grade independently of stale prose or cache migration was selected. |
+| AR03 | Unchanged repeated no-END completion-evidence scans. No parser optimization or shortcut was selected; prior cumulative-work evidence remains a limitation, not a latency claim. |
+| PR03/SR03 and prior exclusions | Unchanged. No style-vocabulary change, private-tail prose precedence change or other previously deferred/qualified fix was included. |
+
+Focused cases in `tests.test_photo_ratings.CurrentReviewRegressionTests` cover
+the actual late -> before-due -> due-retry -> permitted-local-resolution sequence
+with real `VisionRetry`. They exercise absent and existing due media records,
+zero and multiple prior grading attempts, cooldown floors, pending/urgency,
+request counts, one assessment-attempt increment and one progress/cache-save
+callback. Existing ambiguous-exception failures are not counted twice;
+ordinary late unrestricted output still adds no retry failure or cached
+content, terminal refusals retain handling, and provider health is unchanged.
+The direct-mode early-description behavior is explicitly checked as unchanged.
+Existing backfill provenance and historical refusal/parser/gallery gates pass.
+
+**Known accounting tradeoff:** the existing successful response may first
+remove a due media record; the new failure then starts its media count at one.
+With that record present, retry-state persistence can involve two writes
+(success removal plus failure); without it, one. The tests check this actual
+behavior rather than claiming the correction is a single retry-file write.
+`retry_at` is a floor alongside normal backoff, not an exact deadline override.
+
+This is a scoped implementation result, not a new independent model review,
+universal routing fix or regression-free guarantee. The earlier discovery
+and alternative remedy proposals below remain historical; their no-new rounds
+are not approval of these edits.
+
+## Practical review of a1d0f2a2 (historical snapshot)
+
 **Practical-fix review of `a1d0f2a2` complete.** Claude Opus 5.5
 (`claude-opus-5.5`) and GPT-6.2 Sol (`gpt-6.2-sol`) independently reviewed
 the frozen feature and this report. Both returned **NO NEW ISSUES in rounds
 2 and 3**, completing the requested two consecutive joint no-new rounds.
 
-**Three new substantiated roots remain unresolved: one High and two Medium.**
+**Three new substantiated roots were unresolved at review completion: one High and two Medium.**
 AR01 has a concrete retry-tracked-path remedy, but no universal drop-in fix
 covering direct mode without a recovery-policy tradeoff was established.
 AR02 is a seeded legacy/manual/corruption-state recovery gap, not demonstrated
@@ -47,7 +107,11 @@ provider/fetch/clock mocks and intercepted production writes. Real in-memory
 `VisionRetry` behavior was exercised with persistence mocked; it was not
 replaced by an always-not-cooling mock for AR01. No real service was contacted.
 
-## Current AR findings and practical-fix assessment
+## AR findings and proposals from the frozen review snapshot
+
+Locations, reproductions and unimplemented-suggestion statements below refer
+to the reviewed `a1d0f2a2` source. The subsequent selected tracked-path
+correction and unchanged residuals are recorded above.
 
 | ID | Severity | Finding | Practical disposition |
 | --- | --- | --- | --- |
