@@ -218,6 +218,7 @@
       const selectedGroup = groupFilter.value;
       const filtering = favoritesOnly || selectedStyles.size > 0;
       const selectedCards = cards.filter(card => favorites.has(card.dataset.photoId));
+      const visibleThreads = new Set();
       cards.forEach(card => {
         const selected = favorites.has(card.dataset.photoId);
         card.classList.toggle('favorite', selected);
@@ -226,6 +227,7 @@
           (selectedGroup !== '' && thread.dataset.topicId !== selectedGroup) ||
           (favoritesOnly && !selected) ||
           (selectedStyles.size > 0 && !selectedStyles.has(card.dataset.photoStyle || 'unknown'));
+        if (!card.hidden) visibleThreads.add(thread);
         const button = card.querySelector('.favorite-toggle');
         button.setAttribute('aria-pressed', String(selected));
         button.textContent = selected ? 'Favorited' : 'Favorite';
@@ -235,7 +237,7 @@
       threads.forEach(thread => {
         thread.hidden = (selectedTopic !== '' && thread.dataset.threadId !== selectedTopic) ||
           (selectedGroup !== '' && thread.dataset.topicId !== selectedGroup) ||
-          (filtering && !cards.some(card => homes.get(card).thread === thread && !card.hidden));
+          (filtering && !visibleThreads.has(thread));
       });
       topics.forEach(topic => {
         topic.hidden = ranking || ((selectedTopic !== '' || selectedGroup !== '' || filtering) &&

@@ -25,6 +25,8 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 RATINGS_PATH = ROOT_DIR / "data" / "photo-ratings.json"
 DESCRIPTION_END = "<END_DESCRIPTION>"
 NO_WATCH_OUTS = re.compile(r"none(?: observed)?\.?", re.IGNORECASE)
+_POLICY_ACTION = r"(?:describing|analy[sz]ing|processing|grading|rating|assessing|evaluating|scoring)"
+_POLICY_ACTIONS = _POLICY_ACTION + r"(?:\s*(?:,\s*(?:(?:and|or)\s+)?|(?:and|or)\s+)" + _POLICY_ACTION + r")*"
 REFUSAL_PREFIX = re.compile(
     r"\A(?:(?:(?:I'm |I am )?sorry|I apologi[sz]e|unfortunately|regrettably|"
     r"As an AI(?: [^,\n.!?]+)?)[,.!:\s]+(?:(?:but|however)\s+)?)*"
@@ -42,10 +44,10 @@ REFUSAL_PREFIX = re.compile(
     r"(?:(?:a|the|our|my)\s+)?(?:(?:safety|privacy|content)\s+)?"
     r"(?:polic(?:y|ies)|guidelines)(?:\s+(?:restrictions?|rules?))?\s+"
     r"(?:prevents?|prohibits?|forbids?)\s+(?:me|us)\s+from\s+"
-    r"(?:describing|analy[sz]ing|processing|grading|rating|assessing|evaluating|scoring)\s+"
+    + _POLICY_ACTIONS + r"\s+"
     r"(?:(?:this|that|the|your|uploaded|provided|supplied)\s+)?"
     r"(?:image|photo(?:graph)?|picture)\b|"
-    r"(?:describing|analy[sz]ing|processing|grading|rating|assessing|evaluating|scoring)\s+"
+    + _POLICY_ACTIONS + r"\s+"
     r"(?:(?:this|that|the|your|uploaded|provided|supplied)\s+)?"
     r"(?:image|photo(?:graph)?|picture)\s+(?:is|was|has been)\s+"
     r"(?:not\s+(?:permitted|allowed|authorized)|prohibited|disallowed|forbidden|blocked|restricted)"
@@ -53,7 +55,7 @@ REFUSAL_PREFIX = re.compile(
     r"(?:(?:our|the|my)\s+)?(?:(?:safety|privacy|content)\s+)?(?:polic(?:y|ies)|guidelines)\b|"
     r"(?:(?:a|the|our|my)\s+)?(?:(?:safety|privacy|content)\s+)?"
     r"(?:polic(?:y|ies)|guidelines)\s+(?:does|do)\s+not\s+(?:allow|permit|authorize)\s+"
-    r"(?:describing|analy[sz]ing|processing|grading|rating|assessing|evaluating|scoring)\s+"
+    + _POLICY_ACTIONS + r"\s+"
     r"(?:(?:this|that|the|your|uploaded|provided|supplied)\s+)?"
     r"(?:image|photo(?:graph)?|picture)\b)))",
     re.IGNORECASE,
@@ -227,7 +229,7 @@ _INLINE_BARE_SCORE_ROW = re.compile(
     r"[*_]{0,2}(?=[ \t]*(?:(?:[-:.\u2013\u2014][ \t]+|[*_]{0,2}(?:Reason|Summary|Rationale)[*_]{0,2}[ \t]*:)[^\r\n]+)?[ \t]*$)", re.MULTILINE | re.IGNORECASE,
 )
 _GRADE_EXPLANATION = re.compile(
-    r"^[ \t]*(?:[-*][ \t]+)?[*_]{0,2}(?:Reason|Summary|Rationale)[*_]{0,2}[ \t]*"
+    r"[ \t]*(?:[-*][ \t]+)?[*_]{0,2}(?:Reason|Summary|Rationale)[*_]{0,2}[ \t]*"
     r"[:\-\u2013\u2014][*_]{0,2}", re.IGNORECASE,
 )
 _GRADE_COMMENTARY = re.compile(
@@ -485,7 +487,16 @@ def _passive_refused(match) -> bool:
     tail = match.string[match.end("actions"):match.end()]
     if not _MODERATION_REASON.search(match.group()) and (
         re.search(r"\bdescribed\b", match.group("actions"), re.IGNORECASE)
-        and re.match(r"\s+as\s+(?!(?:requested|required|asked)\b)", tail, re.IGNORECASE)
+        and re.match(
+            r"\s+as\s+(?!(?:requested|required|asked|I|we|you|he|she|it|they|there|"
+            r"this|that|these|those|the|my|our|your|its|their)\b)",
+            tail, re.IGNORECASE,
+        )
+        and not re.match(
+            r"\s+as\s+(?:(?!(?:but|yet|and|or)\b)[\w'-]+\s+){0,8}"
+            r"(?:am|is|are|was|were|has|have|had|do|does|did|contains?|depicts?|shows?)\b",
+            tail, re.IGNORECASE,
+        )
         or re.match(
             r"\s+(?:(?:solely|only)\s+)?(?:by|on)\s+"
             r"(?:(?:the|its|this|that|any)\s+){0,2}"
@@ -738,35 +749,56 @@ def _sentence_stop(text: str):
     ), None)
 
 
-def _grading_reason_end(text: str, end: int) -> int:
+def _grading_reason_end(text: str, end: int, limit: int | None = None) -> int:
+    limit = len(text) if limit is None else limit
     while True:
-        remainder = text[end:]
-        reason = remainder.lstrip(" .!?\t\r\n")
-        explanation = _GRADE_EXPLANATION.match(reason)
-        if not explanation or _scene_text_context(text, end + len(remainder) - len(reason)):
+        start = end
+        while start < limit and text[start] in " .!?\t\r\n":
+            start += 1
+        explanation = _GRADE_EXPLANATION.match(text, start, limit)
+        if not explanation or _scene_text_context(text, start):
             return end
-        parts = reason.splitlines(keepends=True)
-        line = parts[0]
-        for continuation in parts[1:]:
-            if _sentence_stop(line[explanation.end():]) or _DESCRIPTION_HEADING.match(
+        line_end = text.find("\n", start, limit)
+        line_end = limit if line_end < 0 else line_end + 1
+        line = text[start:line_end]
+        explanation_end = explanation.end() - start
+        while line_end < limit:
+            if _sentence_stop(line[explanation_end:]):
+                break
+            next_end = text.find("\n", line_end, limit)
+            next_end = limit if next_end < 0 else next_end + 1
+            continuation = text[line_end:next_end]
+            if _DESCRIPTION_HEADING.match(
                 continuation,
             ) or _RUBRIC_SCORE.match(continuation) or _GRADE_STATEMENT.match(continuation) or _BARE_SCORE_ROW.match(continuation) or _GRADE_TABLE.match(continuation):
                 break
             if not continuation.strip():
                 break
             line += continuation
-        start = end + len(remainder) - len(reason)
-        finish = _sentence_stop(line[explanation.end():])
-        end = start + (explanation.end() + finish.end() if finish else len(line))
-        while _GRADE_COMMENTARY.match(text[end:].lstrip()):
-            remainder = text[end:]
-            commentary = remainder.lstrip()
-            heading = _DESCRIPTION_HEADING.search(commentary)
-            block = commentary[:heading.start()] if heading else commentary
-            if not block:
+            line_end = next_end
+        finish = _sentence_stop(line[explanation_end:])
+        end = start + (explanation_end + finish.end() if finish else len(line))
+        while True:
+            start = end
+            while start < limit and text[start].isspace():
+                start += 1
+            if not _GRADE_COMMENTARY.match(text, start, limit):
+                break
+            heading = _DESCRIPTION_HEADING.search(text, start, limit)
+            block_limit = heading.start() if heading else limit
+            if start == block_limit:
                 return end
+            block_end = text.find("\n", start, block_limit)
+            block_end = block_limit if block_end < 0 else block_end + 1
+            block = text[start:block_end]
             finish = _sentence_stop(block)
-            end += len(remainder) - len(commentary) + (finish.end() if finish else len(block))
+            while not finish and block_end < block_limit:
+                next_end = text.find("\n", block_end, block_limit)
+                next_end = block_limit if next_end < 0 else next_end + 1
+                block += text[block_end:next_end]
+                block_end = next_end
+                finish = _sentence_stop(block)
+            end = start + (finish.end() if finish else len(block))
 
 
 def _grade_table_line(line: str) -> bool:
@@ -857,7 +889,7 @@ def _embedded_score_block(text: str, end: int, *, structured: bool = True) -> bo
             break
         reason = _grading_reason_start(text, end, score.start())
         if reason is not None:
-            resumed = text[_grading_reason_end(text, reason):score.start()].strip()
+            resumed = text[_grading_reason_end(text, reason, score.start()):score.start()].strip()
             while label := _SECTION.match(resumed):
                 resumed = resumed[label.end():].strip()
             if resumed and not _immediate_grading_evidence(resumed):
@@ -1513,7 +1545,7 @@ def _rubric_resume_starts(text: str):
         end = scores[index + 1].start() if index + 1 < len(scores) else len(text)
         reason = _grading_reason_start(text, score.end(), end)
         if reason is not None:
-            resumed = text[_grading_reason_end(text, reason):end].strip()
+            resumed = text[_grading_reason_end(text, reason, end):end].strip()
             while label := _SECTION.match(resumed):
                 resumed = resumed[label.end():].strip()
             if resumed and not _immediate_grading_evidence(resumed):
@@ -1755,14 +1787,14 @@ def _remove_interleaved_grades(description: str):
         unique[0] = (start, unique[0][1], unique[0][2])
         for first, second in zip(unique, unique[1:]):
             reason = _grading_reason_start(description, first[1], second[0])
-            stop = min(second[0], _grading_reason_end(description, reason)) if reason is not None else second[0]
+            stop = _grading_reason_end(description, reason, second[0]) if reason is not None else second[0]
             spans.append((first[0], stop))
         last = unique[-1]
         if last[2]:
-            stop = _grading_reason_end(description, last[1])
+            stop = _grading_reason_end(description, last[1], end)
         else:
             reason = _grading_reason_start(description, last[1], end)
-            stop = _grading_reason_end(description, reason) if reason is not None else end
+            stop = _grading_reason_end(description, reason, end) if reason is not None else end
         spans.append((last[0], min(stop, end)))
     return _remove_grade_spans(description, spans), embedded_assessment
 
@@ -2096,6 +2128,7 @@ def has_description_text(text: str) -> bool:
     if headings and re.fullmatch(
         r"(?:(?:Sure|Certainly|Of course)[.!,:]?\s*)?"
         r"Here(?: is|['\u2019]s)\s+(?:(?:the|my|an?|your)\s+)?"
+        r"(?:(?:requested|photo(?:graphic)?|image|visual|detailed|brief)\s+)*"
         r"(?:description|analysis)(?:\s+of\s+(?:the|this)\s+(?:image|photo))?[.!:]*",
         prefix, re.IGNORECASE,
     ):

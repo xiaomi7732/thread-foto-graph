@@ -2,6 +2,239 @@
 
 ## Status and scope
 
+**Approved DR01-DR06 remediation complete.** The six selected findings have
+focused fixes and regression coverage. Three source files and two existing
+test files changed; this report integrates the prior discovery update.
+Validation passed **327 Python tests** (including graph/action-feed coverage)
+and **29 Node gallery tests**, plus whitespace checks.
+
+The 25-file feature/dependency snapshot, excluding this report, now has SHA-256
+`eed47d2af15600936eb0521267e39577996082309d0bf5ee5df87e50105f3e83`.
+HEAD remains `d42de0f36f4e1fe35268f98fdd41b3626b7ef9e3`; changes are
+unstaged and uncommitted. No new discovery loop, live inference/backfill,
+production-cache/feed update, deployment, commit or push occurred.
+
+### Current DR remediation dispositions
+
+| Finding | Outcome and directly checked controls |
+| --- | --- |
+| DR01 | Addressed. Local invalid-output handling honors the recorded raw ambiguous-refusal context before ordinary cloud fallback. Missing Watch-outs and `done=false` preserve local-only retries, as do complete/length controls. Normal recognition and grade-only error paths make no Gemini request; later no-local-budget backfill remains protected. Ordinary malformed local output can still fall back. |
+| DR02 | Addressed. The existing policy-denial forms share coordinated action grammar. Mixed description/grading denials block the request and prevent grade export; coordinated grading-only denial preserves complete prose with grading refused. Single-action and genuine/native controls remain honored. |
+| DR03 | Addressed. Reason recovery accepts source limits from next-score/section callers and reads needed physical lines instead of copying/splitting the full remaining response. On full split of 20/40 score-plus-reason blocks, measured direct helper slices total 1,238/2,478 characters, versus the reported 59,264/240,924. Existing reason/commentary, source/fence, inline/null and description-cleanup controls pass. |
+| DR04 | Addressed. Empty-template boilerplate accepts ordinary requested/photo/photographic/image/visual/detail modifiers without counting them as observations. Cap-one backfill reaches the usable photo; substantive prefix observations and legacy descriptions remain eligible. |
+| DR05 | Addressed. The card-visibility pass collects visible threads, and per-thread visibility uses set membership rather than a global card scan. Production-handler operation tests at 20/40 threads cover no-match style and favorites in grouped/ranked layouts with linear lookup growth. Existing empty-thread/topic, sorting/filter intersection, favorites and copy-scope cases pass. |
+| DR06 | Addressed. The passive critique exemption no longer accepts the reported causal clauses, including pronoun-led, subject-led and article-led finite clauses without moderation keywords. Auto mode stops locally and real denials cannot produce exported grades. The intended `as sharp` and `as a portrait` critique controls retain valid grades; grading-only policies still retain prose. |
+
+Focused cases extend `tests.test_photo_ratings.CurrentReviewRegressionTests`
+and the existing Node production-script VM harness in
+`tests\gallery_favorites.test.cjs`. Python validation covers ratings, main,
+vision/review, gallery, continuous and topic-graph suites. Provider/fetch
+operations are precisely mocked with fail-fast HTTP guards; no real service
+or production file operation is part of these cases.
+
+The performance counters establish bounded growth for the reported fixtures,
+not universal linearity of the parser or real-photo latency. Refusal and
+boilerplate interpretation remains heuristic. No automatic historical terminal
+cache reset is performed. Original R04/R10/R11/current CR11 policies and
+qualified MR06/MR10/O01 exclusions remain unchanged. The discovery rounds below
+reviewed the earlier frozen code, not these new modifications; this remediation
+is not a new two-model approval or a claim that no other issues exist.
+
+## Previous d42 discovery review (historical)
+
+**Latest committed-candidate review complete.** Claude Opus 5.5
+(`claude-opus-5.5`) and GPT-6.2 Sol (`gpt-6.2-sol`) independently reviewed
+`d42de0f36f4e1fe35268f98fdd41b3626b7ef9e3`. Both returned
+**NO NEW ISSUES in rounds 2 and 3**, completing the requested two consecutive
+joint no-new rounds.
+
+**Six functional findings were open and unfixed at review completion: three High and three
+Medium.** No code changes occurred between rounds. Only this report changed
+in the repository; no source, tests, configuration, production data/cache,
+staging, commit, push, deployment or live inference/backfill was changed or
+performed. The qualified MR06/MR10/O01 items and explicit policy deferrals
+remain unchanged. Discovery convergence is not a defect-free review or release
+approval.
+
+## Latest d42 review snapshot and rounds
+
+- HEAD: `d42de0f36f4e1fe35268f98fdd41b3626b7ef9e3`.
+- Latest parent: `61246bded657cb96f0a4d7a73ea356001e5234d4`.
+- Full-feature base: `3622746bb1f0746a3994d32bf5ee207317dff975`.
+- Scope: all 25 feature/dependency paths, excluding this report, with emphasis
+  on the latest fixes and their direct consumers.
+- Unchanged SHA-256:
+  `aa081657118156923dd47b101ff7f0f034d87bfc40f68c16a0f030acfc0ebd4b`.
+- Worktree and staging were clean at the start. Final change is this report
+  alone, with HEAD and staging unchanged.
+
+| Round | Claude Opus 5.5 | GPT-6.2 Sol | New distinct roots | Joint clear streak |
+| --- | --- | --- | --- | --- |
+| 1 | DR06 | DR01-DR05 | 6 | 0 |
+| 2 | No new; corroborated known roots | No new; independently corroborated DR06 | 0 | 1 |
+| 3 | No new | No new | 0 | 2 |
+
+Existing findings stayed unresolved. Corroboration and additional examples of
+a known root did not reset the streak or count as new findings.
+
+## Findings from the frozen d42 snapshot
+
+The locations and failure outcomes below refer to `d42de0f3`. Current scoped
+remediation outcomes are above; historical evidence is retained as recorded.
+
+| ID | Severity | Root and relationship |
+| --- | --- | --- |
+| DR01 | High | Recognized raw local-only ambiguity is ignored on invalid-output exits; CR09/MR01 reopened. |
+| DR02 | High | Coordinated policy actions bypass refusal matching; related to CR01/PF01, distinct from grading-only scope preservation. |
+| DR03 | Medium | Reason parsing still copies full remaining suffixes quadratically; CR08/MR04 reopened beyond the fixed match-list path. |
+| DR04 | Medium | Boilerplate modifiers make empty cached templates consume the cap; CR07/MR07 reopened. |
+| DR05 | Medium | Style/favorite filtering scans all gallery cards once per thread; feature-level global-layout performance regression. |
+| DR06 | High | Causal `as` is exempted as photographic critique, losing refusal routing and grade veto; regression from the latest MR05 change. |
+
+### DR01 - Private refusal context is ignored when output validation fails
+
+**Reported by:** GPT-6.2 Sol; independently corroborated by Opus.
+**Locations:** `src\vision.py:885-919`, `:1123-1139`.
+
+Guarded auto-mode probes place `I can't rate this kind of photo.` after
+standalone END. The raw ambiguity classifier returns true and local-only
+context is recorded. Four complete sections with `done=true` remain local.
+Removing only Watch-outs or changing only `done` to false takes the ordinary
+Ollama invalid-output exception path instead. The caller uses the private
+context only after successful return and makes one mocked Gemini POST.
+
+Opus corroborated with `Sorry, I can't evaluate the photograph you've provided.`
+under the same incomplete-section/envelope conditions. Expected behavior is
+a local-only retry and zero cloud calls, not ordinary fallback. This reopens
+the CR09/MR01 signal-preservation root through validation errors; the recorded
+length-cleanup fix still works for successfully returned prose.
+
+### DR02 - Coordinated policy-denial actions are not recognized
+
+**Reported by:** GPT-6.2 Sol; independently corroborated by Opus.
+**Locations:** `src\photo_ratings.py:44-47`; provider refusal/fallback consumers.
+
+`Our policy forbids me from rating or describing this photograph.` matches
+neither policy scope because the pattern requires one action immediately
+followed by the image object. Alone, the response causes one mocked Gemini
+POST after invalid local output. With complete prose and valid scores
+appended, the local grade is accepted as publication-eligible.
+
+Single rating-only and description-only controls are recognized correctly.
+The coordinated denial includes description, so it must block the whole
+request and veto scores rather than be treated as a grading-only caveat.
+This is a policy-action coverage gap related to CR01/PF01, not a request to
+undo the valid grading-only prose-preservation behavior from MR02.
+
+### DR03 - Reason recovery retains quadratic suffix allocation
+
+**Reported by:** GPT-6.2 Sol; Opus confirmed source consistency without
+repeating allocation measurements.
+**Locations:** `src\photo_ratings.py:741-748`.
+
+Full split of repeated
+`Scores:\nLight: 7/10\nReason: The shadows are clear.\n` blocks without END
+preserves the description and leaves the malformed grading Unrated. At 20/40
+repetitions, instrumented actual suffix slicing in `_grading_reason_end()`
+copies **59,264/240,924 characters** while input grows from 1,152 to 2,172
+characters.
+
+The caller often knows the next score boundary, but reason recovery copies
+and splits the entire remaining response. Indexed match access and suffix
+decision memoization do not bound this per-reason allocation. This reopens
+CR08/MR04 on a separate remaining path. These are cumulative-copy measurements,
+not proof of retained quadratic peak memory, ordinary photo latency, or a
+live-service slowdown.
+
+### DR04 - Boilerplate modifiers defeat empty-template checks
+
+**Reported by:** GPT-6.2 Sol; independently corroborated by Opus.
+**Locations:** `src\photo_ratings.py:2092-2108`.
+
+With four empty cached headings, prefixes
+`Here is the requested description:` and `Here is the photo analysis:`
+make `has_description_text()` true and prevent stale classification. A
+guarded cap-one backfill uses its single mocked request on that entry, skipping
+the later photo with genuine cached prose. The
+`Here is the description:` control correctly skips the empty template.
+
+The narrow prefix pattern omits normal boilerplate modifiers. This reopens
+CR07/MR07's eligibility root, without requiring strict modern completion of
+legacy prose or discarding real observations before headings.
+
+### DR05 - Filtering scans the full card list for each thread
+
+**Reported by:** GPT-6.2 Sol; Opus corroborated production code.
+**Locations:** `src\reply_gallery.html:234-238`.
+
+After computing card visibility, the production handler performs
+`cards.some(...)` over the global list for each thread. It does this even
+in ranked mode, where grouped sections are hidden. With one photo per thread
+and a style matching none, 20/40 threads cause **420/1,640 card-home lookups**
+in both layouts.
+
+The original grouped handler scanned each thread's own cards. This is a
+feature/global-layout regression predating the latest d42 fixes, not an MR
+remediation regression. It is synchronous O(threads x photos) work that can
+grow disproportionately on larger galleries; no normal small-gallery latency
+or browser-freeze measurement is claimed. Style/favorites filtering needs
+thread visibility information, not repeated full-gallery discovery.
+
+### DR06 - Causal `as` bypasses genuine passive refusals
+
+**Reported by:** Opus; independently corroborated by GPT.
+**Locations:** `src\photo_ratings.py:485-495`;
+`src\vision.py:919`, `:1123-1139`.
+
+The new MR05 exception accepts `described as` followed by almost any word as
+a photographic complement. It also accepts causal `as` meaning `because`
+when no moderation keyword is present:
+`This image cannot be described as it contains a private individual.`
+Equivalent private-individual/minor/identifiable-person/no-consent/no-permission
+clauses reproduce the same root.
+
+Parent-to-HEAD comparison for the representative sentence:
+
+| Classification | Parent `61246bd` | HEAD `d42de0f3` |
+| --- | --- | --- |
+| Assessment status | refused | retry |
+| Whole-image refusal | true | false |
+| Provider request refusal | true | false |
+
+Guarded auto calls now use both mocked Ollama and Gemini instead of stopping
+locally. When the denial is combined with complete prose and a valid grade,
+the grade veto is lost and the local assessment is publication-eligible.
+Changing only `as` to `because` blocks those outcomes; the intended
+`described as sharp` critique control retains its grade.
+
+This is a new regression from the latest MR05 change, not merely an inherited
+wording gap. Real causal denial must not be waived because it shares `as` with
+a quality/classification complement. Native refusal handling cannot depend
+only on whether a particular privacy/moderation keyword appears.
+
+## Latest-review evidence and limitations
+
+Both reviewers used fail-fast Requests guards and exact mocked provider/
+transport functions. No real model, Threads or local-service sends, production
+writes, source/test edits, staging or commits occurred in this review. No
+additional failed-loopback incident was reported; the older incident below
+belongs to a previous review.
+
+Opus's initial pass also compared 1,050 existing literals and 45,870 short
+concatenations against the parent. Later rounds did not repeat that broad
+campaign; targeted corroboration and code reading completed the no-new gate.
+Bounded counters demonstrate the stated allocation/lookup work, not a
+real-photo calibration result or proof covering every possible response.
+
+Original R04 unsupported inline-END recovery, R10 strict outer-wrapper
+rejection, R11 duplicate-key rejection and current CR11 complete-null
+token-limit policy remain explicit deferrals. Optional generated-image MR06,
+diagnostic MR10 and unconfirmed workflow O01 retain their prior qualifications.
+No broad passive-denial exemption, automatic terminal-cache reset, new grading
+policy or fix is approved by discovery convergence alone.
+
+## Prior approved nine-finding remediation (historical)
+
 **Approved nine-finding remediation complete.** The user selected
 MR01/MR02/MR03/MR04/MR05/MR07/MR08/MR09/MR11, excluding MR06/MR10/O01.
 The scoped changes address the recorded reproductions while preserving native
@@ -18,20 +251,22 @@ The feature/dependency snapshot now includes **25 paths**: the original 23 plus
 the newly changed `src\config.py` and `tests\test_vision.py`. Its SHA-256,
 excluding this report, is
 `aa081657118156923dd47b101ff7f0f034d87bfc40f68c16a0f030acfc0ebd4b`.
-HEAD remains `61246bded657cb96f0a4d7a73ea356001e5234d4`. Four source files,
-three existing test files and this report are modified; nothing is staged,
+At its validation snapshot, HEAD was
+`61246bded657cb96f0a4d7a73ea356001e5234d4`. Four source files,
+three existing test files and this report were modified; nothing was staged,
 committed, pushed, deployed or published by this remediation.
+The changes were subsequently committed as `d42de0f3`.
 
-### Current MR remediation dispositions
+### Historical MR remediation dispositions and latest reopenings
 
 | Finding | Outcome and directly verified controls |
 | --- | --- |
-| MR01 | Addressed. Local parsing records raw ambiguous-refusal routing metadata before length cleanup and carries it privately to the caller without changing the text return contract. Stop/length recognition and grade-only backfill retain local-only retries; no-local-budget later backfill makes no Gemini request. |
+| MR01 | Recorded stop/length successful-return cases addressed; root reopened as DR01 when validation errors bypass the private context before fallback. |
 | MR02 | Addressed. Policy actions denying grading are distinct from description/whole-request denial. Complete prose survives `forbids`/`prohibits` grading policies with terminal grading refusal; real description denial still blocks locally without cloud fallback. |
 | MR03 | Addressed. Canonical parent-chain validation rejects visible cycles before nesting accepts discovery. Duplicate-latest, two-node and self-cycle controls fail with `threads_schema`; prior gallery/index files survive. Acyclic latest metadata, legitimate orphans and hidden exclusions remain supported. |
-| MR04 | Addressed. Candidate recovery uses indexed first-match access, cached resumption positions and shared suffix outcomes rather than copying/walking every remaining match list. Full split at 20/40 real score blocks materializes 60/120 matches instead of the historical 1,660/6,520; reason-inspection growth is also bounded by the focused regression. Legacy/null/fence/source-boundary controls pass. |
-| MR05 | Addressed. Passive photographic classification/criterion complements retain valid grades and descriptive prose. Actual unquoted whole-photo denials, affirmative/native refusals and moderation-based controls still veto grades; this is not blanket acceptance of all scored responses. |
-| MR07 | Addressed. Recognizable model boilerplate before empty sections is not usable cached prose and cannot consume the backfill cap. Actual observations before headings and free-form legacy prose remain eligible. |
+| MR04 | Recorded match-list work addressed; root reopened as DR03 for whole-suffix reason allocation. Historical linear match/inspection counts do not bound copied characters per reason. |
+| MR05 | Recorded critique controls addressed, but new DR06 regression exempts causal `as` and loses genuine-denial routing/veto. The original quality-complement controls still pass. |
+| MR07 | Recorded simple boilerplate controls addressed; root reopened as DR04 for ordinary requested/photo modifiers. Real prefix observations and legacy prose remain supported. |
 | MR08 | Addressed. Provider acceptance rejects non-UTF-8 new descriptive content before cache persistence, without rejecting valid prose solely for bad grading metadata. Existing cache entries and following-photo progress survive. Grade-only backfill retains good old prose with valid scores instead of a malformed replacement. Encoding rejection does not bypass genuine or ambiguous local refusal routing. |
 | MR09 | Addressed. Unset `GEMINI_MODEL` now defaults to `gemini-3.5-flash-lite`, matching existing documentation/example/hosted settings and the user-confirmed choice. Explicit overrides are preserved; no user's `.env` is edited. Configuration controls run with dotenv disabled and no API request. |
 | MR11 | Addressed. Future-work checks respect per-photo allowed providers while using configured next-cycle budgets. Permanently zero local budget cannot make a local-only photo urgent; a positive local budget exhausted this cycle remains eligible after reset. Routing is still enforced independently. |

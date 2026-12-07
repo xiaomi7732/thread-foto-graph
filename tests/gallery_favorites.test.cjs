@@ -65,7 +65,7 @@ function tab(shared, options = {}) {
   const styleFilters = ['landscape', 'portrait', 'unknown'].map(value => ({
     value, checked: false,
   }));
-  const cards = ['a', 'b'].map(id => {
+  const cards = (options.cardIds || ['a', 'b']).map(id => {
     const favoriteButton = button(true);
     const card = {
       dataset: {
@@ -119,7 +119,14 @@ function tab(shared, options = {}) {
       shared.data.delete(name);
     },
   };
+  let homeLookups = 0;
   const context = vm.createContext({
+    Map: class extends Map {
+      get(key) {
+        if (cards.includes(key)) homeLookups += 1;
+        return super.get(key);
+      }
+    },
     document: {
       getElementById: id => elements[id],
       querySelectorAll: selector => ({
@@ -149,6 +156,7 @@ function tab(shared, options = {}) {
   };
   return {
     flags, elements, cards, thread, topic, topics, threads,
+    homeLookups: () => homeLookups,
     favorite: id => click(cards.find(card => card.dataset.photoId === id).querySelector()),
     reset: () => click(elements['reset-favorites']),
     copy: () => click(elements['copy-favorites']),
@@ -176,6 +184,27 @@ function tab(shared, options = {}) {
     selected: () => JSON.parse(vm.runInContext('JSON.stringify([...favorites].sort())', context)),
   };
 }
+
+test('filter visibility work scales with cards rather than cards times threads', async () => {
+  for (const ranking of ['', 'overall']) {
+    for (const favorites of [false, true]) {
+      const costs = [];
+      for (const count of [20, 40]) {
+        const a = tab(sharedState(), {
+          splitTopics: true, cardIds: Array.from({ length: count }, (_, index) => `photo-${index}`),
+        });
+        await a.sort(ranking);
+        const before = a.homeLookups();
+        if (favorites) await a.viewFavorites();
+        else await a.filter('unknown');
+        costs.push(a.homeLookups() - before);
+        assert.ok(a.cards.every(card => card.hidden));
+        assert.ok(a.threads.every(thread => thread.hidden));
+      }
+      assert.ok(costs[1] <= 2.5 * costs[0], `${ranking}/${favorites}: ${costs}`);
+    }
+  }
+});
 
 test('topic selection hides other topics and All topics restores them', async () => {
   const a = tab(sharedState(), { splitTopics: true });

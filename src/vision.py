@@ -1119,6 +1119,10 @@ class VisionRun:
                     self.stop_calls = True
                     return None, None
                 except requests.RequestException as exc:
+                    if assessment_context.get("local_only"):
+                        self.last_failure = "ollama_ambiguous_refusal"
+                        print("Ollama response may be a refusal; deferring without cloud fallback.", flush=True)
+                        return None, None
                     self.local_failures += 1
                     response = getattr(exc, "response", None)
                     photo_error = isinstance(exc, OllamaResponseError) or (

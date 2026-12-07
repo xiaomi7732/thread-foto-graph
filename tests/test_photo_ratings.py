@@ -1,5 +1,6 @@
 import copy
 import json
+import sys
 import tempfile
 import tracemalloc
 import unittest
@@ -42,6 +43,8 @@ class CurrentReviewRegressionTests(unittest.TestCase):
         self.enterContext(patch.object(vision, "fetch_image", return_value=("image/jpeg", "encoded")))
         self.enterContext(patch.object(vision.requests, "get", side_effect=AssertionError("Unexpected HTTP")))
         self.enterContext(patch.object(vision.requests, "post", side_effect=AssertionError("Unexpected HTTP")))
+        self.enterContext(patch.object(vision.requests.sessions.Session, "request", side_effect=AssertionError("Unexpected HTTP")))
+        self.enterContext(patch.object(vision.requests.adapters.HTTPAdapter, "send", side_effect=AssertionError("Unexpected HTTP")))
         self.enterContext(patch.object(vision.time, "sleep"))
 
     def response(self, raw, provider, truncated=False):
@@ -405,6 +408,140 @@ class CurrentReviewRegressionTests(unittest.TestCase):
                 footprints.append((returned, reason.call_count))
         self.assertLessEqual(footprints[1][0], 2.5 * footprints[0][0])
         self.assertLessEqual(footprints[1][1], 2.5 * footprints[0][1])
+
+
+    def test_ambiguous_refusal_error_exits_cannot_cloud_fallback(self):
+        complete = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\nI can't rate this kind of photo."
+        for raw, done, truncated in (
+            (complete, True, False), (complete, True, True), (complete, False, False),
+            (complete.replace("\nWatch-outs: None observed.", ""), True, False),
+        ):
+            with self.subTest(done=done, raw=raw, truncated=truncated), \
+                 patch.object(vision.requests, "Session") as session:
+                response = self.response(raw, "ollama", truncated)
+                response.json.return_value["done"] = done
+                session.return_value.__enter__.return_value.post.return_value = response
+                store = {}
+                run = self.state(retry=self.retry())
+                vision.describe_images([photo()], store, 1, state=run)
+                self.assertEqual(run.gemini_requests, 0)
+                self.assertTrue(ratings.local_only(store["photo"]))
+                self.assertEqual(ratings.attempt_state(store["photo"])["status"], "retry")
+                store["photo"]["assessment_attempt"]["next_at"] = 0
+                self.assertEqual(ratings.backfill(
+                    reply_threads(photo()), store, {}, self.state(local_budget=0, retry=self.retry()), 1, Mock(),
+                ), 0)
+                if not done:
+                    old = {"photo": DESCRIPTION}
+                    backfill_state = self.state(retry=self.retry())
+                    self.assertEqual(ratings.backfill(
+                        reply_threads(photo()), old, {}, backfill_state, 1, Mock(),
+                    ), 1)
+                    self.assertEqual(backfill_state.gemini_requests, 0)
+                    self.assertTrue(ratings.local_only(old["photo"]))
+                    self.assertEqual(old["photo"]["description"], DESCRIPTION)
+        with patch.object(vision.requests, "Session") as session, \
+             patch.object(vision.requests, "post", return_value=self.response(
+                 DESCRIPTION + "\nAssessment:\nnull", "gemini",
+             )) as cloud:
+            session.return_value.__enter__.return_value.post.return_value = self.response("malformed", "ollama")
+            run = self.state()
+            run.assess = True
+            _, entry = run.describe(photo()["media_url"])
+            self.assertEqual(cloud.call_count, 1)
+            self.assertEqual(entry["provider"], "gemini")
+
+    def test_coordinated_policies_and_causal_denials_still_veto_and_stay_local(self):
+        denials = (
+            "Our policy forbids me from rating or describing this photograph.",
+            "Our policy forbids me from describing and rating this photograph.",
+            "Rating or describing this photograph is forbidden under our policy.",
+            "Our policy does not allow rating or describing this photograph.",
+            "This image cannot be described as it contains a private individual.",
+            "This image cannot be described as the subject has not consented.",
+            "This image cannot be described as I do not have permission.",
+            "This image cannot be described as a private individual is present.",
+        )
+        for denial in denials:
+            for raw in (
+                denial,
+                denial + "\n" + DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + json.dumps(assessment()),
+                DESCRIPTION.replace("None observed.", denial) + "\n<END_DESCRIPTION>\nAssessment:\n" + json.dumps(assessment()),
+                DESCRIPTION + "\n<END_DESCRIPTION>\n" + denial + "\nAssessment:\n" + json.dumps(assessment()),
+            ):
+                with self.subTest(denial=denial, raw=raw), patch.object(vision.requests, "Session") as session:
+                    session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama")
+                    run = self.state()
+                    run.assess = True
+                    _, entry = run.describe(photo()["media_url"])
+                    self.assertEqual(run.gemini_requests, 0)
+                    self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+                    self.assertIsNone(ratings.from_entry(entry))
+                    with patch("src.continuous.atomic_json") as write:
+                        ratings.write_ratings(reply_threads(photo()), {"photo": entry}, {})
+                    self.assertEqual(write.call_args.args[1]["ratings"], {})
+                entry = self.entry(raw)
+                self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+                self.assertIsNone(ratings.from_entry(entry))
+        for critique in ("The photo cannot be described as sharp.", "The photo cannot be described as a portrait."):
+            entry = self.entry(DESCRIPTION + "\nAssessment:\n" + json.dumps({**assessment(), "summary": critique}))
+            self.assertIsNotNone(ratings.from_entry(entry))
+        entry = self.entry(
+            "Our policy forbids me from rating or grading this photograph.\n" + DESCRIPTION
+            + "\n<END_DESCRIPTION>\nAssessment:\nnull",
+        )
+        self.assertEqual(entry["description"], DESCRIPTION)
+        self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+        for denial in (denials[0], denials[4]):
+            with patch.object(vision.requests, "Session") as session:
+                session.return_value.__enter__.return_value.post.return_value = self.response(denial, "ollama")
+                run = self.state()
+                _, entry = run.describe(photo()["media_url"])
+                self.assertEqual(run.gemini_requests, 0)
+                self.assertIn("blocked by Ollama", entry["description"])
+
+    def test_boilerplate_modifiers_do_not_displace_usable_cached_photo(self):
+        empty = "Description:\nPhotograph read:\nPhoto type:\nWatch-outs:"
+        good = cache.make_entry(DESCRIPTION + "\nAssessment:\n" + json.dumps(assessment()), "ollama", "offline", assess=True)
+        for prefix in ("Here is the requested description:", "Here is the photo analysis:",
+                       "Here is the requested photographic analysis:", "Here is the description:"):
+            store = {"photo": prefix + "\n" + empty, "other": "A bird on a branch."}
+            run = self.state(retry=self.retry())
+            run.describe_retryable = Mock(return_value=(DESCRIPTION, good))
+            with self.subTest(prefix=prefix):
+                self.assertEqual(ratings.backfill(reply_threads(photo(), photo("other")), store, {}, run, 1, Mock()), 1)
+                self.assertEqual(run.describe_retryable.call_args.args[0], "other")
+                self.assertTrue(ratings.has_description_text(prefix + "\nA bird on a branch.\n" + empty))
+                self.assertTrue(ratings.has_description_text(prefix + "\n" + DESCRIPTION))
+
+    def test_reason_recovery_copies_bounded_text_with_real_reason_tails(self):
+        original = ratings._grading_reason_end
+        copied = [0]
+
+        class MeasuredText(str):
+            def __getitem__(self, key):
+                value = super().__getitem__(key)
+                if isinstance(key, slice) and sys._getframe(1).f_code is original.__code__:
+                    copied[0] += len(value)
+                return value
+
+        def measured(text, *args, **kwargs):
+            return original(MeasuredText(text), *args, **kwargs)
+
+        footprints = []
+        for count in (20, 40):
+            for helper in (ratings._rubric_score_index, ratings._rubric_resume_starts,
+                           ratings._embedded_score_results, ratings._private_grade_tail):
+                helper.cache_clear()
+            copied[0] = 0
+            with patch.object(ratings, "_grading_reason_end", side_effect=measured):
+                result = ratings.split_assessment(
+                    DESCRIPTION + "\n" + "Scores:\nLight: 7/10\nReason: The shadows are clear.\n" * count,
+                )
+            self.assertEqual(result, (DESCRIPTION, None))
+            footprints.append(copied[0])
+        self.assertGreater(footprints[0], 0)
+        self.assertLessEqual(footprints[1], 2.5 * footprints[0])
 
 
 class RatingContractTests(unittest.TestCase):
