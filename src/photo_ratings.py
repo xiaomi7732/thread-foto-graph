@@ -603,7 +603,8 @@ def validate(value: object, *, provenance: bool = True) -> dict | None:
 
 @lru_cache(maxsize=64)
 def _resolved_subjectivity_caveats(text: str):
-    caveats = tuple(_SUBJECTIVITY_CAVEAT.finditer(text))
+    matching = text.replace("\u2019", "'").replace("\u2018", "'")
+    caveats = tuple(_SUBJECTIVITY_CAVEAT.finditer(matching))
     if not caveats:
         return ()
     json_starts, json_ends = _json_spans(text)
@@ -2315,9 +2316,12 @@ def assessment_status(text: str) -> str:
     return "retry"
 
 
-def ambiguous_grading_refusal(text: str) -> bool:
+def ambiguous_grading_refusal(text: str, *, retry_after_truncation: bool = False) -> bool:
     text = normalize_description(text, strip_preamble=False)
-    if split_assessment(text)[1] is not None or assessment_status(text) != "retry":
+    status = assessment_status(text)
+    if split_assessment(text)[1] is not None or not (
+        status == "retry" or retry_after_truncation and status == "ungradable"
+    ):
         return False
     boundary = _description_boundary(text)
     if boundary is None:
@@ -2326,9 +2330,10 @@ def ambiguous_grading_refusal(text: str) -> bool:
     tail = _private_assessment_text(text[tail_start:])
     starts, ends = _json_spans(tail)
     prose = _remove_grade_spans(tail, zip(starts, ends))
+    matching = prose.replace("\u2019", "'").replace("\u2018", "'")
     candidates = [_assessment_payload(text, boundary) or ""]
     candidates.extend(
-        match.group() for match in _INLINE_REFUSAL.finditer(prose)
+        match.group() for match in _INLINE_REFUSAL.finditer(matching)
         if not _scene_text_context(prose, match.start())
     )
     for payload in candidates:
@@ -2541,6 +2546,9 @@ def backfill(threads: list[dict], cache: dict, previous: dict, state, max_photos
             attempted -= 1
         if time.monotonic() >= state.deadline:
             state.stop_calls = True
+            if local_only(entry) and (attempt_state(entry) or {}).get("status") != "refused":
+                state.last_failure = "ollama_ambiguous_refusal"
+                entry = None
             if state.last_failure != "ollama_ambiguous_refusal" and (
                 not entry or (attempt_state(entry) or {}).get("status") != "refused"
             ):

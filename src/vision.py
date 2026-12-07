@@ -883,7 +883,11 @@ def describe_local(image_data: tuple[str, str], deadline: float, *, assess: bool
         if validate_description:
             description, _ = split_assessment(description)
         if assess and assessment_context is not None:
-            assessment_context["local_only"] = ambiguous_grading_refusal(text)
+            assessment_context["local_only"] = ambiguous_grading_refusal(
+                text, retry_after_truncation=(
+                    allow_grade_only and data.get("done") is True and done_reason == "length"
+                ),
+            )
         normalized = description.replace("\u2019", "'").replace("\u2018", "'")
         match = None if validate_description else _LOCAL_SECTIONS.fullmatch(normalized)
         if _is_request_refusal(text) or (
@@ -1320,6 +1324,8 @@ def describe_images(
             if state.assess and time.monotonic() >= state.deadline:
                 state.stop_calls = True
                 if (attempt_state(entry) or {}).get("status") != "refused":
+                    if local_only(entry):
+                        state.last_failure = "ollama_ambiguous_refusal"
                     description, entry = None, None
             if entry is not None:
                 if prior_attempt and not entry.get("assessment"):

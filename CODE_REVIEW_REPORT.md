@@ -2,12 +2,56 @@
 
 ## Status and scope
 
+**Approved PR01/PR02/PR04 remediation complete.** The three selected state/
+normalization issues have bounded corrections and focused regressions.
+**PR03 remains unchanged as a documented language limitation**, not marked
+fixed or hidden by a vocabulary update. SR03 and prior deferrals remain
+unchanged.
+
+The selected history gate passed **341 Python tests** and **29 Node gallery
+tests**, with whitespace checks. The deadline-resolution test was subsequently
+strengthened and passed in isolation without further source changes. HTTP
+transports were fail-fast guarded; provider/fetch/clock interactions and
+production writes were mocked or used temporary fixtures. No live service or
+production cache/feed operation occurred.
+
+Two existing source files, the existing ratings test file and this report
+changed. The unchanged 25-path scope now has feature SHA-256, excluding report:
+`2753033eab5f18a23d9b92ae28042fc626c8e3ba702555da095d0f3c920c4e11`.
+HEAD remains `08895321e64fc8300c3a18d51c24c69386f0b80c`; changes are
+unstaged and uncommitted. No new dependency, inference request type, review
+loop, cache migration/reset, deployment, commit or push was added/performed.
+
+### Current PR dispositions
+
+| Finding | Outcome and checked opposing controls |
+| --- | --- |
+| PR01 | Addressed. Normal/backfill deadline branches preserve recognized private local-only retry state through the existing ambiguous-failure persistence path, while discarding late prose/grades. Request/attempt counters and progress/save callbacks occur once; old backfill prose/provider/model remain intact. Later local-budget-zero retries make no Gemini call, description-less records do not become false urgent work, ordinary late unrestricted output still saves nothing, terminal refusal handling is unchanged, and a later in-time local grade can resolve the restriction. |
+| PR02 | Addressed. Raw ambiguity scanning can inspect an ungradable verdict only in the completed local grade-only length context where cleanup will return retry. Ambiguous-plus-null retains local-only retry; null-only length remains unrestricted retry, stopped null remains ungradable, explicit denial remains refused, and normal non-grade-only null behavior stays unchanged. Existing invalid-object, valid-following-grade, source and caveat controls pass. |
+| PR03 | Unchanged known Medium regression/limitation. No style vocabulary or token policy was modified; minimalist/high-key examples retain their recorded false-refusal behavior. No general low-risk language fix is claimed. |
+| PR04 | Addressed. Both new scanners use the existing one-codepoint apostrophe mapping in same-length matching views. Original JSON/source text and exclusion offsets remain unchanged. ASCII/U+2018/U+2019 routing and subjectivity cases agree; photographed/JSON evidence is preserved, genuine curly/native/affirmative/comma-list denials still veto, and subjectivity with invalid/absent grade remains nonpublishable. |
+
+Focused cases extend `tests.test_photo_ratings.CurrentReviewRegressionTests`.
+They exercise actual normal recognition, grade-only backfill, deadline crossings,
+due retries, saved metadata/provenance, callbacks/counts and subsequent local
+resolution. The existing main/vision/review/gallery/continuous/topic-graph suites
+and Node production-script gallery cases supply the broader historical gate.
+
+This is a scoped implementation result, not a new independent model review or
+universal regression-free guarantee. Raw classification remains heuristic;
+PR03's false-positive limitation is deliberately retained. PR02 does not change
+CR11's token-limit policy, and PR01 does not permit late content acceptance.
+The prior review/suggestion history below describes the earlier frozen source;
+its no-new rounds are not approval of these new edits.
+
+## Practical-fix review of 949ae274 (historical snapshot)
+
 **Practical-fix review of `949ae274` complete.** Claude Opus 5.5
 (`claude-opus-5.5`) and GPT-6.2 Sol (`gpt-6.2-sol`) independently reviewed
 the frozen feature and this report. Both returned **NO NEW ISSUES in rounds
 2 and 3**, completing the requested two consecutive joint no-new rounds.
 
-**Four substantiated findings remain unresolved:** PR01/PR02/PR04 are High
+**Four substantiated findings were unresolved at review completion:** PR01/PR02/PR04 are High
 with practical, bounded remedy candidates; PR03 is a Medium parent regression
 documented as a known language-classification limitation. No reliable general
 low-risk correction for PR03 was established, so this report does not prescribe
@@ -46,7 +90,11 @@ providers/fetch/clock and intercepted production writes. No real service was
 contacted. Final passes included code reading without probes; no broad fuzz
 campaign or large stress test was used.
 
-## Current findings and practical-fix assessment
+## Findings and remedy proposals from the frozen review snapshot
+
+Locations, reproductions and unvalidated-suggestion statements in this section
+refer to the reviewed `949ae274` source. The subsequent approved implementation
+and focused outcomes are recorded above; PR03 remains unchanged.
 
 | ID | Severity | Finding | Fixability within this scope |
 | --- | --- | --- | --- |

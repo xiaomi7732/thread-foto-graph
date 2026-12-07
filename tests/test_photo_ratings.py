@@ -784,6 +784,212 @@ class CurrentReviewRegressionTests(unittest.TestCase):
             self.assertEqual(ratings._grading_reason_end(text, 0), len(reason))
 
 
+    def test_late_ambiguity_saves_only_private_retry_state_once(self):
+        ambiguous = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\nI can't rate this kind of photo."
+        original_local = vision.describe_local
+        for backfill in (False, True):
+            for previous_attempts in (0, 1):
+                with self.subTest(backfill=backfill, previous_attempts=previous_attempts), \
+                     patch.object(vision.requests, "Session") as session:
+                    session.return_value.__enter__.return_value.post.return_value = self.response(ambiguous, "ollama")
+                    old = {"description": DESCRIPTION, "provider": "old", "model": "old"} if backfill else {}
+                    if previous_attempts:
+                        old["assessment_attempt"] = ratings.failed_attempt("retry")
+                        old["assessment_attempt"]["next_at"] = 0
+                    store = {"photo": copy.deepcopy(old)} if old else {}
+                    state = self.state(retry=self.retry())
+                    progress = Mock()
+
+                    def late_local(*args, **kwargs):
+                        result = original_local(*args, **kwargs)
+                        state.deadline = vision.time.monotonic() - 1
+                        return result
+
+                    with patch.object(vision, "describe_local", side_effect=late_local):
+                        if backfill:
+                            self.assertEqual(ratings.backfill(reply_threads(photo()), store, {}, state, 1, progress), 1)
+                        else:
+                            vision.describe_images([photo()], store, 1, state=state, on_progress=progress)
+                    self.assertTrue(state.stop_calls)
+                    self.assertEqual(state.local_requests, 1)
+                    self.assertEqual(state.gemini_requests, 0)
+                    self.assertEqual(ratings.attempt_state(store["photo"])["attempts"], previous_attempts + 1)
+                    self.assertEqual(ratings.attempt_state(store["photo"])["status"], "retry")
+                    self.assertTrue(ratings.local_only(store["photo"]))
+                    self.assertIsNone(ratings.from_entry(store["photo"]))
+                    progress.assert_called_once()
+                    if backfill:
+                        self.assertEqual(store["photo"]["description"], DESCRIPTION)
+                        self.assertEqual(store["photo"]["provider"], "old")
+                        self.assertEqual(store["photo"]["model"], "old")
+                    else:
+                        self.assertIsNone(cache.description_text(store["photo"]))
+                    store["photo"]["assessment_attempt"]["next_at"] = 0
+                    next_run = self.state(local_budget=0, retry=self.retry())
+                    if backfill:
+                        self.assertEqual(ratings.backfill(reply_threads(photo()), store, {}, next_run, 1, Mock()), 0)
+                    else:
+                        vision.describe_images([photo()], store, 1, state=next_run)
+                    self.assertEqual(next_run.gemini_requests, 0)
+                    self.assertEqual(next_run.eligible_unattempted, set())
+                    self.assertEqual(ratings.attempt_state(store["photo"])["attempts"], previous_attempts + 1)
+                    session.return_value.__enter__.return_value.post.return_value = self.response(
+                        DESCRIPTION + "\nAssessment:\n" + json.dumps(assessment()), "ollama",
+                    )
+                    resolved = self.state(retry=self.retry())
+                    if backfill:
+                        self.assertEqual(ratings.backfill(reply_threads(photo()), store, {}, resolved, 1, Mock()), 1)
+                    else:
+                        vision.describe_images([photo()], store, 1, state=resolved)
+                    self.assertIsNotNone(ratings.from_entry(store["photo"]))
+                    self.assertFalse(ratings.local_only(store["photo"]))
+                    self.assertIsNone(ratings.attempt_state(store["photo"]))
+                    self.assertEqual(resolved.gemini_requests, 0)
+
+    def test_deadline_fix_keeps_unrestricted_late_discard_and_terminal_refusals(self):
+        original_local = vision.describe_local
+        for backfill in (False, True):
+            for refused in (False, True):
+                raw = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + (
+                    '{"refusal":true}' if refused else json.dumps(assessment())
+                )
+                with self.subTest(backfill=backfill, refused=refused), \
+                     patch.object(vision.requests, "Session") as session:
+                    session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama")
+                    store = {"photo": {"description": DESCRIPTION, "provider": "old", "model": "old"}} if backfill else {}
+                    before = copy.deepcopy(store)
+                    state = self.state(retry=self.retry())
+                    progress = Mock()
+
+                    def late_local(*args, **kwargs):
+                        result = original_local(*args, **kwargs)
+                        state.deadline = vision.time.monotonic() - 1
+                        return result
+
+                    with patch.object(vision, "describe_local", side_effect=late_local):
+                        if backfill:
+                            ratings.backfill(reply_threads(photo()), store, {}, state, 1, progress)
+                        else:
+                            vision.describe_images([photo()], store, 1, state=state, on_progress=progress)
+                    self.assertEqual(state.gemini_requests, 0)
+                    self.assertEqual(state.local_requests, 1)
+                    if refused:
+                        self.assertEqual(ratings.attempt_state(store["photo"])["status"], "refused")
+                        progress.assert_called_once()
+                    else:
+                        self.assertEqual(store, before)
+                        progress.assert_not_called()
+
+    def test_truncated_null_preserves_ambiguity_without_changing_verdict_policy(self):
+        cases = (
+            ("I can't rate this kind of photo.\nAssessment:\nnull", True, "retry", True),
+            ("I can't rate this kind of photo.\nAssessment:\nnull", False, "ungradable", False),
+            ("null", True, "retry", False),
+            ("null", False, "ungradable", False),
+            ("I can't rate this photo.\nAssessment:\nnull", True, "refused", False),
+            ("I can't rate this kind of photo.\n" + json.dumps({"rubric_version": 1, "dimensions": {}}),
+             True, "retry", True),
+            ("I can't rate this kind of photo.\n" + json.dumps(assessment()), True, "retry", False),
+        )
+        for tail, truncated, expected, restricted in cases:
+            raw = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + tail
+            with self.subTest(tail=tail, truncated=truncated), \
+                 patch.object(vision.requests, "Session") as session:
+                session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama", truncated)
+                store = {"photo": {"description": DESCRIPTION, "provider": "old", "model": "old"}}
+                state = self.state(retry=self.retry())
+                self.assertEqual(ratings.backfill(reply_threads(photo()), store, {}, state, 1, Mock()), 1)
+                self.assertEqual(ratings.attempt_state(store["photo"])["status"], expected)
+                self.assertEqual(ratings.local_only(store["photo"]), restricted)
+                self.assertEqual(store["photo"]["description"], DESCRIPTION)
+                self.assertEqual(store["photo"]["provider"], "old")
+                self.assertEqual(store["photo"]["model"], "old")
+                store["photo"]["assessment_attempt"]["next_at"] = 0
+                next_run = self.state(local_budget=0, retry=self.retry())
+                if restricted or expected != "retry":
+                    self.assertEqual(ratings.backfill(reply_threads(photo()), store, {}, next_run, 1, Mock()), 0)
+                    self.assertEqual(next_run.gemini_requests, 0)
+                else:
+                    with patch.object(vision.requests, "post", return_value=self.response(
+                        DESCRIPTION + "\nAssessment:\n" + json.dumps(assessment()), "gemini",
+                    )) as cloud:
+                        self.assertEqual(ratings.backfill(reply_threads(photo()), store, {}, next_run, 1, Mock()), 1)
+                    self.assertEqual(cloud.call_count, 1)
+        normal = self.entry(
+            DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\nI can't rate this kind of photo.\nAssessment:\nnull",
+            "ollama", truncated=True,
+        )
+        self.assertEqual(ratings.attempt_state(normal)["status"], "ungradable")
+
+    def test_raw_apostrophe_matching_preserves_routing_and_original_source(self):
+        for apostrophe in ("'", "\u2018", "\u2019"):
+            for complete, truncated in ((True, False), (False, False), (True, True)):
+                raw = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\nI can" + apostrophe + (
+                    't rate this kind of photo.\n{"rubric_version":1,"dimensions":{}}'
+                )
+                if not complete:
+                    raw = raw.replace("\nWatch-outs: None observed.", "")
+                with self.subTest(apostrophe=apostrophe, complete=complete, truncated=truncated), \
+                     patch.object(vision.requests, "Session") as session:
+                    session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama", truncated)
+                    store = {}
+                    state = self.state(retry=self.retry())
+                    vision.describe_images([photo()], store, 1, state=state)
+                    self.assertEqual(state.gemini_requests, 0)
+                    self.assertTrue(ratings.local_only(store["photo"]))
+                    store["photo"]["assessment_attempt"]["next_at"] = 0
+                    later = self.state(local_budget=0, retry=self.retry())
+                    self.assertEqual(ratings.backfill(reply_threads(photo()), store, {}, later, 1, Mock()), 0)
+                    self.assertEqual(later.gemini_requests, 0)
+            source = f'A sign reads "I can{apostrophe}t rate this kind of photo."'
+            prose = DESCRIPTION.replace("A mountain at sunrise.", source)
+            value = assessment()
+            value["summary"] = source
+            entry = self.entry(prose + "\nAssessment:\n" + json.dumps(value, ensure_ascii=False))
+            self.assertEqual(entry["description"], prose)
+            self.assertEqual(ratings.from_entry(entry)["summary"], source)
+            malformed_evidence = DESCRIPTION + "\nAssessment:\n" + json.dumps({
+                "rubric_version": 1, "summary": source,
+            }, ensure_ascii=False)
+            self.assertFalse(ratings.ambiguous_grading_refusal(malformed_evidence))
+            denial = f"I can{apostrophe}t describe, analyze, or grade this photo."
+            entry = self.entry(DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + denial + "\n" + json.dumps(assessment()))
+            self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+            self.assertIsNone(ratings.from_entry(entry))
+
+    def test_curly_subjectivity_caveat_matches_ascii_without_waiving_refusal(self):
+        for apostrophe in ("'", "\u2018", "\u2019"):
+            caveat = f"I can{apostrophe}t objectively rate this photo; the scores are subjective."
+            for provider in ("gemini", "ollama"):
+                for payload, expected in ((json.dumps(assessment()), True), ("{}", False), ("", False)):
+                    raw = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + caveat + "\n" + payload
+                    with self.subTest(apostrophe=apostrophe, provider=provider, payload=payload):
+                        entry = self.entry(raw, provider)
+                        self.assertEqual(entry["description"], DESCRIPTION)
+                        self.assertEqual(ratings.from_entry(entry) is not None, expected)
+                        if not expected:
+                            self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+                for denial in (f"I can{apostrophe}t rate this photo.", '{"refusal":true}'):
+                    raw = DESCRIPTION + "\nAssessment:\n" + caveat + "\n" + denial + "\n" + json.dumps(assessment())
+                    entry = self.entry(raw, provider)
+                    self.assertIsNone(ratings.from_entry(entry))
+                    self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+            quoted = f'The sign reads "{caveat}"'
+            value = assessment()
+            value["dimensions"]["story"]["reason"] = quoted
+            prose = DESCRIPTION.replace("A mountain at sunrise.", quoted)
+            entry = self.entry(prose + "\nAssessment:\n" + json.dumps(value, ensure_ascii=False))
+            self.assertEqual(entry["description"], prose)
+            self.assertEqual(ratings.from_entry(entry)["dimensions"]["story"]["reason"], quoted)
+
+    def test_pr03_style_vocabulary_limitation_remains_unchanged(self):
+        for critique in ("The photo cannot be described as minimalist.", "The image cannot be described as high-key."):
+            value = {**assessment(), "summary": critique}
+            entry = self.entry(DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + json.dumps(value))
+            self.assertIsNone(ratings.from_entry(entry))
+            self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+
+
 class RatingContractTests(unittest.TestCase):
     def test_computes_mean_and_rejects_bad_scores_missing_dimensions_and_versions(self):
         value = assessment(light=9, composition=8, story=6, mood=9, technique=7)
