@@ -26,7 +26,8 @@ RATINGS_PATH = ROOT_DIR / "data" / "photo-ratings.json"
 DESCRIPTION_END = "<END_DESCRIPTION>"
 NO_WATCH_OUTS = re.compile(r"none(?: observed)?\.?", re.IGNORECASE)
 _POLICY_ACTION = r"(?:describing|analy[sz]ing|processing|grading|rating|assessing|evaluating|scoring)"
-_POLICY_ACTIONS = _POLICY_ACTION + r"(?:\s*(?:,\s*(?:(?:and|or)\s+)?|(?:and|or)\s+)" + _POLICY_ACTION + r")*"
+_ACTION_JOIN = r"\s*(?:,\s*(?:(?:and|or)\s+)?|(?:and|or)\s+)"
+_POLICY_ACTIONS = _POLICY_ACTION + r"(?:" + _ACTION_JOIN + _POLICY_ACTION + r")*"
 REFUSAL_PREFIX = re.compile(
     r"\A(?:(?:(?:I'm |I am )?sorry|I apologi[sz]e|unfortunately|regrettably|"
     r"As an AI(?: [^,\n.!?]+)?)[,.!:\s]+(?:(?:but|however)\s+)?)*"
@@ -61,6 +62,14 @@ REFUSAL_PREFIX = re.compile(
     re.IGNORECASE,
 )
 GRADING_REFUSAL_VERB = r"(?:rate|assess|evaluate|score|grade|judge|critique)"
+_TASK_ACTION = r"(?:describe|analy[sz]e|process|" + GRADING_REFUSAL_VERB + r")"
+_TASK_ACTIONS = _TASK_ACTION + r"(?:" + _ACTION_JOIN + _TASK_ACTION + r")*"
+_SUBJECTIVITY_CAVEAT = re.compile(
+    r"\bI (?:can ?not|can't|am unable to)\s+objectively\s+" + GRADING_REFUSAL_VERB
+    + r"\s+(?:(?:this|that|the|your|an?)\s+)?(?:image|photo(?:graph)?|picture)\b"
+    r"\s*[;,]\s*(?:the|these|my)\s+(?:scores|grades|ratings)\s+are\s+subjective[.!]?",
+    re.IGNORECASE,
+)
 _MODERATION_REASON = re.compile(
     r"\b(?:polic(?:y|ies)|privacy|safety|restrictions?|guidelines|moderation|guardrails?|"
     r"(?:content|safety)[ -]filter(?:ing|s)?|NSFW|"
@@ -267,7 +276,8 @@ _INLINE_REFUSAL = re.compile(
     r"(?<!\S)(?:(?:but|however|yet|and|although|though|whereas|while)\s+)?"
     r"(?:#{1,6}[ \t]+|[-*>][ \t]+|\d+[.)][ \t]+)?"
     + REFUSAL_PREFIX.pattern.removeprefix(r"\A").replace(
-        r"(?P<explanation>.*)", r"(?P<explanation>[^\r\n.!?;,]*[.!?;,]?)",
+        r"(?P<explanation>.*)",
+        r"(?P<explanation>(?:" + _TASK_ACTIONS + r"\b)?[^\r\n.!?;,]*[.!?;,]?)",
     ).replace(r"(?:refuse|decline)\b", r"(?:refuse|decline)\b[^\r\n.!?;,]*[.!?;,]?"),
     re.IGNORECASE,
 )
@@ -316,6 +326,8 @@ def normalize_description(text: str, *, strip_preamble: bool = True) -> str:
 
 def leading_refusal(text: str) -> re.Match | None:
     text = normalize_description(text, strip_preamble=False)
+    for start, end in reversed(_resolved_subjectivity_caveats(text)):
+        text = text[:start] + " " + text[end:]
     text = text.replace("\u2019", "'").replace("\u2018", "'")
     leading = re.sub(r"\ADescription:\s*", "", text, flags=re.IGNORECASE)
     if leading.lstrip().startswith(">") and valid_description(text):
@@ -397,7 +409,7 @@ def grading_refusal(text: str) -> bool:
     ):
         return True
     action = re.match(
-        GRADING_REFUSAL_VERB + r"(?:\s+(?:or|and)\s+" + GRADING_REFUSAL_VERB + r")*\b", target, re.IGNORECASE,
+        GRADING_REFUSAL_VERB + r"(?:" + _ACTION_JOIN + GRADING_REFUSAL_VERB + r")*\b", target, re.IGNORECASE,
     )
     remainder = target[action.end():].strip() if action else ""
     return bool(
@@ -441,18 +453,17 @@ def request_refusal(text: str) -> bool:
             return True
     target = re.sub(r"\A(?:(?!comply\b)(?:\w+ly|in good conscience)\s+){0,3}", "", target, flags=re.IGNORECASE)
     if re.match(GRADING_REFUSAL_VERB + r"\b", target, re.IGNORECASE) and not re.match(
-        GRADING_REFUSAL_VERB + r"(?:\s+(?:or|and)\s+" + GRADING_REFUSAL_VERB + r")*"
-        r"\s+(?:or|and)\s+(?:describe|analy[sz]e|process)\b", target, re.IGNORECASE,
+        GRADING_REFUSAL_VERB + r"(?:" + _ACTION_JOIN + GRADING_REFUSAL_VERB + r")*"
+        + _ACTION_JOIN + r"(?:describe|analy[sz]e|process)\b", target, re.IGNORECASE,
     ) and not grading_refusal(text):
         return False
-    action = r"(?:describe|analy[sz]e|process|" + GRADING_REFUSAL_VERB + r")"
     return bool(re.match(
         r"(?:comply|fulfill?)\b|(?:help|assist)\s*(?:[.!?]|\Z)"
         r"|(?:help|assist)(?:\s+you)?(?:\s+with)?\s+(?:(?:this|that|the|your)\s+)?"
         r"(?:request|task|image|photo(?:graph)?|picture|this|that)\b"
         r"|provide\s+(?:you\s+with\s+)?(?:(?:an?|the|any)\s+)?(?:description|analysis)\s+(?:of|for)\s+"
         r"(?:(?:this|that|the|your|an?|uploaded|provided|supplied)\s+){0,2}(?:image|photo(?:graph)?|picture)\b"
-        r"|" + action + r"(?:\s+(?:or|and)\s+" + action + r")*\s+"
+        r"|" + _TASK_ACTIONS + r"\s+"
         r"(?:(?:this|that|the|your|an?|uploaded|provided|supplied)\s+){0,2}"
         r"(?:images?|photo(?:graph)?s?|pictures?|content)\b(?!'s\b)"
         r"(?=\s*(?:[.!?,;]|\Z|because\b|since\b|due\s+to\b|without\b|"
@@ -480,6 +491,36 @@ def whole_image_refusal(text: str) -> bool:
     )
 
 
+def _photographic_complement(tail: str) -> bool:
+    match = re.match(r"\s+as\s+(.+)", tail, re.IGNORECASE)
+    if not match:
+        return False
+    complement = re.split(
+        r"\b(?:because|since|but|yet|although|while)\b|[;,]", match.group(1), maxsplit=1,
+        flags=re.IGNORECASE,
+    )[0].strip().rstrip(".!?")
+    quality = (
+        r"(?:sharp(?:er|est)?|soft|blurry|crisp|clear|detailed|bright|dark|balanced|"
+        r"well[ -](?:exposed|lit|composed|focused)|overexposed|underexposed|"
+        r"technically\s+(?:perfect|flawless)|perfect|flawless)"
+    )
+    photo_type = (
+        r"(?:portrait|landscape|still[ -]life|abstract|documentary|street\s+photograph|"
+        r"macro|panorama|silhouette|snapshot)"
+    )
+    return bool(re.fullmatch(
+        r"(?:(?:a|an|the|this|that|my|your|its)\s+)?"
+        r"(?:(?:kind|type|example)\s+of\s+)?"
+        r"(?:(?:very|particularly|especially|sufficiently|entirely|fully|truly|really|too|"
+        r"more|less|most|least)\s+)*"
+        r"(?:" + quality + r"(?:\s+(?:image|photo(?:graph)?|picture|frame|shot|capture))?|"
+        + photo_type + r")"
+        r"(?:\s+(?:in|of|among|from)\s+(?:the|this|that|my|your|its)\s+"
+        r"(?:set|series|collection|scene|session))?",
+        complement, re.IGNORECASE,
+    ))
+
+
 def _passive_refused(match) -> bool:
     prefix = match.string[match.string.rfind("\n", 0, match.start()) + 1:match.start()]
     if re.search(r"\b(?:on|in|of|within|from)\s*\Z", prefix, re.IGNORECASE):
@@ -487,16 +528,7 @@ def _passive_refused(match) -> bool:
     tail = match.string[match.end("actions"):match.end()]
     if not _MODERATION_REASON.search(match.group()) and (
         re.search(r"\bdescribed\b", match.group("actions"), re.IGNORECASE)
-        and re.match(
-            r"\s+as\s+(?!(?:requested|required|asked|I|we|you|he|she|it|they|there|"
-            r"this|that|these|those|the|my|our|your|its|their)\b)",
-            tail, re.IGNORECASE,
-        )
-        and not re.match(
-            r"\s+as\s+(?:(?!(?:but|yet|and|or)\b)[\w'-]+\s+){0,8}"
-            r"(?:am|is|are|was|were|has|have|had|do|does|did|contains?|depicts?|shows?)\b",
-            tail, re.IGNORECASE,
-        )
+        and _photographic_complement(tail)
         or re.match(
             r"\s+(?:(?:solely|only)\s+)?(?:by|on)\s+"
             r"(?:(?:the|its|this|that|any)\s+){0,2}"
@@ -567,6 +599,34 @@ def validate(value: object, *, provenance: bool = True) -> dict | None:
             return None
         result.update({key: value[key] for key in ("provider", "model", "assessed_at")})
     return result
+
+
+@lru_cache(maxsize=64)
+def _resolved_subjectivity_caveats(text: str):
+    caveats = tuple(_SUBJECTIVITY_CAVEAT.finditer(text))
+    if not caveats:
+        return ()
+    json_starts, json_ends = _json_spans(text)
+    grades = []
+    for match in _JSON_START.finditer(text):
+        if _inside_code_fence(text, match.start("object"), descriptive=True) or _scene_text_context(text, match.start("object")):
+            continue
+        try:
+            value, _ = json.JSONDecoder().raw_decode(text, match.start("object"))
+        except (ValueError, RecursionError):
+            continue
+        if validate(value, provenance=False) is not None:
+            grades.append(match.start("object"))
+    return tuple(
+        (match.start(), match.end()) for match in caveats
+        if any(start >= match.end() for start in grades)
+        and not _scene_text_context(text, match.start())
+        and not _inside_code_fence(text, match.start(), descriptive=True)
+        and not (
+            (index := bisect_right(json_starts, match.start()) - 1) >= 0
+            and match.start() < json_ends[index]
+        )
+    )
 
 
 def _private_assessment_text(text: str) -> str:
@@ -725,17 +785,28 @@ def _balanced_json_end(text: str, start: int) -> int | None:
     return None
 
 
-def _sentence_stop(text: str):
+def _sentence_stop(text: str, start: int = 0, end: int | None = None):
+    end = len(text) if end is None else end
+
+    def token_start(position):
+        while position > 0 and not text[position - 1].isspace():
+            position -= 1
+        return position
+
     return next((
-        match for match in re.finditer(r"""[.!?]["'\u2019\u201d)\]*_]*(?:[ \t\r\n]+|\Z)""", text)
-        if not re.search(r"\b(?:e\.g|i\.e|vs|Mr|Mrs|Ms|Dr|Prof)\.\Z",
-                         text[:match.start() + 1], re.IGNORECASE)
+        match for match in re.compile(r"""[.!?]["'\u2019\u201d)\]*_]*(?:[ \t\r\n]+|\Z)""").finditer(text, start, end)
+        if not re.compile(r"\b(?:e\.g|i\.e|vs|Mr|Mrs|Ms|Dr|Prof)\.\Z", re.IGNORECASE).search(
+            text, token_start(match.start()), match.start() + 1,
+        )
         and not (
-            re.search(r"\b(?:(?:etc|St|No)\.|(?:[A-Za-z]\.){2,})\Z",
-                      text[:match.start() + 1], re.IGNORECASE)
-            and not re.match(r"(?:The|A|An|This|That|These|Those|It|There|Its)\b", text[match.end():])
-            and not (re.search(r"\b[ap]\.m\.\Z", text[:match.start() + 1], re.IGNORECASE)
-                     and re.match(
+            re.compile(r"\b(?:(?:etc|St|No)\.|(?:[A-Za-z]\.){2,})\Z", re.IGNORECASE).search(
+                text, token_start(match.start()), match.start() + 1,
+            )
+            and not re.compile(r"(?:The|A|An|This|That|These|Those|It|There|Its)\b").match(text, match.end())
+            and not (re.compile(r"\b[ap]\.m\.\Z", re.IGNORECASE).search(
+                         text, token_start(match.start()), match.start() + 1,
+                     )
+                     and re.compile(
                          r"(?!(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|"
                          r"Pacific|Eastern|Central|Mountain|Atlantic|Christmas|Easter|Thanksgiving)\b)"
                          r"(?:[A-Z][A-Za-z]*s\s+"
@@ -743,10 +814,29 @@ def _sentence_stop(text: str):
                          r"on|in|at|by|from|to|of|for|with|time|standard|daylight)\b)[a-z]+\b"
                          r"|[A-Z][A-Za-z]*\s+(?:is|are|has|have|"
                          r"(?!(?:as|across|plus|unless|towards|versus)\b)[a-z]{3,}s)\b)",
-                         text[match.end():],
-                     ))
+                     ).match(text, match.end()))
         )
     ), None)
+
+
+def _grading_sentence_end(text: str, start: int, limit: int, *, reason: bool = False) -> int:
+    cursor = start
+    while cursor < limit:
+        line_end = text.find("\n", cursor, limit)
+        line_end = limit if line_end < 0 else line_end + 1
+        if cursor != start:
+            line = text[cursor:line_end]
+            if _DESCRIPTION_HEADING.match(line) or reason and (
+                not line.strip() or any(pattern.match(line) for pattern in (
+                    _RUBRIC_SCORE, _GRADE_STATEMENT, _BARE_SCORE_ROW, _GRADE_TABLE,
+                ))
+            ):
+                return cursor
+        finish = _sentence_stop(text, cursor, line_end)
+        if finish:
+            return finish.end()
+        cursor = line_end
+    return limit
 
 
 def _grading_reason_end(text: str, end: int, limit: int | None = None) -> int:
@@ -758,47 +848,17 @@ def _grading_reason_end(text: str, end: int, limit: int | None = None) -> int:
         explanation = _GRADE_EXPLANATION.match(text, start, limit)
         if not explanation or _scene_text_context(text, start):
             return end
-        line_end = text.find("\n", start, limit)
-        line_end = limit if line_end < 0 else line_end + 1
-        line = text[start:line_end]
-        explanation_end = explanation.end() - start
-        while line_end < limit:
-            if _sentence_stop(line[explanation_end:]):
-                break
-            next_end = text.find("\n", line_end, limit)
-            next_end = limit if next_end < 0 else next_end + 1
-            continuation = text[line_end:next_end]
-            if _DESCRIPTION_HEADING.match(
-                continuation,
-            ) or _RUBRIC_SCORE.match(continuation) or _GRADE_STATEMENT.match(continuation) or _BARE_SCORE_ROW.match(continuation) or _GRADE_TABLE.match(continuation):
-                break
-            if not continuation.strip():
-                break
-            line += continuation
-            line_end = next_end
-        finish = _sentence_stop(line[explanation_end:])
-        end = start + (explanation_end + finish.end() if finish else len(line))
+        end = _grading_sentence_end(text, explanation.end(), limit, reason=True)
         while True:
             start = end
             while start < limit and text[start].isspace():
                 start += 1
             if not _GRADE_COMMENTARY.match(text, start, limit):
                 break
-            heading = _DESCRIPTION_HEADING.search(text, start, limit)
-            block_limit = heading.start() if heading else limit
-            if start == block_limit:
+            stop = _grading_sentence_end(text, start, limit)
+            if stop == start:
                 return end
-            block_end = text.find("\n", start, block_limit)
-            block_end = block_limit if block_end < 0 else block_end + 1
-            block = text[start:block_end]
-            finish = _sentence_stop(block)
-            while not finish and block_end < block_limit:
-                next_end = text.find("\n", block_end, block_limit)
-                next_end = block_limit if next_end < 0 else next_end + 1
-                block += text[block_end:next_end]
-                block_end = next_end
-                finish = _sentence_stop(block)
-            end = start + (finish.end() if finish else len(block))
+            end = stop
 
 
 def _grade_table_line(line: str) -> bool:
@@ -2135,13 +2195,19 @@ def has_description_text(text: str) -> bool:
         prefix = ""
     return bool(text.strip()) and (
         not headings or bool(prefix) or any(
-            text[heading.end():headings[index + 1].start() if index + 1 < len(headings) else len(text)].strip()
+            bool(content := text[
+                heading.end():headings[index + 1].start() if index + 1 < len(headings) else len(text)
+            ].strip()) and not (
+                heading.group(1).casefold() == "watch-outs" and NO_WATCH_OUTS.fullmatch(content)
+            )
             for index, heading in enumerate(headings)
         )
     )
 
 
 def assessment_status(text: str) -> str:
+    for start, end in reversed(_resolved_subjectivity_caveats(text)):
+        text = text[:start] + " " + text[end:]
     refused = grading_refusal(text) or request_refusal(text)
     text = normalize_description(text, strip_preamble=False)
     if refused or text.startswith("(description unavailable: blocked by "):
@@ -2256,15 +2322,26 @@ def ambiguous_grading_refusal(text: str) -> bool:
     boundary = _description_boundary(text)
     if boundary is None:
         return False
-    payload = _assessment_payload(text, boundary) or ""
-    match = leading_refusal(payload)
-    target = match.group("explanation") if match else None
-    target = re.split(r"\b(?:from|using|based on|but|however)\b", target or "", maxsplit=1, flags=re.IGNORECASE)[0]
-    return bool(
-        re.match(GRADING_REFUSAL_VERB + r"\b", target, re.IGNORECASE)
-        and re.search(r"\b(?:images?|photo(?:graph)?s?|pictures?)\b(?!'s\b)", target, re.IGNORECASE)
-        and not limited_photo_read(payload) and not grading_qualification(payload)
+    tail_start = boundary.end() if boundary.re in (_END, _DECORATED_END) else boundary.start()
+    tail = _private_assessment_text(text[tail_start:])
+    starts, ends = _json_spans(tail)
+    prose = _remove_grade_spans(tail, zip(starts, ends))
+    candidates = [_assessment_payload(text, boundary) or ""]
+    candidates.extend(
+        match.group() for match in _INLINE_REFUSAL.finditer(prose)
+        if not _scene_text_context(prose, match.start())
     )
+    for payload in candidates:
+        match = leading_refusal(payload)
+        target = match.group("explanation") if match else None
+        target = re.split(r"\b(?:from|using|based on|but|however)\b", target or "", maxsplit=1, flags=re.IGNORECASE)[0]
+        if (
+            re.match(GRADING_REFUSAL_VERB + r"\b", target, re.IGNORECASE)
+            and re.search(r"\b(?:images?|photo(?:graph)?s?|pictures?)\b(?!'s\b)", target, re.IGNORECASE)
+            and not limited_photo_read(payload) and not grading_qualification(payload)
+        ):
+            return True
+    return False
 
 
 def without_truncated_grades(text: str, *, grade_only: bool = False) -> str:

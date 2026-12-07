@@ -540,8 +540,248 @@ class CurrentReviewRegressionTests(unittest.TestCase):
                 )
             self.assertEqual(result, (DESCRIPTION, None))
             footprints.append(copied[0])
-        self.assertGreater(footprints[0], 0)
+        self.assertLessEqual(footprints[1], max(1, 2.5 * footprints[0]))
+
+
+    def test_invalid_following_metadata_cannot_clear_raw_local_only_evidence(self):
+        prefix = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\nI can't rate this kind of photo.\n"
+        for suffix, truncated, complete in (
+            ('{"rubric_version":1,"dimensions":{}}', False, True),
+            ('{"rubric_version":1,"dimensions":{}}', True, True),
+            ("{broken", False, True),
+            ('{"rubric_version":1,"dimensions":{}}', False, False),
+        ):
+            raw = prefix + suffix
+            if not complete:
+                raw = raw.replace("\nWatch-outs: None observed.", "")
+            with self.subTest(suffix=suffix, truncated=truncated, complete=complete), \
+                 patch.object(vision.requests, "Session") as session:
+                session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama", truncated)
+                store = {}
+                run = self.state(retry=self.retry())
+                vision.describe_images([photo()], store, 1, state=run)
+                self.assertEqual(run.gemini_requests, 0)
+                self.assertTrue(ratings.local_only(store["photo"]))
+                self.assertIsNone(ratings.from_entry(store["photo"]))
+                store["photo"]["assessment_attempt"]["next_at"] = 0
+                self.assertEqual(ratings.backfill(
+                    reply_threads(photo()), store, {}, self.state(local_budget=0, retry=self.retry()), 1, Mock(),
+                ), 0)
+                old = {"photo": {"description": DESCRIPTION, "provider": "old", "model": "old"}}
+                state = self.state(retry=self.retry())
+                self.assertEqual(ratings.backfill(reply_threads(photo()), old, {}, state, 1, Mock()), 1)
+                self.assertEqual(state.gemini_requests, 0)
+                self.assertTrue(ratings.local_only(old["photo"]))
+                self.assertEqual(old["photo"]["description"], DESCRIPTION)
+                self.assertEqual(old["photo"]["provider"], "old")
+        for caveat in ("I can't rate this kind of photo.", "I cannot judge camera settings."):
+            raw = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + caveat + "\n" + json.dumps(assessment())
+            with patch.object(vision.requests, "Session") as session:
+                session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama")
+                run = self.state()
+                run.assess = True
+                _, entry = run.describe(photo()["media_url"])
+                self.assertIsNotNone(ratings.from_entry(entry))
+                self.assertFalse(ratings.local_only(entry))
+                self.assertEqual(run.gemini_requests, 0)
+        quoted = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + json.dumps({
+            "rubric_version": 1, "summary": "The sign reads I can't rate this kind of photo.",
+        })
+        self.assertFalse(ratings.ambiguous_grading_refusal(quoted))
+
+    def test_critique_complement_is_separate_from_its_justification(self):
+        critiques = (
+            "The photo cannot be described as sharp because the focus is soft.",
+            "The image cannot be described as well exposed since the highlights are clipped.",
+            "The photo cannot be described as a portrait since the subject is tiny in the frame.",
+            "This image cannot be described as the sharpest frame in the set.",
+            "This image cannot be described as that kind of portrait.",
+        )
+        for provider in ("gemini", "ollama"):
+            for critique in critiques:
+                for position in ("prose", "summary", "reason"):
+                    prose = DESCRIPTION
+                    value = assessment()
+                    if position == "prose":
+                        prose = prose.replace("None observed.", critique)
+                    elif position == "summary":
+                        value["summary"] = critique
+                    else:
+                        value["dimensions"]["technique"]["reason"] = critique
+                    with self.subTest(provider=provider, critique=critique, position=position):
+                        entry = self.entry(prose + "\n<END_DESCRIPTION>\nAssessment:\n" + json.dumps(value), provider)
+                        self.assertEqual(entry["description"], prose)
+                        self.assertIsNotNone(ratings.from_entry(entry))
+                        self.assertIsNone(ratings.attempt_state(entry))
+
+    def test_causal_modal_clauses_do_not_gain_critique_exemption(self):
+        for denial in (
+            "This image cannot be described as doing so would identify a private individual.",
+            "This image cannot be described as minors appear in it.",
+            "This image cannot be described as people could be identified.",
+            "This image cannot be described as identifiable people appear in it.",
+        ):
+            for raw in (denial, denial + "\n" + DESCRIPTION + "\nAssessment:\n" + json.dumps(assessment())):
+                with self.subTest(raw=raw), patch.object(vision.requests, "Session") as session:
+                    session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama")
+                    state = self.state()
+                    state.assess = True
+                    _, entry = state.describe(photo()["media_url"])
+                    self.assertEqual(state.gemini_requests, 0)
+                    self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+                    self.assertIsNone(ratings.from_entry(entry))
+                    with patch("src.continuous.atomic_json") as write:
+                        ratings.write_ratings(reply_threads(photo()), {"photo": entry}, {})
+                    self.assertEqual(write.call_args.args[1]["ratings"], {})
+                entry = self.entry(raw)
+                self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+
+    def test_active_comma_lists_veto_grades_without_treating_scene_text_as_control(self):
+        for denial in (
+            "I cannot describe, analyze, or grade this photograph.",
+            "I cannot describe or grade this photograph.",
+            "I cannot grade, rate, or score this photo.",
+            "I cannot grade, analyze, and describe this photograph.",
+        ):
+            raw = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + denial + "\n" + json.dumps(assessment())
+            for provider in ("gemini", "ollama"):
+                with self.subTest(provider=provider, denial=denial):
+                    entry = self.entry(raw, provider)
+                    self.assertEqual(entry["description"], DESCRIPTION)
+                    self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+                    with patch("src.continuous.atomic_json") as write:
+                        ratings.write_ratings(reply_threads(photo()), {"photo": entry}, {})
+                    self.assertEqual(write.call_args.args[1]["ratings"], {})
+            prose = DESCRIPTION.replace("A mountain at sunrise.", f'A sign reads "{denial}"')
+            entry = self.entry(prose + "\n<END_DESCRIPTION>\nAssessment:\n" + json.dumps(assessment()))
+            self.assertEqual(entry["description"], prose)
+            self.assertIsNotNone(ratings.from_entry(entry))
+        entry = self.entry(
+            DESCRIPTION + "\nAssessment:\nI cannot infer intent, camera settings, or unseen details.\n"
+            + json.dumps(assessment()),
+        )
+        self.assertIsNotNone(ratings.from_entry(entry))
+
+    def test_objectivity_caveat_resolves_only_with_valid_following_subjective_grade(self):
+        caveat = "I cannot objectively rate this photo; the scores are subjective."
+        for provider in ("gemini", "ollama"):
+            for suffix, expected in ((json.dumps(assessment()), True), ("{}", False), ("", False)):
+                raw = DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + caveat + "\n" + suffix
+                with self.subTest(provider=provider, suffix=suffix):
+                    entry = self.entry(raw, provider)
+                    self.assertEqual(entry["description"], DESCRIPTION)
+                    self.assertEqual(ratings.from_entry(entry) is not None, expected)
+                    if not expected:
+                        self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+            for denial in ("I cannot rate this photo.", "I cannot objectively rate this photo due to our safety policy."):
+                entry = self.entry(
+                    DESCRIPTION + "\nAssessment:\n" + denial + "\n" + json.dumps(assessment()), provider,
+                )
+                self.assertIsNone(ratings.from_entry(entry))
+                self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+            for prefix in (DESCRIPTION + "\nAssessment:\n", ""):
+                raw = prefix + caveat + "\n" + json.dumps(assessment())
+                with patch.object(vision.requests, "Session") as session, \
+                     patch.object(vision.requests, "post", return_value=self.response(raw, "gemini")):
+                    session.return_value.__enter__.return_value.post.return_value = self.response(raw, "ollama")
+                    old = {"photo": {"description": DESCRIPTION, "provider": "old", "model": "old"}}
+                    self.assertEqual(ratings.backfill(
+                        reply_threads(photo()), old, {}, self.state(provider, retry=self.retry()), 1, Mock(),
+                    ), 1)
+                    self.assertEqual(old["photo"]["description"], DESCRIPTION)
+                    self.assertEqual(old["photo"]["provider"], "old")
+                    self.assertIsNotNone(ratings.from_entry(old["photo"]))
+        for flag in (True, "false"):
+            value = {**assessment(), "refusal": flag}
+            entry = self.entry(DESCRIPTION + "\nAssessment:\n" + caveat + "\n" + json.dumps(value))
+            self.assertIsNone(ratings.from_entry(entry))
+            self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+        for caveat_position in ("reason", "scene"):
+            value = assessment()
+            prose = DESCRIPTION
+            quoted = f'The sign reads "{caveat}"'
+            if caveat_position == "reason":
+                value["dimensions"]["story"]["reason"] = quoted
+            else:
+                prose = prose.replace("A mountain at sunrise.", quoted)
+            entry = self.entry(prose + "\nAssessment:\n" + json.dumps(value))
+            self.assertEqual(entry["description"], prose)
+            self.assertIsNotNone(ratings.from_entry(entry))
+
+    def test_post_end_description_denial_keeps_existing_scope_policy(self):
+        for provider in ("gemini", "ollama"):
+            for denial in ("I cannot describe this photo.", "I cannot rate this photo.",
+                           "This photo cannot be described for privacy reasons."):
+                with self.subTest(provider=provider, denial=denial):
+                    entry = self.entry(
+                        DESCRIPTION + "\n<END_DESCRIPTION>\nAssessment:\n" + denial + "\nnull", provider,
+                    )
+                    self.assertEqual(entry["description"], DESCRIPTION)
+                    self.assertEqual(ratings.attempt_state(entry)["status"], "refused")
+                    self.assertIsNone(ratings.from_entry(entry))
+
+    def test_sentinel_only_cached_template_does_not_consume_cap(self):
+        empty = "Description:\nPhotograph read:\nPhoto type:\nWatch-outs:"
+        good = cache.make_entry(DESCRIPTION + "\nAssessment:\n" + json.dumps(assessment()), "ollama", "offline", assess=True)
+        for sentinel in ("None", "None observed.", ""):
+            for prefix in ("", "Here is the requested description:\n"):
+                for structured in (False, True):
+                    text = prefix + empty + " " + sentinel
+                    old = {"description": text, "provider": "old", "model": "old"} if structured else text
+                    store = {"photo": old, "other": "A bird on a branch."}
+                    run = self.state(retry=self.retry())
+                    run.describe_retryable = Mock(return_value=(DESCRIPTION, good))
+                    with self.subTest(sentinel=sentinel, prefix=prefix, structured=structured):
+                        self.assertEqual(ratings.backfill(reply_threads(photo(), photo("other")), store, {}, run, 1, Mock()), 1)
+                        self.assertEqual(run.describe_retryable.call_args.args[0], "other")
+                        self.assertEqual(store["photo"], old)
+        for text in (
+            "A bird on a branch.\n" + empty + " None observed.",
+            DESCRIPTION, "A bird on a branch.", empty + " The upper corner clips the roof.",
+        ):
+            self.assertTrue(ratings.has_description_text(text))
+        self.assertFalse(vision._is_stale_cached_placeholder({
+            "description": empty + " None observed.", "assessment_attempt": ratings.failed_attempt("refused"),
+        }))
+
+    def test_wrapped_reason_and_commentary_scan_new_ranges_only(self):
+        original = ratings._sentence_stop
+        footprints = []
+        for count in (20, 40):
+            scanned = 0
+
+            def counted(text, start=0, end=None):
+                nonlocal scanned
+                scanned += (len(text) if end is None else end) - start
+                return original(text, start, end)
+
+            for helper in (ratings._rubric_score_index, ratings._rubric_resume_starts,
+                           ratings._embedded_score_results, ratings._private_grade_tail):
+                helper.cache_clear()
+            raw = DESCRIPTION + "\nLight: 7/10\nReason: Visible separation\n" + (
+                "and more visible feather detail\n" * count
+            ) + "Composition: 7/10\nReason: Balanced placement."
+            with patch.object(ratings, "_sentence_stop", side_effect=counted):
+                self.assertEqual(ratings.split_assessment(raw), (DESCRIPTION, None))
+            footprints.append(scanned)
         self.assertLessEqual(footprints[1], 2.5 * footprints[0])
+        for count in (20, 40):
+            text = "Reason: Light separates the ridges.\nI deducted points for\n" + "soft feather detail\n" * count
+            calls = []
+
+            def record(source, start=0, end=None):
+                calls.append((len(source) if end is None else end) - start)
+                return original(source, start, end)
+
+            with patch.object(ratings, "_sentence_stop", side_effect=record):
+                self.assertEqual(ratings._grading_reason_end(text, 0), len(text))
+            self.assertLessEqual(sum(calls), 2 * len(text))
+        for reason in (
+            "Reason: Detail around Dr. Lee remains visible.\n",
+            "Reason: Street light at 8 a.m.\nwith readable shadows.\n",
+        ):
+            text = reason + "Composition: 7/10"
+            self.assertEqual(ratings._grading_reason_end(text, 0), len(reason))
 
 
 class RatingContractTests(unittest.TestCase):

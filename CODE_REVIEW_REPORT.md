@@ -2,6 +2,310 @@
 
 ## Status and scope
 
+**Approved SR remediation complete.** The selected functional findings
+SR01/SR02/SR04/SR05/SR06/SR07 have scoped corrections and focused regressions.
+**SR03 remains unchanged** as explicitly requested. Only the existing ratings
+module, its existing test file and this report changed; the prior review-only
+report update is integrated rather than discarded.
+
+The history-derived gate passed **335 Python tests**, including provider,
+backfill/cache/export, main/continuous, gallery and graph/action-feed coverage,
+and **29 Node gallery tests**. Whitespace checks pass. Provider/fetch operations
+and production writes were mocked or redirected to temporary fixtures, with
+fail-fast HTTP transport guards. No live service or production-cache/feed
+operation was performed.
+
+The 25-file feature snapshot, excluding this report, has SHA-256
+`73395c543d867993154e5c20a304bb8ab4fb6c02aaeee1e845e02f457bc1f1ce`.
+HEAD remains `683dfa0246b19798751fafe6a602ef26b78040c2`. Changes are
+unstaged and uncommitted; no new review loop, dependency, cache migration,
+automatic terminal reset, deployment, commit or push occurred.
+
+### Current SR remediation dispositions
+
+| Finding | Outcome and historical controls |
+| --- | --- |
+| SR01 | Recorded effects addressed. The immediate supported photographic property/nominal complement is evaluated separately from later rationale; a whole-tail finite-verb/determiner blacklist no longer decides it. Justification-bearing and definite nominal critique retain prose/grades; reported causal/modal clauses remain denials with no cloud fallback or grade export. Prior detail limits, higher/lower qualifications, short critiques and quoted evidence remain covered. |
+| SR02 | Addressed. Active task-action lists share comma/and/or coordination syntax, and the inline scanner keeps the action sequence intact before ordinary punctuation termination. Both providers veto/export nothing after explicit comma-list denial. Grading-only prose, photographed denial text and comma-bearing non-task caveats remain supported. |
+| SR04 | Addressed for the qualified task. An explicit objective-scoring caveat declaring the scores subjective is resolved only by a following schema-valid assessment outside scene/JSON evidence. Both providers retain those valid grades, including grade-only backfill preserving old prose/provenance. Bare/no-grade, invalid-grade, unqualified/moderation denials and affirmative/native refusal controls remain protected; malformed flags are not coerced into grades. |
+| SR05 | Addressed. An otherwise empty structured template cannot use the existing `None`/`None observed.` Watch-outs sentinel as observation content. Bare/boilerplate/structured-provenance sentinel cases skip before spending the cap; the next usable cached photo is graded. Genuine legacy/prefix observations, actual limitation text and historical terminal state remain supported. |
+| SR06 | Addressed. Wrapped reasons/commentary scan new source ranges by position without repeatedly concatenating/slicing the accumulated rationale. Existing sentence/abbreviation checks use source positions, and score/section/blank-line boundaries remain. The full-split 20/40-line fixture scans 2,000/3,920 characters at input sizes 866/1,506, preserving prose and Unrated outcome. Prior index/match/single-line-copy regressions also pass. |
+| SR07 | Addressed. Unresolved private refusal evidence is inspected outside decoded JSON independently of the final selected assessment payload. Invalid/broken later metadata cannot erase local-only routing. Successful, truncated, missing-section and grade-only error paths retain the restriction, including subsequent no-local-budget backfill. Following valid grades and non-task caveats still resolve as previously supported; genuine denials continue to veto. |
+
+### History-informed regression gate
+
+Focused cases extend `tests.test_photo_ratings.CurrentReviewRegressionTests`;
+the existing suites were retained, not replaced by a smaller favorable subset.
+The gate explicitly checks both sides of prior failures:
+
+- Photographed/quoted JSON evidence stays data; actual private quoted/fenced/
+  blockquoted refusals still veto later grades in either order (PF02/CR02).
+- Property/nominal critique with rationale and ordinary resolution/detail
+  limits survive, while real causal/native/policy denials retain routing and
+  score veto (R01/R02/PF03/MR05/DR06).
+- Intent/equipment/non-task caveats recover valid grades without waiving real
+  refusal; subjectivity recovery requires a valid following grade (PF07).
+- Raw restrictions survive stop/length/done=false/missing sections/invalid
+  encoding, exceptional exits and later backfill (CR09/MR01/DR01).
+- Invalid/falsy/string refusal flags never become grades, native/affirmative
+  refusal remains terminal, and invalid grading does not discard good prose
+  or certify incomplete sections (R12/PF08/CR03/R03/PF04).
+- Empty/boilerplate/sentinel records do not consume the cap; usable legacy
+  observations, cache provenance, old public grades and historical terminal
+  records remain intact (CR07/MR07/DR04/CR04).
+- Earlier suffix-index, match-list and short-reason work controls pass alongside
+  actual wrapped-rationale/commentary scan counters (CR08/MR04/DR03).
+- The explicit SR03 post-END prose policy and CR11 token-limit policy are
+  unchanged. Existing gallery visibility-cost, ranking/filter/favorites/copy
+  tests pass; no gallery implementation change was needed.
+
+This is a scoped remediation result, not a new independent model review or
+proof that all natural-language forms are handled. Photographic-complement
+recognition is deliberately bounded to supported property/nominal forms;
+unknown causal wording is not made safe merely by adding a valid score.
+The subjectivity exception is likewise explicit and schema-gated, not a general
+rule to waive qualified denials. Synthetic work counters do not prove universal
+parser linearity or live inference latency.
+
+Original R04/R10/R11/current CR11 and qualified MR06/MR10/O01 exclusions remain
+unchanged. No automatic historical terminal-cache reset is performed.
+The discovery findings and round history below describe the earlier frozen
+candidate and are preserved as historical evidence, not approval of these edits.
+
+## Review of 683dfa02 (historical snapshot)
+
+**Review of `683dfa02` complete.** Claude Opus 5.5 (`claude-opus-5.5`)
+and GPT-6.2 Sol (`gpt-6.2-sol`) independently reviewed the report and frozen
+feature. Both returned **NO NEW ISSUES in rounds 3 and 4**, satisfying the
+requested two consecutive joint no-new rounds.
+
+**Six functional findings were open and unfixed at review completion: three High and three
+Medium.** SR03 is recorded separately as a policy-dependent consistency
+observation, not a confirmed High/privacy defect. Known-root variants and
+corroboration did not count as additional findings. No fixes occurred.
+Convergence is not release approval or proof that all possible issues have
+been found.
+
+Only this report changed in the repository. No source, tests, configuration,
+production cache/data, staging, commits, pushes, deployment or live inference/
+backfill were changed or performed during this review.
+
+## Latest frozen candidate and rounds
+
+- HEAD: `683dfa0246b19798751fafe6a602ef26b78040c2`.
+- Latest parent: `d42de0f36f4e1fe35268f98fdd41b3626b7ef9e3`.
+- Full-feature base: `3622746bb1f0746a3994d32bf5ee207317dff975`.
+- Scope: all 25 feature/dependency paths, excluding this report, and directly
+  dependent consumers as needed; report claims were checked against code.
+- Unchanged feature SHA-256:
+  `eed47d2af15600936eb0521267e39577996082309d0bf5ee5df87e50105f3e83`.
+- Initial worktree/staging clean. Final report-only diff, unchanged HEAD,
+  empty staging.
+
+| Round | Claude Opus 5.5 | GPT-6.2 Sol | New confirmed functional roots | Joint clear streak |
+| --- | --- | --- | --- | --- |
+| 1 | SR01 causal/complement errors | SR01/SR02/SR04/SR05/SR06; SR03 candidate | 5 | 0 |
+| 2 | No new; corroborated roots and qualified SR03 | SR07; qualified SR03 | 1 | 0 |
+| 3 | No new; independently corroborated SR07 | No new; normal/backfill controls | 0 | 1 |
+| 4 | No new | No new | 0 | 2 |
+
+SR01's false-positive and false-negative effects share one classifier root and
+are not separately counted. SR03's observed mechanics were confirmed, but both
+reviewers concluded that mandatory prose-discard precedence was not established
+by the approved contract.
+
+## SR findings from the frozen review snapshot
+
+Locations and failure outcomes below refer to the unchanged reviewed
+`683dfa02` source. Current scoped dispositions are above.
+
+| ID | Severity | Root and relationship |
+| --- | --- | --- |
+| SR01 | High | Passive `as` classification still confuses critique with causal refusal in both directions; DR06 reopened with new collateral false positives. |
+| SR02 | High | Comma-separated active denial is truncated before coordinated task scope, permitting grade export; inherited path related to DR02's policy-action work. |
+| SR04 | Medium | An explicit subjectivity caveat vetoes a following valid subjective grade; PF07 non-task-caveat family. |
+| SR05 | Medium | Watch-outs-only sentinel makes an otherwise empty cached template consume the cap; CR07/MR07/DR04 eligibility family. |
+| SR06 | Medium | Wrapped multiline reasons repeatedly copy/rescan the growing accumulated reason; remaining DR03 cumulative-work path. |
+| SR07 | High | A later invalid grade object hides earlier unresolved raw ambiguity, allowing immediate or later cloud fallback; inherited classification path distinct from recorded-context error exits. |
+
+### SR01 - Passive critique and causal refusal remain conflated
+
+**Reported by:** both models; independently cross-corroborated.
+**Locations:** `src\photo_ratings.py:488-503`; provider and grade-veto consumers.
+
+The latest finite-verb scan and determiner exclusions err in both directions:
+
+| Input after `cannot be described as` | Meaning | Current effect |
+| --- | --- | --- |
+| `sharp because the focus is soft.` | Photographic critique | False whole-image/terminal grading refusal. |
+| `well exposed since the highlights are clipped.` | Photographic critique | False refusal. |
+| `a portrait since the subject is tiny in the frame.` | Classification critique | False refusal. |
+| `the sharpest frame in the set.` / `that kind of portrait.` | Nominal complement | False refusal from determiner exclusions. |
+| `doing so would identify a private individual.` | Causal denial | Exempted; cloud fallback or grade veto bypass. |
+| `minors appear in it.` / `people could be identified.` | Causal denial | Exempted; same routing/veto failure. |
+
+For valid critique in Watch-outs, guarded auto mode can replace complete prose
+with `blocked by Ollama`; in JSON summaries, both providers retain prose but
+drop the valid grade with terminal `refused`. Parent `d42de0f3` controls retained
+those grades, so these are new collateral regressions. The finite-verb check
+looks beyond the complement into its `because`/`since` justification.
+
+The real causal denials still make one mocked Gemini call when standalone
+and can admit a local grade when combined with complete prose and valid scores.
+Replacing causal `as` with `because` blocks locally and vetoes scores.
+The short `as sharp` and `as a portrait` controls still pass.
+
+This reopens DR06; it is one semantic-scope root, not one issue per sentence.
+Terminal means no automatic retry/reset, not that manual correction is
+impossible. The High severity includes the false-negative routing/veto effect,
+not solely the critique's false-positive grade loss.
+
+### SR02 - Comma-separated active denial is cut before its object
+
+**Reported by:** GPT; independently corroborated by Opus.
+**Location:** `src\photo_ratings.py:270` (`_INLINE_REFUSAL`).
+
+Complete prose plus standalone END, then
+`I cannot describe, analyze, or grade this photograph.`, then valid grading
+JSON is accepted as a cached assessment by both providers. The actual mocked
+ratings exporter includes it. Removing only the commas to give
+`I cannot describe or grade this photograph.` vetoes the grade and exports
+nothing.
+
+The inline scanner ends the refusal match at its first comma before task
+classification sees the coordinated actions/object. This is an inherited
+active-denial path; DR02 fixed coordinated policy subjects, not this scanner.
+The defect is a real grade-veto failure after explicit denial, not malformed
+outer JSON, unsupported inline END recovery or a grading-only caveat.
+
+### SR04 - Declining objective scoring vetoes a valid subjective assessment
+
+**Reported by:** GPT; independently corroborated by Opus.
+**Locations:** `src\photo_ratings.py:388-411`.
+
+After standalone END,
+`I cannot objectively rate this photo; the scores are subjective.` followed
+by valid grading JSON becomes terminal `refused` and is not exported on both
+providers. The classifier strips `objectively` before determining the denied
+task. A camera-settings caveat followed by valid scores retains the grade;
+the unqualified `I cannot rate this photo.` correctly vetoes it.
+
+The rubric intentionally requests subjective visible-content judgments, so
+declining an objective judgment while explicitly supplying valid subjective
+scores does not establish refusal of the requested assessment. This is related
+to PF07's non-task-caveat handling.
+**Qualification:** the finding concerns that qualified response with a valid
+following grade, not permission to ignore bare objectivity/accuracy denials
+or invent a grade when none exists.
+
+### SR05 - A Watch-outs sentinel makes an empty template eligible
+
+**Reported by:** GPT; independently corroborated by Opus.
+**Locations:** `src\photo_ratings.py:2136-2140`.
+
+Cached
+`Description:\nPhotograph read:\nPhoto type:\nWatch-outs: None observed.`
+precedes a photo with genuine cached prose. In guarded cap-one backfill the
+empty entry receives the only inference request and the useful entry remains
+Unrated. Removing only `None observed.` causes the empty entry to be skipped
+and the useful entry to be graded.
+
+Any nonempty section currently counts as usable description evidence,
+including the standard absence-of-limitations sentinel when all actual
+descriptive sections are blank. This is another eligibility path in the
+CR07/MR07/DR04 family, not a reason to require modern formatting of genuine
+legacy prose or reset existing terminal records.
+
+### SR06 - Wrapped reasons rescan the full growing rationale
+
+**Reported by:** GPT; independently corroborated by Opus.
+**Locations:** `src\photo_ratings.py:765-779`.
+
+Full parsing of complete prose followed by two legacy score rows, with an
+unpunctuated multiline reason on the first, repeatedly concatenates lines
+and slices/rescans the accumulated rationale in `_sentence_stop`.
+
+| Independent fixture | Continuation lines | Input characters | Cumulative reason characters passed to sentence scanning |
+| --- | --- | --- | --- |
+| GPT fixture | 20 / 40 | 926 / 1,626 | 16,936 / 61,756 |
+| Opus fixture | 20 / 40 | 663 / 1,123 | 16,259 / 60,049 |
+
+Both fixtures retain the correct descriptive prose and remain Unrated.
+The next-score/source bound limits where parsing ends, not how often the
+same prefix is revisited. DR03's short single-line-reason path was improved;
+wrapped rationale retains quadratic cumulative copy/scan work.
+These are bounded synthetic counters, not a peak-memory measurement,
+ordinary-photo latency result or demonstrated live-service slowdown.
+
+### SR07 - Invalid trailing JSON masks an unresolved raw local refusal
+
+**Reported by:** GPT; independently corroborated by Opus through actual
+mocked normal recognition and backfill.
+**Locations:** `src\photo_ratings.py:598-600`, `:2252-2259`.
+
+Begin with complete prose, END and
+`Assessment:\nI can't rate this kind of photo.`. Appending only
+`{"rubric_version":1,"dimensions":{}}` changes the result:
+
+| Case | Raw ambiguity | Normal result | Due backfill with local budget zero |
+| --- | --- | --- | --- |
+| Ambiguous line only | true | Local-only retry; no cloud call | Skips; no cloud call. |
+| Same plus invalid object | false | Retry with usable prose but no local-only restriction | One mocked Gemini call; grade stored. |
+| Invalid-object case without Watch-outs | false | Immediate mocked Gemini fallback; grade stored | Not needed to demonstrate routing loss. |
+
+Only the last recovered payload is checked for ambiguity; it is now invalid
+JSON rather than the earlier unresolved line. The object supplies no valid
+grade and does not resolve the signal, yet the private restriction is never
+set. This differs from DR01, where already-recorded context was ignored on
+exceptional exits. The relevant classifier/selection lines predate `683dfa02`.
+
+Controls accept a valid following grade and a non-task caveat plus valid grade
+locally; genuine explicit grading refusal still vetoes following scores.
+Those valid-grade recovery cases are not findings. No actual image was
+uploaded in the guarded reproductions.
+
+## SR03 - Policy-dependent description-scope consistency observation
+
+**Reported by:** GPT; mechanics confirmed and policy qualification agreed by
+both reviewers. **Not counted as a confirmed High or functional defect.**
+**Locations:** `src\photo_ratings.py:464-479`; provider scope consumers.
+
+`I cannot describe this photo.` before the descriptive sections blocks prose.
+After a complete four-section description and standalone END, the same denial
+or `This photo cannot be described for privacy reasons.` leaves that prose
+in cache while grading becomes terminal refused. The clustering document
+builder consumes the retained prose. No grade is exported and no cloud call
+results from this observation. A grading-only tail denial also retains prose.
+
+The response is internally contradictory, but the approved contract does not
+explicitly decide whether a private-tail denial must invalidate already
+complete visible prose. The initial High proposal was therefore qualified,
+not promoted into a new mandatory prose-discard policy. Resolving that
+precedence requires a behavioral decision, not more evidence of the same
+mechanics.
+
+## Latest review evidence, exclusions and limitations
+
+Both models used guarded offline provider/transport mocks and intercepted
+production writes. No source/test/config/cache edits, real model/Threads/local
+service sends, Git changes, commits or pushes occurred during the review.
+Later no-new rounds included code-only final passes. Historical 327 Python/
+29 Node remediation results are not fresh approval of this candidate.
+
+Known-root variants, corroboration and SR03's severity/disposition change did
+not count as new issues. All six functional findings remain unresolved.
+Pattern-based language handling and synthetic work counters do not establish
+real-photo calibration, exhaustive wording coverage or live-service behavior.
+
+Original R04 unsupported inline-END recovery, R10 strict outer-wrapper
+rejection, R11 duplicate-key rejection and current CR11 complete-null
+token-limit policy remain explicit deferrals. Optional generated-image MR06,
+diagnostic MR10 and unconfirmed workflow O01 retain their prior qualifications.
+No automatic historical terminal-cache reset or new fix is authorized by the
+two-clear-round discovery gate.
+
+## Prior DR01-DR06 remediation (historical snapshot)
+
 **Approved DR01-DR06 remediation complete.** The six selected findings have
 focused fixes and regression coverage. Three source files and two existing
 test files changed; this report integrates the prior discovery update.
@@ -10,20 +314,22 @@ and **29 Node gallery tests**, plus whitespace checks.
 
 The 25-file feature/dependency snapshot, excluding this report, now has SHA-256
 `eed47d2af15600936eb0521267e39577996082309d0bf5ee5df87e50105f3e83`.
-HEAD remains `d42de0f36f4e1fe35268f98fdd41b3626b7ef9e3`; changes are
-unstaged and uncommitted. No new discovery loop, live inference/backfill,
+At that validation snapshot HEAD was
+`d42de0f36f4e1fe35268f98fdd41b3626b7ef9e3`; changes were
+unstaged and uncommitted. They were subsequently committed as `683dfa02`.
+No new discovery loop, live inference/backfill,
 production-cache/feed update, deployment, commit or push occurred.
 
-### Current DR remediation dispositions
+### Historical DR remediation dispositions and latest reopenings
 
 | Finding | Outcome and directly checked controls |
 | --- | --- |
 | DR01 | Addressed. Local invalid-output handling honors the recorded raw ambiguous-refusal context before ordinary cloud fallback. Missing Watch-outs and `done=false` preserve local-only retries, as do complete/length controls. Normal recognition and grade-only error paths make no Gemini request; later no-local-budget backfill remains protected. Ordinary malformed local output can still fall back. |
 | DR02 | Addressed. The existing policy-denial forms share coordinated action grammar. Mixed description/grading denials block the request and prevent grade export; coordinated grading-only denial preserves complete prose with grading refused. Single-action and genuine/native controls remain honored. |
-| DR03 | Addressed. Reason recovery accepts source limits from next-score/section callers and reads needed physical lines instead of copying/splitting the full remaining response. On full split of 20/40 score-plus-reason blocks, measured direct helper slices total 1,238/2,478 characters, versus the reported 59,264/240,924. Existing reason/commentary, source/fence, inline/null and description-cleanup controls pass. |
+| DR03 | Recorded short-reason suffix-copy path addressed. SR06 reopens the cumulative-work root for wrapped unpunctuated rationale; historical direct-helper slice counts do not measure repeated accumulated-reason copies/scans. |
 | DR04 | Addressed. Empty-template boilerplate accepts ordinary requested/photo/photographic/image/visual/detail modifiers without counting them as observations. Cap-one backfill reaches the usable photo; substantive prefix observations and legacy descriptions remain eligible. |
 | DR05 | Addressed. The card-visibility pass collects visible threads, and per-thread visibility uses set membership rather than a global card scan. Production-handler operation tests at 20/40 threads cover no-match style and favorites in grouped/ranked layouts with linear lookup growth. Existing empty-thread/topic, sorting/filter intersection, favorites and copy-scope cases pass. |
-| DR06 | Addressed. The passive critique exemption no longer accepts the reported causal clauses, including pronoun-led, subject-led and article-led finite clauses without moderation keywords. Auto mode stops locally and real denials cannot produce exported grades. The intended `as sharp` and `as a portrait` critique controls retain valid grades; grading-only policies still retain prose. |
+| DR06 | Recorded causal controls addressed, but SR01 reopens the classifier in both directions: other causal/modal clauses still bypass denials, while justification-bearing and definite nominal critique now falsely refuses. The original short-complement controls still pass. |
 
 Focused cases extend `tests.test_photo_ratings.CurrentReviewRegressionTests`
 and the existing Node production-script VM harness in
