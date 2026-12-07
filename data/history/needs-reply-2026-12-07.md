@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (28)
+## Needs Reply (19)
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
@@ -57,28 +57,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
 - **mikapulk**: Many thanks for you too☀️ ([link](https://www.threads.com/@mikapulk/post/DgixTw_Bk31))
   - _Replying to: That single lantern earned its portrait. Thanks for sharing…_
-
-### Red Thursday 🔴 Today's prompt is red - one color, anywhere … ([thread](https://www.threads.com/@saars.foto/post/DgfZWSboPCi))
-- **tearose68**:  ([link](https://www.threads.com/@tearose68/post/Dgh1H8gjcwO))
-  - Photo: Description: A close-up of a deep red, multi-layered flower with overlapping petals, set against a bright, out-of-focus background that includes a white surface and some green leaves. Photograph read: The flower is in sharp focus, with visible petal texture and layered structure. Lighting is bright, causing overexposure in the background and white surface, with some specular highlights. The background elements are blurred and indistinct. Photo type: Portrait
-    - Watch-outs: - Background overexposure: The white surface and distant objects are washed out, obscuring detail. - Background blur: Green leaves and a red bowl are indistinct due to shallow depth of field, limiting context clarity.
-  - Photo: Description: A baby wearing a red paper hat and a red Christmas-themed bib sits in a high chair with an elephant-patterned cushion, looking toward the camera with an open mouth and wide eyes. Photograph read: The image is taken indoors with ambient lighting, showing the baby as the central subject. The composition is straightforward, with the baby centered in the frame. The background includes household items and a partially visible Christmas decoration, but is not sharply focused. The rendering is clear enough to discern facial features and clothing details. Photo type: Casual
-  - Photo: Description: A close-up view of a poinsettia plant with large, vibrant red bracts and small yellow flower buds at the center, set against a plain, light-colored background with some indistinct household items nearby. Photograph read: The image is a close-up shot with direct lighting that creates strong contrast between illuminated and shadowed areas. The red bracts are in focus, but the background is out of focus and lacks detail. The composition is centered on the plant, with no visible camera shake or distortion. Photo type: Still life
-- **ulrike6417**: Diese Laterne ist eine von vielen bunten Laternen. Jedes Jahr zur Adventszeit gibt es den wunderschönen Laternenweg, und am Abend leuchten die Kerzen! ([link](https://www.threads.com/@ulrike6417/post/DggR367EThY))
-  - _Replying to: That red lantern against the blue sky, with the whole valle…_
-- **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DgftpVPmOXP))
-  - Photo: Description: Two people stand on a wooden platform outdoors; one, wearing a yellow shirt and denim shorts, holds a blue compound bow, while the other, in a red cap and light blue shirt, stands close, appearing to assist or observe. Photograph read: The image is taken in bright daylight with natural outdoor lighting. The subjects are in focus, though the background shows soft depth-of-field blur. The composition is casual, with the subjects positioned centrally, and the ground and surrounding vegetation are visible. Photo type: Casual outdoor snapshot
-  - _Replying to: This is Pizza-his camp name. He has come from the Dominican…_
-- **silmarillioncollector**: It really is. ([link](https://www.threads.com/@silmarillioncollector/post/DgfuBltCFTt))
-  - _Replying to: Slimbridge sounds like a place worth the trip. Thanks for s…_
-- **blueeyes_florida_girl**: It was fleeting but beautiful nonetheless. ([link](https://www.threads.com/@blueeyes_florida_girl/post/DgfmPZ4kXH1))
-  - _Replying to: You were not kidding about that red sky - the whole treelin…_
-- **simonwildn**: That's a lovely ♥️ red ([link](https://www.threads.com/@simonwildn/post/Dgf_TP8ApwO))
-  - _Replying to: (photo reply, no text)_
-- **charhedman**: If you saw my post today, you’ll see I’m literally going outside to get wet. There’s nothing but rain in the forecast so might as well use it 😉🌧️ ([link](https://www.threads.com/@charhedman/post/DgfmeDRm5a-))
-  - _Replying to: Sometimes the shot finds you while you are just trying to s…_
-- **bwahlstrom**:  ([link](https://www.threads.com/@bwahlstrom/post/DgfcTKrkXPY))
-  - Photo: Description: An elderly person wearing a red and black plaid jacket holds a baby wearing a tan beanie and a matching corduroy top; the baby’s face is in focus and looks directly at the camera. Photograph read: The image is a close-up shot with natural outdoor lighting, showing clear facial features of the baby and the hands of the adult. The background is softly out of focus, including a chair and some indistinct objects on a surface. Photo type: Portrait
-- **2killamockingbird**: It really is a pleasure 🙏 ([link](https://www.threads.com/@2killamockingbird/post/DgffDcJgD6Y))
-  - _Replying to: A tree you can wear is the best kind of Christmas dressing.…_
 
