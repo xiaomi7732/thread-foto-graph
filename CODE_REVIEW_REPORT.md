@@ -2,6 +2,258 @@
 
 ## Status and scope
 
+**Practical-fix review of `949ae274` complete.** Claude Opus 5.5
+(`claude-opus-5.5`) and GPT-6.2 Sol (`gpt-6.2-sol`) independently reviewed
+the frozen feature and this report. Both returned **NO NEW ISSUES in rounds
+2 and 3**, completing the requested two consecutive joint no-new rounds.
+
+**Four substantiated findings remain unresolved:** PR01/PR02/PR04 are High
+with practical, bounded remedy candidates; PR03 is a Medium parent regression
+documented as a known language-classification limitation. No reliable general
+low-risk correction for PR03 was established, so this report does not prescribe
+another vocabulary patch as a solution.
+
+Only this report changed in the repository. No code, tests, configuration,
+production cache/data, staging, commits, pushes, deployment or live inference/
+backfill were changed or performed. All remedy proposals are **unimplemented
+and unvalidated**. They were checked against historical opposing controls and
+logical counterexamples, but cannot be guaranteed regression-free without
+implementation and testing. Discovery convergence is not release approval.
+
+## Latest candidate, method and round history
+
+- HEAD: `949ae274f5663ee63fb4c237c5f06f2589b60343`.
+- Latest parent: `683dfa0246b19798751fafe6a602ef26b78040c2`.
+- Full-feature base: `3622746bb1f0746a3994d32bf5ee207317dff975`.
+- Scope: all 25 feature/dependency paths, excluding this report, and directly
+  dependent consumers as needed. Remediation claims were read as historical
+  evidence, not assumed proof of current correctness.
+- Unchanged feature SHA-256:
+  `73395c543d867993154e5c20a304bb8ab4fb6c02aaeee1e845e02f457bc1f1ce`.
+- Initial worktree/staging clean. Final report-only diff, unchanged HEAD,
+  empty staging.
+
+| Round | Claude Opus 5.5 | GPT-6.2 Sol | New distinct roots | Joint clear streak |
+| --- | --- | --- | --- | --- |
+| 1 | PR03/PR04 | PR01/PR02 | 4 | 0 |
+| 2 | No new; PR01/PR02 independently reproduced | No new; PR03/PR04 independently reproduced | 0 | 1 |
+| 3 | No new; remedy risks and counterexamples examined | No new; remedy boundaries confirmed | 0 | 2 |
+
+Known-root variants, corroboration and fixability qualifications did not count
+as additional roots or reset the streak. No fixes occurred between rounds.
+Probes used fail-fast Requests entry/session/adapter guards, exact mocked
+providers/fetch/clock and intercepted production writes. No real service was
+contacted. Final passes included code reading without probes; no broad fuzz
+campaign or large stress test was used.
+
+## Current findings and practical-fix assessment
+
+| ID | Severity | Finding | Fixability within this scope |
+| --- | --- | --- | --- |
+| PR01 | High | Deadline cleanup drops already-recognized local-only retry metadata. | Practical deterministic state-preservation correction; keep late content discarded. |
+| PR02 | High | Raw `ungradable` gating hides ambiguity before token cleanup turns the result into retry. | Practical disposition/context correction; retain CR11's existing retry policy. |
+| PR03 | Medium | Closed complement vocabulary falsely refuses ordinary photographic styles that passed the parent. | Confirmed regression and known limitation; no robust general low-risk language fix established. |
+| PR04 | High | New raw scanners miss typographic apostrophe normalization, losing routing or valid subjective grades. | Practical same-length matching normalization; preserve original source exclusions and exact caveat scope. |
+
+### PR01 - A deadline crossing discards recognized routing state
+
+**Reported by:** GPT; independently reproduced by Opus.
+**Locations:** `src\vision.py:1146-1150`, `:1318-1321`;
+`src\photo_ratings.py:2542-2548`.
+**Relationship:** inherited cleanup gap in the CR09/MR01/DR01 state-loss family,
+not a failure to recognize the ambiguous response.
+
+Mocked Ollama returns four populated sections, END and
+`Assessment:\nI can't rate this kind of photo.` The successful entry carries
+`assessment_attempt.local_only=True`, while `last_failure` is unset. Moving
+only the mocked clock past the deadline as that response returns changes the
+downstream behavior:
+
+| Case | Persisted routing state | Next due run, local budget zero |
+| --- | --- | --- |
+| Normal recognition, in time | Local-only retry | No Gemini call. |
+| Backfill, in time | Local-only retry; old prose/provenance retained | No Gemini call. |
+| Normal recognition, late | Entry dropped; no restriction record | One mocked Gemini call. |
+| Backfill, late | Break before saving; old prose retained but no new restriction | One mocked Gemini call. |
+
+**Reachability qualification:** this requires a successful local response
+finishing across the run deadline; the cloud request is in a later run.
+Ordinary cloud eligibility of a new photo is not itself a defect. The defect
+is forgetting a routing restriction after the local evidence was observed.
+
+**Practical remedy candidate:** before discarding late content, preserve only
+the recognized private retry/local-only state, using the existing
+ambiguous-exception persistence semantics. Normal recognition can retain the
+old entry or a description-less retry record; backfill retains old prose and
+provider/model provenance. Stop calls as before. Do not retain late prose or
+scores and do not accept late content to solve metadata loss.
+
+**Historical regression hazards and required controls:**
+- Ordinary late unrestricted responses still save nothing.
+- Late ambiguous responses save no new prose/grade, but a due local-budget-zero
+  retry makes no Gemini call in both normal and backfill paths.
+- Count the already-made attempt once. Verify attempt/backoff changes against
+  the existing late-exception path rather than incrementing in two branches.
+- New description-less retry entries must retain the existing cache-staleness
+  and MR11 scheduling behavior.
+- Genuine terminal refusals retain their handling; in-time usable local
+  resolution can still clear the restriction when permitted.
+
+This is a bounded state fix, not a change to the intentional post-deadline
+result-discard policy. No implementation or regression test of the proposal
+was performed in this review.
+
+### PR02 - A discarded raw `null` verdict suppresses routing evidence
+
+**Reported by:** GPT; independently reproduced by Opus.
+**Locations:** `src\photo_ratings.py:2320`, `:2366`;
+`src\vision.py:886`, `:903-904`.
+**Relationship:** inherited SR07 raw-evidence gate/effective-outcome mismatch,
+distinct from PR01's late persistence.
+
+Backfill with usable old prose receives complete prose, END,
+`Assessment:\nI can't rate this kind of photo.`, then `Assessment:\nnull`,
+with Ollama `done_reason="length"`. The raw status is `ungradable`, so the
+ambiguity scanner returns early. Existing grade-only token cleanup deliberately
+removes the null verdict and stores `retry`, now without `local_only`.
+After cooldown, backfill with local budget zero makes one mocked Gemini call.
+Old prose/provider/model remain unchanged throughout.
+
+| Control | Current result |
+| --- | --- |
+| Ambiguous line plus invalid grade object at token limit | Local-only retry; no later Gemini call. |
+| `null` alone at token limit | Unrestricted retry; no refusal evidence exists. |
+| Completed/stopped `null` | Terminal ungradable. |
+| Explicit grading refusal plus `null` | Terminal refused. |
+
+**Practical remedy candidate:** decide whether to inspect/preserve recognized
+raw ambiguity using the effective disposition after the relevant cleanup.
+Scope the correction to the grade-only, token-limited transition that discards
+`ungradable` and yields `retry`. Retain the valid-following-grade resolution
+exit and the genuine/native refusal exit.
+
+**Historical regression hazards and required controls:** preserve all four
+control rows above; change only the ambiguous-plus-discarded-null retry to
+local-only. Do not turn bare truncated null into refusal, revive a discarded
+grade, regrade cached descriptions, scan photographed/JSON evidence as model
+control, or broadly override completed terminal decisions. Valid following
+grades and non-task caveats remain accepted; actual denials still veto.
+
+This is a bounded state-context correction, not a request to reverse explicitly
+deferred CR11. The suggestion remains unimplemented/unvalidated.
+
+### PR03 - Known language limitation: ordinary styles fall outside the allowlist
+
+**Reported by:** Opus; GPT independently confirmed parent regression.
+**Location:** `src\photo_ratings.py:494-521`, consumed at `:531` and by
+whole-image/status/provider handling.
+**Relationship:** new SR01-family regression in `949ae274`, not merely a
+hypothetical future style vocabulary.
+
+With otherwise complete prose, END and valid grading JSON:
+
+| Sentence/position | HEAD `949ae274` | Parent `683dfa02` |
+| --- | --- | --- |
+| `The photo cannot be described as minimalist.` in Description/Watch-outs | Gemini blocks prose; Ollama raises a refusal. | Prose and grade retained. |
+| Same in assessment summary | Prose retained, grade terminal refused; export empty. | Grade retained. |
+| `The image cannot be described as high-key.` | Same corresponding failures. | Prose and grade retained. |
+| `...described as sharp.` (control) | Prose/grade retained. | Prose/grade retained. |
+
+Other ordinary unlisted styles include moody/cinematic/noir. Terminal refusal
+prevents automatic backfill, though manual correction remains possible.
+The parent also accepted unsafe causal forms now blocked at HEAD, so blindly
+restoring its behavior is not a safe remedy.
+
+**Fixability conclusion:** document this as a known limitation and policy
+tradeoff, with the regression impact visible. A closed allowlist trades false
+refusals for protection against causal denials; neither growing it nor replacing
+it with an open-ended blacklist gives reliable open-vocabulary understanding.
+No perfect or robust general low-risk fix was established within the current
+heuristic design.
+
+**Optional partial proposal, not a recommended automatic repair:** allowing a
+single content/hyphenated token, with existing intensifiers, could cover some
+styles while leaving multi-word phrases restricted. But `as instructed`,
+`as shown`, `as needed`, `as such` and unknown participles/function words require
+more exclusions. Multi-word styles such as `as a minimalist composition`,
+`as black and white` or `as high key and airy` would still fail. Both reviewers
+therefore declined to present this as a reliable root fix.
+
+Any future policy-approved mitigation must preserve the SR01 causal/modal
+denials (`doing so would...`, `minors appear...`, `people could be identified`),
+zero Gemini calls after real local refusal, prior justified/nominal critiques,
+short MR05 controls, quoted CR02 evidence and `as I`/`as requested` behavior.
+No vocabulary change or new architecture is authorized by documenting this
+limitation; it is not marked resolved.
+
+### PR04 - New matching paths omit typographic apostrophe normalization
+
+**Reported by:** Opus; independently reproduced by GPT.
+**Locations:** `src\photo_ratings.py:67-72`, `:606`, `:2331`;
+application at `:329-331`, `:2209`.
+**Relationship:** incomplete SR07/SR04 remediation. The older leading-refusal
+path normalizes typographic apostrophes, but the new raw scanners do not.
+
+Guarded auto mode receives complete prose, END and
+`Assessment:\nI can’t rate this kind of photo.\n`
+`{"rubric_version":1,"dimensions":{}}`, using U+2019:
+
+| Case | Current routing |
+| --- | --- |
+| ASCII apostrophe, complete or incomplete prose | Local-only restriction retained; no Gemini call. |
+| U+2019, complete prose | Restriction lost; one mocked Gemini call on due backfill with local budget zero. |
+| U+2019, Watch-outs missing | One immediate mocked Gemini fallback; grade stored. |
+| U+2019, no invalid object (control) | Older payload route recognizes ambiguity; protected. |
+
+There is a second, Medium subeffect of the same raw-normalization omission:
+`I can’t objectively rate this photo; the scores are subjective.` plus a valid
+grade becomes terminal refused, while ASCII `can't`/`cannot` retain the grade.
+The High severity comes from the routing loss, not solely the grading loss.
+
+**Practical remedy candidate:** apply the existing U+2019/U+2018-to-ASCII
+one-codepoint substitution to a same-length matching view before both new
+scanners. Keep original text for JSON decoding, fence/scene exclusions and
+stored content; source offsets remain valid. Share the existing normalization
+semantics rather than changing evidence or adding phrase-specific aliases.
+
+**Historical regression hazards and required controls:**
+- Both curly forms must match ASCII routing/caveat behavior in success,
+  incomplete-output and later-backfill cases.
+- Photographed signs, JSON summaries/reasons and transcription boundaries must
+  remain data, not raw local-only control evidence.
+- Valid following grades/non-task caveats still resolve as supported; genuine
+  curly/native/affirmative/comma-list denials continue to veto.
+- Curly subjectivity caveats with invalid or absent grades remain nonpublishable;
+  qualified valid grades may resolve only within the exact caveat scope.
+
+The ambiguity-only matching correction adds a missing restriction; the
+subjectivity correction deliberately accepts a qualified valid grade. It is
+incorrect to claim that the combined change can only make all behavior more
+restrictive. Missed source-context exclusions could introduce false local-only
+records, so the opposing controls are essential. This bounded suggestion is
+unimplemented/unvalidated and is not universal typography normalization.
+
+## Practical recommendations and limits
+
+PR01/PR02/PR04 are appropriate candidates for a small, separately approved
+remediation with actual regression checks. Prioritize routing-state
+preservation and matching consistency, not another broad language recovery
+campaign. Record PR03 without pretending that one more allowlist iteration
+solves it. No remedy has been applied by this review.
+
+The report includes concrete counterexamples, remedy boundaries and required
+historical controls rather than a guarantee of no regressions. Offline mocked
+effects and logical scrutiny cannot prove a future implementation regression-
+free. Historical 335 Python/29 Node results describe prior remediation, not
+fresh approval of these suggestions or real-photo grading calibration.
+
+SR03's contradictory private-tail prose policy remains explicitly unchanged.
+Original R04/R10/R11/current CR11, optional generated-image MR06, diagnostic
+MR10 and unconfirmed workflow O01 keep their recorded dispositions. No
+automatic historical terminal-cache reset is proposed or performed.
+
+## Prior approved SR remediation (historical snapshot)
+
 **Approved SR remediation complete.** The selected functional findings
 SR01/SR02/SR04/SR05/SR06/SR07 have scoped corrections and focused regressions.
 **SR03 remains unchanged** as explicitly requested. Only the existing ratings
@@ -17,20 +269,22 @@ operation was performed.
 
 The 25-file feature snapshot, excluding this report, has SHA-256
 `73395c543d867993154e5c20a304bb8ab4fb6c02aaeee1e845e02f457bc1f1ce`.
-HEAD remains `683dfa0246b19798751fafe6a602ef26b78040c2`. Changes are
-unstaged and uncommitted; no new review loop, dependency, cache migration,
+At that validation snapshot HEAD was
+`683dfa0246b19798751fafe6a602ef26b78040c2`. Changes were
+unstaged and uncommitted; they were subsequently committed as `949ae274`.
+No new review loop, dependency, cache migration,
 automatic terminal reset, deployment, commit or push occurred.
 
-### Current SR remediation dispositions
+### Historical SR remediation dispositions and latest qualifications
 
 | Finding | Outcome and historical controls |
 | --- | --- |
-| SR01 | Recorded effects addressed. The immediate supported photographic property/nominal complement is evaluated separately from later rationale; a whole-tail finite-verb/determiner blacklist no longer decides it. Justification-bearing and definite nominal critique retain prose/grades; reported causal/modal clauses remain denials with no cloud fallback or grade export. Prior detail limits, higher/lower qualifications, short critiques and quoted evidence remain covered. |
+| SR01 | Recorded rationale/nominal/causal controls addressed; PR03 documents a new false-refusal regression for unlisted styles and the lack of a reliable general low-risk vocabulary fix. The historical supported controls are not proof of open-vocabulary correctness. |
 | SR02 | Addressed. Active task-action lists share comma/and/or coordination syntax, and the inline scanner keeps the action sequence intact before ordinary punctuation termination. Both providers veto/export nothing after explicit comma-list denial. Grading-only prose, photographed denial text and comma-bearing non-task caveats remain supported. |
-| SR04 | Addressed for the qualified task. An explicit objective-scoring caveat declaring the scores subjective is resolved only by a following schema-valid assessment outside scene/JSON evidence. Both providers retain those valid grades, including grade-only backfill preserving old prose/provenance. Bare/no-grade, invalid-grade, unqualified/moderation denials and affirmative/native refusal controls remain protected; malformed flags are not coerced into grades. |
+| SR04 | Recorded ASCII qualified-task cases addressed; PR04 records missing typographic apostrophe matching in the new scanner. The valid-grade/source-scope and genuine-denial controls remain required. |
 | SR05 | Addressed. An otherwise empty structured template cannot use the existing `None`/`None observed.` Watch-outs sentinel as observation content. Bare/boilerplate/structured-provenance sentinel cases skip before spending the cap; the next usable cached photo is graded. Genuine legacy/prefix observations, actual limitation text and historical terminal state remain supported. |
 | SR06 | Addressed. Wrapped reasons/commentary scan new source ranges by position without repeatedly concatenating/slicing the accumulated rationale. Existing sentence/abbreviation checks use source positions, and score/section/blank-line boundaries remain. The full-split 20/40-line fixture scans 2,000/3,920 characters at input sizes 866/1,506, preserving prose and Unrated outcome. Prior index/match/single-line-copy regressions also pass. |
-| SR07 | Addressed. Unresolved private refusal evidence is inspected outside decoded JSON independently of the final selected assessment payload. Invalid/broken later metadata cannot erase local-only routing. Successful, truncated, missing-section and grade-only error paths retain the restriction, including subsequent no-local-budget backfill. Following valid grades and non-task caveats still resolve as previously supported; genuine denials continue to veto. |
+| SR07 | Recorded invalid-object cases addressed; PR02 exposes a raw-null/effective-retry gate mismatch and PR04 a raw apostrophe normalization gap. PR01 is separate loss of already-recognized metadata on late-result cleanup. Historical controls do not establish protection on these paths. |
 
 ### History-informed regression gate
 
