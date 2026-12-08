@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (40)
+## Needs Reply (41)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **craigkeepingbusy**:  ([link](https://www.threads.com/@craigkeepingbusy/post/Dgs-M3fm9dV))
+  - Photo: (photo pending description - will be described on a future run)
 - **welperson**: House front in Kyoto, Japan ([link](https://www.threads.com/@welperson/post/Dgs9mHjE_v3))
   - Photo: Description: The photograph shows the entrance of a modern Japanese-style building with wooden slatted doors and a dark stone facade, featuring a curved metal bench in the foreground and a traditional decorative bottle on the door frame. Photograph read: The image is taken in bright daylight, with clear visibility of textures and lines. The composition is straightforward, focusing on the building’s entrance. Lighting is even, casting minimal shadows. Rendering is sharp, with no visible motion blur or distortion. Photo type: Architectural
 - **posts.by.norman**: The Tabak bicycle racks. Functional art installation in Manila inspired by Andres Bonifacio's sword (tabak). Located at the Kartilya ng Katipunan (Bonifacio Shrine). ([link](https://www.threads.com/@posts.by.norman/post/Dgs9UnbE-Q3))
