@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (27)
+## Needs Reply (29)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **jeffrwells**:  ([link](https://www.threads.com/@jeffrwells/post/DgtFXIZnxjS))
+  - Photo: (photo pending description - will be described on a future run)
 - **jdicillo**:  ([link](https://www.threads.com/@jdicillo/post/DgtEcOHFmNI))
   - Photo: Description: The photograph shows several upright, fuzzy, cylindrical flower heads of cattails against a blurred, uniform brown background. The subjects are in shallow focus, with some in sharper detail than others. Photograph read: The image has a shallow depth of field, with the foreground cattails in focus and the background completely blurred. Lighting is even and diffuse, casting soft shadows. The rendering is naturalistic, with no visible digital artifacts or color aberrations. Photo type: Macro
 - **sinikkaromo**:  ([link](https://www.threads.com/@sinikkaromo/post/DgtEWJrjSIr))
@@ -27,6 +29,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Every droplet parked on its own little leaflet - the fern d…_
 - **posts.by.norman**: And who would dare steal a bike from there?! Take a bike and be chopped! Hahaha! ▓ ([link](https://www.threads.com/@posts.by.norman/post/Dgs_3Q-EwQG))
   - _Replying to: A row of giant blades as bike racks - how does anyone park …_
+- **mazpaz46**: Thanks. It lives in my garden, I enjoy seeing how it changes through the year. ([link](https://www.threads.com/@mazpaz46/post/DgtFZ4kiDYW))
+  - _Replying to: One frond, hanging like a green exclamation mark. What made…_
 - **brodpetearrow**: San Francisco, Ca. ([link](https://www.threads.com/@brodpetearrow/post/DgtAkmQmzW-))
   - _Replying to: I think the rows of mugs work because every shelf tells a d…_
 - **bojonvelvet2.0**: The zig zag balconies are the Hyatt. Building to the left is Embarcadero Center 4. I used to have an office in EC2. I was at an adjacent park playing fetch with the dog. Always plenty of time to observe the surroundings in between throws. Photo was taken btwn the two bldgs below. ([link](https://www.threads.com/@bojonvelvet2.0/post/DgtCKMNk4lV))
