@@ -6,7 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (19)
+## Needs Reply (6)
+
+### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgskludAMxK))
+  - Photo: (photo pending description - will be described on a future run)
+- **bibliojo**: The red two seater with Louis Vuitton trunk in the back off on a road trip !! ([link](https://www.threads.com/@bibliojo/post/DgskD4dkQKA))
+  - _Replying to: Hermes store at the airport_
+- **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
+  - _Replying to: I think it was in a living museum , just one of many exhibi…_
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
@@ -19,64 +27,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **posts.by.norman**: Thank you, as well. It's always a pleasure. ([link](https://www.threads.com/@posts.by.norman/post/Dgjw2Abk9VE))
   - _Replying to: Thank you for keeping crafting with me and sharing the grea…_
 
-### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
-- **picsall**:  ([link](https://www.threads.com/@picsall/post/DgkuCwompWV))
-  - Photo: Description: The image shows a dense cluster of pale, fluffy flower heads on thin stems, with some green foliage and darker shadows interspersed. Photograph read: The composition is filled with overlapping plant elements; lighting is diffuse and even, with no strong directional highlights or shadows. The rendering appears soft and slightly out-of-focus, with no sharp edges or defined textures visible. Photo type: Unclear
-    - Watch-outs: Whole-image blur obscures fine detail across all elements. Low contrast reduces the visibility of texture and structure in the flower heads and stems.
-- **severn312**: This flower is growing on the fence of an old farmhouse in Tyrol. ([link](https://www.threads.com/@severn312/post/DgmK5rMDGNv))
-  - _Replying to: One red rose holding its own against a whole tangle of gree…_
-- **julie.cameranz**: Thank you. I've used the technique for several years, so it's something I do automatically now. ([link](https://www.threads.com/@julie.cameranz/post/DgkzQ1jkpzR))
-  - _Replying to: Moving the flower until it lines up just right - patience p…_
-- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgiNzDAkSxn))
-  - Photo: Description: The photograph features two prominent purple globe-shaped flowers, likely alliums, surrounded by a mix of small pink, white, and orange flowers in a garden setting. Photograph read: The image is taken in bright daylight with natural lighting, showing a shallow depth of field that renders the foreground flowers in focus while the background is softly blurred. The colors are vivid and saturated, with visible green foliage and soil texture. Photo type: Natural
-- **virginie.bqtbdt**: Fleur de lin ([link](https://www.threads.com/@virginie.bqtbdt/post/DgiLXVsAhOH))
-  - Photo: Description: Two light purple flowers with delicate, veined petals and a central cluster of stamens are in focus, set against a uniformly blurred green background with visible unopened flower buds nearby. Photograph read: The main subject is in focus with visible petal veins and stamen structure, but the background is uniformly out of focus. Lighting is even and diffused, with no harsh shadows or highlights. The rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Macro
-- **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgiKyLJCLeh))
-  - Photo: Description: A pink flower, likely a red clover, is partially covered in a layer of snow and ice, with green leaves visible beneath and around it. Photograph read: The image is a close-up with natural lighting, showing the texture of the snow and ice on the flower and leaves. The focus is centered on the flower, with some background blur present. The snow appears granular and crystalline, and the leaves show surface ice accumulation. Photo type: Macro
-    - Watch-outs: Snow and ice obscure the flower’s petals, reducing visible detail on the bloom. Ice accumulation on the leaves partially masks their surface texture and color.
-- **jtreijnen**:  ([link](https://www.threads.com/@jtreijnen/post/DgiKo9GiGKK))
-  - Photo: Description: A single, deep pink rose is centered against a solid black background, with its petals fully unfurled and layered. Photograph read: The rose is illuminated from the front, casting soft highlights on the outer petals and subtle shadows in the inner folds. The background is uniformly black, with no discernible texture or depth. The image has a shallow depth of field, with the rose in focus and the background completely out of focus. Photo type: Portrait
-- **steve.cozort**: Drove up the Lead Mine (Amish Community Area) and they have a number of flower nurseries and found the Strawflower there.. ([link](https://www.threads.com/@steve.cozort/post/DgiUbkZHc2W))
-  - _Replying to: That orange center against all that yellow - and a little v…_
-- **lilik_chen**: In a pot. Nama bunga ini oxalis ([link](https://www.threads.com/@lilik_chen/post/DgiLBl0Ewxk))
-  - _Replying to: The way those pale blooms glow against the dark green - and…_
-- **suzanne_raimondi_gallagher**: Next year I’m planting more of these. ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiDCL4kR0V))
-  - Photo: Description: A cluster of bright yellow flowers with green foliage grows in a bed of dark mulch, bordered by grass and a black irrigation pipe above, with a light-colored wooden edge visible at the bottom. Photograph read: The image is taken from a high angle, with even, diffuse lighting. The flowers are in focus, but the surrounding mulch and grass show no signs of blur or distortion. The composition is straightforward, with no visible lens aberrations or color banding. Photo type: Natural
-- **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgiCykVEW50))
-  - Photo: Description: A hand holds a dried, fluffy plant head against a solid green background; the plant’s white, feathery structures are visible, with a thin stem and a central brownish node. Photograph read: The image is in focus with even lighting, showing fine texture of the plant fibers and hand details. The background is uniformly colored and out of focus, creating a shallow depth of field. The hand is partially covered by a purple sleeve. Photo type: Still life
-- **gingernuts65**: In my camera roll. Thanks. ([link](https://www.threads.com/@gingernuts65/post/DgiBUN4HH9m))
-  - _Replying to: Where did you find this one - that teal glass behind it mak…_
-- **corwyn671**: Unbelievable ([link](https://www.threads.com/@corwyn671/post/DgiA3LVG0gK))
-  - Photo: Description: A vast field of densely packed, multicolored flowers, primarily ranunculus or similar, arranged in broad, horizontal bands of color from foreground to background. Photograph read: The image is composed with a shallow depth of field, rendering the foreground flowers in relatively sharp focus while the midground and background blur into soft, indistinct color gradients. Lighting is even and diffused, with no harsh shadows or highlights. The rendering preserves color saturation and detail within the focused area. Photo type: Aesthetic landscape
-  - Photo: Description: A vast field of colorful ranunculus flowers in shades of pink, orange, and yellow stretches across the frame, with blurred figures of people and white tents visible in the distant background. Photograph read: The image exhibits shallow depth of field, with the foreground flowers in focus and the background significantly blurred. Lighting is even and diffused, suggesting an overcast day. The rendering is naturalistic with no visible signs of digital artifacts or distortion. Photo type: Aesthetic landscape
-    - Watch-outs: The background is heavily blurred, obscuring details of structures and people. The foreground flowers, while in focus, show no discernible texture or individual petal structure due to the image’s resolution and compression.
-  - Photo: Description: A vast field of densely packed, multicolored flowers, primarily ranunculus or similar, arranged in broad, horizontal bands of color from foreground to background. Photograph read: The image is composed with a shallow depth of field, rendering the foreground flowers in relative focus while the midground and background blur into soft, indistinct color gradients. Lighting is even and diffused, suggesting an overcast day or shaded environment. Color saturation is high, but contrast is moderate, with no visible clipping or loss of detail in highlights or shadows. Photo type: Aesthetic landscape
-  - _Replying to: Rows of orange and yellow running all the way to the treeli…_
-- **corwyn671**: A flower farm they have in San Diego once a year. ([link](https://www.threads.com/@corwyn671/post/DgiAxGzG86I))
-  - _Replying to: Rows of orange and yellow running all the way to the treeli…_
-
-### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
-- **newblueday**: Thanks‼️[the boat] ([link](https://www.threads.com/@newblueday/post/Dghu_SzEUx4))
-- **mikapulk**: Many thanks for you too☀️ ([link](https://www.threads.com/@mikapulk/post/DgixTw_Bk31))
-  - _Replying to: That single lantern earned its portrait. Thanks for sharing…_
-
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (7)
+## Needs Like (2)
+
+### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- ben.bennion: Thanks ([link](https://www.threads.com/@ben.bennion/post/DgsY-FCCHqz))
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - shiawasemainichi5: Yes!🥲 ([link](https://www.threads.com/@shiawasemainichi5/post/DgoSUqHE7UP))
-
-### Flower Friday 🌼 Today's prompt is flowers - one bloom or a … ([thread](https://www.threads.com/@saars.foto/post/Dgh-Nc6lFFN))
-- shiawasemainichi5: You're welcome. ([link](https://www.threads.com/@shiawasemainichi5/post/DgjkZ99k615))
-- suzanne_raimondi_gallagher: Love this! ([link](https://www.threads.com/@suzanne_raimondi_gallagher/post/DgiTDcKI-Ax))
-- tryan2thomas: Thanks 😊🩷 ([link](https://www.threads.com/@tryan2thomas/post/Dgipm1OIACT))
-- achtung_wildwechsel: 😃 ([link](https://www.threads.com/@achtung_wildwechsel/post/DgiKvZBiBbg))
-- paul.moorman91: Hotel gardens ([link](https://www.threads.com/@paul.moorman91/post/DgiBTgBFv8S))
-
-### Red Thursday favorites 🏆 5 reds that stopped my scroll: @pa… ([thread](https://www.threads.com/@saars.foto/post/DghKQ7dFvrB))
-- pattykl: ✨✨✨👌🏻 ([link](https://www.threads.com/@pattykl/post/DghwsfclXtP))
 

@@ -1,0 +1,27 @@
+# Needs Reply
+
+_Flat list of photos, questions, and substantive text replies still awaiting a written reply -- no topic grouping, no already-answered branches, no reply tree to walk, and each thread's link shown only once. See data/topics.md for fuller structural/thread context, or data/threads/<id>.md for the full conversation. See data/needs-like.md for the (much smaller) short acknowledgements and common thanks/praise that just need a like._
+
+_This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
+
+## Needs Reply (6)
+
+### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgskludAMxK))
+  - Photo: (photo pending description - will be described on a future run)
+- **bibliojo**: The red two seater with Louis Vuitton trunk in the back off on a road trip !! ([link](https://www.threads.com/@bibliojo/post/DgskD4dkQKA))
+  - _Replying to: Hermes store at the airport_
+- **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
+  - _Replying to: I think it was in a living museum , just one of many exhibi…_
+
+### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
+- **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
+  - Photo: Description: A large bird, likely a sandhill crane, stands on a sidewalk in front of a store entrance, with its head tilted upward toward a sign advertising glazed donuts. The sign is visible through the glass door, and a trash can is positioned to the left. Photograph read: The image is captured with a relatively sharp focus on the bird and the sign, though the overall image has a slightly grainy texture. Lighting is even and appears to be natural daylight, with no obvious shadows or overexposed areas. The glass reflects the bird’s silhouette, but the reflection is not sharp or detailed. Photo type: Documentary
+    - Watch-outs: - The bird’s feathers show some softness in texture, with fine details not sharply resolved, particularly on the wings and neck. - The glass surface reflects the bird’s silhouette, which is slightly blurred and lacks definition, obscuring the bird’s posture in the reflection.
+  - Photo: Description: A large bird, likely a sandhill crane, stands beside a black trash bin on a sidewalk, with its head lowered toward the bin’s opening. Behind it, a storefront window displays a sign advertising glazed donuts for $1 each, with “2 for $1” text and images of donuts. Photograph read: The image is taken from a slightly low angle, with even, diffuse daylight illuminating the scene. The bird and trash bin are in focus, while the background signage and window reflections are slightly less sharp. The image has moderate contrast and no visible color distortion or chromatic aberration. Photo type: Street photography
+
+### Flower Friday favorites 🏆 5 flowers that stopped my scroll:… ([thread](https://www.threads.com/@saars.foto/post/Dgjun1bm0zY))
+- **steve.cozort**: Thank you! Always love seeing and participating in your photo “contest”’ ([link](https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5))
+- **posts.by.norman**: Thank you, as well. It's always a pleasure. ([link](https://www.threads.com/@posts.by.norman/post/Dgjw2Abk9VE))
+  - _Replying to: Thank you for keeping crafting with me and sharing the grea…_
+
