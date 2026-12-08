@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (21)
+## Needs Reply (22)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/DgszTuaGN2K))
+  - Photo: (photo pending description - will be described on a future run)
 - **raijapoignand**:  ([link](https://www.threads.com/@raijapoignand/post/Dgsyh8ekoGa))
   - Photo: Description: A bright yellow dandelion flower with a small black ant on one of its petals is centered in the frame, against a blurred green background. Photograph read: The flower is in focus with visible petal texture and central disc. Lighting is even and natural, with no harsh shadows. Background is softly out of focus, creating a shallow depth of field. No visible digital artifacts or noise. Photo type: Macro
 - **meijering.jan**:  ([link](https://www.threads.com/@meijering.jan/post/DgsyM-wiBxp))
