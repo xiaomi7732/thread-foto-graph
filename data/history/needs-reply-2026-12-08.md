@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (24)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DgtCWpFGEZW))
@@ -27,6 +27,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Three towers, three different grids - which one caught your…_
 - **debbiedunlap79**: That was an ornament in a decorated Christmas tree in our local park. The pine needles did the work without my needing to touch it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtAEXflWie))
   - _Replying to: (photo reply, no text)_
+- **timothydarylward**: This is the entrance of a cathedral in Norfolk, England. I stood intrigued for a while appreciating the architecture before exploring the main building ([link](https://www.threads.com/@timothydarylward/post/DgtC9R_jbsx))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Stone ribs crossing like a star chart in stone. Is this a c…_
 - **janeannnorman**: It is quite eye catching! Installation in Fine Arts Museum, Antwerp ([link](https://www.threads.com/@janeannnorman/post/DgtBMUEiE6j))
   - _Replying to: How many colors can one staircase hold? The stripes pull yo…_
 - **smilingjeannie**: It was placed there when we began our trip on the river. ([link](https://www.threads.com/@smilingjeannie/post/DgtA3DqkkE0))
