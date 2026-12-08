@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (38)
+## Needs Reply (39)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **mikepry**: San Diego Convention Center ([link](https://www.threads.com/@mikepry/post/DgtNN-MpaAM))
+  - Photo: (photo pending description - will be described on a future run)
 - **elanel50**:  ([link](https://www.threads.com/@elanel50/post/DgtMWStiMQW))
   - Photo: Description: The photograph shows a dense array of red Chinese lanterns hanging against a textured, dark gray stone wall. The lanterns are uniformly shaped, with golden tassels at their tops and vertical ribbing visible on their surfaces. Photograph read: The image is composed with lanterns filling the frame in a repetitive, grid-like pattern. Lighting is even and diffused, illuminating the lanterns’ surfaces without harsh shadows. The rendering is flat, with no visible depth of field or lens distortion. The image appears to be a direct capture without significant post-processing. Photo type: Documentary
 - **tuckerstyle**:  ([link](https://www.threads.com/@tuckerstyle/post/DgtL8VojUEq))
