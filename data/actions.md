@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **brodpetearrow**:  ([link](https://www.threads.com/@brodpetearrow/post/Dgs7pSImz0B))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Three white shelves mounted on a gray wall display a collection of travel-themed mugs, including city and state-specific designs. The mugs are arranged in rows, with some wrapped in plastic on the top shelf. Photograph read: The image is taken from a slightly angled perspective, with even, diffused lighting that casts soft shadows beneath the shelves. The mugs are in focus, and their printed designs are legible. The composition is straightforward, with no visible lens distortion or color aberration. Photo type: Still life
 - **5938crest**:  ([link](https://www.threads.com/@5938crest/post/Dgs7OgSk6V9))
   - Photo: Description: The image displays a close-up of intricately patterned ceramic tiles with blue, white, green, and red motifs, arranged in a repeating geometric and floral design. The tiles are set in a grid, with some decorative border panels visible at the top and bottom. Photograph read: The composition is a tight, angled view of the tiled surface, with clear grid lines between tiles. Lighting is even across the surface, revealing detailed patterns without harsh shadows or overexposure. The rendering is sharp enough to discern individual tile edges and painted details. Photo type: Islamic tilework
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/Dgs6rW_E2yM))
