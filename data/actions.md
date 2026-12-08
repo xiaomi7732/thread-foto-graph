@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **tiv34**: It tried ([link](https://www.threads.com/@tiv34/post/DgtOaZ_iLzr))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a close-up of a textured stone wall with a repeating, irregular pattern of raised and recessed sections, likely constructed with mortar or lime. Photograph read: The surface is illuminated by direct sunlight, casting sharp shadows in the recessed areas. The texture is rendered with high contrast, showing granular detail on the raised surfaces. No motion blur, chromatic aberration, or lens distortion is visible. Photo type: Architectural texture
 - **sahelstreams**:  ([link](https://www.threads.com/@sahelstreams/post/DgtN9uIEYsE))
   - Photo: Description: The photograph captures a twilight scene with silhouetted palm trees and structures against a gradient sky transitioning from deep blue to orange near the horizon, with a faint star or point of light visible. Photograph read: The composition is horizontal, with the sky occupying the upper two-thirds. Lighting is low, with the horizon emitting warm glow and the rest of the scene in silhouette. Rendering is flat with no visible texture or depth beyond the silhouettes. Photo type: Silhouette
 - **mikepry**: San Diego Convention Center ([link](https://www.threads.com/@mikepry/post/DgtNN-MpaAM))
