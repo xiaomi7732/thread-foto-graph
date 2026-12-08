@@ -6,9 +6,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (18)
+## Needs Reply (19)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **derekrichards4229**:  ([link](https://www.threads.com/@derekrichards4229/post/Dgsvv5yDQMx))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **oznatureart**:  ([link](https://www.threads.com/@oznatureart/post/DgsvImFE3gp))
   - Photo: Description: A close-up view of a plant with bright green, compound leaves arranged along a central stem, set against a dark, out-of-focus background. Photograph read: The image is a clear, well-lit macro shot with even illumination across the leaves. Leaf veins and surface texture are visible. The background is softly blurred, indicating a shallow depth of field. The central stem is slightly darker and shows fine hairs. Photo type: Macro
 - **kelli_resende**: Water spirals ([link](https://www.threads.com/@kelli_resende/post/DgstG_xiKEq))
