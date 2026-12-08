@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (16)
+## Needs Reply (18)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **marcinewiese**:  ([link](https://www.threads.com/@marcinewiese/post/Dgs_Z10GMD4))
@@ -19,12 +19,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: I think the rows of mugs work because every shelf tells a d…_
 - **debbiedunlap79**: That was an ornament in a decorated Christmas tree in our local park. The pine needles did the work without my needing to touch it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtAEXflWie))
   - _Replying to: (photo reply, no text)_
+- **janeannnorman**: It is quite eye catching! Installation in Fine Arts Museum, Antwerp ([link](https://www.threads.com/@janeannnorman/post/DgtBMUEiE6j))
+  - _Replying to: How many colors can one staircase hold? The stripes pull yo…_
 - **smilingjeannie**: It was placed there when we began our trip on the river. ([link](https://www.threads.com/@smilingjeannie/post/DgtA3DqkkE0))
   - _Replying to: Diagonal strands, circular wrapping - the rope is doing geo…_
 - **iainriggs**: Opera House, Sydney. ([link](https://www.threads.com/@iainriggs/post/DgtAFmPkiS2))
   - _Replying to: The orange beams do the shouting and the concrete does the …_
 - **derekrichards4229**: Definitely the stairs. It took me ages to figure out how to shoot the car. Keeping the layers separated while still keeping the overall shape. ([link](https://www.threads.com/@derekrichards4229/post/DgtAQZ7BZc0))
   - _Replying to: Two patterns in one post - the stairs marching up between w…_
+- **derekrichards4229**: Apologies. I didn’t remember the instruction for One image. Put it down to being older than trees! ([link](https://www.threads.com/@derekrichards4229/post/DgtBLeOhBA3))
+  - _Replying to: Definitely the stairs. It took me ages to figure out how to…_
 - **hannele.heikkinen**: I actually only saw it once and took this photo through a window from the outside, so I’m not sure if the colors change. It looked so magical in that moment though. ([link](https://www.threads.com/@hannele.heikkinen/post/DgtAxiogHvD))
   - _Replying to: A ceiling of glowing leaves, blue and green layered over ea…_
 - **nimaalaa1**: Absolutely. Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgtApQtCJfX))
