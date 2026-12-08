@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (31)
+## Needs Reply (33)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **mcdonald6162**:  ([link](https://www.threads.com/@mcdonald6162/post/Dgs5u9YEhp2))
+  - Photo: (photo pending description - will be described on a future run)
+- **debbiedunlap79**:  ([link](https://www.threads.com/@debbiedunlap79/post/Dgs5dfjFXqY))
+  - Photo: (photo pending description - will be described on a future run)
 - **timothydarylward**:  ([link](https://www.threads.com/@timothydarylward/post/Dgs5AGFjQ8m))
   - Photo: Description: The photograph shows a view upward into a stone vaulted ceiling with intersecting ribs and ornamental carvings at their intersections, characteristic of Gothic architecture. The surface exhibits visible cracks and weathering. Photograph read: The image is taken from a low angle looking up, with strong directional lighting casting shadows between ribs. The stone surfaces show texture and wear, and the composition is dominated by geometric patterns formed by the vault ribs. Photo type: Architectural
 - **paul.moorman91**:  ([link](https://www.threads.com/@paul.moorman91/post/Dgs4htxllbe))
