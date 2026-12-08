@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (22)
+## Needs Reply (23)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **iainriggs**:  ([link](https://www.threads.com/@iainriggs/post/Dgszv7GErfV))
+  - Photo: (photo pending description - will be described on a future run)
 - **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/DgszTuaGN2K))
   - Photo: Description: A modern high-rise apartment building with glass facades and cantilevered balconies dominates the frame, with a freight train car in the foreground behind a chain-link fence. Photograph read: The image is taken from a low angle, emphasizing the building’s height. Bright, overcast sky creates high contrast with the building’s reflective surfaces. Reflections of clouds and surrounding structures are visible on the glass. The foreground train car is in focus, while the building’s lower sections are partially obscured by the train and fence. Photo type: Urban architecture
     - Watch-outs: - Foreground train car has unreadable text and graffiti, reducing legibility of markings. - Building’s lower levels are partially obscured by foreground elements and fence, limiting visibility of ground-floor details.
