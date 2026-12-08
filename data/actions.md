@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (37)
+## Needs Reply (39)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **posts.by.norman**: The Tabak bicycle racks. Functional art installation in Manila inspired by Andres Bonifacio's sword (tabak). Located at the Kartilya ng Katipunan (Bonifacio Shrine). ([link](https://www.threads.com/@posts.by.norman/post/Dgs9UnbE-Q3))
+  - Photo: (photo pending description - will be described on a future run)
+- **mazpaz46**: Imperfect patterns ([link](https://www.threads.com/@mazpaz46/post/Dgs9M3riJoY))
+  - Photo: (photo pending description - will be described on a future run)
 - **brodpetearrow**:  ([link](https://www.threads.com/@brodpetearrow/post/Dgs7pSImz0B))
   - Photo: Description: Three white shelves mounted on a gray wall display a collection of travel-themed mugs, including city and state-specific designs. The mugs are arranged in rows, with some wrapped in plastic on the top shelf. Photograph read: The image is taken from a slightly angled perspective, with even, diffused lighting that casts soft shadows beneath the shelves. The mugs are in focus, and their printed designs are legible. The composition is straightforward, with no visible lens distortion or color aberration. Photo type: Still life
 - **5938crest**:  ([link](https://www.threads.com/@5938crest/post/Dgs7OgSk6V9))
