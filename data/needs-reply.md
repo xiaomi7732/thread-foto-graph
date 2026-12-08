@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (35)
+## Needs Reply (37)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **brodpetearrow**:  ([link](https://www.threads.com/@brodpetearrow/post/Dgs7pSImz0B))
+  - Photo: (photo pending description - will be described on a future run)
+- **5938crest**:  ([link](https://www.threads.com/@5938crest/post/Dgs7OgSk6V9))
+  - Photo: (photo pending description - will be described on a future run)
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/Dgs6rW_E2yM))
   - Photo: Description: The photograph shows a cluster of modern high-rise buildings under a clear blue sky, with one central tower featuring a grid of dark windows and white framing, flanked by structures with vertical and angular architectural elements. Photograph read: The image exhibits high contrast between the buildings and the sky, with strong vertical lines and geometric patterns. The sky is a uniform, saturated blue with no visible clouds. The buildings’ surfaces show sharp edges and defined facades, suggesting a high-resolution capture. Photo type: Architectural
 - **ashu_anu87**:  ([link](https://www.threads.com/@ashu_anu87/post/Dgs6Kf2GAWt))
