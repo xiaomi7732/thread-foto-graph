@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (33)
+## Needs Reply (34)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **ashu_anu87**:  ([link](https://www.threads.com/@ashu_anu87/post/Dgs6Kf2GAWt))
+  - Photo: (photo pending description - will be described on a future run)
 - **mcdonald6162**:  ([link](https://www.threads.com/@mcdonald6162/post/Dgs5u9YEhp2))
   - Photo: Description: A long, curved walkway with vertical, colorful panels runs alongside a body of water, bordered by dry grass and trees under a cloudy sky. Photograph read: The image features a low-angle perspective emphasizing the walkway’s curve. Lighting is diffused, with no harsh shadows. The sky is overcast, and the water surface is calm. The walkway’s panels show varied hues, but the image lacks sharpness, with soft edges and slightly blurred textures. Photo type: Aesthetic
 - **debbiedunlap79**:  ([link](https://www.threads.com/@debbiedunlap79/post/Dgs5dfjFXqY))
