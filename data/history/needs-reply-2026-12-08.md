@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (17)
+## Needs Reply (18)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **oznatureart**:  ([link](https://www.threads.com/@oznatureart/post/DgsvImFE3gp))
+  - Photo: (photo pending description - will be described on a future run)
 - **kelli_resende**: Water spirals ([link](https://www.threads.com/@kelli_resende/post/DgstG_xiKEq))
   - Photo: Description: The photograph shows vertical streams of water droplets falling against a bright blue sky with scattered white clouds. The droplets are captured mid-air, forming irregular, elongated chains. Photograph read: The image is taken from a low angle looking upward, with the sky occupying the majority of the frame. Lighting is bright and even, suggesting daylight. The water droplets are rendered with visible translucency and surface reflections, but lack fine detail in their internal structure. The clouds are soft and diffuse, with no sharp edges. Photo type: Abstract
 - **abnerabel125**:  ([link](https://www.threads.com/@abnerabel125/post/DgstDo_o1kA))
