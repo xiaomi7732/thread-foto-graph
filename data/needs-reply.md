@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **tiffany.art2020**:  ([link](https://www.threads.com/@tiffany.art2020/post/DgsoU98m-mC))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A wrought iron fence with vertical bars and ornamental scrollwork is photographed outdoors, with green foliage and pine branches visible above against a blue sky. Photograph read: The image is taken in bright daylight with natural lighting. The fence is in focus, but the background foliage is slightly out of focus. The fence’s metallic surface shows some weathering and discoloration. The composition is vertical, emphasizing the fence’s height and repeating pattern. Photo type: Architectural
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/Dgsln_Gn48K))
   - Photo: Description: A low-angle black-and-white photograph captures the underside of a modern building’s upper floors, with a dynamic cloud pattern visible above. The building features horizontal siding, recessed windows, and structural beams. Photograph read: The image is composed vertically, emphasizing the building’s layered architecture. Lighting is high-contrast, with bright clouds above and darker building surfaces below. Rendering is monochromatic, with clear delineation of textures and structural elements. Photo type: Architectural
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgskludAMxK))
