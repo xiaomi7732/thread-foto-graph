@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **dwordops**:  ([link](https://www.threads.com/@dwordops/post/DgtDvfQGORu))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a low-angle view looking up through the underside of a large concrete bridge, emphasizing its structural steel trusses and the sky above. Photograph read: The image is taken from below, with the bridge’s underside dominating the frame. Lighting is diffuse, suggesting an overcast day. The rendering is clear, with visible texture on the concrete and defined geometry of the truss system. Photo type: Architectural
 - **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DgtCWpFGEZW))
   - Photo: Description: The photograph shows a large white and red wooden roller coaster against a clear sky, with several palm trees in the foreground and overhead power lines visible. Photograph read: The image has a slightly grainy texture and muted color saturation. The roller coaster structure is the dominant subject, with visible lattice framework and red track. Lighting is even, suggesting daylight, but lacks high contrast or sharpness. The foreground includes palm trees and a low barrier, with some foliage in shadow. Photo type: Documentary
 - **guvnor.rider**:  ([link](https://www.threads.com/@guvnor.rider/post/DgtCO47iAfg))
