@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **lizetteguy**: Tile patterns in Tel Aviv ([link](https://www.threads.com/@lizetteguy/post/DgtJtJwH-U7))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a corner where a curved wall with deep blue tiles meets a wall with intricate, patterned tiles in maroon and beige. The floor features a mix of plain tiles and a geometrically patterned section with red, white, and dark tiles. Photograph read: The image is taken from a high angle, looking down at the corner. Lighting is even and appears to be ambient indoor light. The focus is generally sharp on the tiles, though some areas show minor wear and grime. The composition is angular, emphasizing the corner and the contrast between the two wall surfaces. Photo type: Architectural
 - **lizetteguy**:  ([link](https://www.threads.com/@lizetteguy/post/DgtI-WnH1a3))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a close-up of a dark fabric with orange heart patterns, draped over a surface with a green and white tiled pattern, and partially overlapping a blue object. Photograph read: The fabric occupies the foreground with high contrast against the background. Lighting is uneven, with bright highlights on the fabric’s surface and darker shadows in crevices. The image has a slightly grainy or textured appearance, and the background tiles are visible but not sharply defined. Photo type: Abstract
 - **ritaveeps**:  ([link](https://www.threads.com/@ritaveeps/post/DgtHAAqjg88))
   - Photo: Description: A green metal gate frames a gravel path leading into an open field with rows of crops, bordered by trees displaying autumn colors under a clear blue sky. Photograph read: The image is taken from a low angle, with the gate in the foreground and a wide field extending into the distance. Lighting is bright and even, suggesting midday sun. The sky is clear and uniform, with no visible lens distortion or chromatic aberration. Photo type: Documentary
 - **jeffrwells**:  ([link](https://www.threads.com/@jeffrwells/post/DgtFXIZnxjS))
