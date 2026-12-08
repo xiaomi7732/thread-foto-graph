@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **kes_ward**:  ([link](https://www.threads.com/@kes_ward/post/DgtFjKrjeU3))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image displays a symmetrical, abstracted view of a modern building’s upper section, featuring a grid of windows and a patterned roof, set against a clear blue sky. Photograph read: The composition is centered and symmetrical, with strong geometric lines and repeating patterns. Lighting is even and bright, suggesting daylight. The rendering is clean and crisp, with no visible noise or distortion. Photo type: Abstract
 - **jeffrwells**:  ([link](https://www.threads.com/@jeffrwells/post/DgtFXIZnxjS))
   - Photo: Description: A long, brightly lit corridor features a wall of illuminated hexagonal panels in gradient tones of blue and gold. Several people, mostly silhouetted, walk along the reflective floor, with one pulling a suitcase. Photograph read: The image is taken from a low angle, emphasizing the wall’s pattern and the floor’s reflections. Lighting is directional, casting strong silhouettes and creating high contrast between the bright wall and dark figures. The floor reflects the wall and people, adding depth. The ceiling has recessed lights and ventilation grilles. Photo type: Architecture
 - **jdicillo**:  ([link](https://www.threads.com/@jdicillo/post/DgtEcOHFmNI))
