@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **smilingjeannie**:  ([link](https://www.threads.com/@smilingjeannie/post/Dgs0uLbkrM-))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A coiled, weathered rope rests on a red-painted wooden cleat, with blurred water in the background. The cleat has two visible bolts and a black rope end cap. Photograph read: The foreground is in focus, showing texture of the rope and cleat. Background water is out of focus with horizontal motion blur. Lighting is even, without harsh shadows or overexposure. Photo type: Close-up
 - **iainriggs**:  ([link](https://www.threads.com/@iainriggs/post/Dgszv7GErfV))
   - Photo: Description: The image captures an interior architectural view featuring a geometric, angular ceiling structure with prominent orange-colored beams and glass panels, viewed from a low angle looking upward. Photograph read: The composition is dominated by strong diagonal and angular lines, with the orange beams creating a repeating pattern. Lighting appears artificial and directional, casting shadows and highlights across the concrete and metal surfaces. The rendering is crisp, with clear edges and defined textures visible on the architectural elements. Photo type: Architectural
 - **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/DgszTuaGN2K))
