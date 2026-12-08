@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (8)
+## Needs Reply (9)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/Dgsln_Gn48K))
@@ -17,6 +17,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: It reads like a Rorschach test made of armor - that M shape…_
 - **bibliojo**: The red two seater with Louis Vuitton trunk in the back off on a road trip !! ([link](https://www.threads.com/@bibliojo/post/DgskD4dkQKA))
   - _Replying to: Hermes store at the airport_
+- **newblueday**: Over 33 years of being together and collecting stuff, I have no idea where we got that🤷🏻‍♂️😵‍💫 ([link](https://www.threads.com/@newblueday/post/Dgsm-24GF2a))
+  - _Replying to: That ring handle sitting right in the middle of the weave -…_
 - **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
   - _Replying to: I think it was in a living museum , just one of many exhibi…_
 
