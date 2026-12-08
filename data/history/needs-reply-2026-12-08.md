@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (12)
+## Needs Reply (14)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **brianwillisart**:  ([link](https://www.threads.com/@brianwillisart/post/Dgsp_-oEZHG))
+  - Photo: (photo pending description - will be described on a future run)
 - **tiffany.art2020**:  ([link](https://www.threads.com/@tiffany.art2020/post/DgsoU98m-mC))
   - Photo: Description: A wrought iron fence with vertical bars and ornamental scrollwork is photographed outdoors, with green foliage and pine branches visible above against a blue sky. Photograph read: The image is taken in bright daylight with natural lighting. The fence is in focus, but the background foliage is slightly out of focus. The fence’s metallic surface shows some weathering and discoloration. The composition is vertical, emphasizing the fence’s height and repeating pattern. Photo type: Architectural
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/Dgsln_Gn48K))
@@ -25,6 +27,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A rainbow you can walk through - hard to pass that by. Was …_
 - **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
   - _Replying to: I think it was in a living museum , just one of many exhibi…_
+- **portlandspudnic**: here's another pic, though not an artistic one. ([link](https://www.threads.com/@portlandspudnic/post/Dgsp-3hE1iZ))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: A library with airport warmth and all that wood - lucky to …_
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
