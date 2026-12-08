@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (29)
+## Needs Reply (31)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **ritaveeps**:  ([link](https://www.threads.com/@ritaveeps/post/DgtHAAqjg88))
+  - Photo: (photo pending description - will be described on a future run)
 - **jeffrwells**:  ([link](https://www.threads.com/@jeffrwells/post/DgtFXIZnxjS))
   - Photo: Description: A long, brightly lit corridor features a wall of illuminated hexagonal panels in gradient tones of blue and gold. Several people, mostly silhouetted, walk along the reflective floor, with one pulling a suitcase. Photograph read: The image is taken from a low angle, emphasizing the wall’s pattern and the floor’s reflections. Lighting is directional, casting strong silhouettes and creating high contrast between the bright wall and dark figures. The floor reflects the wall and people, adding depth. The ceiling has recessed lights and ventilation grilles. Photo type: Architecture
 - **jdicillo**:  ([link](https://www.threads.com/@jdicillo/post/DgtEcOHFmNI))
@@ -58,6 +60,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Greenwich gold and blue - a ceiling worth the trip alone._
 - **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
   - _Replying to: I think it was in a living museum , just one of many exhibi…_
+- **davisdebra75**: Black mondo grass ([link](https://www.threads.com/@davisdebra75/post/DgtHJ8lEtVG))
+  - _Replying to: A color photo that nearly fooled me into black and white - …_
 - **steve.cozort**: I absolutely love Burano at the break of day when only the people whom live there are out and the small little alleyways are still asleep ([link](https://www.threads.com/@steve.cozort/post/Dgs_QthnWbi))
   - _Replying to: Where do you even start looking - the dotted door, the chec…_
 - **portlandspudnic**: here's another pic, though not an artistic one. ([link](https://www.threads.com/@portlandspudnic/post/Dgsp-3hE1iZ))
