@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (35)
+## Needs Reply (38)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **elanel50**:  ([link](https://www.threads.com/@elanel50/post/DgtMWStiMQW))
+  - Photo: (photo pending description - will be described on a future run)
+- **tuckerstyle**:  ([link](https://www.threads.com/@tuckerstyle/post/DgtL8VojUEq))
+  - Photo: (photo pending description - will be described on a future run)
 - **lizetteguy**: Tile patterns in Tel Aviv ([link](https://www.threads.com/@lizetteguy/post/DgtJtJwH-U7))
   - Photo: Description: The photograph shows a corner where a curved wall with deep blue tiles meets a wall with intricate, patterned tiles in maroon and beige. The floor features a mix of plain tiles and a geometrically patterned section with red, white, and dark tiles. Photograph read: The image is taken from a high angle, looking down at the corner. Lighting is even and appears to be ambient indoor light. The focus is generally sharp on the tiles, though some areas show minor wear and grime. The composition is angular, emphasizing the corner and the contrast between the two wall surfaces. Photo type: Architectural
 - **lizetteguy**:  ([link](https://www.threads.com/@lizetteguy/post/DgtI-WnH1a3))
@@ -62,6 +66,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Definitely the stairs. It took me ages to figure out how to…_
 - **oznatureart**: It had been a rainy morning and all but one drop was left on the leaves.. it was 11.30 on the time stamp and the sky was just brightening... the potato leaves seemed to glow in their perfection ([link](https://www.threads.com/@oznatureart/post/DgtBwM2E_0x))
   - _Replying to: Leaves paired off along the stem like a green ladder. The l…_
+- **tiffany.art2020**: No…I’m 2500 miles away. I was in that area on business…just a quick snap on a little stroll. ([link](https://www.threads.com/@tiffany.art2020/post/DgtL2IBjJ17))
+  - _Replying to: Iron bars and scrollwork standing guard over all that green…_
 - **hannele.heikkinen**: I actually only saw it once and took this photo through a window from the outside, so I’m not sure if the colors change. It looked so magical in that moment though. ([link](https://www.threads.com/@hannele.heikkinen/post/DgtAxiogHvD))
   - _Replying to: A ceiling of glowing leaves, blue and green layered over ea…_
 - **nimaalaa1**: Absolutely. Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgtApQtCJfX))
