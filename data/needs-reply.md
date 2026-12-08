@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **mcdonald6162**:  ([link](https://www.threads.com/@mcdonald6162/post/Dgs5u9YEhp2))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A long, curved walkway with vertical, colorful panels runs alongside a body of water, bordered by dry grass and trees under a cloudy sky. Photograph read: The image features a low-angle perspective emphasizing the walkway’s curve. Lighting is diffused, with no harsh shadows. The sky is overcast, and the water surface is calm. The walkway’s panels show varied hues, but the image lacks sharpness, with soft edges and slightly blurred textures. Photo type: Aesthetic
 - **debbiedunlap79**:  ([link](https://www.threads.com/@debbiedunlap79/post/Dgs5dfjFXqY))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows a spherical ornament covered in pink sequins, partially obscured by green pine needles. The ornament is attached to a fir branch, with needles framing the top and right side. Photograph read: The image is a close-up with shallow depth of field, focusing on the sequins. Lighting is diffuse, creating soft reflections on the sequins. The background is blurred, and the foreground is in focus, though some sequins show minor surface imperfections and slight overexposure. Photo type: Macro
 - **timothydarylward**:  ([link](https://www.threads.com/@timothydarylward/post/Dgs5AGFjQ8m))
   - Photo: Description: The photograph shows a view upward into a stone vaulted ceiling with intersecting ribs and ornamental carvings at their intersections, characteristic of Gothic architecture. The surface exhibits visible cracks and weathering. Photograph read: The image is taken from a low angle looking up, with strong directional lighting casting shadows between ribs. The stone surfaces show texture and wear, and the composition is dominated by geometric patterns formed by the vault ribs. Photo type: Architectural
 - **paul.moorman91**:  ([link](https://www.threads.com/@paul.moorman91/post/Dgs4htxllbe))
