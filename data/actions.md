@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (9)
+## Needs Reply (12)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **tiffany.art2020**:  ([link](https://www.threads.com/@tiffany.art2020/post/DgsoU98m-mC))
+  - Photo: (photo pending description - will be described on a future run)
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/Dgsln_Gn48K))
   - Photo: Description: A low-angle black-and-white photograph captures the underside of a modern building’s upper floors, with a dynamic cloud pattern visible above. The building features horizontal siding, recessed windows, and structural beams. Photograph read: The image is composed vertically, emphasizing the building’s layered architecture. Lighting is high-contrast, with bright clouds above and darker building surfaces below. Rendering is monochromatic, with clear delineation of textures and structural elements. Photo type: Architectural
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgskludAMxK))
@@ -19,6 +21,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Hermes store at the airport_
 - **newblueday**: Over 33 years of being together and collecting stuff, I have no idea where we got that🤷🏻‍♂️😵‍💫 ([link](https://www.threads.com/@newblueday/post/Dgsm-24GF2a))
   - _Replying to: That ring handle sitting right in the middle of the weave -…_
+- **nimaalaa1**: Thank you. This is the ceiling of the Chapel of St Peter and St Paul at the Old Royal Naval College in Greenwich, London. Very beautiful and lovely colours 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/Dgsoc0yCNXC))
+  - _Replying to: A ceiling that looks like a blue honeycomb - every rosette …_
+- **jglass8**: Both, it brings joy to the little playground ([link](https://www.threads.com/@jglass8/post/DgsodsemDNV))
+  - _Replying to: A rainbow you can walk through - hard to pass that by. Was …_
 - **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
   - _Replying to: I think it was in a living museum , just one of many exhibi…_
 
