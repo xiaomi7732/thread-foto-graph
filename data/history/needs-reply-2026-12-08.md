@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/Dgsln_Gn48K))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A low-angle black-and-white photograph captures the underside of a modern building’s upper floors, with a dynamic cloud pattern visible above. The building features horizontal siding, recessed windows, and structural beams. Photograph read: The image is composed vertically, emphasizing the building’s layered architecture. Lighting is high-contrast, with bright clouds above and darker building surfaces below. Rendering is monochromatic, with clear delineation of textures and structural elements. Photo type: Architectural
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgskludAMxK))
   - Photo: Description: The image shows a ceiling installation composed of numerous translucent, leaf-like or petal-like panels suspended in a grid, illuminated from below with cool blue and green light. Photograph read: The panels are arranged in overlapping, irregular layers, creating a dense, textured canopy. Light passes through the translucent material, casting colored highlights and shadows. The image is uniformly illuminated, with no visible shadows or contrast gradients indicating depth or focal plane. Photo type: Abstract
 - **lucillepippetti**: Checking for life... ([link](https://www.threads.com/@lucillepippetti/post/DgslhEpIO02))
