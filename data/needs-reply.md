@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (24)
+## Needs Reply (25)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **julie.cameranz**: This pattern comes from reflections of the railings around a section of wharf, near to where I live, on the surface of the sea underneath the wharf. ([link](https://www.threads.com/@julie.cameranz/post/Dgs17H8k8BO))
+  - Photo: (photo pending description - will be described on a future run)
 - **smilingjeannie**: The diagonal lines on the rope as well as the circular wrapping of it ([link](https://www.threads.com/@smilingjeannie/post/Dgs0uLbkrM-))
   - Photo: Description: A coiled, weathered rope rests on a red-painted wooden cleat, with blurred water in the background. The cleat has two visible bolts and a black rope end cap. Photograph read: The foreground is in focus, showing texture of the rope and cleat. Background water is out of focus with horizontal motion blur. Lighting is even, without harsh shadows or overexposure. Photo type: Close-up
 - **iainriggs**:  ([link](https://www.threads.com/@iainriggs/post/Dgszv7GErfV))
