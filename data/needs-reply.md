@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (39)
+## Needs Reply (42)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **sahelstreams**:  ([link](https://www.threads.com/@sahelstreams/post/DgtN9uIEYsE))
+  - Photo: (photo pending description - will be described on a future run)
 - **mikepry**: San Diego Convention Center ([link](https://www.threads.com/@mikepry/post/DgtNN-MpaAM))
   - Photo: Description: The photograph captures a multi-level, circular architectural atrium with repeating concentric rings and a glass ceiling, viewed from a high vantage point looking down through a circular opening. People are visible at ground level, and a circular sign with “AIA26” is visible in the distance. Photograph read: The image is taken from a high angle, looking down through a circular aperture into a spiraling, multi-story atrium. The lighting is diffuse and even, with no harsh shadows or overexposed areas. The rendering is crisp, with clear architectural lines and visible textures on the concrete and metal surfaces. Photo type: Architectural
 - **elanel50**:  ([link](https://www.threads.com/@elanel50/post/DgtMWStiMQW))
@@ -68,6 +70,13 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Definitely the stairs. It took me ages to figure out how to…_
 - **oznatureart**: It had been a rainy morning and all but one drop was left on the leaves.. it was 11.30 on the time stamp and the sky was just brightening... the potato leaves seemed to glow in their perfection ([link](https://www.threads.com/@oznatureart/post/DgtBwM2E_0x))
   - _Replying to: Leaves paired off along the stem like a green ladder. The l…_
+- **kelli_resende**: Actually, it’s flowing water within a corridor of spirals. I entered the corridor, looked up, saw the spirals contrasting against the sky, and thought it was incredible!!! ([link](https://www.threads.com/@kelli_resende/post/DgtN6oViAHy))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Water spirals frozen mid-fall, three chains of glass beads …_
+- **brianwillisart**: I used long exposure and “intentional camera movement” techniques to turn window shade light streaks into a cool abstract design. 😊😁 ([link](https://www.threads.com/@brianwillisart/post/DgtNom9kbdT))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Light streaks crossing in the dark like someone scribbled w…_
 - **tiffany.art2020**: No…I’m 2500 miles away. I was in that area on business…just a quick snap on a little stroll. ([link](https://www.threads.com/@tiffany.art2020/post/DgtL2IBjJ17))
   - _Replying to: Iron bars and scrollwork standing guard over all that green…_
 - **hannele.heikkinen**: I actually only saw it once and took this photo through a window from the outside, so I’m not sure if the colors change. It looked so magical in that moment though. ([link](https://www.threads.com/@hannele.heikkinen/post/DgtAxiogHvD))
