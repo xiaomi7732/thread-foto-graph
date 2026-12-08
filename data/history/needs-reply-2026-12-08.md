@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (42)
+## Needs Reply (43)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **tiv34**: It tried ([link](https://www.threads.com/@tiv34/post/DgtOaZ_iLzr))
+  - Photo: (photo pending description - will be described on a future run)
 - **sahelstreams**:  ([link](https://www.threads.com/@sahelstreams/post/DgtN9uIEYsE))
   - Photo: Description: The photograph captures a twilight scene with silhouetted palm trees and structures against a gradient sky transitioning from deep blue to orange near the horizon, with a faint star or point of light visible. Photograph read: The composition is horizontal, with the sky occupying the upper two-thirds. Lighting is low, with the horizon emitting warm glow and the rest of the scene in silhouette. Rendering is flat with no visible texture or depth beyond the silhouettes. Photo type: Silhouette
 - **mikepry**: San Diego Convention Center ([link](https://www.threads.com/@mikepry/post/DgtNN-MpaAM))
