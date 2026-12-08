@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **jdicillo**:  ([link](https://www.threads.com/@jdicillo/post/DgtEcOHFmNI))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows several upright, fuzzy, cylindrical flower heads of cattails against a blurred, uniform brown background. The subjects are in shallow focus, with some in sharper detail than others. Photograph read: The image has a shallow depth of field, with the foreground cattails in focus and the background completely blurred. Lighting is even and diffuse, casting soft shadows. The rendering is naturalistic, with no visible digital artifacts or color aberrations. Photo type: Macro
 - **sinikkaromo**:  ([link](https://www.threads.com/@sinikkaromo/post/DgtEWJrjSIr))
   - Photo: Description: The photograph shows a low-angle view of multiple vertical metallic tubes emerging from a curved ceiling with circular cutouts, set against a smooth, dark wall. Photograph read: The composition is dominated by converging vertical lines of the tubes, with the ceiling’s circular openings creating a patterned backdrop. Lighting is diffuse and even, casting soft reflections on the metallic surfaces. The rendering is clean and sharp, with no visible distortion or chromatic aberration. Photo type: Architectural
 - **dwordops**:  ([link](https://www.threads.com/@dwordops/post/DgtDvfQGORu))
