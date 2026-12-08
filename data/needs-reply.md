@@ -4,9 +4,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (27)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **photog84**: Fabulous image!! Really love the colors of the chimes and the selective focus! ([link](https://www.threads.com/@photog84/post/Dgs2WOnl7j5))
+- **photog84**: Here’s mine. iPhone 14 Pro Max. Interior abstract pattern ([link](https://www.threads.com/@photog84/post/Dgs2FRfFxSH))
+  - Photo: (photo pending description - will be described on a future run)
 - **julie.cameranz**: This pattern comes from reflections of the railings around a section of wharf, near to where I live, on the surface of the sea underneath the wharf. ([link](https://www.threads.com/@julie.cameranz/post/Dgs17H8k8BO))
   - Photo: Description: The image shows a distorted reflection of a sky with clouds and possibly a structure, warped by ripples on a water surface. Dark, greenish areas suggest submerged or surrounding vegetation or water depth. Photograph read: The composition is dominated by wavy, linear reflections of light and cloud patterns. Lighting appears bright, with high contrast between reflective highlights and dark water. Rendering is characterized by visible distortion from surface ripples and some areas of overexposure or glare. Photo type: Abstract
     - Watch-outs: - Ripples across the water surface obscure fine detail in the reflected sky and structure, especially in the central and upper regions. - Bright glare and overexposed highlights reduce contrast and readability in the lower and right portions of the image, obscuring underlying detail.
