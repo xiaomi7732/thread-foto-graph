@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (26)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **sinikkaromo**:  ([link](https://www.threads.com/@sinikkaromo/post/DgtEWJrjSIr))
+  - Photo: (photo pending description - will be described on a future run)
 - **dwordops**:  ([link](https://www.threads.com/@dwordops/post/DgtDvfQGORu))
   - Photo: Description: The photograph shows a low-angle view looking up through the underside of a large concrete bridge, emphasizing its structural steel trusses and the sky above. Photograph read: The image is taken from below, with the bridge’s underside dominating the frame. Lighting is diffuse, suggesting an overcast day. The rendering is clear, with visible texture on the concrete and defined geometry of the truss system. Photo type: Architectural
 - **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DgtCWpFGEZW))
