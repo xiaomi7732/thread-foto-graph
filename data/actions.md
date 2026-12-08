@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/Dgs6rW_E2yM))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a cluster of modern high-rise buildings under a clear blue sky, with one central tower featuring a grid of dark windows and white framing, flanked by structures with vertical and angular architectural elements. Photograph read: The image exhibits high contrast between the buildings and the sky, with strong vertical lines and geometric patterns. The sky is a uniform, saturated blue with no visible clouds. The buildings’ surfaces show sharp edges and defined facades, suggesting a high-resolution capture. Photo type: Architectural
 - **ashu_anu87**:  ([link](https://www.threads.com/@ashu_anu87/post/Dgs6Kf2GAWt))
   - Photo: Description: The image shows a ceiling with a geometric pattern of hexagons and squares, framed by decorative borders, featuring dark, flower-like fixtures at intersections and centers. Photograph read: The image is dominated by a cool blue cast, with uniform lighting across the surface. The pattern is symmetrical, and the fixtures are clearly visible as dark, rounded objects. No motion blur, lens distortion, or chromatic aberration is visible. Photo type: Architectural
 - **mcdonald6162**:  ([link](https://www.threads.com/@mcdonald6162/post/Dgs5u9YEhp2))
