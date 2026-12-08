@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (19)
+## Needs Reply (20)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **meijering.jan**:  ([link](https://www.threads.com/@meijering.jan/post/DgsyM-wiBxp))
+  - Photo: (photo pending description - will be described on a future run)
 - **derekrichards4229**:  ([link](https://www.threads.com/@derekrichards4229/post/Dgsvv5yDQMx))
   - Photo: Description: A steep, stone staircase ascends between whitewashed buildings under a clear blue sky, with two figures walking upward. Balconies, hanging flowers, and ornate street lamps are visible on the buildings. Photograph read: The image is taken from a low angle looking up the stairs, with strong sunlight casting sharp shadows. The stairs are in focus, and the buildings show clear texture and color. The sky is bright and unobstructed. The image has high contrast and saturated colors, with visible grain or digital artifacting in some areas. Photo type: Aesthetic
   - Photo: Description: A red, sculptural, car-shaped installation with layered, fan-like panels rests on a white pedestal outdoors, surrounded by palm trees and greenery under bright daylight. Photograph read: The image is taken in bright daylight with strong shadows cast by the sculpture and surrounding foliage. The sculpture is in focus, with clear rendering of its layered structure and metallic finish. The background is slightly out of focus, creating depth. The pedestal bears a signature, partially legible. Photo type: Architectural/Installation
