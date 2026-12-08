@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (24)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **smilingjeannie**:  ([link](https://www.threads.com/@smilingjeannie/post/Dgs0uLbkrM-))
+  - Photo: (photo pending description - will be described on a future run)
 - **iainriggs**:  ([link](https://www.threads.com/@iainriggs/post/Dgszv7GErfV))
   - Photo: Description: The image captures an interior architectural view featuring a geometric, angular ceiling structure with prominent orange-colored beams and glass panels, viewed from a low angle looking upward. Photograph read: The composition is dominated by strong diagonal and angular lines, with the orange beams creating a repeating pattern. Lighting appears artificial and directional, casting shadows and highlights across the concrete and metal surfaces. The rendering is crisp, with clear edges and defined textures visible on the architectural elements. Photo type: Architectural
 - **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/DgszTuaGN2K))
