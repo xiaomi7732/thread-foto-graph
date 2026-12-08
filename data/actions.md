@@ -30,7 +30,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **debbiedunlap79**: That was an ornament in a decorated Christmas tree in our local park. The pine needles did the work without my needing to touch it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtAEXflWie))
   - _Replying to: (photo reply, no text)_
 - **timothydarylward**: This is the entrance of a cathedral in Norfolk, England. I stood intrigued for a while appreciating the architecture before exploring the main building ([link](https://www.threads.com/@timothydarylward/post/DgtC9R_jbsx))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the upper facade of a Gothic-style building with ornate stonework, including carved figures, checkered patterns, and arched windows, set against a clear blue sky with tree branches on the left. Photograph read: The image is taken from a low angle, emphasizing verticality. Lighting is directional, casting shadows across the facade. The rendering preserves architectural detail, though some areas are in shadow or partially obscured by the angle. Photo type: Architectural
   - _Replying to: Stone ribs crossing like a star chart in stone. Is this a c…_
 - **janeannnorman**: It is quite eye catching! Installation in Fine Arts Museum, Antwerp ([link](https://www.threads.com/@janeannnorman/post/DgtBMUEiE6j))
   - _Replying to: How many colors can one staircase hold? The stripes pull yo…_
