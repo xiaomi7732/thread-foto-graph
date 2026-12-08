@@ -4,10 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (27)
+## Needs Reply (31)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
-- **photog84**: Fabulous image!! Really love the colors of the chimes and the selective focus! ([link](https://www.threads.com/@photog84/post/Dgs2WOnl7j5))
+- **timothydarylward**:  ([link](https://www.threads.com/@timothydarylward/post/Dgs5AGFjQ8m))
+  - Photo: (photo pending description - will be described on a future run)
+- **paul.moorman91**:  ([link](https://www.threads.com/@paul.moorman91/post/Dgs4htxllbe))
+  - Photo: (photo pending description - will be described on a future run)
+- **janeannnorman**:  ([link](https://www.threads.com/@janeannnorman/post/Dgs4VOQiB8S))
+  - Photo: (photo pending description - will be described on a future run)
+- **glindalove**:  ([link](https://www.threads.com/@glindalove/post/Dgs3uMmEe6v))
+  - Photo: (photo pending description - will be described on a future run)
 - **photog84**: Here’s mine. iPhone 14 Pro Max. Interior abstract pattern ([link](https://www.threads.com/@photog84/post/Dgs2FRfFxSH))
   - Photo: Description: The photograph shows a close-up view of a ceiling composed of reflective hexagonal panels, with embedded lights and visible reflections of people and surroundings. Photograph read: The composition is a dense, repeating pattern of hexagons with black borders. Lighting is provided by small, circular spotlights embedded in the structure. Reflections on the panels show distorted views of the environment and figures, with varying degrees of clarity and brightness. Photo type: Abstract
 - **julie.cameranz**: This pattern comes from reflections of the railings around a section of wharf, near to where I live, on the surface of the sea underneath the wharf. ([link](https://www.threads.com/@julie.cameranz/post/Dgs17H8k8BO))
@@ -52,6 +59,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That ring handle sitting right in the middle of the weave -…_
 - **nimaalaa1**: Thank you. This is the ceiling of the Chapel of St Peter and St Paul at the Old Royal Naval College in Greenwich, London. Very beautiful and lovely colours 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/Dgsoc0yCNXC))
   - _Replying to: A ceiling that looks like a blue honeycomb - every rosette …_
+- **32groove**: Once in a while I get a wild hair and go out for night photography. Thanks!!!! ([link](https://www.threads.com/@32groove/post/Dgs3ra3k3G6))
+  - _Replying to: A library at midnight, and the brickwork does the talking. …_
 - **jglass8**: Both, it brings joy to the little playground ([link](https://www.threads.com/@jglass8/post/DgsodsemDNV))
   - _Replying to: A rainbow you can walk through - hard to pass that by. Was …_
 - **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
