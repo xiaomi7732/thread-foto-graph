@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **craigkeepingbusy**:  ([link](https://www.threads.com/@craigkeepingbusy/post/Dgs-M3fm9dV))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a close-up of a green fern frond covered in numerous water droplets, with a dark, out-of-focus background. Photograph read: The fern is illuminated by direct light, creating bright specular highlights on the droplets. The composition is centered on the frond’s structure, with visible veins and leaflets. The background is uniformly dark and indistinct, lacking detail. Photo type: Macro
 - **welperson**: House front in Kyoto, Japan ([link](https://www.threads.com/@welperson/post/Dgs9mHjE_v3))
   - Photo: Description: The photograph shows the entrance of a modern Japanese-style building with wooden slatted doors and a dark stone facade, featuring a curved metal bench in the foreground and a traditional decorative bottle on the door frame. Photograph read: The image is taken in bright daylight, with clear visibility of textures and lines. The composition is straightforward, focusing on the building’s entrance. Lighting is even, casting minimal shadows. Rendering is sharp, with no visible motion blur or distortion. Photo type: Architectural
 - **posts.by.norman**: The Tabak bicycle racks. Functional art installation in Manila inspired by Andres Bonifacio's sword (tabak). Located at the Kartilya ng Katipunan (Bonifacio Shrine). ([link](https://www.threads.com/@posts.by.norman/post/Dgs9UnbE-Q3))
