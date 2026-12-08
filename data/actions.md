@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **oznatureart**:  ([link](https://www.threads.com/@oznatureart/post/DgsvImFE3gp))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up view of a plant with bright green, compound leaves arranged along a central stem, set against a dark, out-of-focus background. Photograph read: The image is a clear, well-lit macro shot with even illumination across the leaves. Leaf veins and surface texture are visible. The background is softly blurred, indicating a shallow depth of field. The central stem is slightly darker and shows fine hairs. Photo type: Macro
 - **kelli_resende**: Water spirals ([link](https://www.threads.com/@kelli_resende/post/DgstG_xiKEq))
   - Photo: Description: The photograph shows vertical streams of water droplets falling against a bright blue sky with scattered white clouds. The droplets are captured mid-air, forming irregular, elongated chains. Photograph read: The image is taken from a low angle looking upward, with the sky occupying the majority of the frame. Lighting is bright and even, suggesting daylight. The water droplets are rendered with visible translucency and surface reflections, but lack fine detail in their internal structure. The clouds are soft and diffuse, with no sharp edges. Photo type: Abstract
 - **abnerabel125**:  ([link](https://www.threads.com/@abnerabel125/post/DgstDo_o1kA))
