@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (14)
+## Needs Reply (16)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **kelli_resende**: Water spirals ([link](https://www.threads.com/@kelli_resende/post/DgstG_xiKEq))
+  - Photo: (photo pending description - will be described on a future run)
+- **abnerabel125**:  ([link](https://www.threads.com/@abnerabel125/post/DgstDo_o1kA))
+  - Photo: (photo pending description - will be described on a future run)
 - **brianwillisart**:  ([link](https://www.threads.com/@brianwillisart/post/Dgsp_-oEZHG))
   - Photo: Description: The image displays abstract, elongated light streaks against a deep blue to black background, with no discernible subject or setting. Photograph read: The composition consists of intersecting, blurred linear forms in a cool-toned palette. Lighting appears to be directional, casting the streaks as bright, diffuse shapes. Rendering is uniform across the image, with no visible texture or depth cues. Photo type: Abstract
     - Watch-outs: Whole-image blur obscures fine detail and subject clarity across all areas. Uniform low-contrast rendering reduces visual distinction between forms and background.
