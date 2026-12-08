@@ -4,21 +4,29 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (12)
+## Needs Reply (16)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **marcinewiese**:  ([link](https://www.threads.com/@marcinewiese/post/Dgs_Z10GMD4))
   - Photo: Description: A snake with distinct yellow and black stripes is coiled among stacked logs and green foliage. The logs are cut, showing rough, fibrous ends, and the surrounding vegetation includes broad leaves and thin stems. Photograph read: The image is taken from a slightly elevated angle, with natural daylight illuminating the scene. The focus is generally adequate, allowing the snake’s pattern and the texture of the logs to be discernible. There is no visible motion blur or significant distortion. Photo type: Natural
 - **craigkeepingbusy**: Lingering dew, it was about mid- morning. I just liked how it looked in the sun shine. ([link](https://www.threads.com/@craigkeepingbusy/post/DgtAYRImwl3))
   - _Replying to: Every droplet parked on its own little leaflet - the fern d…_
-- **posts.by.norman**: And who would dare steal a bike from there?! Hahaha! ▓ ([link](https://www.threads.com/@posts.by.norman/post/Dgs_3Q-EwQG))
+- **posts.by.norman**: And who would dare steal a bike from there?! Take a bike and be chopped! Hahaha! ▓ ([link](https://www.threads.com/@posts.by.norman/post/Dgs_3Q-EwQG))
   - _Replying to: A row of giant blades as bike racks - how does anyone park …_
+- **brodpetearrow**: San Francisco, Ca. ([link](https://www.threads.com/@brodpetearrow/post/DgtAkmQmzW-))
+  - _Replying to: I think the rows of mugs work because every shelf tells a d…_
 - **debbiedunlap79**: That was an ornament in a decorated Christmas tree in our local park. The pine needles did the work without my needing to touch it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtAEXflWie))
   - _Replying to: (photo reply, no text)_
+- **smilingjeannie**: It was placed there when we began our trip on the river. ([link](https://www.threads.com/@smilingjeannie/post/DgtA3DqkkE0))
+  - _Replying to: Diagonal strands, circular wrapping - the rope is doing geo…_
 - **iainriggs**: Opera House, Sydney. ([link](https://www.threads.com/@iainriggs/post/DgtAFmPkiS2))
   - _Replying to: The orange beams do the shouting and the concrete does the …_
 - **derekrichards4229**: Definitely the stairs. It took me ages to figure out how to shoot the car. Keeping the layers separated while still keeping the overall shape. ([link](https://www.threads.com/@derekrichards4229/post/DgtAQZ7BZc0))
   - _Replying to: Two patterns in one post - the stairs marching up between w…_
+- **hannele.heikkinen**: I actually only saw it once and took this photo through a window from the outside, so I’m not sure if the colors change. It looked so magical in that moment though. ([link](https://www.threads.com/@hannele.heikkinen/post/DgtAxiogHvD))
+  - _Replying to: A ceiling of glowing leaves, blue and green layered over ea…_
+- **nimaalaa1**: Absolutely. Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgtApQtCJfX))
+  - _Replying to: Greenwich gold and blue - a ceiling worth the trip alone._
 - **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
   - _Replying to: I think it was in a living museum , just one of many exhibi…_
 - **steve.cozort**: I absolutely love Burano at the break of day when only the people whom live there are out and the small little alleyways are still asleep ([link](https://www.threads.com/@steve.cozort/post/Dgs_QthnWbi))
