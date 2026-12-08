@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17935566762425654",
-      "label": "photograph, visible, photo, image",
+      "label": "photograph, photo, visible, image",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,8 +10,32 @@
       "photos": [
         "Description: A multi-colored chime instrument with cylindrical tubes of orange, red, yellow, blue, and teal is mounted on a central pole, set against a blurred outdoor background featuring grass, trees, and concrete steps. Photograph read: The image has a shallow depth of field, with the chime instrument in focus and the background significantly blurred. Lighting is diffuse and even, suggesting an overcast day. The rendering is clear on the instrument\u2019s surfaces, but background elements are indistinct. Photo type: Outdoor object photography"
       ],
-      "reply_count": 172,
+      "reply_count": 175,
       "replies": [
+        {
+          "username": "kidsdrs",
+          "text": "",
+          "permalink": "https://www.threads.com/@kidsdrs/post/DgtCWpFGEZW",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "guvnor.rider",
+          "text": "",
+          "permalink": "https://www.threads.com/@guvnor.rider/post/DgtCO47iAfg",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "mike.bowden.garsten",
           "text": "",
@@ -226,7 +250,21 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "bojonvelvet2.0",
+                  "text": "The zig zag balconies are the Hyatt. Building to the left is Embarcadero Center 4. I used to have an office in EC2. I was at an adjacent park playing fetch with the dog. Always plenty of time to observe the surroundings in between throws. Photo was taken btwn the two bldgs below.",
+                  "permalink": "https://www.threads.com/@bojonvelvet2.0/post/DgtCKMNk4lV",
+                  "photos": [
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)"
+                  ],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -1978,7 +2016,7 @@
     },
     {
       "id": "18123570329000157",
-      "label": "photograph, visible, photo, image",
+      "label": "photograph, photo, visible, image",
       "group": 0,
       "snippet": "I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th\u2026",
       "text": "I have always wanted to shoot a 7-Eleven - any 7-Eleven. There is something about a place that is always open, always lit, never in a hurry, that keeps pulling my camera toward it. So I took my time with this one. Some days the camera goes looking for the extraordinary. Some days it just keeps you company in the ordinary. Have a good weekend, everyone.",
@@ -2118,7 +2156,7 @@
     },
     {
       "id": "18393235264231833",
-      "label": "photograph, visible, photo, image",
+      "label": "photograph, photo, visible, image",
       "group": 0,
       "snippet": "Flower Friday favorites \ud83c\udfc6 5 flowers that stopped my scroll:\u2026",
       "text": "Flower Friday favorites \ud83c\udfc6 5 flowers that stopped my scroll: @julie.cameranz - flowers in droplets @posts.by.norman - lotus on black @steve.cozort - yellow strawflower @kk.sur26 - red hibiscus glow @nanceharder81 - purple tradescantia macro Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgjuITzp3Ck/",
@@ -2332,7 +2370,7 @@
     },
     {
       "id": "18120827855086196",
-      "label": "photograph, visible, photo, image",
+      "label": "photograph, photo, visible, image",
       "group": 0,
       "snippet": "Another discovery in my neighborhood and I am wondering, ho\u2026",
       "text": "Another discovery in my neighborhood and I am wondering, how many places did this camper have ever been. \ud83d\ude0c",

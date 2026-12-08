@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (20)
+## Needs Reply (23)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DgtCWpFGEZW))
+  - Photo: (photo pending description - will be described on a future run)
+- **guvnor.rider**:  ([link](https://www.threads.com/@guvnor.rider/post/DgtCO47iAfg))
+  - Photo: (photo pending description - will be described on a future run)
 - **mike.bowden.garsten**:  ([link](https://www.threads.com/@mike.bowden.garsten/post/DgtBjNTDHyT))
   - Photo: Description: A close-up view of numerous bubbles rising in a liquid, with a golden-brown liquid visible at the bottom edge. The bubbles vary in size and are clustered densely in the upper portion of the frame. Photograph read: The image is a macro shot with even, diffuse lighting that highlights the translucency and surface texture of the bubbles. The composition fills the frame with the bubbles, creating a patterned texture. Rendering is clear enough to distinguish individual bubble shapes and some surface reflections, though the image lacks sharpness in fine detail. Photo type: Macro
 - **marcinewiese**:  ([link](https://www.threads.com/@marcinewiese/post/Dgs_Z10GMD4))
@@ -17,6 +21,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A row of giant blades as bike racks - how does anyone park …_
 - **brodpetearrow**: San Francisco, Ca. ([link](https://www.threads.com/@brodpetearrow/post/DgtAkmQmzW-))
   - _Replying to: I think the rows of mugs work because every shelf tells a d…_
+- **bojonvelvet2.0**: The zig zag balconies are the Hyatt. Building to the left is Embarcadero Center 4. I used to have an office in EC2. I was at an adjacent park playing fetch with the dog. Always plenty of time to observe the surroundings in between throws. Photo was taken btwn the two bldgs below. ([link](https://www.threads.com/@bojonvelvet2.0/post/DgtCKMNk4lV))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Three towers, three different grids - which one caught your…_
 - **debbiedunlap79**: That was an ornament in a decorated Christmas tree in our local park. The pine needles did the work without my needing to touch it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtAEXflWie))
   - _Replying to: (photo reply, no text)_
 - **janeannnorman**: It is quite eye catching! Installation in Fine Arts Museum, Antwerp ([link](https://www.threads.com/@janeannnorman/post/DgtBMUEiE6j))
