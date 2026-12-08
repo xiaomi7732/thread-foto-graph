@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/DgszTuaGN2K))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A modern high-rise apartment building with glass facades and cantilevered balconies dominates the frame, with a freight train car in the foreground behind a chain-link fence. Photograph read: The image is taken from a low angle, emphasizing the building’s height. Bright, overcast sky creates high contrast with the building’s reflective surfaces. Reflections of clouds and surrounding structures are visible on the glass. The foreground train car is in focus, while the building’s lower sections are partially obscured by the train and fence. Photo type: Urban architecture
+    - Watch-outs: - Foreground train car has unreadable text and graffiti, reducing legibility of markings. - Building’s lower levels are partially obscured by foreground elements and fence, limiting visibility of ground-floor details.
 - **raijapoignand**:  ([link](https://www.threads.com/@raijapoignand/post/Dgsyh8ekoGa))
   - Photo: Description: A bright yellow dandelion flower with a small black ant on one of its petals is centered in the frame, against a blurred green background. Photograph read: The flower is in focus with visible petal texture and central disc. Lighting is even and natural, with no harsh shadows. Background is softly out of focus, creating a shallow depth of field. No visible digital artifacts or noise. Photo type: Macro
 - **meijering.jan**:  ([link](https://www.threads.com/@meijering.jan/post/DgsyM-wiBxp))
