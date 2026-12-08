@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **brianwillisart**:  ([link](https://www.threads.com/@brianwillisart/post/Dgsp_-oEZHG))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image displays abstract, elongated light streaks against a deep blue to black background, with no discernible subject or setting. Photograph read: The composition consists of intersecting, blurred linear forms in a cool-toned palette. Lighting appears to be directional, casting the streaks as bright, diffuse shapes. Rendering is uniform across the image, with no visible texture or depth cues. Photo type: Abstract
+    - Watch-outs: Whole-image blur obscures fine detail and subject clarity across all areas. Uniform low-contrast rendering reduces visual distinction between forms and background.
 - **tiffany.art2020**:  ([link](https://www.threads.com/@tiffany.art2020/post/DgsoU98m-mC))
   - Photo: Description: A wrought iron fence with vertical bars and ornamental scrollwork is photographed outdoors, with green foliage and pine branches visible above against a blue sky. Photograph read: The image is taken in bright daylight with natural lighting. The fence is in focus, but the background foliage is slightly out of focus. The fence’s metallic surface shows some weathering and discoloration. The composition is vertical, emphasizing the fence’s height and repeating pattern. Photo type: Architectural
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/Dgsln_Gn48K))
@@ -28,7 +29,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
   - _Replying to: I think it was in a living museum , just one of many exhibi…_
 - **portlandspudnic**: here's another pic, though not an artistic one. ([link](https://www.threads.com/@portlandspudnic/post/Dgsp-3hE1iZ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the interior of a modern, multi-level public space with wooden beams, glass partitions, and seating areas. People are scattered throughout, some seated, others walking or standing, with a table of bottled water in the foreground. Photograph read: The image is taken from a mid-level perspective, capturing the open-plan layout with visible ceiling structures and upper-level balconies. Lighting is even and diffuse, with overhead fixtures and skylights contributing to illumination. Rendering is clear, with no visible distortion or color aberration. Photo type: Architectural
   - _Replying to: A library with airport warmth and all that wood - lucky to …_
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
