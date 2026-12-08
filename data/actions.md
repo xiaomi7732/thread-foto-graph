@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **jeffrwells**:  ([link](https://www.threads.com/@jeffrwells/post/DgtFXIZnxjS))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A long, brightly lit corridor features a wall of illuminated hexagonal panels in gradient tones of blue and gold. Several people, mostly silhouetted, walk along the reflective floor, with one pulling a suitcase. Photograph read: The image is taken from a low angle, emphasizing the wall’s pattern and the floor’s reflections. Lighting is directional, casting strong silhouettes and creating high contrast between the bright wall and dark figures. The floor reflects the wall and people, adding depth. The ceiling has recessed lights and ventilation grilles. Photo type: Architecture
 - **jdicillo**:  ([link](https://www.threads.com/@jdicillo/post/DgtEcOHFmNI))
   - Photo: Description: The photograph shows several upright, fuzzy, cylindrical flower heads of cattails against a blurred, uniform brown background. The subjects are in shallow focus, with some in sharper detail than others. Photograph read: The image has a shallow depth of field, with the foreground cattails in focus and the background completely blurred. Lighting is even and diffuse, casting soft shadows. The rendering is naturalistic, with no visible digital artifacts or color aberrations. Photo type: Macro
 - **sinikkaromo**:  ([link](https://www.threads.com/@sinikkaromo/post/DgtEWJrjSIr))
