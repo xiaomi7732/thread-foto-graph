@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **ritaveeps**:  ([link](https://www.threads.com/@ritaveeps/post/DgtHAAqjg88))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A green metal gate frames a gravel path leading into an open field with rows of crops, bordered by trees displaying autumn colors under a clear blue sky. Photograph read: The image is taken from a low angle, with the gate in the foreground and a wide field extending into the distance. Lighting is bright and even, suggesting midday sun. The sky is clear and uniform, with no visible lens distortion or chromatic aberration. Photo type: Documentary
 - **jeffrwells**:  ([link](https://www.threads.com/@jeffrwells/post/DgtFXIZnxjS))
   - Photo: Description: A long, brightly lit corridor features a wall of illuminated hexagonal panels in gradient tones of blue and gold. Several people, mostly silhouetted, walk along the reflective floor, with one pulling a suitcase. Photograph read: The image is taken from a low angle, emphasizing the wall’s pattern and the floor’s reflections. Lighting is directional, casting strong silhouettes and creating high contrast between the bright wall and dark figures. The floor reflects the wall and people, adding depth. The ceiling has recessed lights and ventilation grilles. Photo type: Architecture
 - **jdicillo**:  ([link](https://www.threads.com/@jdicillo/post/DgtEcOHFmNI))
