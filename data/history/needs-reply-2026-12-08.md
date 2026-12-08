@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (39)
+## Needs Reply (40)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **welperson**: House front in Kyoto, Japan ([link](https://www.threads.com/@welperson/post/Dgs9mHjE_v3))
+  - Photo: (photo pending description - will be described on a future run)
 - **posts.by.norman**: The Tabak bicycle racks. Functional art installation in Manila inspired by Andres Bonifacio's sword (tabak). Located at the Kartilya ng Katipunan (Bonifacio Shrine). ([link](https://www.threads.com/@posts.by.norman/post/Dgs9UnbE-Q3))
   - Photo: Description: A row of large, rust-colored metal knife sculptures stands upright on a paved surface, angled diagonally across the frame, with green foliage and a portable toilet in the background. Photograph read: The image is taken in bright daylight with clear shadows. The knives are in sharp focus, and the background shows natural detail. The composition is linear, with the knives receding into the distance. The foreground pavement has a hexagonal tile pattern, and the background includes bamboo and a parked vehicle. Photo type: Documentary
 - **mazpaz46**: Imperfect patterns ([link](https://www.threads.com/@mazpaz46/post/Dgs9M3riJoY))
