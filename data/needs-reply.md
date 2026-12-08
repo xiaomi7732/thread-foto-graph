@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (31)
+## Needs Reply (35)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **lizetteguy**: Tile patterns in Tel Aviv ([link](https://www.threads.com/@lizetteguy/post/DgtJtJwH-U7))
+  - Photo: (photo pending description - will be described on a future run)
+- **lizetteguy**:  ([link](https://www.threads.com/@lizetteguy/post/DgtI-WnH1a3))
+  - Photo: (photo pending description - will be described on a future run)
 - **ritaveeps**:  ([link](https://www.threads.com/@ritaveeps/post/DgtHAAqjg88))
   - Photo: Description: A green metal gate frames a gravel path leading into an open field with rows of crops, bordered by trees displaying autumn colors under a clear blue sky. Photograph read: The image is taken from a low angle, with the gate in the foreground and a wide field extending into the distance. Lighting is bright and even, suggesting midday sun. The sky is clear and uniform, with no visible lens distortion or chromatic aberration. Photo type: Documentary
 - **jeffrwells**:  ([link](https://www.threads.com/@jeffrwells/post/DgtFXIZnxjS))
@@ -27,6 +31,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A snake with distinct yellow and black stripes is coiled among stacked logs and green foliage. The logs are cut, showing rough, fibrous ends, and the surrounding vegetation includes broad leaves and thin stems. Photograph read: The image is taken from a slightly elevated angle, with natural daylight illuminating the scene. The focus is generally adequate, allowing the snake’s pattern and the texture of the logs to be discernible. There is no visible motion blur or significant distortion. Photo type: Natural
 - **craigkeepingbusy**: Lingering dew, it was about mid- morning. I just liked how it looked in the sun shine. ([link](https://www.threads.com/@craigkeepingbusy/post/DgtAYRImwl3))
   - _Replying to: Every droplet parked on its own little leaflet - the fern d…_
+- **welperson**: Absolutely no clue. I took it as a reference shot for something we want to do at our house back in Canada. ([link](https://www.threads.com/@welperson/post/DgtJ5fEiKIV))
+  - _Replying to: That curved bench is a lovely surprise against all those st…_
 - **posts.by.norman**: And who would dare steal a bike from there?! Take a bike and be chopped! Hahaha! ▓ ([link](https://www.threads.com/@posts.by.norman/post/Dgs_3Q-EwQG))
   - _Replying to: A row of giant blades as bike racks - how does anyone park …_
 - **mazpaz46**: Thanks. It lives in my garden, I enjoy seeing how it changes through the year. ([link](https://www.threads.com/@mazpaz46/post/DgtFZ4kiDYW))
@@ -42,6 +48,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **timothydarylward**: This is the entrance of a cathedral in Norfolk, England. I stood intrigued for a while appreciating the architecture before exploring the main building ([link](https://www.threads.com/@timothydarylward/post/DgtC9R_jbsx))
   - Photo: Description: The photograph shows the upper facade of a Gothic-style building with ornate stonework, including carved figures, checkered patterns, and arched windows, set against a clear blue sky with tree branches on the left. Photograph read: The image is taken from a low angle, emphasizing verticality. Lighting is directional, casting shadows across the facade. The rendering preserves architectural detail, though some areas are in shadow or partially obscured by the angle. Photo type: Architectural
   - _Replying to: Stone ribs crossing like a star chart in stone. Is this a c…_
+- **paul.moorman91**: One of the ones with palm trees lol ([link](https://www.threads.com/@paul.moorman91/post/DgtJL6zlhbQ))
+  - _Replying to: The window grid turns the whole city into a set of framed p…_
 - **janeannnorman**: It is quite eye catching! Installation in Fine Arts Museum, Antwerp ([link](https://www.threads.com/@janeannnorman/post/DgtBMUEiE6j))
   - _Replying to: How many colors can one staircase hold? The stripes pull yo…_
 - **smilingjeannie**: It was placed there when we began our trip on the river. ([link](https://www.threads.com/@smilingjeannie/post/DgtA3DqkkE0))
