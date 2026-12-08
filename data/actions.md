@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (18)
+## Needs Reply (20)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **mike.bowden.garsten**:  ([link](https://www.threads.com/@mike.bowden.garsten/post/DgtBjNTDHyT))
+  - Photo: (photo pending description - will be described on a future run)
 - **marcinewiese**:  ([link](https://www.threads.com/@marcinewiese/post/Dgs_Z10GMD4))
   - Photo: Description: A snake with distinct yellow and black stripes is coiled among stacked logs and green foliage. The logs are cut, showing rough, fibrous ends, and the surrounding vegetation includes broad leaves and thin stems. Photograph read: The image is taken from a slightly elevated angle, with natural daylight illuminating the scene. The focus is generally adequate, allowing the snake’s pattern and the texture of the logs to be discernible. There is no visible motion blur or significant distortion. Photo type: Natural
 - **craigkeepingbusy**: Lingering dew, it was about mid- morning. I just liked how it looked in the sun shine. ([link](https://www.threads.com/@craigkeepingbusy/post/DgtAYRImwl3))
@@ -29,6 +31,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two patterns in one post - the stairs marching up between w…_
 - **derekrichards4229**: Apologies. I didn’t remember the instruction for One image. Put it down to being older than trees! ([link](https://www.threads.com/@derekrichards4229/post/DgtBLeOhBA3))
   - _Replying to: Definitely the stairs. It took me ages to figure out how to…_
+- **oznatureart**: It had been a rainy morning and all but one drop was left on the leaves.. it was 11.30 on the time stamp and the sky was just brightening... the potato leaves seemed to glow in their perfection ([link](https://www.threads.com/@oznatureart/post/DgtBwM2E_0x))
+  - _Replying to: Leaves paired off along the stem like a green ladder. The l…_
 - **hannele.heikkinen**: I actually only saw it once and took this photo through a window from the outside, so I’m not sure if the colors change. It looked so magical in that moment though. ([link](https://www.threads.com/@hannele.heikkinen/post/DgtAxiogHvD))
   - _Replying to: A ceiling of glowing leaves, blue and green layered over ea…_
 - **nimaalaa1**: Absolutely. Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgtApQtCJfX))
@@ -57,12 +61,13 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (6)
+## Needs Like (7)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - ashu_anu87: India ([link](https://www.threads.com/@ashu_anu87/post/DgtA18xmI6v))
 - snapper35boi: Interesting. ([link](https://www.threads.com/@snapper35boi/post/Dgs9855Ezkh))
 - demidova_nadezda: 🙏 ([link](https://www.threads.com/@demidova_nadezda/post/Dgs2cWmCNYN))
+- 32groove: Thanks much! ([link](https://www.threads.com/@32groove/post/DgtB1OQCFP4))
 - ben.bennion: Thanks ([link](https://www.threads.com/@ben.bennion/post/DgsY-FCCHqz))
 - brownieone: Thank you 🙂 ([link](https://www.threads.com/@brownieone/post/DgsnP5rCG2Z))
 
