@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (20)
+## Needs Reply (21)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **raijapoignand**:  ([link](https://www.threads.com/@raijapoignand/post/Dgsyh8ekoGa))
+  - Photo: (photo pending description - will be described on a future run)
 - **meijering.jan**:  ([link](https://www.threads.com/@meijering.jan/post/DgsyM-wiBxp))
   - Photo: Description: The photograph shows a close-up view of a red brick wall with a textured, irregular surface and visible mortar lines. The bricks are arranged in a staggered pattern, creating a rhythmic, layered visual effect. Photograph read: The image is in focus with even lighting that highlights the texture and color of the bricks. The composition is a diagonal perspective, leading the eye across the wall. The rendering is sharp, with clear definition of brick edges and surface imperfections. Photo type: Architectural
 - **derekrichards4229**:  ([link](https://www.threads.com/@derekrichards4229/post/Dgsvv5yDQMx))
