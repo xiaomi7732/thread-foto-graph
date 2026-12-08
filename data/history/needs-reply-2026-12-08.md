@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **marcinewiese**:  ([link](https://www.threads.com/@marcinewiese/post/Dgs_Z10GMD4))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A snake with distinct yellow and black stripes is coiled among stacked logs and green foliage. The logs are cut, showing rough, fibrous ends, and the surrounding vegetation includes broad leaves and thin stems. Photograph read: The image is taken from a slightly elevated angle, with natural daylight illuminating the scene. The focus is generally adequate, allowing the snake’s pattern and the texture of the logs to be discernible. There is no visible motion blur or significant distortion. Photo type: Natural
 - **debbiedunlap79**:  ([link](https://www.threads.com/@debbiedunlap79/post/Dgs5dfjFXqY))
   - Photo: Description: A close-up shows a spherical ornament covered in pink sequins, partially obscured by green pine needles. The ornament is attached to a fir branch, with needles framing the top and right side. Photograph read: The image is a close-up with shallow depth of field, focusing on the sequins. Lighting is diffuse, creating soft reflections on the sequins. The background is blurred, and the foreground is in focus, though some sequins show minor surface imperfections and slight overexposure. Photo type: Macro
 - **timothydarylward**:  ([link](https://www.threads.com/@timothydarylward/post/Dgs5AGFjQ8m))
