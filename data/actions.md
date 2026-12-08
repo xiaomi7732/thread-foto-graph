@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **raijapoignand**:  ([link](https://www.threads.com/@raijapoignand/post/Dgsyh8ekoGa))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A bright yellow dandelion flower with a small black ant on one of its petals is centered in the frame, against a blurred green background. Photograph read: The flower is in focus with visible petal texture and central disc. Lighting is even and natural, with no harsh shadows. Background is softly out of focus, creating a shallow depth of field. No visible digital artifacts or noise. Photo type: Macro
 - **meijering.jan**:  ([link](https://www.threads.com/@meijering.jan/post/DgsyM-wiBxp))
   - Photo: Description: The photograph shows a close-up view of a red brick wall with a textured, irregular surface and visible mortar lines. The bricks are arranged in a staggered pattern, creating a rhythmic, layered visual effect. Photograph read: The image is in focus with even lighting that highlights the texture and color of the bricks. The composition is a diagonal perspective, leading the eye across the wall. The rendering is sharp, with clear definition of brick edges and surface imperfections. Photo type: Architectural
 - **derekrichards4229**:  ([link](https://www.threads.com/@derekrichards4229/post/Dgsvv5yDQMx))
