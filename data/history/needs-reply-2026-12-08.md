@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (16)
+## Needs Reply (17)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **kelli_resende**: Water spirals ([link](https://www.threads.com/@kelli_resende/post/DgstG_xiKEq))
@@ -24,6 +24,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: It reads like a Rorschach test made of armor - that M shape…_
 - **bibliojo**: The red two seater with Louis Vuitton trunk in the back off on a road trip !! ([link](https://www.threads.com/@bibliojo/post/DgskD4dkQKA))
   - _Replying to: Hermes store at the airport_
+- **r.d.puller**: Just as you said in your Q…it looked uncanny, like an animated contest or cage match about to kick-off. The oversized bowling pin (as referee) made it even more over the top. The stark white vans were exactly the same and the nose-to-nose parking was hilariously ludicrous. ([link](https://www.threads.com/@r.d.puller/post/DgstauzHVCz))
+  - _Replying to: Two identical vans parked nose to nose, mirrored headlight …_
 - **newblueday**: Over 33 years of being together and collecting stuff, I have no idea where we got that🤷🏻‍♂️😵‍💫 ([link](https://www.threads.com/@newblueday/post/Dgsm-24GF2a))
   - _Replying to: That ring handle sitting right in the middle of the weave -…_
 - **nimaalaa1**: Thank you. This is the ceiling of the Chapel of St Peter and St Paul at the Old Royal Naval College in Greenwich, London. Very beautiful and lovely colours 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/Dgsoc0yCNXC))
