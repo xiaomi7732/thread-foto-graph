@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17935566762425654",
-      "label": "photograph, photo, visible, image",
+      "label": "photograph, visible, photo, image",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -17,7 +17,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@kidsdrs/post/DgtCWpFGEZW",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows a large white and red wooden roller coaster against a clear sky, with several palm trees in the foreground and overhead power lines visible. Photograph read: The image has a slightly grainy texture and muted color saturation. The roller coaster structure is the dominant subject, with visible lattice framework and red track. Lighting is even, suggesting daylight, but lacks high contrast or sharpness. The foreground includes palm trees and a low barrier, with some foliage in shadow. Photo type: Documentary"
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +29,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@guvnor.rider/post/DgtCO47iAfg",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image captures a person lying on their back beneath a large, intricate, circular metal lattice structure, viewed from below. The structure frames a bright, diffused sky visible through its openwork design. Photograph read: The composition is centered on the person, with the lattice forming a radial pattern around them. Lighting is bright and diffuse, with sunlight filtering through the structure, creating a high-contrast silhouette of the person against the sky. The rendering shows clear geometric patterns in the metalwork and visible translucency in the sky area. Photo type: Architectural"
           ],
           "needs_response": true,
           "action": "reply",
@@ -256,8 +256,8 @@
                   "text": "The zig zag balconies are the Hyatt. Building to the left is Embarcadero Center 4. I used to have an office in EC2. I was at an adjacent park playing fetch with the dog. Always plenty of time to observe the surroundings in between throws. Photo was taken btwn the two bldgs below.",
                   "permalink": "https://www.threads.com/@bojonvelvet2.0/post/DgtCKMNk4lV",
                   "photos": [
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)"
+                    "Description: The photograph shows a low-angle view of a modernist building with a stepped, repetitive facade in the foreground, with a tall, cylindrical skyscraper visible behind it against a bright sky. Photograph read: The image is in black and white, with high contrast between the dark architectural elements and the bright sky. The foreground building\u2019s geometric patterns are sharply defined, while the background tower is partially obscured by the foreground structure. A streetlight is visible in the lower right, emitting a bright glare. Photo type: Architectural",
+                    "Description: The photograph captures two illuminated skyscrapers at dusk, viewed from a low angle, with silhouetted trees and street-level activity in the foreground. Photograph read: The image is taken at a low angle, emphasizing the height of the buildings against a darkening sky. Lighting is artificial, with windows glowing and vertical accent lights outlining the buildings\u2019 edges. The sky transitions from deep blue to lighter tones near the horizon. The foreground shows street-level elements, including trees, cars, and pedestrians, rendered with motion blur and low contrast. Photo type: Urban nightscape"
                   ],
                   "needs_response": true,
                   "action": "reply",
@@ -2016,7 +2016,7 @@
     },
     {
       "id": "18123570329000157",
-      "label": "photograph, photo, visible, image",
+      "label": "photograph, visible, photo, image",
       "group": 0,
       "snippet": "I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th\u2026",
       "text": "I have always wanted to shoot a 7-Eleven - any 7-Eleven. There is something about a place that is always open, always lit, never in a hurry, that keeps pulling my camera toward it. So I took my time with this one. Some days the camera goes looking for the extraordinary. Some days it just keeps you company in the ordinary. Have a good weekend, everyone.",
@@ -2156,7 +2156,7 @@
     },
     {
       "id": "18393235264231833",
-      "label": "photograph, photo, visible, image",
+      "label": "photograph, visible, photo, image",
       "group": 0,
       "snippet": "Flower Friday favorites \ud83c\udfc6 5 flowers that stopped my scroll:\u2026",
       "text": "Flower Friday favorites \ud83c\udfc6 5 flowers that stopped my scroll: @julie.cameranz - flowers in droplets @posts.by.norman - lotus on black @steve.cozort - yellow strawflower @kk.sur26 - red hibiscus glow @nanceharder81 - purple tradescantia macro Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgjuITzp3Ck/",
@@ -2370,7 +2370,7 @@
     },
     {
       "id": "18120827855086196",
-      "label": "photograph, photo, visible, image",
+      "label": "photograph, visible, photo, image",
       "group": 0,
       "snippet": "Another discovery in my neighborhood and I am wondering, ho\u2026",
       "text": "Another discovery in my neighborhood and I am wondering, how many places did this camper have ever been. \ud83d\ude0c",
