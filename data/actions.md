@@ -6,11 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (6)
+## Needs Reply (8)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **amaginings**:  ([link](https://www.threads.com/@amaginings/post/Dgsln_Gn48K))
+  - Photo: (photo pending description - will be described on a future run)
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DgskludAMxK))
   - Photo: Description: The image shows a ceiling installation composed of numerous translucent, leaf-like or petal-like panels suspended in a grid, illuminated from below with cool blue and green light. Photograph read: The panels are arranged in overlapping, irregular layers, creating a dense, textured canopy. Light passes through the translucent material, casting colored highlights and shadows. The image is uniformly illuminated, with no visible shadows or contrast gradients indicating depth or focal plane. Photo type: Abstract
+- **lucillepippetti**: Checking for life... ([link](https://www.threads.com/@lucillepippetti/post/DgslhEpIO02))
+  - _Replying to: It reads like a Rorschach test made of armor - that M shape…_
 - **bibliojo**: The red two seater with Louis Vuitton trunk in the back off on a road trip !! ([link](https://www.threads.com/@bibliojo/post/DgskD4dkQKA))
   - _Replying to: Hermes store at the airport_
 - **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
