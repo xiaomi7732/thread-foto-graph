@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (13)
+## Needs Reply (14)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgtfuhOkwds))
+  - Photo: (photo pending description - will be described on a future run)
 - **camaze**: Sitting area in museum cafe ([link](https://www.threads.com/@camaze/post/DgtbxyCDXoA))
   - _Replying to: Three red chairs, three white stools, and nobody sitting an…_
 - **elanel50**: I don’t actually know - taken in Shanghai ([link](https://www.threads.com/@elanel50/post/DgtbnDHCKd-))
