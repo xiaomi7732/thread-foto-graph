@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/DgvLOd7kX7t))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A shallow puddle on a concrete sidewalk reflects a clear sky and a tall building, with the surrounding pavement showing cracks and minor debris. Photograph read: The puddle occupies the foreground, with reflections sharply visible against a muted, flat background. Lighting is diffuse, casting soft shadows and avoiding harsh contrast. The image has a cool, desaturated color palette with no visible lens distortion or chromatic aberration. Photo type: Urban still life
 - **dawnofriverranch**:  ([link](https://www.threads.com/@dawnofriverranch/post/DgvLGdjlXK4))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows a cluster of small, orange-red tomatoes on a vine, covered in water droplets, with green stems and leaves in the background. Photograph read: The main subject is in focus with visible surface texture and droplets. Background foliage is softly blurred. Lighting appears natural and diffused, illuminating the tomatoes evenly without harsh shadows or overexposure. Photo type: Macro
 - **eelizjjjm**:  ([link](https://www.threads.com/@eelizjjjm/post/DgvKeRqoEss))
   - Photo: Description: A close-up shows a pink peony bud with water droplets, attached to a green stem, surrounded by wet, dark green leaves. The background is out of focus with blurred greenery. Photograph read: The image is a close-up with shallow depth of field, focusing on the bud. Lighting is even and diffused, illuminating the droplets and petal texture. The rendering is clear on the subject, with visible surface detail and water droplet reflections. Photo type: Macro
 - **shirley.anthony.165**:  ([link](https://www.threads.com/@shirley.anthony.165/post/DgvJ-lpEWbr))
