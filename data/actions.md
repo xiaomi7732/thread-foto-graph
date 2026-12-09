@@ -6,9 +6,14 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (32)
+## Needs Reply (36)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **shirley.anthony.165**:  ([link](https://www.threads.com/@shirley.anthony.165/post/DgvJ-lpEWbr))
+  - Photo: (photo pending description - will be described on a future run)
+- **weed_warrior66**:  ([link](https://www.threads.com/@weed_warrior66/post/DgvKKrLHCG4))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: (photo reply, no text)_
 - **photopattyrn**: My photo of a puddle! ([link](https://www.threads.com/@photopattyrn/post/DgvJOB_GKCz))
   - Photo: Description: A wet, circular manhole cover with a grid pattern is partially submerged in a shallow puddle, reflecting tree branches and sky. The cover has embossed text, including “VACUUM” and “VACUUM SYSTEMS,” with some green paint residue. The surrounding pavement is gravelly and wet. Photograph read: The image is a close-up, top-down view with even, diffuse lighting. Reflections in the water distort the manhole cover’s surface and surrounding environment. The water’s surface is relatively still, allowing clear reflections. The manhole cover’s embossed text is legible, though partially obscured by water and paint. Photo type: Documentary
 - **jcurtissvoss**:  ([link](https://www.threads.com/@jcurtissvoss/post/DgvI4aGmnD1))
@@ -19,8 +24,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph captures ripples spreading across a dark, reflective water surface, with bright specular highlights from a light source. The water’s surface is disturbed by multiple impact points, creating concentric patterns and scattered glints. Photograph read: The image features high-contrast rendering between bright reflections and deep shadows. The water’s surface is the primary subject, with ripples and light refractions dominating the frame. The composition is centered on the most intense reflection, with surrounding ripples diminishing in intensity. No visible camera shake or motion blur is present. Photo type: Abstract
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgvIWVpCMZW))
   - Photo: Description: A cluster of white, bulbous berries hangs from a branch, partially covered in frost or ice, with dried, water-dappled leaves nearby. The background is out of focus, showing blurred green and purple tones. Photograph read: The image has a shallow depth of field, with the berries and adjacent leaves in focus. Lighting is diffuse, casting soft shadows. The rendering preserves surface texture and moisture on the leaves, with no visible digital artifacts or noise. Photo type: Macro
+- **ulrike6417**: Ich bin von der Arbeit nachhause gefahren und musste kurz stehenbleiben. Also ein Foto vom Auto aus!🤭 ([link](https://www.threads.com/@ulrike6417/post/DgvKAZ2kQhQ))
+  - _Replying to: The drops on the glass are doing the framing here - and tha…_
 - **meservelee**: Moisture in the distance. ([link](https://www.threads.com/@meservelee/post/DgvCrf2mGOw))
   - _Replying to: (photo reply, no text)_
+- **kelli_resende**: No, the rain had already ended. ([link](https://www.threads.com/@kelli_resende/post/DgvJ7jyCE0Z))
+  - _Replying to: I think the white iris against all that hot pink is a perfe…_
 - **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
   - Photo: Description: A black-and-white photograph shows a large, gnarled tree with sprawling branches and leaves in the foreground, set against a grassy, slightly sloped background with dense undergrowth. Photograph read: The image is rendered in monochrome, with high contrast between dark tree trunks and bright, sunlit areas in the background. The tree’s structure dominates the frame, with branches extending diagonally and vertically. The foreground grass shows fine texture, while the background is softer and less defined. Photo type: Nature
 - **mari.d.zk**: I was waiting for someone and it caught my eye :) ([link](https://www.threads.com/@mari.d.zk/post/DgvI7lbCEP_))

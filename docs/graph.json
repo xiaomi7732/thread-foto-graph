@@ -13,8 +13,33 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 124,
+      "reply_count": 128,
       "replies": [
+        {
+          "username": "shirley.anthony.165",
+          "text": "",
+          "permalink": "https://www.threads.com/@shirley.anthony.165/post/DgvJ-lpEWbr",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": [
+            {
+              "username": "weed_warrior66",
+              "text": "",
+              "permalink": "https://www.threads.com/@weed_warrior66/post/DgvKKrLHCG4",
+              "photos": [
+                "(photo pending description - will be described on a future run)"
+              ],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
+        },
         {
           "username": "photopattyrn",
           "text": "My photo of a puddle!",
@@ -166,7 +191,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "ulrike6417",
+                  "text": "Ich bin von der Arbeit nachhause gefahren und musste kurz stehenbleiben. Also ein Foto vom Auto aus!\ud83e\udd2d",
+                  "permalink": "https://www.threads.com/@ulrike6417/post/DgvKAZ2kQhQ",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -428,7 +464,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "kelli_resende",
+                  "text": "No, the rain had already ended.",
+                  "permalink": "https://www.threads.com/@kelli_resende/post/DgvJ7jyCE0Z",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
