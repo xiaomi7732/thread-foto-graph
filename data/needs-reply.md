@@ -4,7 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (13)
+## Needs Reply (15)
+
+### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **jphbb**: Through the screen ([link](https://www.threads.com/@jphbb/post/Dgu2yHolU7D))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
@@ -16,6 +20,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: An outdoor amphitheater at night, with curved wooden seating ascending toward a large illuminated red rock face, flanked by dark trees under a deep blue sky. Photograph read: The image is taken from a low angle, emphasizing the sweeping curves of the seating. Warm artificial lighting illuminates the rock face and steps, while the sky remains dark. The foreground seating is in focus, with background elements softly blurred. Lighting creates contrast between illuminated surfaces and deep shadows. Photo type: Architectural
 - **special_ed04**: I cooked it and ate it. It was very good. ([link](https://www.threads.com/@special_ed04/post/Dgu0T_dmxoh))
   - _Replying to: Every spiral tucked inside a bigger one - geometry you can …_
+- **hereyesonphotojewels**: I was in a kinda raggedy neighborhood in Philly and tried to find beauty in the grunge. I like the juxtoposition of the regular pattern being disrupted by very irregular weathering. ([link](https://www.threads.com/@hereyesonphotojewels/post/Dgu2thqJbD0))
+  - _Replying to: That one ragged hole steals the whole show from the diamond…_
+- **mannistoniina**: The white colour of the normally grey or brown tree, lots of white spots also in many trees ([link](https://www.threads.com/@mannistoniina/post/Dgu26ruDf-C))
+  - _Replying to: The bark reads like a map of tiny ridges and valleys - all …_
 - **soirnouf_passmoilsel**: In fact it suprised me when I get my eye in a hole of the grid in the corner of the cabinet, in this small space, less than 100mm wide between wall lightly plastered and the grid. I was stuned by this feeling that this limited space contained an infinite universe. Whis is, in fact, a mathematical thruth, where infinite of dots are contained in a finite space… I love that !!! ([link](https://www.threads.com/@soirnouf_passmoilsel/post/Dgu0Iy8DeNb))
   - _Replying to: The grille and its shadow are doing the same pattern twice,…_
 - **winestains.ca**: “Mid-sentence” - that’s perfect! I felt like the building was speaking to me, especially that far wall. ([link](https://www.threads.com/@winestains.ca/post/Dgu11xrFgzx))
@@ -34,10 +42,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **portlandspudnic**: here's another pic, though not an artistic one. ([link](https://www.threads.com/@portlandspudnic/post/Dgsp-3hE1iZ))
   - Photo: Description: The photograph shows the interior of a modern, multi-level public space with wooden beams, glass partitions, and seating areas. People are scattered throughout, some seated, others walking or standing, with a table of bottled water in the foreground. Photograph read: The image is taken from a mid-level perspective, capturing the open-plan layout with visible ceiling structures and upper-level balconies. Lighting is even and diffuse, with overhead fixtures and skylights contributing to illumination. Rendering is clear, with no visible distortion or color aberration. Photo type: Architectural
   - _Replying to: A library with airport warmth and all that wood - lucky to …_
-
-### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
-- **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
-  - Photo: Description: A large bird, likely a sandhill crane, stands on a sidewalk in front of a store entrance, with its head tilted upward toward a sign advertising glazed donuts. The sign is visible through the glass door, and a trash can is positioned to the left. Photograph read: The image is captured with a relatively sharp focus on the bird and the sign, though the overall image has a slightly grainy texture. Lighting is even and appears to be natural daylight, with no obvious shadows or overexposed areas. The glass reflects the bird’s silhouette, but the reflection is not sharp or detailed. Photo type: Documentary
-    - Watch-outs: - The bird’s feathers show some softness in texture, with fine details not sharply resolved, particularly on the wings and neck. - The glass surface reflects the bird’s silhouette, which is slightly blurred and lacks definition, obscuring the bird’s posture in the reflection.
-  - Photo: Description: A large bird, likely a sandhill crane, stands beside a black trash bin on a sidewalk, with its head lowered toward the bin’s opening. Behind it, a storefront window displays a sign advertising glazed donuts for $1 each, with “2 for $1” text and images of donuts. Photograph read: The image is taken from a slightly low angle, with even, diffuse daylight illuminating the scene. The bird and trash bin are in focus, while the background signage and window reflections are slightly less sharp. The image has moderate contrast and no visible color distortion or chromatic aberration. Photo type: Street photography
 
