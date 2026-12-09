@@ -4,13 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (14)
+## Needs Reply (15)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgtfuhOkwds))
   - Photo: Description: The photograph captures the interior ceiling and support structure of a modern architectural space, featuring a repeating geometric pattern of recessed panels and curved pillars. Large glass windows are visible below, with illuminated letter signs “M” and “L” on vertical structures. Photograph read: The image is in black and white, with high contrast between light and shadow. The ceiling’s geometric pattern creates strong visual rhythm, and the lighting emphasizes the three-dimensional form of the ceiling panels and pillars. The composition is symmetrical around the central pillar, with the glass windows framing the lower portion of the image. Photo type: Architectural
 - **camaze**: Sitting area in museum cafe ([link](https://www.threads.com/@camaze/post/DgtbxyCDXoA))
   - _Replying to: Three red chairs, three white stools, and nobody sitting an…_
+- **marinacasalribeiro**: Not my garden, but my son's garden. It looks so fluffy. 😊 ([link](https://www.threads.com/@marinacasalribeiro/post/Dgtf-YgCNJa))
+  - _Replying to: That fuzzy cone in the middle of all those green fans looks…_
 - **elanel50**: I don’t actually know - taken in Shanghai ([link](https://www.threads.com/@elanel50/post/DgtbnDHCKd-))
   - _Replying to: A wall of red lanterns, every one the same and none of them…_
 - **bojonvelvet2.0**: Ha! I ALWAYS look‼️ I’m a Virgo. Couldn’t help but notice everything even if I tried.. 😆 ([link](https://www.threads.com/@bojonvelvet2.0/post/DgteHgUEZWS))
