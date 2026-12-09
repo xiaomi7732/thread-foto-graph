@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (58)
+## Needs Reply (59)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/Dgvw2MDEq28))
@@ -51,6 +51,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The whole frame is fizzing with light - every bubble holdin…_
 - **wj.fox**: Out walking in Philadelphia and checking out every puddle I saw for the right composition ([link](https://www.threads.com/@wj.fox/post/DgvrANJEWRz))
   - _Replying to: The tower upside down in the puddle, clouds and all - the p…_
+- **shirley.anthony.165**: Thank you so much. To be totally honest I just pointed my cellphone at it and pushed the button 🙃 😃 ([link](https://www.threads.com/@shirley.anthony.165/post/DgvxmotEQR5))
+  - _Replying to: White petals, yellow center, and drops on every one of them…_
 - **atabor66**: Thank you! 😊 It was a street light. ([link](https://www.threads.com/@atabor66/post/DgvlyhhpR49))
   - _Replying to: Just light and ripples on black water - nothing else needed…_
 - **demidova_nadezda**: It was a warming day, and it's already been three weeks of winter. ([link](https://www.threads.com/@demidova_nadezda/post/Dgvl7S_COTL))

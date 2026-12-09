@@ -13,7 +13,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 247,
+      "reply_count": 248,
       "replies": [
         {
           "username": "michelpbeaudry",
@@ -1005,7 +1005,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "shirley.anthony.165",
+                  "text": "Thank you so much. To be totally honest I just pointed my cellphone at it and pushed the button \ud83d\ude43 \ud83d\ude03",
+                  "permalink": "https://www.threads.com/@shirley.anthony.165/post/DgvxmotEQR5",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "weed_warrior66",
