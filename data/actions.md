@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (50)
+## Needs Reply (52)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **johnnycerveza64**:  ([link](https://www.threads.com/@johnnycerveza64/post/DgvPvMKGIg4))
+  - Photo: (photo pending description - will be described on a future run)
+- **smilingjeannie**: The grey building stones made even more so after a rain while The Witchery sign springs back to life. Edinburgh. ([link](https://www.threads.com/@smilingjeannie/post/DgvPslIkh66))
+  - Photo: (photo pending description - will be described on a future run)
 - **madremyers**:  ([link](https://www.threads.com/@madremyers/post/DgvN4BOEn1w))
   - Photo: Description: The image shows raindrops impacting a wet, textured pavement, creating concentric ripples that overlap and fade with each impact. Photograph read: The composition is a close-up, flat perspective with no discernible depth or framing. Lighting is diffuse and even, with no strong highlights or shadows. The rendering is monochromatic, with muted tones and visible surface texture of the pavement. Photo type: Abstract
 - **debbiedunlap79**:  ([link](https://www.threads.com/@debbiedunlap79/post/DgvNTkSlX2i))
