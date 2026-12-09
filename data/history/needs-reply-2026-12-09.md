@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (27)
+## Needs Reply (31)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **snowdonman66**:  ([link](https://www.threads.com/@snowdonman66/post/Dgu8-x8CEpH))
+  - Photo: (photo pending description - will be described on a future run)
+- **jh1962bike**: The City in the rain. ([link](https://www.threads.com/@jh1962bike/post/Dgu84n2CNUh))
+  - Photo: (photo pending description - will be described on a future run)
 - **kimspettel**: Turkey trot ([link](https://www.threads.com/@kimspettel/post/Dgu8hgQEdzp))
   - Photo: Description: A runner wearing a black rain jacket and a beige cap with a “Life is good” logo walks on a wet, cobblestone street during rain. Other participants and spectators are visible in the background, with autumn trees and a “Wrong Way” sign in view. Photograph read: The image has a shallow depth of field, with the runner in focus and background elements blurred. Lighting is diffuse and overcast, with reflections on wet pavement. The runner’s bib number (2209) is legible, and the scene is rendered with natural, non-stylized detail. Photo type: Documentary
 - **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/Dgu8f9Fm9pj))
@@ -31,12 +35,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A nighttime scene at a theme park with wet pavement reflecting colorful lights, including green-lit palm trees and red neon signage. In the background, a castle and other illuminated structures are visible, with crowds of people walking or standing. Photograph read: The image captures a wide-angle view with artificial lighting from street lamps and decorative fixtures. Reflections on the wet ground create a glossy surface, enhancing color saturation. The composition is balanced, with foreground elements leading the eye toward the background structures. Lighting is consistent with nighttime illumination, and no visible motion blur or focus issues are apparent. Photo type: Night photography
 - **p.a.tovo**:  ([link](https://www.threads.com/@p.a.tovo/post/Dgu6vi2jeIM))
   - Photo: Description: A close-up shows clusters of red berries on dark branches, with some leaves and water droplets visible, set against a blurred green background of trees and grass. Photograph read: The foreground is in focus with visible texture on berries and droplets, while the background is softly out of focus. Lighting is diffuse, with no harsh shadows or highlights. Color saturation is moderate, and the image has a natural, slightly grainy appearance. Photo type: Natural
+- **charhedman**: Yes! Except yesterday it was a blue umbrella and it worked pretty good too 😉 ([link](https://www.threads.com/@charhedman/post/Dgu9C-bGTm9))
+  - _Replying to: Red umbrella is always perfect 😌😉_
 - **hannele.heikkinen**: They lasted till the next day. My mothers window, I asked about the drops next day and they were gone. ([link](https://www.threads.com/@hannele.heikkinen/post/Dgu7wdBgNpv))
   - _Replying to: I think going black and white was a good call - the drops t…_
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
   - _Replying to: @nilesite The middle slide of the Pattern Tuesday favorites…_
+- **jeffrwells**: This just happened and I loved the look. ([link](https://www.threads.com/@jeffrwells/post/Dgu87UQHy_N))
+  - _Replying to: @jeffrwells Yours closes the Pattern Tuesday favorites - a …_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **jolenes_perspective**: @wicked_garden_media this is a good one to follow :) ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1eVhDJrY))

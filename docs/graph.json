@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18190455463419962",
-      "label": "photograph, visible, photo, type",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -13,8 +13,32 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 34,
+      "reply_count": 37,
       "replies": [
+        {
+          "username": "snowdonman66",
+          "text": "",
+          "permalink": "https://www.threads.com/@snowdonman66/post/Dgu8-x8CEpH",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "jh1962bike",
+          "text": "The City in the rain.",
+          "permalink": "https://www.threads.com/@jh1962bike/post/Dgu84n2CNUh",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "kimspettel",
           "text": "Turkey trot",
@@ -183,7 +207,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "charhedman",
+                          "text": "Yes! Except yesterday it was a blue umbrella and it worked pretty good too \ud83d\ude09",
+                          "permalink": "https://www.threads.com/@charhedman/post/Dgu9C-bGTm9",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -434,7 +469,7 @@
     },
     {
       "id": "18110458286640849",
-      "label": "photograph, visible, photo, type",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
@@ -446,7 +481,7 @@
         "Description: The photograph shows a circular, multi-level architectural atrium with repeating curved structural elements and a glass ceiling, viewed from a high vantage point looking down through concentric rings. People are visible at the lower level, and a circular sign with \u201cAIA26\u201d is centered in the far distance. Photograph read: The image is composed with strong radial symmetry, using the circular framing to create a leading line toward the center. Lighting is diffuse and even, with no harsh shadows or overexposed areas. The rendering is sharp throughout the visible architecture, with clear definition of structural lines and textures. Photo type: Architectural",
         "Description: The photograph shows a long, brightly lit corridor with a wall of illuminated hexagonal cutouts, and several silhouetted figures walking along a reflective floor. Photograph read: The composition is linear, with the hexagonal wall extending into the distance. Lighting is strong from behind the wall, casting shadows of the figures and creating reflections on the floor. The image has a shallow depth of field, with the foreground figures in sharper focus than the background. Photo type: Architectural"
       ],
-      "reply_count": 8,
+      "reply_count": 9,
       "replies": [
         {
           "username": "pattykl",
@@ -528,13 +563,24 @@
           "needs_response": false,
           "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "jeffrwells",
+              "text": "This just happened and I loved the look.",
+              "permalink": "https://www.threads.com/@jeffrwells/post/Dgu87UQHy_N",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
         }
       ]
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, visible, photo, type",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -542,7 +588,7 @@
       "photos": [
         "Description: A multi-colored chime instrument with cylindrical tubes of orange, red, yellow, blue, and teal is mounted on a central pole, set against a blurred outdoor background featuring grass, trees, and concrete steps. Photograph read: The image has a shallow depth of field, with the chime instrument in focus and the background significantly blurred. Lighting is diffuse and even, suggesting an overcast day. The rendering is clear on the instrument\u2019s surfaces, but background elements are indistinct. Photo type: Outdoor object photography"
       ],
-      "reply_count": 360,
+      "reply_count": 361,
       "replies": [
         {
           "username": "jolenes_perspective",
@@ -1805,7 +1851,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "jeffrwells",
+                  "text": "Phoenix Airport",
+                  "permalink": "https://www.threads.com/@jeffrwells/post/Dgu8-Kyn7Y3",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
