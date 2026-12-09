@@ -13,8 +13,20 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 93,
+      "reply_count": 95,
       "replies": [
+        {
+          "username": "suzannecheavens",
+          "text": "",
+          "permalink": "https://www.threads.com/@suzannecheavens/post/DgvEUYco-4j",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "ulrike6417",
           "text": "",
@@ -986,7 +998,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "dianelynnturnbull",
+                  "text": "Oregon rain or Oregon dew drops. Choose one! Or both! Pretty sure this was rain. Maybe?",
+                  "permalink": "https://www.threads.com/@dianelynnturnbull/post/DgvEo78Ed1x",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

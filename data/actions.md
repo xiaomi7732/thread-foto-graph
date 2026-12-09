@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (36)
+## Needs Reply (38)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **suzannecheavens**:  ([link](https://www.threads.com/@suzannecheavens/post/DgvEUYco-4j))
+  - Photo: (photo pending description - will be described on a future run)
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgvCsq9ADpJ))
   - Photo: Description: A rain-splattered window frames a wet street scene with a solitary tree bearing reddish-brown leaves, set against a muted, overcast sky and distant hills. Photograph read: The image is viewed through a wet surface, with droplets obscuring the view. Lighting is flat and diffuse, with no strong directional light. The rendering is uniform in tone, with no visible contrast or sharpness beyond the droplet patterns. Photo type: Documentary
     - Watch-outs: - The entire image is obscured by water droplets on the viewing surface, limiting clarity of all subjects. - The tree and background are indistinct due to the wet surface and low contrast, with no discernible texture or detail beyond the droplets.
@@ -49,6 +51,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A quarter of my pictures are from the car…I totally underst…_
 - **charhedman**: Yes! Except yesterday it was a blue umbrella and it worked pretty good too 😉 ([link](https://www.threads.com/@charhedman/post/Dgu9C-bGTm9))
   - _Replying to: Red umbrella is always perfect 😌😉_
+- **dianelynnturnbull**: Oregon rain or Oregon dew drops. Choose one! Or both! Pretty sure this was rain. Maybe? ([link](https://www.threads.com/@dianelynnturnbull/post/DgvEo78Ed1x))
+  - _Replying to: Every bead sitting right on the edge of a leaf - and that o…_
 - **jphbb**: I couldn’t say. I just know that since I have been taking photos, I have trained my eyes to see differently. ([link](https://www.threads.com/@jphbb/post/DgvB-2cDvXP))
   - _Replying to: Gold light, smeared rain, dark trees - this one feels like …_
 
