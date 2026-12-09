@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgtzesljULm))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A river flows between steep, light-colored cliffs covered with dense green foliage. The cliffs rise vertically on the left, with the river’s surface reflecting muted light. Photograph read: The image is taken from a low angle on the riverbank, with the cliffs dominating the left side and trees lining the right. Lighting is diffuse and even, suggesting an overcast sky. The water surface shows gentle ripples. The cliffs exhibit visible stratification and erosion patterns. The image lacks sharpness, with soft edges and low contrast. Photo type: Natural landscape
 - **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/Dgtq4zDDJok))
   - Photo: Description: The photograph shows the ornate, multi-story facade of a brownstone-style building with arched windows and decorative cornices, featuring an American flag and a white flag with partial text. A “usbank” sign is visible at ground level. Photograph read: The image is taken at a low angle, emphasizing verticality and architectural detail. Lighting is directional, casting shadows across the facade, with sunlight illuminating parts of the brickwork and window frames. The rendering is clear, with visible texture and detail in the masonry and window trims. Photo type: Architectural
 - **jpkittycat**:  ([link](https://www.threads.com/@jpkittycat/post/DgtqWjlE3Am))
