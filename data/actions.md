@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (26)
+## Needs Reply (27)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
@@ -57,6 +57,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Every brick slightly out of step, and the whole wall still …_
 - **derekrichards4229**: Definitely the stairs. It took me ages to figure out how to shoot the car. Keeping the layers separated while still keeping the overall shape. ([link](https://www.threads.com/@derekrichards4229/post/DgtAQZ7BZc0))
   - _Replying to: Two patterns in one post - the stairs marching up between w…_
+- **arrowood**: Honestly, that dude would not leave, kept pacing back and forth in and almost out of frame while having some deep conversation on his phone. I had little choice but to make him part of the photo. My original intent was an empty shot, but I now do agree it makes the whole shot. ([link](https://www.threads.com/@arrowood/post/DgudVTqEa76))
+  - _Replying to: That lone figure at the far end is the whole payoff - the s…_
 - **nimaalaa1**: Absolutely. Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgtApQtCJfX))
   - _Replying to: Greenwich gold and blue - a ceiling worth the trip alone._
 - **ben.bennion**: Years ago I collected unusual shaped carafes and filled them with coffee beans . Had five on display and I thought it looked cool . Never took a photo , didn’t think I would ever need one . Pity 😂 ([link](https://www.threads.com/@ben.bennion/post/DgsV83gCJ08))
