@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **hannele.heikkinen**: Raindrops on a windowpane ([link](https://www.threads.com/@hannele.heikkinen/post/Dgu5dGCgN4N))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a close-up of a textured surface with numerous small, reflective droplets scattered across it, with one larger droplet centrally located. Photograph read: The composition is dominated by a repeating, grid-like texture beneath the droplets. Lighting creates specular highlights on the droplets and subtle shadows, suggesting a direct light source. The rendering is monochromatic, with high contrast between the bright reflections and darker recesses. Photo type: Abstract
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
