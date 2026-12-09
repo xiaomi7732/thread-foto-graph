@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (16)
+## Needs Reply (17)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **orysialove**: Challenging jigsaw puzzle I've completed a couple of times ([link](https://www.threads.com/@orysialove/post/DguEf_SDZ08))
@@ -20,6 +20,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **sinikkaromo**: The image shows a scale model of nuclear fuel assemblies inside a reactor core. ([link](https://www.threads.com/@sinikkaromo/post/DguBhYQDbr3))
   - _Replying to: All those silver tubes hanging like a metal rain, and the d…_
+- **dwordops**: Crossed it several times,It’s one of the bridges connecting Porto and Gaia. ([link](https://www.threads.com/@dwordops/post/DguIhtGmG_n))
+  - _Replying to: Steel crossing steel until the sky is just a triangle at th…_
 - **mcdonald6162**: Walked it often. Haven’t done for a while now. There are two sections that go over the water. ([link](https://www.threads.com/@mcdonald6162/post/DgteCU_iP7R))
   - _Replying to: The colored panels bend around the water like a ribbon some…_
 - **debbiedunlap79**: They really did...thank you, I was pretty happy with it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtbzihFV_y))
