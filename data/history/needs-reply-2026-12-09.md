@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (17)
+## Needs Reply (20)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **soirnouf_passmoilsel**: Shall we never get confused between our « austere patterns » and our « Pater noster » …Title : " «All in H.A.L is just another grid in the wall » Nimes Rue de Condé 20261113 (Picture of a shadow of a metalic grid on a public shelter or kind of cabinet) ([link](https://www.threads.com/@soirnouf_passmoilsel/post/DguMTCgjVKt))
+  - Photo: (photo pending description - will be described on a future run)
+- **jordshc**:  ([link](https://www.threads.com/@jordshc/post/DguMFS0jRTB))
+  - Photo: (photo pending description - will be described on a future run)
 - **orysialove**: Challenging jigsaw puzzle I've completed a couple of times ([link](https://www.threads.com/@orysialove/post/DguEf_SDZ08))
   - Photo: Description: The photograph shows a completed jigsaw puzzle with a uniform light-colored background and a central circular logo for Mensa. The logo contains text and a stylized emblem. The puzzle pieces are interlocked, forming a flat, textured surface. Photograph read: The image is evenly lit with no visible shadows or highlights. The composition is centered, with the logo occupying the middle of the frame. The rendering is flat, with no visible depth or texture beyond the puzzle’s interlocking edges. Photo type: Document
 - **orysialove**:  ([link](https://www.threads.com/@orysialove/post/DguD7DCDbpN))
@@ -18,6 +22,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **jpkittycat**: 街邊創作 ([link](https://www.threads.com/@jpkittycat/post/Dgt_oNZE_SH))
   - Photo: Description: A vibrant, painted mural depicting stylized, swirling organic forms with large eyes and decorative patterns adorns a green wall. Above the mural, a row of bronze-colored metal sculptures resembling industrial or mechanical parts is mounted on the wall’s top edge. In the background, a white industrial building and parked vehicles are visible. Photograph read: The image is taken at eye level, with even, diffused daylight illuminating the scene. The mural’s colors are saturated and distinct, while the metal sculptures show reflective surfaces. The composition is horizontal, with the mural dominating the foreground and the background elements providing context. Depth of field is moderate, keeping both the mural and background reasonably in focus. Photo type: Street art
   - _Replying to: (photo reply, no text)_
+- **tiv34**: Remains at Herculaneum ! ([link](https://www.threads.com/@tiv34/post/DguL5rZiKz6))
+  - _Replying to: It tried, and I think it worked - that diamond bite in the …_
 - **sinikkaromo**: The image shows a scale model of nuclear fuel assemblies inside a reactor core. ([link](https://www.threads.com/@sinikkaromo/post/DguBhYQDbr3))
   - _Replying to: All those silver tubes hanging like a metal rain, and the d…_
 - **dwordops**: Crossed it several times,It’s one of the bridges connecting Porto and Gaia. ([link](https://www.threads.com/@dwordops/post/DguIhtGmG_n))
