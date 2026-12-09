@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **p.a.tovo**:  ([link](https://www.threads.com/@p.a.tovo/post/Dgu6vi2jeIM))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows clusters of red berries on dark branches, with some leaves and water droplets visible, set against a blurred green background of trees and grass. Photograph read: The foreground is in focus with visible texture on berries and droplets, while the background is softly out of focus. Lighting is diffuse, with no harsh shadows or highlights. Color saturation is moderate, and the image has a natural, slightly grainy appearance. Photo type: Natural
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
