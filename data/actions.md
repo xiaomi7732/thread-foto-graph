@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **suzannecheavens**:  ([link](https://www.threads.com/@suzannecheavens/post/DgvEUYco-4j))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A male mallard duck is swimming in shallow, murky water, with its head turned slightly to the left. Its bright yellow bill and iridescent green head are visible, along with its orange feet partially submerged. Photograph read: The image has moderate resolution with visible surface water ripples. Lighting is diffuse, casting soft reflections on the water. The duck’s body and head are in focus, but the water’s surface texture and background are indistinct. Photo type: Natural
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgvCsq9ADpJ))
   - Photo: Description: A rain-splattered window frames a wet street scene with a solitary tree bearing reddish-brown leaves, set against a muted, overcast sky and distant hills. Photograph read: The image is viewed through a wet surface, with droplets obscuring the view. Lighting is flat and diffuse, with no strong directional light. The rendering is uniform in tone, with no visible contrast or sharpness beyond the droplet patterns. Photo type: Documentary
     - Watch-outs: - The entire image is obscured by water droplets on the viewing surface, limiting clarity of all subjects. - The tree and background are indistinct due to the wet surface and low contrast, with no discernible texture or detail beyond the droplets.
