@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (15)
+## Needs Reply (16)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **orysialove**: Challenging jigsaw puzzle I've completed a couple of times ([link](https://www.threads.com/@orysialove/post/DguEf_SDZ08))
@@ -24,6 +24,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The colored panels bend around the water like a ribbon some…_
 - **debbiedunlap79**: They really did...thank you, I was pretty happy with it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtbzihFV_y))
   - _Replying to: The pine needles did the decorating - a perfect park-tree f…_
+- **photog84**: I noticed the honeycomb first!!📷 ([link](https://www.threads.com/@photog84/post/DguFfuKF7ZR))
+  - _Replying to: Hexagons catching each other in the mirrors, and little peo…_
 - **julie.cameranz**: The reflection changes with the light. The tide doesn't have much effect because the area is quite a way down the wharf where the water is deeper. ([link](https://www.threads.com/@julie.cameranz/post/DguBIVFlps8))
   - _Replying to: The railings turned to ribbons on the water, wobbling with …_
 - **meijering.jan**: Goodmorning, this is an exterior wall I walk by regulary on my way te work. It belongs to a cinema in the centre of Leeuwarden. The continious pattern caught my attention. ([link](https://www.threads.com/@meijering.jan/post/DguBjI7iKl5))
