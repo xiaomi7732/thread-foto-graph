@@ -12,9 +12,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **lbatti**:  ([link](https://www.threads.com/@lbatti/post/Dguuherke0Z))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows an interior space entirely covered in colorful, overlapping circular decals on walls, ceiling, and floor, with a central sculptural object also covered in similar decals. Photograph read: The composition is a high-angle view of a room with uniform, saturated color application across all surfaces. Lighting is even and diffuse, illuminating the scene without harsh shadows or contrast extremes. Rendering is flat and consistent, with no visible lens distortion or chromatic aberration. Photo type: Abstract
 - **philiptuminelli**: Post no bills ([link](https://www.threads.com/@philiptuminelli/post/DguuClgkZ1S))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of a weathered wooden surface, densely covered with numerous bent metal staples or similar fasteners, some with rust or discoloration. Photograph read: The image is a vertical close-up with even, diffuse lighting. The surface texture of the wood and the irregular shapes of the metal objects are visible. There is no apparent motion blur, focus issue, or distortion. The composition fills the frame with the subject, and the background is indistinct but suggests an outdoor setting. Photo type: Documentary
 - **special_ed04**:  ([link](https://www.threads.com/@special_ed04/post/Dguo6HVm4-A))
   - Photo: Description: A close-up of a Romanesco broccoli, characterized by its fractal, spiraling green florets, with a few attached leaves visible at the top. The background is a blurred wooden surface. Photograph read: The image is a close-up with even, direct lighting that highlights the texture and color of the vegetable. The focus is sharp on the main subject, with no visible motion blur or depth-of-field issues. The background is out of focus, creating a shallow depth of field. Photo type: Macro
 - **woolcarder22**:  ([link](https://www.threads.com/@woolcarder22/post/DguiRsYFSGD))
