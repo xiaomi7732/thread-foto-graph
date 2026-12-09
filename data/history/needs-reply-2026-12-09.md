@@ -94,8 +94,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **mannistoniina**: The white colour of the normally grey or brown tree, lots of white spots also in many trees ([link](https://www.threads.com/@mannistoniina/post/Dgu26ruDf-C))
   - _Replying to: The bark reads like a map of tiny ridges and valleys - all …_
 - **judyfairytale_**:  ([link](https://www.threads.com/@judyfairytale_/post/DgvsPjNkfBg))
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A brightly colored garden shed with rainbow-painted trim and steps stands on grass, surrounded by decorative garden items and another shed to the left. The scene is outdoors under daylight, with trees and foliage in the background. Photograph read: The image is taken in bright daylight with clear visibility of the shed’s features and surrounding objects. The composition is straightforward, with the shed as the central subject. Rendering is sharp enough to discern details like window reflections, painted frames, and garden decorations. Photo type: Documentary
+  - Photo: Description: The image shows a vertical orange-painted surface with glittery texture next to a light green wooden panel, with a hanging wind chime partially visible on the left against a blue sky and blurred green foliage. Photograph read: The composition is a close-up vertical frame with the orange surface dominating the center-right. Lighting is bright daylight, casting clear highlights on the glitter and surface texture. Rendering is sharp on the painted surfaces, with the background blurred due to shallow depth of field. Photo type: Close-up
   - _Replying to: The steps to my shed._
 - **judyfairytale_**: You should see the rest of the shed. I added holographic glitter to the paint. ([link](https://www.threads.com/@judyfairytale_/post/Dgvr0_VEWpa))
   - _Replying to: Pink, orange, blue - your shed steps are dressed louder tha…_
