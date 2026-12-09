@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (40)
+## Needs Reply (42)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **mdalida378**:  ([link](https://www.threads.com/@mdalida378/post/DgvIHEem8Mm))
+  - Photo: (photo pending description - will be described on a future run)
+- **steve.cozort**: Fountains and Rome Piazza Navona ([link](https://www.threads.com/@steve.cozort/post/DgvH2wdHcWi))
+  - Photo: (photo pending description - will be described on a future run)
 - **suzannecheavens**:  ([link](https://www.threads.com/@suzannecheavens/post/DgvEUYco-4j))
   - Photo: Description: A male mallard duck is swimming in shallow, murky water, with its head turned slightly to the left. Its bright yellow bill and iridescent green head are visible, along with its orange feet partially submerged. Photograph read: The image has moderate resolution with visible surface water ripples. Lighting is diffuse, casting soft reflections on the water. The duck’s body and head are in focus, but the water’s surface texture and background are indistinct. Photo type: Natural
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgvCsq9ADpJ))
