@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (22)
+## Needs Reply (23)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **winestains.ca**:  ([link](https://www.threads.com/@winestains.ca/post/DgtltKvlhqd))
+  - Photo: (photo pending description - will be described on a future run)
 - **cheryla.krausnee**: A prism reflected on a wood grain paneling ([link](https://www.threads.com/@cheryla.krausnee/post/DgtlJ_yFjAy))
   - Photo: Description: The image displays a vertical gradient of rainbow colors across a textured surface, likely painted or coated wood, with visible grain and minor imperfections. Photograph read: The colors transition smoothly from purple at the top through blue, green, yellow, and red to orange at the bottom. The surface texture is consistent throughout, with subtle vertical striations and small marks. Lighting is even and diffuse, with no shadows or highlights indicating a specific light source. Photo type: Abstract
 - **nilesite**:  ([link](https://www.threads.com/@nilesite/post/DgtkPN8DIXo))
