@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (56)
+## Needs Reply (57)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
@@ -60,6 +60,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
   - Photo: Description: A black-and-white photograph shows a large, gnarled tree with sprawling branches and leaves in the foreground, set against a grassy, slightly sloped background with dense undergrowth. Photograph read: The image is rendered in monochrome, with high contrast between dark tree trunks and bright, sunlit areas in the background. The tree’s structure dominates the frame, with branches extending diagonally and vertically. The foreground grass shows fine texture, while the background is softer and less defined. Photo type: Nature
+- **auerbach_photos**: I love how you always spend time to observe and comment . Thank you! ([link](https://www.threads.com/@auerbach_photos/post/Dgvu-3Ao3JG))
+  - _Replying to: The red light on the wet pavement does the whole scene - a …_
 - **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
   - _Replying to: (photo reply, no text)_
 - **charhedman**: Thank you, Simona! From the car 🚗 ([link](https://www.threads.com/@charhedman/post/Dgu-ROIGdm2))
