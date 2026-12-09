@@ -14,7 +14,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **bojonvelvet2.0**: Ha! I ALWAYS look‼️ I’m a Virgo. Couldn’t help but notice everything even if I tried.. 😆 ([link](https://www.threads.com/@bojonvelvet2.0/post/DgteHgUEZWS))
   - _Replying to: Some afternoons are made for looking - glad this one gave y…_
 - **mcdonald6162**: Shot this on there with my stepdaughter, playing with steel wool ([link](https://www.threads.com/@mcdonald6162/post/DgteJyUiJqA))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A long-exposure photograph captures swirling golden light trails forming concentric circles on a wooden walkway beside a body of water at night. Distant city lights and reflections are visible across the water and in the background. Photograph read: The image features a central abstract light pattern created by a moving light source, with a dark wooden walkway and water in the foreground. Background elements include distant lights, trees, and a faint bridge or structure. The light trails are bright and dominate the frame, with some motion blur and slight softness in the surrounding scene. Photo type: Light painting
   - _Replying to: The colored panels bend around the water like a ribbon some…_
 - **mcdonald6162**: Walked it often. Haven’t done for a while now. There are two sections that go over the water. ([link](https://www.threads.com/@mcdonald6162/post/DgteCU_iP7R))
   - _Replying to: The colored panels bend around the water like a ribbon some…_
