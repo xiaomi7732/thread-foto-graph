@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (35)
+## Needs Reply (37)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **artiekay2**:  ([link](https://www.threads.com/@artiekay2/post/DgvBRIlEb0z))
+  - Photo: (photo pending description - will be described on a future run)
 - **ljwilson52**:  ([link](https://www.threads.com/@ljwilson52/post/DgvAlMdHaLs))
   - Photo: Description: A close-up photograph shows a green leaf surface with multiple water droplets, including a large, reflective droplet that captures a distorted view of the leaf’s texture. The leaf’s surface exhibits fine, uniform texture. Photograph read: The image is a macro shot with shallow depth of field, keeping the central droplets and leaf surface in focus while the background is softly blurred. Lighting is even and diffused, illuminating the droplets’ translucency and surface texture without harsh shadows or overexposure. Photo type: Macro
 - **kelli_resende**:  ([link](https://www.threads.com/@kelli_resende/post/DgvAWsBCIT7))
@@ -31,6 +33,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A close-up shows a single water droplet clinging to the end of a rough, brown, textured branch. The background is out of focus with indistinct green and muted tones. Photograph read: The droplet is in sharp focus, reflecting light and surroundings. The branch surface is detailed with visible texture and moisture. Background blur is pronounced, isolating the subject. Lighting appears diffuse, with no harsh shadows or highlights. Photo type: Macro
 - **snowdonman66**: I took it whilst on a workshop type shoot it was about 9 in morning so low light anyway I just liked the droplets ([link](https://www.threads.com/@snowdonman66/post/Dgu-3-JCFE_))
   - _Replying to: Sunlight on wet leaves, and every drop lit from inside. How…_
+- **kimspettel**: Luckily my layers and exertion kept me warm anyway. And my cap kept my glasses dry. Finish line photo! ([link](https://www.threads.com/@kimspettel/post/DgvA3ZFkX-L))
+  - _Replying to: Bib 2209, a Wrong Way sign, and a whole street turned to gl…_
 - **medium.gords7**: Probably several minutes. We were on our way home from Indiana. ([link](https://www.threads.com/@medium.gords7/post/DgvAZJJGwP6))
   - _Replying to: How long did you wait for the drops to line up like that? T…_
 - **floresgeo_t**: Yes,those were rain drops. ☔️✨ ([link](https://www.threads.com/@floresgeo_t/post/DgvASdvH5av))
