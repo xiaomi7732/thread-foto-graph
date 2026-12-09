@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (21)
+## Needs Reply (22)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **judyfairytale_**: The steps to my shed. ([link](https://www.threads.com/@judyfairytale_/post/DguTtMvjAI5))
+  - Photo: (photo pending description - will be described on a future run)
 - **soirnouf_passmoilsel**: Shall we never get confused between our « austere patterns » and our « Pater noster » …Title : " «All in H.A.L is just another grid in the wall » Nimes Rue de Condé 20261113 (Picture of a shadow of a metalic grid on a public shelter or kind of cabinet) ([link](https://www.threads.com/@soirnouf_passmoilsel/post/DguMTCgjVKt))
   - Photo: Description: The photograph shows a high-contrast black-and-white composition featuring a patterned grille casting shadows onto a textured wall to the left, with the grille itself visible on the right. Photograph read: The image is divided vertically, with the left side displaying sharp, elongated shadows from a grid-like structure onto a rough surface, and the right side showing the physical grille with repeating rectangular cutouts. Lighting is directional, creating strong contrast between light and shadow. The rendering is monochrome, with no visible color information. Photo type: Abstract
     - Watch-outs: Left side: shadows are cast onto a textured wall, but the texture is not clearly defined due to the high contrast and lack of mid-tones. Right side: the grille’s cutouts are visible but appear slightly out of focus or have soft edges, reducing sharpness of the geometric pattern.
