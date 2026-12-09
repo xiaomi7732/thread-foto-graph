@@ -2,17 +2,17 @@
   "nodes": [
     {
       "id": "18110458286640849",
-      "label": "tuesday, pattern, favorites, did",
+      "label": "photograph, visible, image, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
       "permalink": "https://www.threads.com/@saars.foto/post/DguEibclZT2",
       "photos": [
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)"
+        "Description: A narrow corridor with a staircase leading upward, flanked by walls painted with bold, angled stripes of multiple colors, and a dark ceiling with recessed lighting. Photograph read: The composition is a straight-on perspective down the corridor, with the staircase centered. Lighting is even and artificial, illuminating the walls and steps without harsh shadows. The image is sharp, with clear definition of stripes and edges. Photo type: Architectural",
+        "Description: A long-exposure photograph shows swirling golden light trails forming a spiral pattern over a wooden walkway beside a body of water at night, with distant city lights and reflections visible. Photograph read: The image features concentric light trails created by a moving light source, superimposed over a dark wooden walkway and water surface. Background elements include distant illuminated buildings and trees, with reflections on the water. The trails are bright and well-defined against the darker surroundings. Photo type: Light painting",
+        "Description: The photograph shows a street viewed from beneath an elevated railway structure, with strong geometric shadows cast by the metal framework onto the asphalt. A blue bus is parked on the left, and pedestrians are visible in the distance. Photograph read: The composition is linear, with the shadows creating a repeating pattern across the road. Lighting is bright and directional, casting sharp, high-contrast shadows. The rendering is clear, with visible textures of the pavement and structural elements. Photo type: Urban documentary",
+        "Description: The photograph shows a circular, multi-level architectural atrium with repeating curved structural elements and a glass ceiling, viewed from a high vantage point looking down through concentric rings. People are visible at the lower level, and a circular sign with \u201cAIA26\u201d is centered in the far distance. Photograph read: The image is composed with strong radial symmetry, using the circular framing to create a leading line toward the center. Lighting is diffuse and even, with no harsh shadows or overexposed areas. The rendering is sharp throughout the visible architecture, with clear definition of structural lines and textures. Photo type: Architectural",
+        "Description: The photograph shows a long, brightly lit corridor with a wall of illuminated hexagonal cutouts, and several silhouetted figures walking along a reflective floor. Photograph read: The composition is linear, with the hexagonal wall extending into the distance. Lighting is strong from behind the wall, casting shadows of the figures and creating reflections on the floor. The image has a shallow depth of field, with the foreground figures in sharper focus than the background. Photo type: Architectural"
       ],
       "reply_count": 7,
       "replies": [
@@ -91,8 +91,8 @@
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, image, visible, read",
-      "group": 1,
+      "label": "photograph, visible, image, read",
+      "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
       "permalink": "https://www.threads.com/@saars.foto/post/DgsRd6vESLv",
@@ -106,7 +106,7 @@
           "text": "Challenging jigsaw puzzle I've completed a couple of times",
           "permalink": "https://www.threads.com/@orysialove/post/DguEf_SDZ08",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows a completed jigsaw puzzle with a uniform light-colored background and a central circular logo for Mensa. The logo contains text and a stylized emblem. The puzzle pieces are interlocked, forming a flat, textured surface. Photograph read: The image is evenly lit with no visible shadows or highlights. The composition is centered, with the logo occupying the middle of the frame. The rendering is flat, with no visible depth or texture beyond the puzzle\u2019s interlocking edges. Photo type: Document"
           ],
           "needs_response": true,
           "action": "reply",
@@ -118,7 +118,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@orysialove/post/DguD7DCDbpN",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A round fruit tart with sliced apples arranged in a radial pattern sits in a white ceramic dish on a metal cooling rack, placed on a speckled countertop. Background elements include a plastic container and a black cord. Photograph read: The image is taken from a slightly elevated angle, with natural light illuminating the scene from the left. The tart\u2019s surface is glossy, and the metal rack shows clear grid lines. The countertop has a mottled texture. No visible lens distortion or chromatic aberration is present. Photo type: Candid kitchen snapshot"
           ],
           "needs_response": true,
           "action": "reply",
@@ -130,7 +130,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@wilfriedschagl/post/DguDVdxmCdn",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image shows a close-up of a tiled surface composed of numerous square tiles in varied colors, patterns, and states of wear, with some bricks and pipes visible at the bottom right. Photograph read: The composition is a flat, grid-like arrangement of tiles with no discernible depth or perspective. Lighting is even and diffuse, with no shadows or highlights indicating direction. Rendering is clear enough to distinguish tile patterns, colors, and surface imperfections, though some tiles are faded or cracked. Photo type: Documentary"
           ],
           "needs_response": true,
           "action": "reply",
@@ -3620,8 +3620,8 @@
     },
     {
       "id": "18123570329000157",
-      "label": "photograph, image, visible, read",
-      "group": 1,
+      "label": "photograph, visible, image, read",
+      "group": 0,
       "snippet": "I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th\u2026",
       "text": "I have always wanted to shoot a 7-Eleven - any 7-Eleven. There is something about a place that is always open, always lit, never in a hurry, that keeps pulling my camera toward it. So I took my time with this one. Some days the camera goes looking for the extraordinary. Some days it just keeps you company in the ordinary. Have a good weekend, everyone.",
       "permalink": "https://www.threads.com/@saars.foto/post/DgkjhW5lE30",
@@ -3751,7 +3751,11 @@
   ],
   "edges": [
     {
-      "from": "17935566762425654",
+      "from": "18110458286640849",
+      "to": "17935566762425654"
+    },
+    {
+      "from": "18110458286640849",
       "to": "18123570329000157"
     }
   ]
