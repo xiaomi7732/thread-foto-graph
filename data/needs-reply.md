@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (28)
+## Needs Reply (31)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **lesliezylstra**:  ([link](https://www.threads.com/@lesliezylstra/post/Dgu_9g_GPc0))
+  - Photo: (photo pending description - will be described on a future run)
 - **grapej410**:  ([link](https://www.threads.com/@grapej410/post/Dgu_igfGi-v))
   - Photo: Description: A single yellow leaf rests on the wet, dark surface of a car hood, which is covered in raindrops and reflects a blurred background of trees and sky. Photograph read: The image is a close-up shot with even, diffused lighting. The leaf is in focus, contrasting with the slightly out-of-focus background reflections. The surface of the car is glossy and wet, with droplets clearly visible. The composition is centered on the leaf, with the car’s hood extending diagonally across the frame. Photo type: Still life
 - **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
@@ -27,12 +29,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Sunlight on wet leaves, and every drop lit from inside. How…_
 - **paul.moorman91**: A rainy night at Disney makes great subjects! ([link](https://www.threads.com/@paul.moorman91/post/Dgu_HWgmZw9))
   - _Replying to: Did the castle pull you there, or the reflections? The whol…_
+- **p.a.tovo**: Oh my, I don't have that good of a memory. ([link](https://www.threads.com/@p.a.tovo/post/Dgu_5pEm_n7))
+  - _Replying to: Every berry holding a drop at its tip - the whole branch lo…_
 - **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
   - _Replying to: (photo reply, no text)_
 - **charhedman**: Thank you, Simona! From the car 🚗 ([link](https://www.threads.com/@charhedman/post/Dgu-ROIGdm2))
   - _Replying to: Love this one ✨🫶🤩_
 - **simona.koenig_09**: A quarter of my pictures are from the car…I totally understand this awesomeness 🤩▓ ([link](https://www.threads.com/@simona.koenig_09/post/Dgu_Bb9CLj0))
   - _Replying to: Thank you, Simona! From the car 🚗_
+- **charhedman**: I know you do 🥰🥰 ([link](https://www.threads.com/@charhedman/post/Dgu_p3QGX9K))
+  - _Replying to: A quarter of my pictures are from the car…I totally underst…_
 - **charhedman**: Yes! Except yesterday it was a blue umbrella and it worked pretty good too 😉 ([link](https://www.threads.com/@charhedman/post/Dgu9C-bGTm9))
   - _Replying to: Red umbrella is always perfect 😌😉_
 

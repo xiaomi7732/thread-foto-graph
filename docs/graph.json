@@ -13,8 +13,20 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 59,
+      "reply_count": 62,
       "replies": [
+        {
+          "username": "lesliezylstra",
+          "text": "",
+          "permalink": "https://www.threads.com/@lesliezylstra/post/Dgu_9g_GPc0",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "grapej410",
           "text": "",
@@ -385,7 +397,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "p.a.tovo",
+                  "text": "Oh my, I don't have that good of a memory.",
+                  "permalink": "https://www.threads.com/@p.a.tovo/post/Dgu_5pEm_n7",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -429,7 +452,18 @@
                       "needs_response": true,
                       "action": "reply",
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "charhedman",
+                          "text": "I know you do \ud83e\udd70\ud83e\udd70",
+                          "permalink": "https://www.threads.com/@charhedman/post/Dgu_p3QGX9K",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
