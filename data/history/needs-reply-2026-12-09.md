@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (51)
+## Needs Reply (53)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
@@ -29,6 +29,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Black and white suits it - the wet metal turns into a whole…_
 - **johnnycerveza64**: Definitely the quiet ([link](https://www.threads.com/@johnnycerveza64/post/DgvnVi8mL9r))
   - _Replying to: That bend in the river holds the whole forest twice over - …_
+- **smilingjeannie**: I caught this when the rain had temporarily taken a break. ([link](https://www.threads.com/@smilingjeannie/post/DgvrP9aEoWp))
+  - _Replying to: All that gold and red against rain-darkened stone - the sig…_
 - **trotta.james**: Wonderful photo and City ([link](https://www.threads.com/@trotta.james/post/DgvZtP2ER7-))
   - _Replying to: The grey building stones made even more so after a rain whi…_
 - **smilingjeannie**: Thank you! Can hardly wait to get back. Just finished reading John of John which takes place in the Outer Hebrides. ([link](https://www.threads.com/@smilingjeannie/post/Dgvcp2_kqBU))
@@ -41,6 +43,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A brick archway with “EAST BEACH” lettering and decorative elements frames a view of a body of water and a distant lighthouse. Bare trees and a paved walkway are visible in the foreground. Photograph read: The image is taken under bright, clear daylight with a blue sky. The archway is in focus, and the background elements are discernible, though slightly softened. The lighting is even, with no visible shadows or overexposed areas. Photo type: Documentary
 - **resnicklr**: Olympic National Park rainforest leaves. ([link](https://www.threads.com/@resnicklr/post/DgvowgvADDb))
   - _Replying to: The whole frame is fizzing with light - every bubble holdin…_
+- **wj.fox**: Out walking in Philadelphia and checking out every puddle I saw for the right composition ([link](https://www.threads.com/@wj.fox/post/DgvrANJEWRz))
+  - _Replying to: The tower upside down in the puddle, clouds and all - the p…_
 - **atabor66**: Thank you! 😊 It was a street light. ([link](https://www.threads.com/@atabor66/post/DgvlyhhpR49))
   - _Replying to: Just light and ripples on black water - nothing else needed…_
 - **demidova_nadezda**: It was a warming day, and it's already been three weeks of winter. ([link](https://www.threads.com/@demidova_nadezda/post/Dgvl7S_COTL))
