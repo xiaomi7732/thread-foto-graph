@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **ljwilson52**:  ([link](https://www.threads.com/@ljwilson52/post/DgvAlMdHaLs))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up photograph shows a green leaf surface with multiple water droplets, including a large, reflective droplet that captures a distorted view of the leaf’s texture. The leaf’s surface exhibits fine, uniform texture. Photograph read: The image is a macro shot with shallow depth of field, keeping the central droplets and leaf surface in focus while the background is softly blurred. Lighting is even and diffused, illuminating the droplets’ translucency and surface texture without harsh shadows or overexposure. Photo type: Macro
 - **kelli_resende**:  ([link](https://www.threads.com/@kelli_resende/post/DgvAWsBCIT7))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up photograph features a white and purple iris with water droplets on its petals, surrounded by clusters of bright pink flowers against a blurred green background. Photograph read: The image has a shallow depth of field, with the iris in relatively sharp focus and the surrounding pink flowers and background softly blurred. Lighting is even and diffused, illuminating the water droplets and petal textures without harsh shadows or overexposure. Photo type: Macro
 - **lesliezylstra**:  ([link](https://www.threads.com/@lesliezylstra/post/Dgu_9g_GPc0))
   - Photo: Description: A dew-covered spiderweb hangs beneath a green mailbox, with a wooden post visible to the right. The background shows blurred greenery and a distant house. Photograph read: The image is taken at a close range with shallow depth of field, causing the background to be out of focus. Lighting is diffuse, likely from an overcast sky, illuminating the web evenly without harsh shadows. The web’s fine threads and dew droplets are visible, but the image lacks sharpness in the foreground. Photo type: Documentary
 - **grapej410**:  ([link](https://www.threads.com/@grapej410/post/Dgu_igfGi-v))
