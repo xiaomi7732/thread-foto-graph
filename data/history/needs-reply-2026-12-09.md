@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (15)
+## Needs Reply (16)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **sir_nicholas_de_mimsy**:  ([link](https://www.threads.com/@sir_nicholas_de_mimsy/post/Dgu3Re2ghzQ))
+  - Photo: (photo pending description - will be described on a future run)
 - **jphbb**: Through the screen ([link](https://www.threads.com/@jphbb/post/Dgu2yHolU7D))
   - Photo: Description: The image shows a view through a wet window, with raindrops streaking the glass, obscuring a background of trees and a bright, overexposed light source. The foreground is a blurred, uniform surface, likely the window’s interior. Photograph read: The composition is dominated by vertical streaks of water and bright glare from a light source, which appears as a glowing disc. The background trees are dark silhouettes, with some areas of warm coloration from the light. The rendering is characterized by high contrast between the bright glare and dark foliage, with the wet surface causing significant distortion. Photo type: Abstract
     - Watch-outs: The entire image is obscured by water streaks and glare, limiting visibility of background detail. The bright light source is overexposed, causing loss of detail in its immediate vicinity. The foreground is uniformly blurred, preventing any discernible subject or context.
