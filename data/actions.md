@@ -14,7 +14,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **special_ed04**:  ([link](https://www.threads.com/@special_ed04/post/Dguo6HVm4-A))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up of a Romanesco broccoli, characterized by its fractal, spiraling green florets, with a few attached leaves visible at the top. The background is a blurred wooden surface. Photograph read: The image is a close-up with even, direct lighting that highlights the texture and color of the vegetable. The focus is sharp on the main subject, with no visible motion blur or depth-of-field issues. The background is out of focus, creating a shallow depth of field. Photo type: Macro
 - **woolcarder22**:  ([link](https://www.threads.com/@woolcarder22/post/DguiRsYFSGD))
   - Photo: Description: A translucent plastic basket with black handles contains multiple fluffy, white wool balls. The basket rests on a patterned carpet with visible geometric and floral motifs. Photograph read: The image is taken from a top-down perspective, with even, diffuse lighting. The wool appears soft and voluminous, filling the basket. The basket’s grid pattern is visible through the translucent material. The background carpet pattern is partially visible through the basket’s openings. Photo type: Documentary
 - **hereyesonphotojewels**:  ([link](https://www.threads.com/@hereyesonphotojewels/post/DgucFliJeEW))
