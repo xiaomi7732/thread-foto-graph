@@ -13,8 +13,20 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 11,
+      "reply_count": 16,
       "replies": [
+        {
+          "username": "hannele.heikkinen",
+          "text": "Raindrops on a windowpane",
+          "permalink": "https://www.threads.com/@hannele.heikkinen/post/Dgu5dGCgN4N",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "abbytabby13",
           "text": "",
@@ -22,10 +34,21 @@
           "photos": [
             "Description: Three icicles hang from a roofline against a bright blue sky with scattered clouds; dark tree silhouettes are visible in the lower portion of the frame. Photograph read: The icicles are in focus and show translucency and surface texture. The sky is bright and clear, with soft cloud formations. Background trees are out of focus, creating a shallow depth of field. Lighting is direct and even, suggesting daylight. Photo type: Nature"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Were they still growing when you caught them, or already melting away? That middle one is clear all the way down to the tip.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu5wFvFe8G",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "dianelynnturnbull",
@@ -34,10 +57,21 @@
           "photos": [
             "Description: The photograph shows a close-up of a plant stem with delicate, feathery leaves tinged with orange and yellow, adorned with small water droplets. The background consists of blurred green foliage and stems. Photograph read: The image has a shallow depth of field, with the foreground plant in relative focus and the background heavily blurred. Lighting is even and diffused, illuminating the droplets and leaf textures clearly. Rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Every bead sitting right on the edge of a leaf - and that orange against all the green is lovely. Did you catch it just after the rain stopped?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu5xE_Fve6",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "2killamockingbird",
@@ -64,10 +98,21 @@
                   "text": "They are really and are always this red",
                   "permalink": "https://www.threads.com/@2killamockingbird/post/Dgu4qztgB6u",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A fine find - the rain gave them a good polish.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgu5yIhlop6",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -101,10 +146,21 @@
                   "text": "It's in my garden, just happened upon it.",
                   "permalink": "https://www.threads.com/@sir_nicholas_de_mimsy/post/Dgu4uXMAk4a",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A lucky stumble - and a lovely one to happen on.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgu5zMllOpW",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
