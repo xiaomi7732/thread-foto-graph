@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (36)
+## Needs Reply (39)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **eelizjjjm**:  ([link](https://www.threads.com/@eelizjjjm/post/DgvKeRqoEss))
+  - Photo: (photo pending description - will be described on a future run)
 - **shirley.anthony.165**:  ([link](https://www.threads.com/@shirley.anthony.165/post/DgvJ-lpEWbr))
   - Photo: Description: A single daisy with white petals and a yellow center, covered in water droplets, is centered in the frame against a blurred green and brown background. Photograph read: The subject is in focus with visible water droplets on petals and a detailed center. Background is softly blurred. Lighting is even and diffused, without harsh shadows or highlights. Rendering is clear on the subject, with natural color saturation. Photo type: Portrait
 - **weed_warrior66**:  ([link](https://www.threads.com/@weed_warrior66/post/DgvKKrLHCG4))
@@ -24,6 +26,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph captures ripples spreading across a dark, reflective water surface, with bright specular highlights from a light source. The water’s surface is disturbed by multiple impact points, creating concentric patterns and scattered glints. Photograph read: The image features high-contrast rendering between bright reflections and deep shadows. The water’s surface is the primary subject, with ripples and light refractions dominating the frame. The composition is centered on the most intense reflection, with surrounding ripples diminishing in intensity. No visible camera shake or motion blur is present. Photo type: Abstract
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgvIWVpCMZW))
   - Photo: Description: A cluster of white, bulbous berries hangs from a branch, partially covered in frost or ice, with dried, water-dappled leaves nearby. The background is out of focus, showing blurred green and purple tones. Photograph read: The image has a shallow depth of field, with the berries and adjacent leaves in focus. Lighting is diffuse, casting soft shadows. The rendering preserves surface texture and moisture on the leaves, with no visible digital artifacts or noise. Photo type: Macro
+- **steve.cozort**: I was there in the mid to late afternoon…walking around looking for the angles, lighting and water patterns..and have a glass of wine! It’s one of my favorite places in Roma ([link](https://www.threads.com/@steve.cozort/post/DgvKpAQHQZI))
+  - _Replying to: That orange umbrella in the blur is the whole piazza in one…_
+- **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/DgvKxVenbOm))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: I was there in the mid to late afternoon…walking around loo…_
 - **ulrike6417**: Ich bin von der Arbeit nachhause gefahren und musste kurz stehenbleiben. Also ein Foto vom Auto aus!🤭 ([link](https://www.threads.com/@ulrike6417/post/DgvKAZ2kQhQ))
   - _Replying to: The drops on the glass are doing the framing here - and tha…_
 - **meservelee**: Moisture in the distance. ([link](https://www.threads.com/@meservelee/post/DgvCrf2mGOw))

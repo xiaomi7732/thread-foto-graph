@@ -13,8 +13,20 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 128,
+      "reply_count": 131,
       "replies": [
+        {
+          "username": "eelizjjjm",
+          "text": "",
+          "permalink": "https://www.threads.com/@eelizjjjm/post/DgvKeRqoEss",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "shirley.anthony.165",
           "text": "",
@@ -142,7 +154,31 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "steve.cozort",
+                  "text": "I was there in the mid to late afternoon\u2026walking around looking for the angles, lighting and water patterns..and have a glass of wine! It\u2019s one of my favorite places in Roma",
+                  "permalink": "https://www.threads.com/@steve.cozort/post/DgvKpAQHQZI",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": [
+                    {
+                      "username": "steve.cozort",
+                      "text": "",
+                      "permalink": "https://www.threads.com/@steve.cozort/post/DgvKxVenbOm",
+                      "photos": [
+                        "(photo pending description - will be described on a future run)"
+                      ],
+                      "needs_response": true,
+                      "action": "reply",
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
