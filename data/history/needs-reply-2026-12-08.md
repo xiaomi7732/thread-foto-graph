@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **cheryla.krausnee**: A prism reflected on a wood grain paneling ([link](https://www.threads.com/@cheryla.krausnee/post/DgtlJ_yFjAy))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image displays a vertical gradient of rainbow colors across a textured surface, likely painted or coated wood, with visible grain and minor imperfections. Photograph read: The colors transition smoothly from purple at the top through blue, green, yellow, and red to orange at the bottom. The surface texture is consistent throughout, with subtle vertical striations and small marks. Lighting is even and diffuse, with no shadows or highlights indicating a specific light source. Photo type: Abstract
 - **nilesite**:  ([link](https://www.threads.com/@nilesite/post/DgtkPN8DIXo))
   - Photo: Description: The photograph shows a street-level view under an elevated railway structure, with sunlight casting geometric shadows across the asphalt. A blue bus is parked on the left, and pedestrians are visible on the sidewalks and crossing the street. Photograph read: The image is taken from a low angle looking down the street, with strong directional sunlight creating sharp, repeating shadows from the overhead steel beams. The composition is linear, leading the eye down the street. The rendering is clear, with visible textures on the pavement and structural details of the railway. Photo type: Urban documentary
 - **fadlhya**:  ([link](https://www.threads.com/@fadlhya/post/DgtjDzzkmZs))
