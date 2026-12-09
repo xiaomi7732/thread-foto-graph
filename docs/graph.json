@@ -20,7 +20,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@snowdonman66/post/Dgu8-x8CEpH",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up shows a plant branch with multiple green leaves, each dotted with water droplets, set against a dark, out-of-focus background. Photograph read: The image features a shallow depth of field, with the central leaves in focus while the background and surrounding foliage are blurred. Lighting appears to come from the side, illuminating the water droplets and leaf surfaces. The rendering is soft, with visible bokeh and natural contrast between the lit leaves and dark surroundings. Photo type: Macro"
           ],
           "needs_response": true,
           "action": "reply",
@@ -32,7 +32,10 @@
           "text": "The City in the rain.",
           "permalink": "https://www.threads.com/@jh1962bike/post/Dgu84n2CNUh",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A wet urban pavement at night reflects illuminated buildings and streetlights, with blurred silhouettes of pedestrians in the background. Photograph read: The foreground is dominated by water puddles reflecting building windows and lights, with visible tile grout lines. Background elements are out of focus and dimly lit, with motion blur on human figures. Lighting is artificial, warm-toned, and unevenly distributed. Photo type: Urban Reflection"
+          ],
+          "watch_outs": [
+            "- Foreground puddles show distorted reflections due to surface ripples and uneven water depth, obscuring clear architectural detail. - Background pedestrians are motion-blurred, reducing identifiable detail and making their presence ambiguous."
           ],
           "needs_response": true,
           "action": "reply",
