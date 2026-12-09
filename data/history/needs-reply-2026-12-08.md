@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (47)
+## Needs Reply (48)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **ms.smart.art**: Patterns. I made marigolds. ([link](https://www.threads.com/@ms.smart.art/post/DgtR9VbH0F_))
@@ -103,6 +103,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **portlandspudnic**: here's another pic, though not an artistic one. ([link](https://www.threads.com/@portlandspudnic/post/Dgsp-3hE1iZ))
   - Photo: Description: The photograph shows the interior of a modern, multi-level public space with wooden beams, glass partitions, and seating areas. People are scattered throughout, some seated, others walking or standing, with a table of bottled water in the foreground. Photograph read: The image is taken from a mid-level perspective, capturing the open-plan layout with visible ceiling structures and upper-level balconies. Lighting is even and diffuse, with overhead fixtures and skylights contributing to illumination. Rendering is clear, with no visible distortion or color aberration. Photo type: Architectural
   - _Replying to: A library with airport warmth and all that wood - lucky to …_
+- **suz_sharperphotos**: It was the red that grabbed me first, followed by the bursting of the leaves. Nature is incredible. ([link](https://www.threads.com/@suz_sharperphotos/post/DgtS5FFGDM2))
+  - _Replying to: The red stitching along each rib is what stopped me - like …_
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/Dgkm9_AkcO1))
