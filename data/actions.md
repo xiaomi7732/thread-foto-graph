@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (44)
+## Needs Reply (46)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **ms.smart.art**: Patterns. I made marigolds. ([link](https://www.threads.com/@ms.smart.art/post/DgtR9VbH0F_))
+  - Photo: (photo pending description - will be described on a future run)
+- **marinacasalribeiro**:  ([link](https://www.threads.com/@marinacasalribeiro/post/DgtRzIXCKzp))
+  - Photo: (photo pending description - will be described on a future run)
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DgtQ9fqlhIP))
   - Photo: Description: The image shows a large, multi-paned window set within a stone wall, with yellow leaves visible at the top left corner. Photograph read: The window is composed of six vertical sections, each divided into a grid of smaller panes. The frame and mullions appear weathered. The stone wall to the left is irregularly shaped. Lighting is diffuse, casting soft shadows. The image has a painterly or watercolor-like texture, with visible brushstroke or smudge marks. Photo type: Watercolor
 - **tiv34**: It tried ([link](https://www.threads.com/@tiv34/post/DgtOaZ_iLzr))
@@ -116,7 +120,7 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (7)
+## Needs Like (8)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - ashu_anu87: India ([link](https://www.threads.com/@ashu_anu87/post/DgtA18xmI6v))
@@ -125,6 +129,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - 32groove: Thanks much! ([link](https://www.threads.com/@32groove/post/DgtB1OQCFP4))
 - ben.bennion: Thanks ([link](https://www.threads.com/@ben.bennion/post/DgsY-FCCHqz))
 - brownieone: Thank you 🙂 ([link](https://www.threads.com/@brownieone/post/DgsnP5rCG2Z))
+- ms.smart.art: Love ([link](https://www.threads.com/@ms.smart.art/post/DgtSFOynwXH))
 
 ### I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th… ([thread](https://www.threads.com/@saars.foto/post/DgkjhW5lE30))
 - shiawasemainichi5: Yes!🥲 ([link](https://www.threads.com/@shiawasemainichi5/post/DgoSUqHE7UP))

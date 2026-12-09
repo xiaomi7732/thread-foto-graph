@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (44)
+## Needs Reply (46)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **ms.smart.art**: Patterns. I made marigolds. ([link](https://www.threads.com/@ms.smart.art/post/DgtR9VbH0F_))
+  - Photo: (photo pending description - will be described on a future run)
+- **marinacasalribeiro**:  ([link](https://www.threads.com/@marinacasalribeiro/post/DgtRzIXCKzp))
+  - Photo: (photo pending description - will be described on a future run)
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DgtQ9fqlhIP))
   - Photo: Description: The image shows a large, multi-paned window set within a stone wall, with yellow leaves visible at the top left corner. Photograph read: The window is composed of six vertical sections, each divided into a grid of smaller panes. The frame and mullions appear weathered. The stone wall to the left is irregularly shaped. Lighting is diffuse, casting soft shadows. The image has a painterly or watercolor-like texture, with visible brushstroke or smudge marks. Photo type: Watercolor
 - **tiv34**: It tried ([link](https://www.threads.com/@tiv34/post/DgtOaZ_iLzr))
