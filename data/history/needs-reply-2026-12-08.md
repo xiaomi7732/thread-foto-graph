@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (50)
+## Needs Reply (51)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **detc.ig**:  ([link](https://www.threads.com/@detc.ig/post/DgtY6yonXqm))
+  - Photo: (photo pending description - will be described on a future run)
 - **marina_brandao50**: Lisboa. Portugal. FotoMBL ([link](https://www.threads.com/@marina_brandao50/post/DgtX1PzkdJx))
   - Photo: Description: An open paved area with a repeating star-patterned mosaic floor, surrounded by trees and benches, with buildings visible in the background under an overcast sky. Photograph read: The image is taken from a low angle, capturing the patterned ground in the foreground and trees in the midground. Lighting is diffuse and even, with no strong shadows. The sky is uniformly gray. The image appears sharp, with clear details in the mosaic and foliage. Photo type: Documentary
 - **camaze**:  ([link](https://www.threads.com/@camaze/post/DgtWhs_IxOB))
