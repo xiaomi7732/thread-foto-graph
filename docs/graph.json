@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18190455463419962",
-      "label": "photograph, photo, visible, type",
+      "label": "photograph, photo, image, visible",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -20,7 +20,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@jan.powell.520125/post/DgvCKHaGZ7o",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image shows a small, greenish amphibian partially submerged in murky, algae-covered water, with scattered bubbles and a thin twig crossing the frame. The subject\u2019s head and eyes are visible, but the surrounding environment is indistinct. Photograph read: The image is captured under artificial or low-light conditions, resulting in a greenish color cast and moderate overall contrast. Water surface reflections and bubbles create scattered highlights. The subject is centrally located but lacks fine detail due to shallow depth of field and low resolution. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "- The amphibian\u2019s features are indistinct due to shallow depth of field and low resolution, limiting readable detail on its skin texture and eye structure. - Background water surface is overexposed in areas with bubbles, obscuring underlying texture and reducing contrast for subject identification."
           ],
           "needs_response": true,
           "action": "reply",
@@ -32,7 +35,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@alliruusphotography/post/DgvCBjqkQZq",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image shows a close-up of numerous thin, spiky structures, likely plant spines or needles, with small water droplets clinging to their tips. The background is out of focus, showing muted tones and soft bokeh. Photograph read: The composition is dense with vertical spines, creating a textured field. Lighting is diffused, illuminating the droplets with soft highlights. Rendering is detailed on the spines and droplets, with shallow depth of field blurring the background. Photo type: Macro"
           ],
           "needs_response": true,
           "action": "reply",
@@ -44,7 +47,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@dontfollow_baugh/post/DgvCA_cknW8",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A pond surface with raindrops creating ripples, scattered lily pads, and emergent green vegetation along the edges. The water is dark blue-green, with some areas reflecting light. Photograph read: The image has a cool, desaturated color palette dominated by blues and greens. Ripples from raindrops are visible across the surface. Lily pads are dispersed, some partially submerged or overlapping. Vegetation is visible at the edges and in the foreground. The image lacks high-contrast detail and appears uniformly processed. Photo type: Abstract"
           ],
           "needs_response": true,
           "action": "reply",
@@ -1071,7 +1074,7 @@
     },
     {
       "id": "18110458286640849",
-      "label": "photograph, photo, visible, type",
+      "label": "photograph, photo, image, visible",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
@@ -1182,7 +1185,7 @@
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, photo, visible, type",
+      "label": "photograph, photo, image, visible",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
