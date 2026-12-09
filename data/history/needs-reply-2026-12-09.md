@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (54)
+## Needs Reply (55)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
@@ -93,7 +93,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That one ragged hole steals the whole show from the diamond…_
 - **mannistoniina**: The white colour of the normally grey or brown tree, lots of white spots also in many trees ([link](https://www.threads.com/@mannistoniina/post/Dgu26ruDf-C))
   - _Replying to: The bark reads like a map of tiny ridges and valleys - all …_
-- **judyfairytale_**: You should see the rest of the shed!! ([link](https://www.threads.com/@judyfairytale_/post/Dgvr0_VEWpa))
+- **judyfairytale_**:  ([link](https://www.threads.com/@judyfairytale_/post/DgvsPjNkfBg))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: The steps to my shed._
+- **judyfairytale_**: You should see the rest of the shed. I added holographic glitter to the paint. ([link](https://www.threads.com/@judyfairytale_/post/Dgvr0_VEWpa))
   - _Replying to: Pink, orange, blue - your shed steps are dressed louder tha…_
 - **soirnouf_passmoilsel**: In fact it suprised me when I get my eye in a hole of the grid in the corner of the cabinet, in this small space, less than 100mm wide between wall lightly plastered and the grid. I was stuned by this feeling that this limited space contained an infinite universe. Whis is, in fact, a mathematical thruth, where infinite of dots are contained in a finite space… I love that !!! ([link](https://www.threads.com/@soirnouf_passmoilsel/post/Dgu0Iy8DeNb))
   - _Replying to: The grille and its shadow are doing the same pattern twice,…_
