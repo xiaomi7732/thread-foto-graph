@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/Dgu43aQlpH7))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Three icicles hang from a roofline against a bright blue sky with scattered clouds; dark tree silhouettes are visible in the lower portion of the frame. Photograph read: The icicles are in focus and show translucency and surface texture. The sky is bright and clear, with soft cloud formations. Background trees are out of focus, creating a shallow depth of field. Lighting is direct and even, suggesting daylight. Photo type: Nature
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgu4D8XEf01))
   - Photo: Description: The photograph shows a close-up of a plant stem with delicate, feathery leaves tinged with orange and yellow, adorned with small water droplets. The background consists of blurred green foliage and stems. Photograph read: The image has a shallow depth of field, with the foreground plant in relative focus and the background heavily blurred. Lighting is even and diffused, illuminating the droplets and leaf textures clearly. Rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Macro
 - **2killamockingbird**: They are really and are always this red ([link](https://www.threads.com/@2killamockingbird/post/Dgu4qztgB6u))
