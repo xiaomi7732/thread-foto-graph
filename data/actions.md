@@ -10,7 +10,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **camaze**:  ([link](https://www.threads.com/@camaze/post/DgtWhs_IxOB))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows three red, shell-shaped chairs and three cylindrical white stools arranged in a room with a textured wall and framed pictures. A wooden stool is partially visible in the background. Photograph read: The composition is centered on the chairs and stools, with a low-angle perspective. Lighting is dim and even, casting soft shadows. The image has a noticeable pixelated or screen-like texture, suggesting digital capture or compression. Photo type: Unclear
+    - Watch-outs: Whole-image blur obscures fine detail across all subjects. The pixelation texture reduces clarity of edges and surfaces, especially on the red chairs and white stools.
 - **ms.smart.art**: Patterns. I made marigolds. ([link](https://www.threads.com/@ms.smart.art/post/DgtR9VbH0F_))
   - Photo: Description: A hand holds four small, hand-painted, flower-like objects with red and yellow patterns. The hand rests on a dark surface with a tablet and blue grid mat partially visible in the background. Photograph read: The image is taken from a top-down perspective with even, diffuse lighting. The hand and objects are in focus, with clear detail visible on the painted surfaces. Reflections are present on the tablet screen behind the hand. Photo type: Documentary
 - **marinacasalribeiro**:  ([link](https://www.threads.com/@marinacasalribeiro/post/DgtRzIXCKzp))
