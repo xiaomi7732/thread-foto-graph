@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (39)
+## Needs Reply (42)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/DgvLOd7kX7t))
+  - Photo: (photo pending description - will be described on a future run)
+- **dawnofriverranch**:  ([link](https://www.threads.com/@dawnofriverranch/post/DgvLGdjlXK4))
+  - Photo: (photo pending description - will be described on a future run)
 - **eelizjjjm**:  ([link](https://www.threads.com/@eelizjjjm/post/DgvKeRqoEss))
   - Photo: Description: A close-up shows a pink peony bud with water droplets, attached to a green stem, surrounded by wet, dark green leaves. The background is out of focus with blurred greenery. Photograph read: The image is a close-up with shallow depth of field, focusing on the bud. Lighting is even and diffused, illuminating the droplets and petal texture. The rendering is clear on the subject, with visible surface detail and water droplet reflections. Photo type: Macro
 - **shirley.anthony.165**:  ([link](https://www.threads.com/@shirley.anthony.165/post/DgvJ-lpEWbr))
@@ -76,6 +80,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A Mensa puzzle in all one color - that is a special kind of…_
 - **orysialove**: A French Apple tart made with home grown apples and, yes, it was delicious. I've made once since and it wasn't as good! 🫣 ([link](https://www.threads.com/@orysialove/post/Dgu6faOjVUn))
   - _Replying to: Those apple slices fan out like a sunflower made for eating…_
+- **wilfriedschagl**: Its a floor at a rooftop terasse, taken from my hotel balcony ([link](https://www.threads.com/@wilfriedschagl/post/DgvLeHumAJz))
+  - _Replying to: Every tile worn a different way, and together they still ho…_
 - **winestains.ca**: “Mid-sentence” - that’s perfect! I felt like the building was speaking to me, especially that far wall. ([link](https://www.threads.com/@winestains.ca/post/Dgu11xrFgzx))
   - Photo: Description: The photograph shows the exposed wooden framing of a building under construction, with shadows cast by the structure’s beams and supports onto the floor and walls. Three rectangular openings, likely for windows, are visible in the wall. Photograph read: The image is composed with strong geometric patterns created by the wooden framing and shadows. Lighting is bright and direct, casting sharp, high-contrast shadows. The rendering is crisp, with clear edges and textures visible on the wood and ground. Photo type: Architectural
   - _Replying to: A building mid-sentence, all beams and bright shadow - a lu…_

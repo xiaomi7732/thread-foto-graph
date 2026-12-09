@@ -13,8 +13,32 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 131,
+      "reply_count": 133,
       "replies": [
+        {
+          "username": "wj.fox",
+          "text": "",
+          "permalink": "https://www.threads.com/@wj.fox/post/DgvLOd7kX7t",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "dawnofriverranch",
+          "text": "",
+          "permalink": "https://www.threads.com/@dawnofriverranch/post/DgvLGdjlXK4",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "eelizjjjm",
           "text": "",
@@ -1682,7 +1706,7 @@
       "photos": [
         "Description: A multi-colored chime instrument with cylindrical tubes of orange, red, yellow, blue, and teal is mounted on a central pole, set against a blurred outdoor background featuring grass, trees, and concrete steps. Photograph read: The image has a shallow depth of field, with the chime instrument in focus and the background significantly blurred. Lighting is diffuse and even, suggesting an overcast day. The rendering is clear on the instrument\u2019s surfaces, but background elements are indistinct. Photo type: Outdoor object photography"
       ],
-      "reply_count": 363,
+      "reply_count": 364,
       "replies": [
         {
           "username": "jolenes_perspective",
@@ -2069,7 +2093,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "wilfriedschagl",
+                  "text": "Its a floor at a rooftop terasse, taken from my hotel balcony",
+                  "permalink": "https://www.threads.com/@wilfriedschagl/post/DgvLeHumAJz",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
