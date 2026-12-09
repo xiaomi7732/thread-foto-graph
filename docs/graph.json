@@ -13,8 +13,32 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 62,
+      "reply_count": 66,
       "replies": [
+        {
+          "username": "ljwilson52",
+          "text": "",
+          "permalink": "https://www.threads.com/@ljwilson52/post/DgvAlMdHaLs",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "kelli_resende",
+          "text": "",
+          "permalink": "https://www.threads.com/@kelli_resende/post/DgvAWsBCIT7",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "lesliezylstra",
           "text": "",
@@ -197,7 +221,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "medium.gords7",
+                  "text": "Probably several minutes. We were on our way home from Indiana.",
+                  "permalink": "https://www.threads.com/@medium.gords7/post/DgvAZJJGwP6",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -294,7 +329,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "floresgeo_t",
+                  "text": "Yes,those were rain drops. \u2614\ufe0f\u2728",
+                  "permalink": "https://www.threads.com/@floresgeo_t/post/DgvASdvH5av",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (31)
+## Needs Reply (35)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **ljwilson52**:  ([link](https://www.threads.com/@ljwilson52/post/DgvAlMdHaLs))
+  - Photo: (photo pending description - will be described on a future run)
+- **kelli_resende**:  ([link](https://www.threads.com/@kelli_resende/post/DgvAWsBCIT7))
+  - Photo: (photo pending description - will be described on a future run)
 - **lesliezylstra**:  ([link](https://www.threads.com/@lesliezylstra/post/Dgu_9g_GPc0))
   - Photo: Description: A dew-covered spiderweb hangs beneath a green mailbox, with a wooden post visible to the right. The background shows blurred greenery and a distant house. Photograph read: The image is taken at a close range with shallow depth of field, causing the background to be out of focus. Lighting is diffuse, likely from an overcast sky, illuminating the web evenly without harsh shadows. The web’s fine threads and dew droplets are visible, but the image lacks sharpness in the foreground. Photo type: Documentary
 - **grapej410**:  ([link](https://www.threads.com/@grapej410/post/Dgu_igfGi-v))
@@ -29,6 +33,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A close-up shows a single water droplet clinging to the end of a rough, brown, textured branch. The background is out of focus with indistinct green and muted tones. Photograph read: The droplet is in sharp focus, reflecting light and surroundings. The branch surface is detailed with visible texture and moisture. Background blur is pronounced, isolating the subject. Lighting appears diffuse, with no harsh shadows or highlights. Photo type: Macro
 - **snowdonman66**: I took it whilst on a workshop type shoot it was about 9 in morning so low light anyway I just liked the droplets ([link](https://www.threads.com/@snowdonman66/post/Dgu-3-JCFE_))
   - _Replying to: Sunlight on wet leaves, and every drop lit from inside. How…_
+- **medium.gords7**: Probably several minutes. We were on our way home from Indiana. ([link](https://www.threads.com/@medium.gords7/post/DgvAZJJGwP6))
+  - _Replying to: How long did you wait for the drops to line up like that? T…_
+- **floresgeo_t**: Yes,those were rain drops. ☔️✨ ([link](https://www.threads.com/@floresgeo_t/post/DgvASdvH5av))
+  - _Replying to: Those feathery leaves look dusted with glass. Did the rain …_
 - **paul.moorman91**: A rainy night at Disney makes great subjects! ([link](https://www.threads.com/@paul.moorman91/post/Dgu_HWgmZw9))
   - _Replying to: Did the castle pull you there, or the reflections? The whol…_
 - **p.a.tovo**: Oh my, I don't have that good of a memory. ([link](https://www.threads.com/@p.a.tovo/post/Dgu_5pEm_n7))
