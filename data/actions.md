@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **artiekay2**:  ([link](https://www.threads.com/@artiekay2/post/DgvBRIlEb0z))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a surface covered in water droplets, viewed through a transparent medium, with a prominent bright purple light source in the center. The background is a gradient of deep blue to purple hues. Photograph read: The composition is dominated by scattered droplets and a central glowing spot. Lighting is artificial and saturated, with the purple glow creating a strong contrast against the blue background. The rendering is flat with no discernible depth or texture beyond the droplets. Photo type: Abstract
 - **ljwilson52**:  ([link](https://www.threads.com/@ljwilson52/post/DgvAlMdHaLs))
   - Photo: Description: A close-up photograph shows a green leaf surface with multiple water droplets, including a large, reflective droplet that captures a distorted view of the leaf’s texture. The leaf’s surface exhibits fine, uniform texture. Photograph read: The image is a macro shot with shallow depth of field, keeping the central droplets and leaf surface in focus while the background is softly blurred. Lighting is even and diffused, illuminating the droplets’ translucency and surface texture without harsh shadows or overexposure. Photo type: Macro
 - **kelli_resende**:  ([link](https://www.threads.com/@kelli_resende/post/DgvAWsBCIT7))
