@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (47)
+## Needs Reply (49)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **debbiedunlap79**:  ([link](https://www.threads.com/@debbiedunlap79/post/DgvNTkSlX2i))
+  - Photo: (photo pending description - will be described on a future run)
 - **bonfires_and_birdsong**: Lorain, OH ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk))
   - Photo: Description: A brick archway with “EAST BEACH” lettering and decorative elements frames a view of a body of water and a distant lighthouse. Bare trees and a paved walkway are visible in the foreground. Photograph read: The image is taken under bright, clear daylight with a blue sky. The archway is in focus, and the background elements are discernible, though slightly softened. The lighting is even, with no visible shadows or overexposed areas. Photo type: Documentary
 - **raquelrigal**:  ([link](https://www.threads.com/@raquelrigal/post/DgvL3aAl_gj))
@@ -46,6 +48,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The drops on the glass are doing the framing here - and tha…_
 - **meservelee**: Moisture in the distance. ([link](https://www.threads.com/@meservelee/post/DgvCrf2mGOw))
   - _Replying to: (photo reply, no text)_
+- **alliruusphotography**: I took a few shots before leaving for work one morning so I have no idea how long they stayed. ([link](https://www.threads.com/@alliruusphotography/post/DgvM1vQkb0t))
+  - _Replying to: I think getting in this close was the right call - every sp…_
 - **dontfollow_baugh**: It WAS mesmerizing ([link](https://www.threads.com/@dontfollow_baugh/post/DgvLzYLEq7F))
   - _Replying to: How long did you stand there watching the rings spread? Rai…_
 - **kelli_resende**: No, the rain had already ended. ([link](https://www.threads.com/@kelli_resende/post/DgvJ7jyCE0Z))
