@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (28)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **grapej410**:  ([link](https://www.threads.com/@grapej410/post/Dgu_igfGi-v))
+  - Photo: (photo pending description - will be described on a future run)
+- **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
+  - Photo: (photo pending description - will be described on a future run)
 - **clmharper**: Rain chasing us back to land after a “swim with the sharks” expedition in French Tahiti ([link](https://www.threads.com/@clmharper/post/Dgu-jyRmw1v))
   - Photo: Description: The photograph shows a seascape with a distant, forested mountain range under an overcast sky, with gentle waves visible at the water’s edge. A dark, out-of-focus foreground element is partially visible in the lower right corner. Photograph read: The image has a muted color palette with diffuse lighting, likely due to cloud cover. The mountains appear as silhouettes with low contrast, and the water surface shows minimal texture. There is no visible sharpness or focus across the frame. Photo type: Landscape
     - Watch-outs: - The entire image exhibits soft focus, reducing detail in both the mountains and water. - The foreground object in the lower right is indistinct and lacks identifiable features.
@@ -21,10 +25,14 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A close-up shows a single water droplet clinging to the end of a rough, brown, textured branch. The background is out of focus with indistinct green and muted tones. Photograph read: The droplet is in sharp focus, reflecting light and surroundings. The branch surface is detailed with visible texture and moisture. Background blur is pronounced, isolating the subject. Lighting appears diffuse, with no harsh shadows or highlights. Photo type: Macro
 - **snowdonman66**: I took it whilst on a workshop type shoot it was about 9 in morning so low light anyway I just liked the droplets ([link](https://www.threads.com/@snowdonman66/post/Dgu-3-JCFE_))
   - _Replying to: Sunlight on wet leaves, and every drop lit from inside. How…_
+- **paul.moorman91**: A rainy night at Disney makes great subjects! ([link](https://www.threads.com/@paul.moorman91/post/Dgu_HWgmZw9))
+  - _Replying to: Did the castle pull you there, or the reflections? The whol…_
 - **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
   - _Replying to: (photo reply, no text)_
 - **charhedman**: Thank you, Simona! From the car 🚗 ([link](https://www.threads.com/@charhedman/post/Dgu-ROIGdm2))
   - _Replying to: Love this one ✨🫶🤩_
+- **simona.koenig_09**: A quarter of my pictures are from the car…I totally understand this awesomeness 🤩▓ ([link](https://www.threads.com/@simona.koenig_09/post/Dgu_Bb9CLj0))
+  - _Replying to: Thank you, Simona! From the car 🚗_
 - **charhedman**: Yes! Except yesterday it was a blue umbrella and it worked pretty good too 😉 ([link](https://www.threads.com/@charhedman/post/Dgu9C-bGTm9))
   - _Replying to: Red umbrella is always perfect 😌😉_
 
@@ -38,6 +46,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **jolenes_perspective**: @wicked_garden_media this is a good one to follow :) ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1eVhDJrY))
 - **jolenes_perspective**:  ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1KQsm-oF))
   - Photo: Description: An outdoor amphitheater at night, with curved wooden seating ascending toward a large illuminated red rock face, flanked by dark trees under a deep blue sky. Photograph read: The image is taken from a low angle, emphasizing the sweeping curves of the seating. Warm artificial lighting illuminates the rock face and steps, while the sky remains dark. The foreground seating is in focus, with background elements softly blurred. Lighting creates contrast between illuminated surfaces and deep shadows. Photo type: Architectural
+- **philiptuminelli**: No idea. Pole is near ball field complex in town, and I never saw anything stapled to it that I can remember in over 20 years that I was involved in the facility. Just happened to notice the staples on a walk and thought it looked pretty cool and out of place. ([link](https://www.threads.com/@philiptuminelli/post/Dgu_CiwkbQX))
+  - _Replying to: Hundreds of staples, and not a single bill left standing - …_
 - **special_ed04**: I cooked it and ate it. It was very good. ([link](https://www.threads.com/@special_ed04/post/Dgu0T_dmxoh))
   - _Replying to: Every spiral tucked inside a bigger one - geometry you can …_
 - **hereyesonphotojewels**: I was in a kinda raggedy neighborhood in Philly and tried to find beauty in the grunge. I like the juxtoposition of the regular pattern being disrupted by very irregular weathering. ([link](https://www.threads.com/@hereyesonphotojewels/post/Dgu2thqJbD0))
