@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **shirley.anthony.165**:  ([link](https://www.threads.com/@shirley.anthony.165/post/DgvJ-lpEWbr))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single daisy with white petals and a yellow center, covered in water droplets, is centered in the frame against a blurred green and brown background. Photograph read: The subject is in focus with visible water droplets on petals and a detailed center. Background is softly blurred. Lighting is even and diffused, without harsh shadows or highlights. Rendering is clear on the subject, with natural color saturation. Photo type: Portrait
 - **weed_warrior66**:  ([link](https://www.threads.com/@weed_warrior66/post/DgvKKrLHCG4))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cluster of yellow-orange flowers with elongated, tubular petals grows from a green stem, surrounded by out-of-focus grass blades in the background. Photograph read: The image features a shallow depth of field, with the flowers in focus and the background blurred. Lighting appears even and diffused, highlighting the flower colors without harsh shadows. The rendering shows saturated hues and smooth transitions between tones. Photo type: Nature portrait
   - _Replying to: (photo reply, no text)_
 - **photopattyrn**: My photo of a puddle! ([link](https://www.threads.com/@photopattyrn/post/DgvJOB_GKCz))
   - Photo: Description: A wet, circular manhole cover with a grid pattern is partially submerged in a shallow puddle, reflecting tree branches and sky. The cover has embossed text, including “VACUUM” and “VACUUM SYSTEMS,” with some green paint residue. The surrounding pavement is gravelly and wet. Photograph read: The image is a close-up, top-down view with even, diffuse lighting. Reflections in the water distort the manhole cover’s surface and surrounding environment. The water’s surface is relatively still, allowing clear reflections. The manhole cover’s embossed text is legible, though partially obscured by water and paint. Photo type: Documentary
