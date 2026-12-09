@@ -13,7 +13,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 96,
+      "reply_count": 97,
       "replies": [
         {
           "username": "suzannecheavens",
@@ -345,7 +345,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "rajeshwar8380",
+                  "text": "It stayed there for quite sometime... Maybe the weight was not too heavy for quick fall...",
+                  "permalink": "https://www.threads.com/@rajeshwar8380/post/DgvGZgBCDyO",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

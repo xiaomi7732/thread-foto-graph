@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (39)
+## Needs Reply (40)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **suzannecheavens**:  ([link](https://www.threads.com/@suzannecheavens/post/DgvEUYco-4j))
@@ -37,6 +37,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Dew or frost - either way, that web is wearing it beautiful…_
 - **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
   - Photo: Description: A black-and-white photograph shows a large, gnarled tree with sprawling branches and leaves in the foreground, set against a grassy, slightly sloped background with dense undergrowth. Photograph read: The image is rendered in monochrome, with high contrast between dark tree trunks and bright, sunlit areas in the background. The tree’s structure dominates the frame, with branches extending diagonally and vertically. The foreground grass shows fine texture, while the background is softer and less defined. Photo type: Nature
+- **rajeshwar8380**: It stayed there for quite sometime... Maybe the weight was not too heavy for quick fall... ([link](https://www.threads.com/@rajeshwar8380/post/DgvGZgBCDyO))
+  - _Replying to: How long did it hold before it fell? One drop, hanging on b…_
 - **jglass8**: I loved the perfection of the new rose, withstanding a drenching. ([link](https://www.threads.com/@jglass8/post/DgvCWoamAwv))
   - _Replying to: That rose is wearing the rain like jewelry - every petal be…_
 - **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
