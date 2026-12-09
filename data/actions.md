@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (33)
+## Needs Reply (36)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgvCsq9ADpJ))
+  - Photo: (photo pending description - will be described on a future run)
+- **meservelee**:  ([link](https://www.threads.com/@meservelee/post/DgvCnoSGKaB))
+  - Photo: (photo pending description - will be described on a future run)
+- **meservelee**: Moisture in the distance. ([link](https://www.threads.com/@meservelee/post/DgvCrf2mGOw))
+  - _Replying to: (photo reply, no text)_
 - **jan.powell.520125**:  ([link](https://www.threads.com/@jan.powell.520125/post/DgvCKHaGZ7o))
   - Photo: Description: The image shows a small, greenish amphibian partially submerged in murky, algae-covered water, with scattered bubbles and a thin twig crossing the frame. The subject’s head and eyes are visible, but the surrounding environment is indistinct. Photograph read: The image is captured under artificial or low-light conditions, resulting in a greenish color cast and moderate overall contrast. Water surface reflections and bubbles create scattered highlights. The subject is centrally located but lacks fine detail due to shallow depth of field and low resolution. Photo type: Macro
     - Watch-outs: - The amphibian’s features are indistinct due to shallow depth of field and low resolution, limiting readable detail on its skin texture and eye structure. - Background water surface is overexposed in areas with bubbles, obscuring underlying texture and reducing contrast for subject identification.
@@ -91,9 +97,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (13)
+## Needs Like (14)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- jordshc: @framelessldn ([link](https://www.threads.com/@jordshc/post/DgvCm4ajUxI))
 - ritaveeps: Hayrides await… ([link](https://www.threads.com/@ritaveeps/post/DgtdHJfDlcE))
 - jeffrwells: Phoenix Airport ([link](https://www.threads.com/@jeffrwells/post/Dgu8-Kyn7Y3))
 - mike.bowden.garsten: Pale Ale 🍺 ([link](https://www.threads.com/@mike.bowden.garsten/post/DgthpoujG96))

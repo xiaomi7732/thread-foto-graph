@@ -13,8 +13,43 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 88,
+      "reply_count": 91,
       "replies": [
+        {
+          "username": "ulrike6417",
+          "text": "",
+          "permalink": "https://www.threads.com/@ulrike6417/post/DgvCsq9ADpJ",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "meservelee",
+          "text": "",
+          "permalink": "https://www.threads.com/@meservelee/post/DgvCnoSGKaB",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": [
+            {
+              "username": "meservelee",
+              "text": "Moisture in the distance.",
+              "permalink": "https://www.threads.com/@meservelee/post/DgvCrf2mGOw",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
+        },
         {
           "username": "jan.powell.520125",
           "text": "",
@@ -1193,7 +1228,7 @@
       "photos": [
         "Description: A multi-colored chime instrument with cylindrical tubes of orange, red, yellow, blue, and teal is mounted on a central pole, set against a blurred outdoor background featuring grass, trees, and concrete steps. Photograph read: The image has a shallow depth of field, with the chime instrument in focus and the background significantly blurred. Lighting is diffuse and even, suggesting an overcast day. The rendering is clear on the instrument\u2019s surfaces, but background elements are indistinct. Photo type: Outdoor object photography"
       ],
-      "reply_count": 362,
+      "reply_count": 363,
       "replies": [
         {
           "username": "jolenes_perspective",
@@ -1478,7 +1513,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "jordshc",
+                  "text": "@framelessldn",
+                  "permalink": "https://www.threads.com/@jordshc/post/DgvCm4ajUxI",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
