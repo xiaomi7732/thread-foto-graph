@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18190455463419962",
-      "label": "photograph, photo, type, image",
+      "label": "photograph, photo, visible, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -20,10 +20,16 @@
           "text": "",
           "permalink": "https://www.threads.com/@lavalley6225/post/DgvBs3MG-5w",
           "photos": [
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)"
+            "Description: The image shows close-up foliage with small, round water droplets clinging to green leaves and stems, set against a background of moss and some dried leaves. Photograph read: The image is in focus, with even, diffused lighting that highlights the droplets and leaf textures. The composition is dense with plant material, filling the frame. Rendering is clear, with natural color saturation and no visible distortion or overexposure. Photo type: Natural detail",
+            "Description: The image shows close-up, out-of-focus plant structures with droplets of water clinging to them, set against a blurred natural background. Photograph read: The composition is tightly framed on plant stems and buds, with shallow depth of field causing foreground and background elements to be indistinct. Lighting appears diffuse, with highlights visible on water droplets. Rendering is soft and lacks sharp edges or defined textures. Photo type: Abstract",
+            "Description: The image shows close-up droplets of water hanging from the fronds of a coniferous plant, with a dark, out-of-focus background. The foliage is green and textured, and the water droplets are spherical and reflective. Photograph read: The composition is a tight close-up with the plant fronds occupying the upper portion of the frame. Lighting appears to be diffused, creating soft highlights on the water droplets and subtle shadows on the foliage. The background is uniformly dark and blurred, with no discernible features. Rendering is smooth, with no visible noise or compression artifacts. Photo type: Macro",
+            "Description: The image shows close-up foliage, likely coniferous, with water droplets clinging to the needles. The background is dark and out of focus, with bokeh circles visible. Photograph read: The foreground foliage is in focus, with visible texture and droplets. Lighting is diffused, creating soft highlights on the water. Depth of field is shallow, blurring the background into abstract shapes. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "",
+            "The entire image exhibits significant blur, obscuring fine detail on plant structures and water droplets. Background elements are indistinct, reducing context and subject clarity.",
+            "",
+            ""
           ],
           "needs_response": true,
           "action": "reply",
@@ -35,7 +41,7 @@
           "text": "Ate autumn leaves \ud83c\udf42 through my car window during a brief downpour",
           "permalink": "https://www.threads.com/@mindybphotos/post/DgvBdTEmFks",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image displays a close-up, abstract surface with a textured, reflective appearance, dominated by reddish-brown and metallic silver tones, suggesting a wet or glossy material with irregular patterns. Photograph read: The composition is dense and chaotic, with no discernible focal point. Lighting appears diffuse, creating specular highlights and deep shadows across the surface. Rendering is uniform across the frame, with no visible depth or layering. Photo type: Abstract"
           ],
           "needs_response": true,
           "action": "reply",
@@ -897,7 +903,7 @@
     },
     {
       "id": "18110458286640849",
-      "label": "photograph, photo, type, image",
+      "label": "photograph, photo, visible, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
@@ -1008,7 +1014,7 @@
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, photo, type, image",
+      "label": "photograph, photo, visible, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
