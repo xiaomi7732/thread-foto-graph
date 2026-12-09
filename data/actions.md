@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (11)
+## Needs Reply (14)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **artfor4me**:  ([link](https://www.threads.com/@artfor4me/post/Dgt9vjUlCSe))
@@ -14,10 +14,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **jpkittycat**: 街邊創作 ([link](https://www.threads.com/@jpkittycat/post/Dgt_oNZE_SH))
   - Photo: Description: A vibrant, painted mural depicting stylized, swirling organic forms with large eyes and decorative patterns adorns a green wall. Above the mural, a row of bronze-colored metal sculptures resembling industrial or mechanical parts is mounted on the wall’s top edge. In the background, a white industrial building and parked vehicles are visible. Photograph read: The image is taken at eye level, with even, diffused daylight illuminating the scene. The mural’s colors are saturated and distinct, while the metal sculptures show reflective surfaces. The composition is horizontal, with the mural dominating the foreground and the background elements providing context. Depth of field is moderate, keeping both the mural and background reasonably in focus. Photo type: Street art
   - _Replying to: (photo reply, no text)_
+- **sinikkaromo**: The image shows a scale model of nuclear fuel assemblies inside a reactor core. ([link](https://www.threads.com/@sinikkaromo/post/DguBhYQDbr3))
+  - _Replying to: All those silver tubes hanging like a metal rain, and the d…_
 - **mcdonald6162**: Walked it often. Haven’t done for a while now. There are two sections that go over the water. ([link](https://www.threads.com/@mcdonald6162/post/DgteCU_iP7R))
   - _Replying to: The colored panels bend around the water like a ribbon some…_
 - **debbiedunlap79**: They really did...thank you, I was pretty happy with it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtbzihFV_y))
   - _Replying to: The pine needles did the decorating - a perfect park-tree f…_
+- **julie.cameranz**: The reflection changes with the light. The tide doesn't have much effect because the area is quite a way down the wharf where the water is deeper. ([link](https://www.threads.com/@julie.cameranz/post/DguBIVFlps8))
+  - _Replying to: The railings turned to ribbons on the water, wobbling with …_
+- **meijering.jan**: Goodmorning, this is an exterior wall I walk by regulary on my way te work. It belongs to a cinema in the centre of Leeuwarden. The continious pattern caught my attention. ([link](https://www.threads.com/@meijering.jan/post/DguBjI7iKl5))
+  - _Replying to: Every brick slightly out of step, and the whole wall still …_
 - **derekrichards4229**: Definitely the stairs. It took me ages to figure out how to shoot the car. Keeping the layers separated while still keeping the overall shape. ([link](https://www.threads.com/@derekrichards4229/post/DgtAQZ7BZc0))
   - _Replying to: Two patterns in one post - the stairs marching up between w…_
 - **nimaalaa1**: Absolutely. Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgtApQtCJfX))
