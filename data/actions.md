@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (9)
+## Needs Reply (10)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **adam.allgood.1**: That’s the carillon in Helsinki at Sibelius Park ([link](https://www.threads.com/@adam.allgood.1/post/Dgt4NEml8yj))
+  - _Replying to: A forest of silver pipes against all that blue - it looks l…_
 - **mcdonald6162**: Walked it often. Haven’t done for a while now. There are two sections that go over the water. ([link](https://www.threads.com/@mcdonald6162/post/DgteCU_iP7R))
   - _Replying to: The colored panels bend around the water like a ribbon some…_
 - **debbiedunlap79**: They really did...thank you, I was pretty happy with it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtbzihFV_y))
