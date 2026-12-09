@@ -2,14 +2,11 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: rain, wet, best, threads
+## Topic: photograph, visible, photo, image
 
 - **Thread** [18190455463419962](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Two small, bright red berries hang from thin, greenish-brown stems, each with a large, clear water droplet resting on its surface. The background is out of focus with soft, indistinct shapes and muted tones. Photograph read: The image is a close-up with shallow depth of field, focusing sharply on the berries and droplets. Lighting appears natural and diffused, illuminating the red color and the reflective surface of the water droplets. The background is uniformly blurred, lacking discernible features. Photo type: Macro
   - All 1 reply already answered. ✅ ([full thread](threads/18190455463419962.md))
-
-## Topic: photograph, visible, image, read
-
 - **Thread** [18110458286640849](https://www.threads.com/@saars.foto/post/DguEibclZT2): Pattern Tuesday favorites 🏆 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/
   - Photo: Description: A narrow corridor with a staircase leading upward, flanked by walls painted with bold, angled stripes of multiple colors, and a dark ceiling with recessed lighting. Photograph read: The composition is a straight-on perspective down the corridor, with the staircase centered. Lighting is even and artificial, illuminating the walls and steps without harsh shadows. The image is sharp, with clear definition of stripes and edges. Photo type: Architectural
   - Photo: Description: A long-exposure photograph shows swirling golden light trails forming a spiral pattern over a wooden walkway beside a body of water at night, with distant city lights and reflections visible. Photograph read: The image features concentric light trails created by a moving light source, superimposed over a dark wooden walkway and water surface. Background elements include distant illuminated buildings and trees, with reflections on the water. The trails are bright and well-defined against the darker surroundings. Photo type: Light painting
