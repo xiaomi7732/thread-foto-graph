@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (55)
+## Needs Reply (56)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
@@ -27,6 +27,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That whole street shining wet under the autumn trees - the …_
 - **roseandribelle**: I'm not sure. I was walking a 3 mile stretch so kept moving. ([link](https://www.threads.com/@roseandribelle/post/DgvoWaYjfBP))
   - _Replying to: Mist over the whole beach, and that sea stack just standing…_
+- **neilgrantham57**: I was working in that room most of the day and the rain was incessant ([link](https://www.threads.com/@neilgrantham57/post/DgvtKaWEdCa))
+  - _Replying to: Drops all over the glass and the whole street gone soft beh…_
 - **semolacarla**: No, it had stopped shortly before. I took this while walking on the Riverwalk in San Antonio. ([link](https://www.threads.com/@semolacarla/post/DgvnRAqI58N))
   - _Replying to: Black and white suits it - the wet metal turns into a whole…_
 - **johnnycerveza64**: Definitely the quiet ([link](https://www.threads.com/@johnnycerveza64/post/DgvnVi8mL9r))
