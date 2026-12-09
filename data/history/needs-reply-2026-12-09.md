@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (24)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **mannistoniina**:  ([link](https://www.threads.com/@mannistoniina/post/DguUKY7DbZL))
@@ -27,6 +27,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **jpkittycat**: 街邊創作 ([link](https://www.threads.com/@jpkittycat/post/Dgt_oNZE_SH))
   - Photo: Description: A vibrant, painted mural depicting stylized, swirling organic forms with large eyes and decorative patterns adorns a green wall. Above the mural, a row of bronze-colored metal sculptures resembling industrial or mechanical parts is mounted on the wall’s top edge. In the background, a white industrial building and parked vehicles are visible. Photograph read: The image is taken at eye level, with even, diffused daylight illuminating the scene. The mural’s colors are saturated and distinct, while the metal sculptures show reflective surfaces. The composition is horizontal, with the mural dominating the foreground and the background elements providing context. Depth of field is moderate, keeping both the mural and background reasonably in focus. Photo type: Street art
   - _Replying to: (photo reply, no text)_
+- **nilesite**: Noon-ish. And I’m glad you noticed that! ([link](https://www.threads.com/@nilesite/post/DguXmrEkX4R))
+  - _Replying to: The shadows do the pattern work here - the whole street tur…_
 - **fadlhya**: Same here, the leaf veins 🌿 ([link](https://www.threads.com/@fadlhya/post/DguPVCgEvm4))
   - _Replying to: Three patterns for the price of one - the leaf veins are my…_
 - **tiv34**: Remains at Herculaneum ! ([link](https://www.threads.com/@tiv34/post/DguL5rZiKz6))
