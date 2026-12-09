@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (46)
+## Needs Reply (47)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **ms.smart.art**: Patterns. I made marigolds. ([link](https://www.threads.com/@ms.smart.art/post/DgtR9VbH0F_))
@@ -82,6 +82,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A public fountain with multiple water jets and a central high jet is visible, framed by a lamppost and a bench in the foreground. Behind the fountain, a gazebo-like structure and buildings with trees are partially obscured by water spray. Photograph read: The image is taken in daylight with diffuse lighting, showing moderate contrast. Water spray creates motion blur across the fountain jets. The foreground lamppost and bench are in focus, while the background is less sharp. The sky is overcast, and the scene is not brightly lit. Photo type: Urban landscape
   - Photo: Description: A public square features a central fountain with multiple water jets, surrounded by a paved area, grass, and a bench. In the background, buildings with balconies and trees under a partly cloudy sky are visible. Photograph read: The image is taken from a slightly elevated angle, with a lamppost and bench in the foreground. Lighting is natural daylight with diffuse cloud cover, creating soft shadows and even illumination. Water droplets are visible as motion blur, and the fountain’s spray is rendered with a slight motion artifact. Photo type: Urban landscape
   - _Replying to: Water spirals frozen mid-fall, three chains of glass beads …_
+- **abnerabel125**: The rows. The irrigation system was a bonus ([link](https://www.threads.com/@abnerabel125/post/DgtSrdco_a-))
+  - _Replying to: Cut rows striping the field, and the irrigation rig drawing…_
 - **brianwillisart**: I used long exposure and “intentional camera movement” techniques to turn window shade light streaks into a cool abstract design. 😊😁 ([link](https://www.threads.com/@brianwillisart/post/DgtNom9kbdT))
   - Photo: Description: The image shows a dark, angled view of what appears to be a staircase or series of horizontal slats, with faint illuminated lines suggesting steps or rails. The scene is mostly obscured by darkness, with minimal visible texture or detail. Photograph read: The composition is dominated by diagonal and horizontal lines against a black background. Lighting is sparse, illuminating only a few linear elements, creating high contrast between bright strips and surrounding darkness. The rendering is flat and lacks depth cues. Photo type: Abstract
     - Watch-outs: Whole image is underexposed, obscuring most detail. Illuminated lines are indistinct and lack texture, making it difficult to discern material or structure.
