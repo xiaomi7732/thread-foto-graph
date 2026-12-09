@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (15)
+## Needs Reply (18)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **charhedman**:  ([link](https://www.threads.com/@charhedman/post/Dgu6K8LmcgX))
+  - Photo: (photo pending description - will be described on a future run)
+- **creative_spark_by_victoria**: First 2 photos are after the rain and 3rd is after an ice storm. ([link](https://www.threads.com/@creative_spark_by_victoria/post/Dgu530cG8pG))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **hannele.heikkinen**: Raindrops on a windowpane ([link](https://www.threads.com/@hannele.heikkinen/post/Dgu5dGCgN4N))
   - Photo: Description: The image shows a close-up of a textured surface with numerous small, reflective droplets scattered across it, with one larger droplet centrally located. Photograph read: The composition is dominated by a repeating, grid-like texture beneath the droplets. Lighting creates specular highlights on the droplets and subtle shadows, suggesting a direct light source. The rendering is monochromatic, with high contrast between the bright reflections and darker recesses. Photo type: Abstract
 
@@ -28,6 +34,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The bark reads like a map of tiny ridges and valleys - all …_
 - **soirnouf_passmoilsel**: In fact it suprised me when I get my eye in a hole of the grid in the corner of the cabinet, in this small space, less than 100mm wide between wall lightly plastered and the grid. I was stuned by this feeling that this limited space contained an infinite universe. Whis is, in fact, a mathematical thruth, where infinite of dots are contained in a finite space… I love that !!! ([link](https://www.threads.com/@soirnouf_passmoilsel/post/Dgu0Iy8DeNb))
   - _Replying to: The grille and its shadow are doing the same pattern twice,…_
+- **orysialove**: A fair few! I do complex puzzles on an evening to relax 😂 .. that's not my most challenging one either ([link](https://www.threads.com/@orysialove/post/Dgu6ORejax_))
+  - _Replying to: A Mensa puzzle in all one color - that is a special kind of…_
 - **winestains.ca**: “Mid-sentence” - that’s perfect! I felt like the building was speaking to me, especially that far wall. ([link](https://www.threads.com/@winestains.ca/post/Dgu11xrFgzx))
   - Photo: Description: The photograph shows the exposed wooden framing of a building under construction, with shadows cast by the structure’s beams and supports onto the floor and walls. Three rectangular openings, likely for windows, are visible in the wall. Photograph read: The image is composed with strong geometric patterns created by the wooden framing and shadows. Lighting is bright and direct, casting sharp, high-contrast shadows. The rendering is crisp, with clear edges and textures visible on the wood and ground. Photo type: Architectural
   - _Replying to: A building mid-sentence, all beams and bright shadow - a lu…_
