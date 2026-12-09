@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (25)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **jpkittycat**:  ([link](https://www.threads.com/@jpkittycat/post/DgtqWjlE3Am))
+  - Photo: (photo pending description - will be described on a future run)
 - **winestains.ca**:  ([link](https://www.threads.com/@winestains.ca/post/DgtltKvlhqd))
   - Photo: Description: The photograph shows a close-up, low-angle view of a wooden structure, likely part of a roof or ceiling framework, with intersecting beams casting sharp, geometric shadows across its surface. Photograph read: The composition is dominated by repeating horizontal and diagonal lines formed by wooden beams and their shadows. Lighting is high-contrast, with bright areas and deep shadows creating a strong graphic pattern. The rendering is monochrome, emphasizing texture and form over color. Photo type: Abstract
 - **cheryla.krausnee**: A prism reflected on a wood grain paneling ([link](https://www.threads.com/@cheryla.krausnee/post/DgtlJ_yFjAy))
@@ -44,6 +46,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The colored panels bend around the water like a ribbon some…_
 - **debbiedunlap79**: They really did...thank you, I was pretty happy with it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtbzihFV_y))
   - _Replying to: The pine needles did the decorating - a perfect park-tree f…_
+- **glindalove**: kitchen. temp placement ([link](https://www.threads.com/@glindalove/post/DgtqRtkEUal))
+  - _Replying to: I think the rug's diamonds are at their best with the wood …_
 - **derekrichards4229**: Definitely the stairs. It took me ages to figure out how to shoot the car. Keeping the layers separated while still keeping the overall shape. ([link](https://www.threads.com/@derekrichards4229/post/DgtAQZ7BZc0))
   - _Replying to: Two patterns in one post - the stairs marching up between w…_
 - **nimaalaa1**: Absolutely. Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgtApQtCJfX))
