@@ -2,10 +2,25 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, visible, photo, read
+## Topic: photograph, visible, photo, type
 
 - **Thread** [18190455463419962](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: Two small, bright red berries hang from thin, greenish-brown stems, each with a large, clear water droplet resting on its surface. The background is out of focus with soft, indistinct shapes and muted tones. Photograph read: The image is a close-up with shallow depth of field, focusing sharply on the berries and droplets. Lighting appears natural and diffused, illuminating the red color and the reflective surface of the water droplets. The background is uniformly blurred, lacking discernible features. Photo type: Macro
+  - **[NEEDS REPLY]** Reply by clmharper: Rain chasing us back to land after a “swim with the sharks” expedition in French Tahiti ([link](https://www.threads.com/@clmharper/post/Dgu-jyRmw1v))
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by rajeshwar8380:  ([link](https://www.threads.com/@rajeshwar8380/post/Dgu-ir1CEx9))
+    - Photo: (photo pending description - will be described on a future run)
+  - Reply by snowdonman66:  ([link](https://www.threads.com/@snowdonman66/post/Dgu8-x8CEpH))
+    - Photo: Description: A close-up shows a plant branch with multiple green leaves, each dotted with water droplets, set against a dark, out-of-focus background. Photograph read: The image features a shallow depth of field, with the central leaves in focus while the background and surrounding foliage are blurred. Lighting appears to come from the side, illuminating the water droplets and leaf surfaces. The rendering is soft, with visible bokeh and natural contrast between the lit leaves and dark surroundings. Photo type: Macro
+    - Reply by saars.foto: Sunlight on wet leaves, and every drop lit from inside. How long did the light hold like that? ([link](https://www.threads.com/@saars.foto/post/Dgu-YqAG29B))
+      - **[NEEDS REPLY]** Reply by snowdonman66: I took it whilst on a workshop type shoot it was about 9 in morning so low light anyway I just liked the droplets ([link](https://www.threads.com/@snowdonman66/post/Dgu-3-JCFE_))
   - Reply by charhedman:  ([link](https://www.threads.com/@charhedman/post/Dgu6K8LmcgX))
     - Photo: Description: The image shows a view through a wet surface, likely a car window, with raindrops and streaks distorting a blurred red and blue light source in the distance. Photograph read: The composition is dominated by the wet surface, with scattered droplets and flowing water trails. Lighting appears diffuse, with a prominent red circular bokeh and a blue patch below it. The rendering is soft and abstract, with no sharp edges or defined forms. Photo type: Abstract
     - **[NEEDS REPLY]** Reply by simona.koenig_09: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
@@ -14,7 +29,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
       - Reply by charhedman: I was sitting in the car in the rain. I was hoping the right person would come by, and wanted the raindrops from the window included. The red umbrella was perfect. ([link](https://www.threads.com/@charhedman/post/Dgu7yuRmTeb))
         - Reply by saars.foto: Red umbrella is always perfect 😌😉 ([link](https://www.threads.com/@saars.foto/post/Dgu8ah1oyQX))
           - **[NEEDS REPLY]** Reply by charhedman: Yes! Except yesterday it was a blue umbrella and it worked pretty good too 😉 ([link](https://www.threads.com/@charhedman/post/Dgu9C-bGTm9))
-  _(+45 more replies elsewhere in this thread already answered, see [full thread](threads/18190455463419962.md))_
+  _(+43 more replies elsewhere in this thread already answered, see [full thread](threads/18190455463419962.md))_
 - **Thread** [18110458286640849](https://www.threads.com/@saars.foto/post/DguEibclZT2): Pattern Tuesday favorites 🏆 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/
   - Photo: Description: A narrow corridor with a staircase leading upward, flanked by walls painted with bold, angled stripes of multiple colors, and a dark ceiling with recessed lighting. Photograph read: The composition is a straight-on perspective down the corridor, with the staircase centered. Lighting is even and artificial, illuminating the walls and steps without harsh shadows. The image is sharp, with clear definition of stripes and edges. Photo type: Architectural
   - Photo: Description: A long-exposure photograph shows swirling golden light trails forming a spiral pattern over a wooden walkway beside a body of water at night, with distant city lights and reflections visible. Photograph read: The image features concentric light trails created by a moving light source, superimposed over a dark wooden walkway and water surface. Background elements include distant illuminated buildings and trees, with reflections on the water. The trails are bright and well-defined against the darker surroundings. Photo type: Light painting

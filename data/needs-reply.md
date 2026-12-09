@@ -4,9 +4,22 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (20)
+## Needs Reply (23)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **clmharper**: Rain chasing us back to land after a “swim with the sharks” expedition in French Tahiti ([link](https://www.threads.com/@clmharper/post/Dgu-jyRmw1v))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **rajeshwar8380**:  ([link](https://www.threads.com/@rajeshwar8380/post/Dgu-ir1CEx9))
+  - Photo: (photo pending description - will be described on a future run)
+- **snowdonman66**: I took it whilst on a workshop type shoot it was about 9 in morning so low light anyway I just liked the droplets ([link](https://www.threads.com/@snowdonman66/post/Dgu-3-JCFE_))
+  - _Replying to: Sunlight on wet leaves, and every drop lit from inside. How…_
 - **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
   - _Replying to: (photo reply, no text)_
 - **charhedman**: Thank you, Simona! From the car 🚗 ([link](https://www.threads.com/@charhedman/post/Dgu-ROIGdm2))
