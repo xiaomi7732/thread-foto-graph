@@ -13,8 +13,20 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 9,
+      "reply_count": 11,
       "replies": [
+        {
+          "username": "abbytabby13",
+          "text": "",
+          "permalink": "https://www.threads.com/@abbytabby13/post/Dgu43aQlpH7",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "dianelynnturnbull",
           "text": "",
@@ -83,7 +95,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "sir_nicholas_de_mimsy",
+                  "text": "It's in my garden, just happened upon it.",
+                  "permalink": "https://www.threads.com/@sir_nicholas_de_mimsy/post/Dgu4uXMAk4a",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

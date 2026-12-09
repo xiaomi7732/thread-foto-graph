@@ -4,13 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (16)
+## Needs Reply (18)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/Dgu43aQlpH7))
+  - Photo: (photo pending description - will be described on a future run)
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgu4D8XEf01))
   - Photo: Description: The photograph shows a close-up of a plant stem with delicate, feathery leaves tinged with orange and yellow, adorned with small water droplets. The background consists of blurred green foliage and stems. Photograph read: The image has a shallow depth of field, with the foreground plant in relative focus and the background heavily blurred. Lighting is even and diffused, illuminating the droplets and leaf textures clearly. Rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Macro
 - **2killamockingbird**: They are really and are always this red ([link](https://www.threads.com/@2killamockingbird/post/Dgu4qztgB6u))
   - _Replying to: Those berries look almost too red to be real against all th…_
+- **sir_nicholas_de_mimsy**: It's in my garden, just happened upon it. ([link](https://www.threads.com/@sir_nicholas_de_mimsy/post/Dgu4uXMAk4a))
+  - _Replying to: Every bead caught the light - the web looks strung with tin…_
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
