@@ -7,6 +7,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ## Needs Reply (58)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/Dgvw2MDEq28))
+  - Photo: (photo pending description - will be described on a future run)
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
   - Photo: Description: A cluster of small, vibrant blue flowers with dew droplets on their petals, set against a blurred background of green foliage and a textured ground surface. Photograph read: The main subject is in focus with visible petal texture and water droplets. Background elements are softly blurred. Lighting is even and diffused, illuminating the subject without harsh shadows or overexposure. Color saturation is high, particularly in the blue petals. Photo type: Macro
 - **glendagh25**:  ([link](https://www.threads.com/@glendagh25/post/Dgvo-QJjy3W))
@@ -62,8 +64,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
   - Photo: Description: A black-and-white photograph shows a large, gnarled tree with sprawling branches and leaves in the foreground, set against a grassy, slightly sloped background with dense undergrowth. Photograph read: The image is rendered in monochrome, with high contrast between dark tree trunks and bright, sunlit areas in the background. The tree’s structure dominates the frame, with branches extending diagonally and vertically. The foreground grass shows fine texture, while the background is softer and less defined. Photo type: Nature
-- **auerbach_photos**: I love how you always spend time to observe and comment . Thank you! ([link](https://www.threads.com/@auerbach_photos/post/Dgvu-3Ao3JG))
-  - _Replying to: The red light on the wet pavement does the whole scene - a …_
 - **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
   - _Replying to: (photo reply, no text)_
 - **charhedman**: Thank you, Simona! From the car 🚗 ([link](https://www.threads.com/@charhedman/post/Dgu-ROIGdm2))

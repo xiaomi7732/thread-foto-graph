@@ -13,8 +13,20 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 245,
+      "reply_count": 247,
       "replies": [
+        {
+          "username": "michelpbeaudry",
+          "text": "",
+          "permalink": "https://www.threads.com/@michelpbeaudry/post/Dgvw2MDEq28",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "posts.by.norman",
           "text": "",
@@ -2303,10 +2315,21 @@
                           "text": "I love how you always spend time to observe and comment . Thank you!",
                           "permalink": "https://www.threads.com/@auerbach_photos/post/Dgvu-3Ao3JG",
                           "photos": [],
-                          "needs_response": true,
-                          "action": "reply",
+                          "needs_response": false,
+                          "action": null,
                           "hidden": false,
-                          "replies": []
+                          "replies": [
+                            {
+                              "username": "saars.foto",
+                              "text": "It\u2019s my pleasure \ud83e\udd2d",
+                              "permalink": "https://www.threads.com/@saars.foto/post/Dgvw4FjklG5",
+                              "photos": [],
+                              "needs_response": false,
+                              "action": null,
+                              "hidden": false,
+                              "replies": []
+                            }
+                          ]
                         }
                       ]
                     }
