@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (31)
+## Needs Reply (32)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **snowdonman66**:  ([link](https://www.threads.com/@snowdonman66/post/Dgu8-x8CEpH))
@@ -36,6 +36,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A nighttime scene at a theme park with wet pavement reflecting colorful lights, including green-lit palm trees and red neon signage. In the background, a castle and other illuminated structures are visible, with crowds of people walking or standing. Photograph read: The image captures a wide-angle view with artificial lighting from street lamps and decorative fixtures. Reflections on the wet ground create a glossy surface, enhancing color saturation. The composition is balanced, with foreground elements leading the eye toward the background structures. Lighting is consistent with nighttime illumination, and no visible motion blur or focus issues are apparent. Photo type: Night photography
 - **p.a.tovo**:  ([link](https://www.threads.com/@p.a.tovo/post/Dgu6vi2jeIM))
   - Photo: Description: A close-up shows clusters of red berries on dark branches, with some leaves and water droplets visible, set against a blurred green background of trees and grass. Photograph read: The foreground is in focus with visible texture on berries and droplets, while the background is softly out of focus. Lighting is diffuse, with no harsh shadows or highlights. Color saturation is moderate, and the image has a natural, slightly grainy appearance. Photo type: Natural
+- **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
+  - _Replying to: (photo reply, no text)_
 - **charhedman**: Yes! Except yesterday it was a blue umbrella and it worked pretty good too 😉 ([link](https://www.threads.com/@charhedman/post/Dgu9C-bGTm9))
   - _Replying to: Red umbrella is always perfect 😌😉_
 - **hannele.heikkinen**: They lasted till the next day. My mothers window, I asked about the drops next day and they were gone. ([link](https://www.threads.com/@hannele.heikkinen/post/Dgu7wdBgNpv))
