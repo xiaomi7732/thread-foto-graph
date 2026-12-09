@@ -14,7 +14,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **hereyesonphotojewels**:  ([link](https://www.threads.com/@hereyesonphotojewels/post/DgucFliJeEW))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of a weathered, diamond-patterned metal plate with a large, irregularly shaped hole near the center, surrounded by chipped and corroded edges. Photograph read: The image is in black and white, with high contrast between the dark hole and the textured surface. Lighting appears even across the plate, highlighting the raised diamond pattern and surface imperfections. The surface texture is clearly visible, with no signs of motion blur or focus issues. Photo type: Texture
 - **mannistoniina**:  ([link](https://www.threads.com/@mannistoniina/post/DguUKY7DbZL))
   - Photo: Description: The photograph shows a close-up of tree bark with a rough, cracked, and textured surface. The bark exhibits vertical grooves and irregular, flaky patterns in varying shades of gray and black. Photograph read: The image is a vertical close-up with even, diffused lighting that highlights surface texture. Rendering is consistent with a macro or close-up shot, showing fine detail without visible motion blur or distortion. No signs of overexposure, underexposure, or chromatic aberration are present. Photo type: Macro
 - **judyfairytale_**: The steps to my shed. ([link](https://www.threads.com/@judyfairytale_/post/DguTtMvjAI5))
