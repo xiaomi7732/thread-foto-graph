@@ -4,13 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (29)
+## Needs Reply (30)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
   - _Replying to: @nilesite The middle slide of the Pattern Tuesday favorites…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **special_ed04**:  ([link](https://www.threads.com/@special_ed04/post/Dguo6HVm4-A))
+  - Photo: (photo pending description - will be described on a future run)
 - **woolcarder22**:  ([link](https://www.threads.com/@woolcarder22/post/DguiRsYFSGD))
   - Photo: Description: A translucent plastic basket with black handles contains multiple fluffy, white wool balls. The basket rests on a patterned carpet with visible geometric and floral motifs. Photograph read: The image is taken from a top-down perspective, with even, diffuse lighting. The wool appears soft and voluminous, filling the basket. The basket’s grid pattern is visible through the translucent material. The background carpet pattern is partially visible through the basket’s openings. Photo type: Documentary
 - **hereyesonphotojewels**:  ([link](https://www.threads.com/@hereyesonphotojewels/post/DgucFliJeEW))
