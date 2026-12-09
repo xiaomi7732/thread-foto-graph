@@ -13,7 +13,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 91,
+      "reply_count": 93,
       "replies": [
         {
           "username": "ulrike6417",
@@ -212,10 +212,32 @@
           "photos": [
             "Description: A dew-covered spiderweb hangs beneath a green mailbox, with a wooden post visible to the right. The background shows blurred greenery and a distant house. Photograph read: The image is taken at a close range with shallow depth of field, causing the background to be out of focus. Lighting is diffuse, likely from an overcast sky, illuminating the web evenly without harsh shadows. The web\u2019s fine threads and dew droplets are visible, but the image lacks sharpness in the foreground. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Dew or frost - either way, that web is wearing it beautifully. Did you spot it on the way to the mailbox, or go looking for it?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgvDCibmoIw",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": [
+                {
+                  "username": "lesliezylstra",
+                  "text": "Went to get the mail and there it was. \ud83d\ude0a",
+                  "permalink": "https://www.threads.com/@lesliezylstra/post/DgvDUGdGLkX",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
+            }
+          ]
         },
         {
           "username": "grapej410",
