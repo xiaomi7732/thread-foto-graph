@@ -2,6 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
+## Topic: rain, wet, best, threads
+
+- **Thread** [18190455463419962](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
+  - Photo: (photo pending description - will be described on a future run)
+  - All 1 reply already answered. ✅ ([full thread](threads/18190455463419962.md))
+
 ## Topic: photograph, visible, image, read
 
 - **Thread** [18110458286640849](https://www.threads.com/@saars.foto/post/DguEibclZT2): Pattern Tuesday favorites 🏆 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/
