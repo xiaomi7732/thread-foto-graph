@@ -32,7 +32,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **sahelstreams**: Thank you! It was a walk back to my hotel in Albania in April ([link](https://www.threads.com/@sahelstreams/post/DgtkUBKEZ3j))
   - _Replying to: A row of palms standing to attention while the sky does its…_
 - **mikepry**: The view from below with circles on high, repetition abounds, and catches mine eye. ([link](https://www.threads.com/@mikepry/post/DgtrmKgJQ-q))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph captures an interior architectural space featuring a central glass-enclosed elevator shaft flanked by escalators, all under a large arched glass ceiling that reveals a bright blue sky. Photograph read: The image is taken from a low angle looking upward, emphasizing verticality and symmetry. Natural daylight floods the space through the glass ceiling, creating strong highlights on glass surfaces and casting defined shadows on concrete structures. The composition is geometric, with repeating curves and straight lines. Rendering is sharp, with clear delineation of structural elements. Photo type: Architectural
   - _Replying to: Circles inside circles, all the way down - it feels like lo…_
 - **elanel50**: I don’t actually know - taken in Shanghai ([link](https://www.threads.com/@elanel50/post/DgtbnDHCKd-))
   - _Replying to: A wall of red lanterns, every one the same and none of them…_
