@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (26)
+## Needs Reply (27)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/Dgtq4zDDJok))
@@ -33,6 +33,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That fuzzy cone in the middle of all those green fans looks…_
 - **sahelstreams**: Thank you! It was a walk back to my hotel in Albania in April ([link](https://www.threads.com/@sahelstreams/post/DgtkUBKEZ3j))
   - _Replying to: A row of palms standing to attention while the sky does its…_
+- **mikepry**: The view from below with circles on high, repetition abounds, and catches mine eye. ([link](https://www.threads.com/@mikepry/post/DgtrmKgJQ-q))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Circles inside circles, all the way down - it feels like lo…_
 - **elanel50**: I don’t actually know - taken in Shanghai ([link](https://www.threads.com/@elanel50/post/DgtbnDHCKd-))
   - _Replying to: A wall of red lanterns, every one the same and none of them…_
 - **kidsdrs**: My grand kids went on it. They loved it. ([link](https://www.threads.com/@kidsdrs/post/DgtimaxmEv6))
