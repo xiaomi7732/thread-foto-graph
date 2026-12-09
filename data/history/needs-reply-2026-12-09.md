@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **jphbb**: Through the screen ([link](https://www.threads.com/@jphbb/post/Dgu2yHolU7D))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a view through a wet window, with raindrops streaking the glass, obscuring a background of trees and a bright, overexposed light source. The foreground is a blurred, uniform surface, likely the window’s interior. Photograph read: The composition is dominated by vertical streaks of water and bright glare from a light source, which appears as a glowing disc. The background trees are dark silhouettes, with some areas of warm coloration from the light. The rendering is characterized by high contrast between the bright glare and dark foliage, with the wet surface causing significant distortion. Photo type: Abstract
+    - Watch-outs: The entire image is obscured by water streaks and glare, limiting visibility of background detail. The bright light source is overexposed, causing loss of detail in its immediate vicinity. The foreground is uniformly blurred, preventing any discernible subject or context.
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
