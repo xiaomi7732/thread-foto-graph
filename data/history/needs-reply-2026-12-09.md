@@ -4,13 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (26)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
   - _Replying to: @nilesite The middle slide of the Pattern Tuesday favorites…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **hereyesonphotojewels**:  ([link](https://www.threads.com/@hereyesonphotojewels/post/DgucFliJeEW))
+  - Photo: (photo pending description - will be described on a future run)
 - **mannistoniina**:  ([link](https://www.threads.com/@mannistoniina/post/DguUKY7DbZL))
   - Photo: Description: The photograph shows a close-up of tree bark with a rough, cracked, and textured surface. The bark exhibits vertical grooves and irregular, flaky patterns in varying shades of gray and black. Photograph read: The image is a vertical close-up with even, diffused lighting that highlights surface texture. Rendering is consistent with a macro or close-up shot, showing fine detail without visible motion blur or distortion. No signs of overexposure, underexposure, or chromatic aberration are present. Photo type: Macro
 - **judyfairytale_**: The steps to my shed. ([link](https://www.threads.com/@judyfairytale_/post/DguTtMvjAI5))
