@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (49)
+## Needs Reply (50)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **madremyers**:  ([link](https://www.threads.com/@madremyers/post/DgvN4BOEn1w))
+  - Photo: (photo pending description - will be described on a future run)
 - **debbiedunlap79**:  ([link](https://www.threads.com/@debbiedunlap79/post/DgvNTkSlX2i))
   - Photo: Description: A dry, brown, lobed leaf rests on a dark, wet surface, with raindrops creating ripples and small circular patterns in the water. The surface appears to be a paved or tiled area, with reflections of vertical structures visible in the water. Photograph read: The image is captured at eye level, with the leaf as the central subject. Lighting is diffuse and even, suggesting an overcast day. The water’s surface reflects surrounding structures, and the leaf’s texture is visible but not sharply defined. The image has a shallow depth of field, with the leaf in focus and the background slightly blurred. Photo type: Documentary
 - **bonfires_and_birdsong**: Lorain, OH ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk))
