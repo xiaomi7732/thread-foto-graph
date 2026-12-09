@@ -8,9 +8,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgvCsq9ADpJ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A rain-splattered window frames a wet street scene with a solitary tree bearing reddish-brown leaves, set against a muted, overcast sky and distant hills. Photograph read: The image is viewed through a wet surface, with droplets obscuring the view. Lighting is flat and diffuse, with no strong directional light. The rendering is uniform in tone, with no visible contrast or sharpness beyond the droplet patterns. Photo type: Documentary
+    - Watch-outs: - The entire image is obscured by water droplets on the viewing surface, limiting clarity of all subjects. - The tree and background are indistinct due to the wet surface and low contrast, with no discernible texture or detail beyond the droplets.
 - **meservelee**:  ([link](https://www.threads.com/@meservelee/post/DgvCnoSGKaB))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A misty backyard features two bird feeders in the foreground, a large tree trunk to the right, and a wooden shed in the background, all partially obscured by fog. Photograph read: The image is captured in diffuse, overcast light with a hazy atmosphere. The foreground is relatively in focus, while the background is obscured by fog, reducing contrast and detail. The feeders are clearly visible, and the tree trunk shows texture, but distant elements are indistinct. Photo type: Natural
 - **meservelee**: Moisture in the distance. ([link](https://www.threads.com/@meservelee/post/DgvCrf2mGOw))
   - _Replying to: (photo reply, no text)_
 - **jan.powell.520125**:  ([link](https://www.threads.com/@jan.powell.520125/post/DgvCKHaGZ7o))
