@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (43)
+## Needs Reply (44)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DgtQ9fqlhIP))
+  - Photo: (photo pending description - will be described on a future run)
 - **tiv34**: It tried ([link](https://www.threads.com/@tiv34/post/DgtOaZ_iLzr))
   - Photo: Description: The image shows a close-up of a textured stone wall with a repeating, irregular pattern of raised and recessed sections, likely constructed with mortar or lime. Photograph read: The surface is illuminated by direct sunlight, casting sharp shadows in the recessed areas. The texture is rendered with high contrast, showing granular detail on the raised surfaces. No motion blur, chromatic aberration, or lens distortion is visible. Photo type: Architectural texture
 - **sahelstreams**:  ([link](https://www.threads.com/@sahelstreams/post/DgtN9uIEYsE))
