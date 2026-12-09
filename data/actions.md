@@ -6,15 +6,16 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (37)
+## Needs Reply (36)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
-- **artiekay2**:  ([link](https://www.threads.com/@artiekay2/post/DgvBRIlEb0z))
-  - Photo: Description: The image shows a surface covered in water droplets, viewed through a transparent medium, with a prominent bright purple light source in the center. The background is a gradient of deep blue to purple hues. Photograph read: The composition is dominated by scattered droplets and a central glowing spot. Lighting is artificial and saturated, with the purple glow creating a strong contrast against the blue background. The rendering is flat with no discernible depth or texture beyond the droplets. Photo type: Abstract
-- **ljwilson52**:  ([link](https://www.threads.com/@ljwilson52/post/DgvAlMdHaLs))
-  - Photo: Description: A close-up photograph shows a green leaf surface with multiple water droplets, including a large, reflective droplet that captures a distorted view of the leaf’s texture. The leaf’s surface exhibits fine, uniform texture. Photograph read: The image is a macro shot with shallow depth of field, keeping the central droplets and leaf surface in focus while the background is softly blurred. Lighting is even and diffused, illuminating the droplets’ translucency and surface texture without harsh shadows or overexposure. Photo type: Macro
-- **kelli_resende**:  ([link](https://www.threads.com/@kelli_resende/post/DgvAWsBCIT7))
-  - Photo: Description: A close-up photograph features a white and purple iris with water droplets on its petals, surrounded by clusters of bright pink flowers against a blurred green background. Photograph read: The image has a shallow depth of field, with the iris in relatively sharp focus and the surrounding pink flowers and background softly blurred. Lighting is even and diffused, illuminating the water droplets and petal textures without harsh shadows or overexposure. Photo type: Macro
+- **lavalley6225**:  ([link](https://www.threads.com/@lavalley6225/post/DgvBs3MG-5w))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **mindybphotos**: Ate autumn leaves 🍂 through my car window during a brief downpour ([link](https://www.threads.com/@mindybphotos/post/DgvBdTEmFks))
+  - Photo: (photo pending description - will be described on a future run)
 - **lesliezylstra**:  ([link](https://www.threads.com/@lesliezylstra/post/Dgu_9g_GPc0))
   - Photo: Description: A dew-covered spiderweb hangs beneath a green mailbox, with a wooden post visible to the right. The background shows blurred greenery and a distant house. Photograph read: The image is taken at a close range with shallow depth of field, causing the background to be out of focus. Lighting is diffuse, likely from an overcast sky, illuminating the web evenly without harsh shadows. The web’s fine threads and dew droplets are visible, but the image lacks sharpness in the foreground. Photo type: Documentary
 - **grapej410**:  ([link](https://www.threads.com/@grapej410/post/Dgu_igfGi-v))
