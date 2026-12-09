@@ -8,13 +8,13 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cluster of small, vibrant blue flowers with dew droplets on their petals, set against a blurred background of green foliage and a textured ground surface. Photograph read: The main subject is in focus with visible petal texture and water droplets. Background elements are softly blurred. Lighting is even and diffused, illuminating the subject without harsh shadows or overexposure. Color saturation is high, particularly in the blue petals. Photo type: Macro
 - **glendagh25**:  ([link](https://www.threads.com/@glendagh25/post/Dgvo-QJjy3W))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A wet stone plaza features a prominent equestrian statue in the foreground, with a large historic stone building behind it. To the right, a fountain with sculptural elements is partially visible, and several pedestrians with umbrellas are scattered across the scene. Photograph read: The image is taken under overcast, diffused lighting, with reflections visible on the wet pavement. The composition centers the statue, with the building occupying the background. The fountain and people are positioned to the right, creating a diagonal visual flow. The image appears to be a standard digital capture with no visible distortion or color aberration. Photo type: Documentary
 - **reallivenature**: Newly opened ([link](https://www.threads.com/@reallivenature/post/DgvknD9HSjg))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows a green leaf with water droplets in the foreground, with blurred pink and white flowers and green stems in the background. Photograph read: The foreground leaf is in focus, displaying water droplets and surface texture. Background elements are out of focus, creating a shallow depth of field. Lighting is bright and direct, casting highlights on the droplets and leaf surface. Photo type: Macro
 - **greghillman11**:  ([link](https://www.threads.com/@greghillman11/post/Dgvkjc7E_rf))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A solitary figure stands in a dark, rain-splashed environment, illuminated by a strong light source from the front-left, with their head tilted upward and arms crossed. The ground is wet and reflective, and a distant light source is visible on the right. Photograph read: The image is black and white, with high contrast between the illuminated subject and the dark background. Rain droplets are visible as bright specks against the dark backdrop. The subject is partially silhouetted, with the light source creating a halo effect around them. The composition is asymmetrical, with the subject positioned on the left and the distant light on the right. Photo type: High-contrast drama
 - **shiawasemainichi5**: Thank you. The photo shows "Sasanqua" flowers reflected in the water basin (temizuya) at the shrine. ([link](https://www.threads.com/@shiawasemainichi5/post/Dgvosb-E4pC))
   - _Replying to: That pink flower doubled in the wet - the reflection does h…_
 - **philwelch1961**: 🤣 It had just come up from a dive, which explains the ripples. And the droplets on its back. ([link](https://www.threads.com/@philwelch1961/post/Dgvl-8eAKtS))
@@ -77,7 +77,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **philwelch1961**:  ([link](https://www.threads.com/@philwelch1961/post/Dgvf_xzgCqB))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black-and-white photograph shows a receding series of arched passageways with hanging lanterns, leading toward a distant building entrance with two figures visible. Photograph read: The image is composed as a linear perspective through repeating arches. Lighting is even and diffused, with no harsh shadows or highlights. Rendering is monochromatic, with clear architectural detail and moderate contrast. Photo type: Architectural
 - **jolenes_perspective**: @wicked_garden_media this is a good one to follow :) ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1eVhDJrY))
 - **jolenes_perspective**:  ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1KQsm-oF))
   - Photo: Description: An outdoor amphitheater at night, with curved wooden seating ascending toward a large illuminated red rock face, flanked by dark trees under a deep blue sky. Photograph read: The image is taken from a low angle, emphasizing the sweeping curves of the seating. Warm artificial lighting illuminates the rock face and steps, while the sky remains dark. The foreground seating is in focus, with background elements softly blurred. Lighting creates contrast between illuminated surfaces and deep shadows. Photo type: Architectural
