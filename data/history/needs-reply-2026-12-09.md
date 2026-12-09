@@ -12,7 +12,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **jolenes_perspective**:  ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1KQsm-oF))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An outdoor amphitheater at night, with curved wooden seating ascending toward a large illuminated red rock face, flanked by dark trees under a deep blue sky. Photograph read: The image is taken from a low angle, emphasizing the sweeping curves of the seating. Warm artificial lighting illuminates the rock face and steps, while the sky remains dark. The foreground seating is in focus, with background elements softly blurred. Lighting creates contrast between illuminated surfaces and deep shadows. Photo type: Architectural
 - **special_ed04**: I cooked it and ate it. It was very good. ([link](https://www.threads.com/@special_ed04/post/Dgu0T_dmxoh))
   - _Replying to: Every spiral tucked inside a bigger one - geometry you can …_
 - **soirnouf_passmoilsel**: In fact it suprised me when I get my eye in a hole of the grid in the corner of the cabinet, in this small space, less than 100mm wide between wall lightly plastered and the grid. I was stuned by this feeling that this limited space contained an infinite universe. Whis is, in fact, a mathematical thruth, where infinite of dots are contained in a finite space… I love that !!! ([link](https://www.threads.com/@soirnouf_passmoilsel/post/Dgu0Iy8DeNb))
