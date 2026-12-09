@@ -4,13 +4,20 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (10)
+## Needs Reply (13)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **camaze**: Sitting area in museum cafe ([link](https://www.threads.com/@camaze/post/DgtbxyCDXoA))
   - _Replying to: Three red chairs, three white stools, and nobody sitting an…_
 - **elanel50**: I don’t actually know - taken in Shanghai ([link](https://www.threads.com/@elanel50/post/DgtbnDHCKd-))
   - _Replying to: A wall of red lanterns, every one the same and none of them…_
+- **bojonvelvet2.0**: Ha! I ALWAYS look‼️ I’m a Virgo. Couldn’t help but notice everything even if I tried.. 😆 ([link](https://www.threads.com/@bojonvelvet2.0/post/DgteHgUEZWS))
+  - _Replying to: Some afternoons are made for looking - glad this one gave y…_
+- **mcdonald6162**: Shot this on there with my stepdaughter, playing with steel wool ([link](https://www.threads.com/@mcdonald6162/post/DgteJyUiJqA))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: The colored panels bend around the water like a ribbon some…_
+- **mcdonald6162**: Walked it often. Haven’t done for a while now. There are two sections that go over the water. ([link](https://www.threads.com/@mcdonald6162/post/DgteCU_iP7R))
+  - _Replying to: The colored panels bend around the water like a ribbon some…_
 - **debbiedunlap79**: They really did...thank you, I was pretty happy with it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtbzihFV_y))
   - _Replying to: The pine needles did the decorating - a perfect park-tree f…_
 - **derekrichards4229**: Definitely the stairs. It took me ages to figure out how to shoot the car. Keeping the layers separated while still keeping the overall shape. ([link](https://www.threads.com/@derekrichards4229/post/DgtAQZ7BZc0))
