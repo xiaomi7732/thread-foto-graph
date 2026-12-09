@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgtfuhOkwds))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph captures the interior ceiling and support structure of a modern architectural space, featuring a repeating geometric pattern of recessed panels and curved pillars. Large glass windows are visible below, with illuminated letter signs “M” and “L” on vertical structures. Photograph read: The image is in black and white, with high contrast between light and shadow. The ceiling’s geometric pattern creates strong visual rhythm, and the lighting emphasizes the three-dimensional form of the ceiling panels and pillars. The composition is symmetrical around the central pillar, with the glass windows framing the lower portion of the image. Photo type: Architectural
 - **camaze**: Sitting area in museum cafe ([link](https://www.threads.com/@camaze/post/DgtbxyCDXoA))
   - _Replying to: Three red chairs, three white stools, and nobody sitting an…_
 - **elanel50**: I don’t actually know - taken in Shanghai ([link](https://www.threads.com/@elanel50/post/DgtbnDHCKd-))
