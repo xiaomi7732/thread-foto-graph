@@ -13,9 +13,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @nilesite The middle slide of the Pattern Tuesday favorites…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
-- **jpkittycat**: 街邊創作 ([link](https://www.threads.com/@jpkittycat/post/Dgt_oNZE_SH))
-  - Photo: Description: A vibrant, painted mural depicting stylized, swirling organic forms with large eyes and decorative patterns adorns a green wall. Above the mural, a row of bronze-colored metal sculptures resembling industrial or mechanical parts is mounted on the wall’s top edge. In the background, a white industrial building and parked vehicles are visible. Photograph read: The image is taken at eye level, with even, diffused daylight illuminating the scene. The mural’s colors are saturated and distinct, while the metal sculptures show reflective surfaces. The composition is horizontal, with the mural dominating the foreground and the background elements providing context. Depth of field is moderate, keeping both the mural and background reasonably in focus. Photo type: Street art
-  - _Replying to: (photo reply, no text)_
+- **soirnouf_passmoilsel**: In fact it suprised me when I get my eye in a hole of the grid in the corner of the cabinet, in this small space, less than 100mm wide between wall lightly plastered and the grid. I was stuned by this feeling that this limited space contained an infinite universe. Whis is, in fact, a mathematical thruth, where infinite of dots are contained in a finite space… I love that !!! ([link](https://www.threads.com/@soirnouf_passmoilsel/post/Dgu0Iy8DeNb))
+  - _Replying to: The grille and its shadow are doing the same pattern twice,…_
 - **mcdonald6162**: Walked it often. Haven’t done for a while now. There are two sections that go over the water. ([link](https://www.threads.com/@mcdonald6162/post/DgteCU_iP7R))
   - _Replying to: The colored panels bend around the water like a ribbon some…_
 - **debbiedunlap79**: They really did...thank you, I was pretty happy with it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtbzihFV_y))
