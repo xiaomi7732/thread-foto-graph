@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (22)
+## Needs Reply (23)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **mannistoniina**:  ([link](https://www.threads.com/@mannistoniina/post/DguUKY7DbZL))
+  - Photo: (photo pending description - will be described on a future run)
 - **judyfairytale_**: The steps to my shed. ([link](https://www.threads.com/@judyfairytale_/post/DguTtMvjAI5))
   - Photo: Description: The photograph shows three parallel, brightly colored wooden planks—pink, orange, and blue—arranged side by side, with a green grassy area visible in the background. Photograph read: The image is taken from a low angle, emphasizing the parallel lines and vibrant colors. Lighting is even and bright, suggesting daylight. The surface texture of the planks is visible, with fine, parallel grooves and minor surface imperfections. No signs of motion blur, overexposure, or underexposure are evident. Photo type: Aesthetic
 - **soirnouf_passmoilsel**: Shall we never get confused between our « austere patterns » and our « Pater noster » …Title : " «All in H.A.L is just another grid in the wall » Nimes Rue de Condé 20261113 (Picture of a shadow of a metalic grid on a public shelter or kind of cabinet) ([link](https://www.threads.com/@soirnouf_passmoilsel/post/DguMTCgjVKt))
