@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/Dgu4D8XEf01))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of a plant stem with delicate, feathery leaves tinged with orange and yellow, adorned with small water droplets. The background consists of blurred green foliage and stems. Photograph read: The image has a shallow depth of field, with the foreground plant in relative focus and the background heavily blurred. Lighting is even and diffused, illuminating the droplets and leaf textures clearly. Rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Macro
 - **2killamockingbird**:  ([link](https://www.threads.com/@2killamockingbird/post/Dgu3qMgAB5-))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows close-up red berries surrounded by green leaves, with water droplets visible on the foliage. Photograph read: The image has a shallow depth of field, with the berries and adjacent leaves in focus. Lighting is even and bright, highlighting the glossy surface of the berries and the texture of the leaves. Rendering is sharp in the focal plane, with natural color saturation and visible surface detail. Photo type: Macro
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
