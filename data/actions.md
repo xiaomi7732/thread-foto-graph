@@ -6,19 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (18)
+## Needs Reply (17)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
-- **charhedman**:  ([link](https://www.threads.com/@charhedman/post/Dgu6K8LmcgX))
-  - Photo: Description: The image shows a view through a wet surface, likely a car window, with raindrops and streaks distorting a blurred red and blue light source in the distance. Photograph read: The composition is dominated by the wet surface, with scattered droplets and flowing water trails. Lighting appears diffuse, with a prominent red circular bokeh and a blue patch below it. The rendering is soft and abstract, with no sharp edges or defined forms. Photo type: Abstract
-    - Watch-outs: Whole-image blur obscures all identifiable subjects, making detail unreadable. Raindrops and water streaks obscure the view, reducing clarity of the red and blue light sources and surrounding environment.
-- **creative_spark_by_victoria**: First 2 photos are after the rain and 3rd is after an ice storm. ([link](https://www.threads.com/@creative_spark_by_victoria/post/Dgu530cG8pG))
-  - Photo: Description: A frozen or shallow water body reflects a deep blue sky and silhouetted trees, with distant lights and a faint crescent moon visible on the horizon. Photograph read: The image is dominated by cool blue tones, with silhouettes of bare trees and a reflective surface. Lighting is low, with minimal contrast between foreground and background. Reflections are visible but not sharp, and distant lights appear as small, indistinct points. Photo type: Atmospheric
-  - Photo: Description: A coastal scene at dusk shows a house on the left, a wet foreground with gravel and grass, a metal railing, and a turbulent ocean with rocks under a dramatic, cloudy sky. Photograph read: The image has a cool, blue-toned color cast with a visible horizon glow. The sky exhibits strong contrast between dark clouds and bright, diffuse light near the horizon. The foreground is wet, with puddles reflecting the sky. The house and railing are in relatively sharp focus, while the ocean and distant rocks are less defined. Photo type: Landscape
-  - Photo: Description: A nighttime scene shows a paved path bordered by trimmed hedges and a metal railing, leading toward a body of water with a distant bridge or structure. Bare, ice-dusted tree branches frame the top of the image, with reflections visible on the water’s surface. Photograph read: The image is captured at night with artificial lighting illuminating the path and hedges, while the water and distant structure are dimly lit. The foreground is relatively in focus, but the background is hazy and indistinct. Reflections on the water are visible but not sharp. The overall rendering is grainy and has a muted, desaturated color palette. Photo type: Night landscape
-    - Watch-outs: - Foreground hedges and path are partially obscured by low-light conditions and lack of contrast, reducing detail visibility. - Background elements, including the bridge and distant trees, are indistinct due to atmospheric haze and insufficient illumination.
-- **hannele.heikkinen**: Raindrops on a windowpane ([link](https://www.threads.com/@hannele.heikkinen/post/Dgu5dGCgN4N))
-  - Photo: Description: The image shows a close-up of a textured surface with numerous small, reflective droplets scattered across it, with one larger droplet centrally located. Photograph read: The composition is dominated by a repeating, grid-like texture beneath the droplets. Lighting creates specular highlights on the droplets and subtle shadows, suggesting a direct light source. The rendering is monochromatic, with high contrast between the bright reflections and darker recesses. Photo type: Abstract
+- **p.a.tovo**:  ([link](https://www.threads.com/@p.a.tovo/post/Dgu6vi2jeIM))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
@@ -38,6 +30,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The grille and its shadow are doing the same pattern twice,…_
 - **orysialove**: A fair few! I do complex puzzles on an evening to relax 😂 .. that's not my most challenging one either ([link](https://www.threads.com/@orysialove/post/Dgu6ORejax_))
   - _Replying to: A Mensa puzzle in all one color - that is a special kind of…_
+- **orysialove**: A French Apple tart made with home grown apples and, yes, it was delicious. I've made once since and it wasn't as good! 🫣 ([link](https://www.threads.com/@orysialove/post/Dgu6faOjVUn))
+  - _Replying to: Those apple slices fan out like a sunflower made for eating…_
 - **winestains.ca**: “Mid-sentence” - that’s perfect! I felt like the building was speaking to me, especially that far wall. ([link](https://www.threads.com/@winestains.ca/post/Dgu11xrFgzx))
   - Photo: Description: The photograph shows the exposed wooden framing of a building under construction, with shadows cast by the structure’s beams and supports onto the floor and walls. Three rectangular openings, likely for windows, are visible in the wall. Photograph read: The image is composed with strong geometric patterns created by the wooden framing and shadows. Lighting is bright and direct, casting sharp, high-contrast shadows. The rendering is crisp, with clear edges and textures visible on the wood and ground. Photo type: Architectural
   - _Replying to: A building mid-sentence, all beams and bright shadow - a lu…_

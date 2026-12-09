@@ -13,8 +13,20 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 18,
+      "reply_count": 22,
       "replies": [
+        {
+          "username": "p.a.tovo",
+          "text": "",
+          "permalink": "https://www.threads.com/@p.a.tovo/post/Dgu6vi2jeIM",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "charhedman",
           "text": "",
@@ -25,10 +37,21 @@
           "watch_outs": [
             "Whole-image blur obscures all identifiable subjects, making detail unreadable. Raindrops and water streaks obscure the view, reducing clarity of the red and blue light sources and surrounding environment."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Were you out in it, or watching from somewhere dry? That red umbrella is the only warm thing in the whole frame.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu6uMyFZ6Z",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "creative_spark_by_victoria",
@@ -44,10 +67,21 @@
             "",
             "- Foreground hedges and path are partially obscured by low-light conditions and lack of contrast, reducing detail visibility. - Background elements, including the bridge and distant trees, are indistinct due to atmospheric haze and insufficient illumination."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A flooded field, a storm-lit coast, and branches turned to glass - three kinds of wet in one post. Which one stopped you longest?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu6vXbEXnA",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "hannele.heikkinen",
@@ -56,10 +90,21 @@
           "photos": [
             "Description: The image shows a close-up of a textured surface with numerous small, reflective droplets scattered across it, with one larger droplet centrally located. Photograph read: The composition is dominated by a repeating, grid-like texture beneath the droplets. Lighting creates specular highlights on the droplets and subtle shadows, suggesting a direct light source. The rendering is monochromatic, with high contrast between the bright reflections and darker recesses. Photo type: Abstract"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think going black and white was a good call - the drops turn into a whole field of tiny lenses. How long did that pattern hold before it ran off?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu6wf0oW4v",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "abbytabby13",
@@ -348,7 +393,7 @@
       "photos": [
         "Description: A multi-colored chime instrument with cylindrical tubes of orange, red, yellow, blue, and teal is mounted on a central pole, set against a blurred outdoor background featuring grass, trees, and concrete steps. Photograph read: The image has a shallow depth of field, with the chime instrument in focus and the background significantly blurred. Lighting is diffuse and even, suggesting an overcast day. The rendering is clear on the instrument\u2019s surfaces, but background elements are indistinct. Photo type: Outdoor object photography"
       ],
-      "reply_count": 359,
+      "reply_count": 360,
       "replies": [
         {
           "username": "jolenes_perspective",
@@ -679,7 +724,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "orysialove",
+                  "text": "A French Apple tart made with home grown apples and, yes, it was delicious. I've made once since and it wasn't as good! \ud83e\udee3",
+                  "permalink": "https://www.threads.com/@orysialove/post/Dgu6faOjVUn",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
