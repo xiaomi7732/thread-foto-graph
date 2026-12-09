@@ -4,9 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (20)
+## Needs Reply (26)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **mari.d.zk**:  ([link](https://www.threads.com/@mari.d.zk/post/Dgu73G-iLbL))
+  - Photo: (photo pending description - will be described on a future run)
+- **marcia.wills**:  ([link](https://www.threads.com/@marcia.wills/post/Dgu713kE1pl))
+  - Photo: (photo pending description - will be described on a future run)
+- **manzoarnie**:  ([link](https://www.threads.com/@manzoarnie/post/Dgu7qgCkp2g))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **floresgeo_t**: ✨☔️ ([link](https://www.threads.com/@floresgeo_t/post/Dgu7lSAn_2O))
+  - Photo: (photo pending description - will be described on a future run)
 - **jglass8**: Raindrops and roses Two of my favorite things ([link](https://www.threads.com/@jglass8/post/Dgu7Z38GH4m))
   - Photo: Description: A close-up of a pink rose with water droplets on its petals and surrounding leaves, set against a blurred green background with some dried rose remnants. Photograph read: The image has a shallow depth of field, with the rose in focus and the background softly blurred. Lighting is even and diffused, illuminating the droplets and petal texture. Rendering is clear on the main subject, with no visible noise or color distortion. Photo type: Macro
 - **auerbach_photos**: Dark rainy night in Istanbul ([link](https://www.threads.com/@auerbach_photos/post/Dgu7WpCluBi))
@@ -15,6 +25,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A nighttime scene at a theme park with wet pavement reflecting colorful lights, including green-lit palm trees and red neon signage. In the background, a castle and other illuminated structures are visible, with crowds of people walking or standing. Photograph read: The image captures a wide-angle view with artificial lighting from street lamps and decorative fixtures. Reflections on the wet ground create a glossy surface, enhancing color saturation. The composition is balanced, with foreground elements leading the eye toward the background structures. Lighting is consistent with nighttime illumination, and no visible motion blur or focus issues are apparent. Photo type: Night photography
 - **p.a.tovo**:  ([link](https://www.threads.com/@p.a.tovo/post/Dgu6vi2jeIM))
   - Photo: Description: A close-up shows clusters of red berries on dark branches, with some leaves and water droplets visible, set against a blurred green background of trees and grass. Photograph read: The foreground is in focus with visible texture on berries and droplets, while the background is softly out of focus. Lighting is diffuse, with no harsh shadows or highlights. Color saturation is moderate, and the image has a natural, slightly grainy appearance. Photo type: Natural
+- **charhedman**: I was sitting in the car in the rain. I was hoping the right person would come by, and wanted the raindrops from the window included. The red umbrella was perfect. ([link](https://www.threads.com/@charhedman/post/Dgu7yuRmTeb))
+  - _Replying to: Were you out in it, or watching from somewhere dry? That re…_
+- **hannele.heikkinen**: They lasted till the next day. My mothers window, I asked about the drops next day and they were gone. ([link](https://www.threads.com/@hannele.heikkinen/post/Dgu7wdBgNpv))
+  - _Replying to: I think going black and white was a good call - the drops t…_
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
