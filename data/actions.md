@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (42)
+## Needs Reply (44)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **atabor66**:  ([link](https://www.threads.com/@atabor66/post/DgvIY8ZkbM5))
+  - Photo: (photo pending description - will be described on a future run)
+- **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgvIWVpCMZW))
+  - Photo: (photo pending description - will be described on a future run)
 - **mdalida378**:  ([link](https://www.threads.com/@mdalida378/post/DgvIHEem8Mm))
   - Photo: Description: The image captures concentric ripples spreading outward from multiple points of impact on a shallow pool of water, set against a dark, textured surface resembling asphalt or concrete. Photograph read: The composition is centered on the water’s surface, with ripples radiating from several points. Lighting reflects off the water’s surface, creating bright highlights and darker troughs. The rendering is clear enough to discern the pattern of ripples, but lacks sharpness or fine detail in the water’s texture or surrounding surface. Photo type: Abstract
 - **steve.cozort**: Fountains and Rome Piazza Navona ([link](https://www.threads.com/@steve.cozort/post/DgvH2wdHcWi))
