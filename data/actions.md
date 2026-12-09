@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (38)
+## Needs Reply (39)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **suzannecheavens**:  ([link](https://www.threads.com/@suzannecheavens/post/DgvEUYco-4j))
@@ -53,6 +53,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Red umbrella is always perfect 😌😉_
 - **dianelynnturnbull**: Oregon rain or Oregon dew drops. Choose one! Or both! Pretty sure this was rain. Maybe? ([link](https://www.threads.com/@dianelynnturnbull/post/DgvEo78Ed1x))
   - _Replying to: Every bead sitting right on the edge of a leaf - and that o…_
+- **dianelynnturnbull**: P.S. I love your comments on the photos we post. ([link](https://www.threads.com/@dianelynnturnbull/post/DgvEvw0EaZi))
+  - _Replying to: Oregon rain or Oregon dew drops. Choose one! Or both! Prett…_
 - **jphbb**: I couldn’t say. I just know that since I have been taking photos, I have trained my eyes to see differently. ([link](https://www.threads.com/@jphbb/post/DgvB-2cDvXP))
   - _Replying to: Gold light, smeared rain, dark trees - this one feels like …_
 

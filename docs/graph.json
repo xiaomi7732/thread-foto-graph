@@ -13,7 +13,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 95,
+      "reply_count": 96,
       "replies": [
         {
           "username": "suzannecheavens",
@@ -1007,7 +1007,18 @@
                   "needs_response": true,
                   "action": "reply",
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "dianelynnturnbull",
+                      "text": "P.S. I love your comments on the photos we post.",
+                      "permalink": "https://www.threads.com/@dianelynnturnbull/post/DgvEvw0EaZi",
+                      "photos": [],
+                      "needs_response": true,
+                      "action": "reply",
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
