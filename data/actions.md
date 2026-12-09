@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (49)
+## Needs Reply (50)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **marina_brandao50**: Lisboa. Portugal. FotoMBL ([link](https://www.threads.com/@marina_brandao50/post/DgtX1PzkdJx))
+  - Photo: (photo pending description - will be described on a future run)
 - **camaze**:  ([link](https://www.threads.com/@camaze/post/DgtWhs_IxOB))
   - Photo: Description: The image shows three red, shell-shaped chairs and three cylindrical white stools arranged in a room with a textured wall and framed pictures. A wooden stool is partially visible in the background. Photograph read: The composition is centered on the chairs and stools, with a low-angle perspective. Lighting is dim and even, casting soft shadows. The image has a noticeable pixelated or screen-like texture, suggesting digital capture or compression. Photo type: Unclear
     - Watch-outs: Whole-image blur obscures fine detail across all subjects. The pixelation texture reduces clarity of edges and surfaces, especially on the red chairs and white stools.
