@@ -2,10 +2,26 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
+## Topic: tuesday, pattern, favorites, did
+
+- **Thread** [18110458286640849](https://www.threads.com/@saars.foto/post/DguEibclZT2): Pattern Tuesday favorites 🏆 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - All 7 replies already answered. ✅ ([full thread](threads/18110458286640849.md))
+
 ## Topic: photograph, image, visible, read
 
 - **Thread** [17935566762425654](https://www.threads.com/@saars.foto/post/DgsRd6vESLv): Pattern Tuesday 🔷 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A multi-colored chime instrument with cylindrical tubes of orange, red, yellow, blue, and teal is mounted on a central pole, set against a blurred outdoor background featuring grass, trees, and concrete steps. Photograph read: The image has a shallow depth of field, with the chime instrument in focus and the background significantly blurred. Lighting is diffuse and even, suggesting an overcast day. The rendering is clear on the instrument’s surfaces, but background elements are indistinct. Photo type: Outdoor object photography
+  - **[NEEDS REPLY]** Reply by orysialove: Challenging jigsaw puzzle I've completed a couple of times ([link](https://www.threads.com/@orysialove/post/DguEf_SDZ08))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by orysialove:  ([link](https://www.threads.com/@orysialove/post/DguD7DCDbpN))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by wilfriedschagl:  ([link](https://www.threads.com/@wilfriedschagl/post/DguDVdxmCdn))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by artfor4me:  ([link](https://www.threads.com/@artfor4me/post/Dgt9vjUlCSe))
     - Photo: Description: The photograph shows the interior of a large, arched glass and metal greenhouse, viewed from below. Visitors and lush plant life fill the foreground and midground, with the complex lattice ceiling dominating the frame. Photograph read: The image is taken from a low angle, emphasizing the geometric structure of the ceiling. Lighting is mixed: some areas are brightly lit through the glass, while others are dimmer, with artificial lights visible. The composition is symmetrical and radial, drawing the eye toward the center of the dome. Rendering is clear enough to discern structural details and plant forms. Photo type: Architectural
   - Reply by jpkittycat:  ([link](https://www.threads.com/@jpkittycat/post/DgtqWjlE3Am))

@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (12)
+## Needs Reply (15)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **orysialove**: Challenging jigsaw puzzle I've completed a couple of times ([link](https://www.threads.com/@orysialove/post/DguEf_SDZ08))
+  - Photo: (photo pending description - will be described on a future run)
+- **orysialove**:  ([link](https://www.threads.com/@orysialove/post/DguD7DCDbpN))
+  - Photo: (photo pending description - will be described on a future run)
+- **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/DguDVdxmCdn))
+  - Photo: (photo pending description - will be described on a future run)
 - **artfor4me**:  ([link](https://www.threads.com/@artfor4me/post/Dgt9vjUlCSe))
   - Photo: Description: The photograph shows the interior of a large, arched glass and metal greenhouse, viewed from below. Visitors and lush plant life fill the foreground and midground, with the complex lattice ceiling dominating the frame. Photograph read: The image is taken from a low angle, emphasizing the geometric structure of the ceiling. Lighting is mixed: some areas are brightly lit through the glass, while others are dimmer, with artificial lights visible. The composition is symmetrical and radial, drawing the eye toward the center of the dome. Rendering is clear enough to discern structural details and plant forms. Photo type: Architectural
 - **jpkittycat**: 街邊創作 ([link](https://www.threads.com/@jpkittycat/post/Dgt_oNZE_SH))
