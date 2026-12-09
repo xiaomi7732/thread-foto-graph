@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (48)
+## Needs Reply (49)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **camaze**:  ([link](https://www.threads.com/@camaze/post/DgtWhs_IxOB))
+  - Photo: (photo pending description - will be described on a future run)
 - **ms.smart.art**: Patterns. I made marigolds. ([link](https://www.threads.com/@ms.smart.art/post/DgtR9VbH0F_))
   - Photo: Description: A hand holds four small, hand-painted, flower-like objects with red and yellow patterns. The hand rests on a dark surface with a tablet and blue grid mat partially visible in the background. Photograph read: The image is taken from a top-down perspective with even, diffuse lighting. The hand and objects are in focus, with clear detail visible on the painted surfaces. Reflections are present on the tablet screen behind the hand. Photo type: Documentary
 - **marinacasalribeiro**:  ([link](https://www.threads.com/@marinacasalribeiro/post/DgtRzIXCKzp))
