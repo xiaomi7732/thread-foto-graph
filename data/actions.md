@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **detc.ig**:  ([link](https://www.threads.com/@detc.ig/post/DgtY6yonXqm))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A sign for the “Utila Terminal” of the “Galaxy Wave” ferry service is positioned beside a green-painted building with hanging hammocks and merchandise. A quad bike is parked nearby under a tree canopy. Photograph read: The image is taken in bright daylight with natural illumination. The sign is clearly legible, and the surrounding objects, including hammocks and clothing, are in focus. The composition is straightforward, with the sign as the primary subject and the building and merchandise as secondary elements. Photo type: Documentary
 - **marina_brandao50**: Lisboa. Portugal. FotoMBL ([link](https://www.threads.com/@marina_brandao50/post/DgtX1PzkdJx))
   - Photo: Description: An open paved area with a repeating star-patterned mosaic floor, surrounded by trees and benches, with buildings visible in the background under an overcast sky. Photograph read: The image is taken from a low angle, capturing the patterned ground in the foreground and trees in the midground. Lighting is diffuse and even, with no strong shadows. The sky is uniformly gray. The image appears sharp, with clear details in the mosaic and foliage. Photo type: Documentary
 - **camaze**:  ([link](https://www.threads.com/@camaze/post/DgtWhs_IxOB))
