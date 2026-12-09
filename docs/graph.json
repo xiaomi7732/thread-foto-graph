@@ -13,8 +13,32 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 3,
+      "reply_count": 7,
       "replies": [
+        {
+          "username": "dianelynnturnbull",
+          "text": "",
+          "permalink": "https://www.threads.com/@dianelynnturnbull/post/Dgu4D8XEf01",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "2killamockingbird",
+          "text": "",
+          "permalink": "https://www.threads.com/@2killamockingbird/post/Dgu3qMgAB5-",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "sir_nicholas_de_mimsy",
           "text": "",
@@ -25,10 +49,21 @@
           "watch_outs": [
             "The upper left area is overexposed, causing loss of detail in the sky. The background is heavily blurred, obscuring any contextual elements beyond the web and stem."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Every bead caught the light - the web looks strung with tiny lanterns. Did you spot it by the sparkle, or were you out hunting for dew?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu4HN4lrJ_",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "jphbb",
@@ -40,10 +75,21 @@
           "watch_outs": [
             "The entire image is obscured by water streaks and glare, limiting visibility of background detail. The bright light source is overexposed, causing loss of detail in its immediate vicinity. The foreground is uniformly blurred, preventing any discernible subject or context."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Gold light, smeared rain, dark trees - this one feels like looking out on a storm from somewhere warm. How long did you stand there watching it change?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu4IZaFJWV",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "saars.foto",
