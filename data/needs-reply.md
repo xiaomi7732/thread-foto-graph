@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (46)
+## Needs Reply (47)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **bonfires_and_birdsong**: Lorain, OH ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk))
+  - Photo: (photo pending description - will be described on a future run)
 - **raquelrigal**:  ([link](https://www.threads.com/@raquelrigal/post/DgvL3aAl_gj))
   - Photo: Description: The photograph shows a dense, overlapping layer of autumn leaves in various colors—greens, yellows, reds, and browns—scattered across a dark, wet surface, likely asphalt or pavement. Photograph read: The composition is a flat, top-down view filled with leaves, with no clear focal point. Lighting appears diffuse and even, with no harsh shadows or highlights. The rendering shows saturated colors and visible texture, with some leaves appearing glossy due to moisture. Photo type: Abstract
   - Photo: Description: The image shows a frozen or very still water surface with scattered manhole covers, a few fallen autumn leaves, and a vertical reflection of a green object, possibly a pole or tree, extending from the top to the bottom of the frame. Photograph read: The composition is dominated by a strong vertical reflection, with the water surface appearing dark and textured. Lighting is diffuse, casting muted tones across the scene. Rendering is relatively clear for the most part, with the manhole covers and leaves distinctly visible, though the water’s surface has minor ripples and scattered debris. Photo type: Still Life

@@ -13,8 +13,20 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 137,
+      "reply_count": 139,
       "replies": [
+        {
+          "username": "bonfires_and_birdsong",
+          "text": "Lorain, OH",
+          "permalink": "https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "raquelrigal",
           "text": "",
@@ -1490,6 +1502,16 @@
           "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "ttonthehill",
+              "text": "Beautiful",
+              "permalink": "https://www.threads.com/@ttonthehill/post/DgvMkx2lCAE",
+              "photos": [],
+              "needs_response": true,
+              "action": "like",
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "saars.foto",
               "text": "Those berries look almost too red to be real against all that wet green - did the rain just polish them up, or are they always this loud?",
