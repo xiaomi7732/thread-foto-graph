@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/Dgtq4zDDJok))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the ornate, multi-story facade of a brownstone-style building with arched windows and decorative cornices, featuring an American flag and a white flag with partial text. A “usbank” sign is visible at ground level. Photograph read: The image is taken at a low angle, emphasizing verticality and architectural detail. Lighting is directional, casting shadows across the facade, with sunlight illuminating parts of the brickwork and window frames. The rendering is clear, with visible texture and detail in the masonry and window trims. Photo type: Architectural
 - **jpkittycat**:  ([link](https://www.threads.com/@jpkittycat/post/DgtqWjlE3Am))
   - Photo: Description: The photograph shows a close-up of a painted surface with a stylized bird’s eye and beak, set against a green background, with a metal gear-like structure and ropes in the blurred background. Photograph read: The foreground is in focus, revealing painted textures and bold outlines of the bird’s eye. The background is out of focus, with metallic and rope elements appearing as indistinct shapes. Lighting is even and diffuse, without harsh shadows or highlights. Photo type: Artistic
 - **winestains.ca**:  ([link](https://www.threads.com/@winestains.ca/post/DgtltKvlhqd))
