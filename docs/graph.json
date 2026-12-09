@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17935566762425654",
-      "label": "photograph, visible, photo, image",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -10,7 +10,7 @@
       "photos": [
         "Description: A multi-colored chime instrument with cylindrical tubes of orange, red, yellow, blue, and teal is mounted on a central pole, set against a blurred outdoor background featuring grass, trees, and concrete steps. Photograph read: The image has a shallow depth of field, with the chime instrument in focus and the background significantly blurred. Lighting is diffuse and even, suggesting an overcast day. The rendering is clear on the instrument\u2019s surfaces, but background elements are indistinct. Photo type: Outdoor object photography"
       ],
-      "reply_count": 273,
+      "reply_count": 292,
       "replies": [
         {
           "username": "ccaldwellrn",
@@ -19,10 +19,21 @@
           "photos": [
             "Description: A river flows between steep, light-colored cliffs covered with dense green foliage. The cliffs rise vertically on the left, with the river\u2019s surface reflecting muted light. Photograph read: The image is taken from a low angle on the riverbank, with the cliffs dominating the left side and trees lining the right. Lighting is diffuse and even, suggesting an overcast sky. The water surface shows gentle ripples. The cliffs exhibit visible stratification and erosion patterns. The image lacks sharpness, with soft edges and low contrast. Photo type: Natural landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The pale bands stacked up the cliff read like pages in a book. Did the river do the carving, or just frame it so well?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgt2H51llLY",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "lmk3.mama",
@@ -31,10 +42,21 @@
           "photos": [
             "Description: The photograph shows the ornate, multi-story facade of a brownstone-style building with arched windows and decorative cornices, featuring an American flag and a white flag with partial text. A \u201cusbank\u201d sign is visible at ground level. Photograph read: The image is taken at a low angle, emphasizing verticality and architectural detail. Lighting is directional, casting shadows across the facade, with sunlight illuminating parts of the brickwork and window frames. The rendering is clear, with visible texture and detail in the masonry and window trims. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Row after row of arches, all dressed up in brick - the flags give it a finishing touch. Which window caught your eye first?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgt2JKBEVn2",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "jpkittycat",
@@ -43,10 +65,21 @@
           "photos": [
             "Description: The photograph shows a close-up of a painted surface with a stylized bird\u2019s eye and beak, set against a green background, with a metal gear-like structure and ropes in the blurred background. Photograph read: The foreground is in focus, revealing painted textures and bold outlines of the bird\u2019s eye. The background is out of focus, with metallic and rope elements appearing as indistinct shapes. Lighting is even and diffuse, without harsh shadows or highlights. Photo type: Artistic"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The gear teeth and that dotted plate are doing their own pattern work above the painted bird. Did the bird come first, or the metalwork?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgt2KdkEaEb",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "winestains.ca",
@@ -55,10 +88,21 @@
           "photos": [
             "Description: The photograph shows a close-up, low-angle view of a wooden structure, likely part of a roof or ceiling framework, with intersecting beams casting sharp, geometric shadows across its surface. Photograph read: The composition is dominated by repeating horizontal and diagonal lines formed by wooden beams and their shadows. Lighting is high-contrast, with bright areas and deep shadows creating a strong graphic pattern. The rendering is monochrome, emphasizing texture and form over color. Photo type: Abstract"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think the black-and-white was the right call - the shadows get to do all the talking. How long did you wait for the light to line up like that?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgt2LrjlnLt",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "cheryla.krausnee",
@@ -67,10 +111,21 @@
           "photos": [
             "Description: The image displays a vertical gradient of rainbow colors across a textured surface, likely painted or coated wood, with visible grain and minor imperfections. Photograph read: The colors transition smoothly from purple at the top through blue, green, yellow, and red to orange at the bottom. The surface texture is consistent throughout, with subtle vertical striations and small marks. Lighting is even and diffuse, with no shadows or highlights indicating a specific light source. Photo type: Abstract"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A whole rainbow lying across the wood grain - was the prism doing the work, or did the light just land that way?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgt2NL4FT02",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "nilesite",
@@ -79,10 +134,21 @@
           "photos": [
             "Description: The photograph shows a street-level view under an elevated railway structure, with sunlight casting geometric shadows across the asphalt. A blue bus is parked on the left, and pedestrians are visible on the sidewalks and crossing the street. Photograph read: The image is taken from a low angle looking down the street, with strong directional sunlight creating sharp, repeating shadows from the overhead steel beams. The composition is linear, leading the eye down the street. The rendering is clear, with visible textures on the pavement and structural details of the railway. Photo type: Urban documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The shadows do the pattern work here - the whole street turned into a print. Morning or afternoon light?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgt2ORtkY1w",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "fadlhya",
@@ -93,10 +159,21 @@
             "Description: A modern building with a glass and panel facade, featuring a red vertical section and a white curved element, set against a clear blue sky with a single white cloud. Photograph read: The image is taken from a low angle, emphasizing the building\u2019s geometric form. The glass reflects the sky and cloud, creating a mirrored effect. The lighting is bright and direct, casting sharp shadows and highlights. The camera metadata is visible at the bottom. Photo type: Architectural",
             "Description: The image shows a close-up of a textured, purple surface with a repeating diamond pattern, intersected by a dark, irregular crack. Photograph read: The surface exhibits a consistent, repeating geometric texture under uniform lighting. The color is monochromatic purple, with subtle variations in tone due to texture and the crack. The crack runs diagonally across the frame, appearing as a dark, uneven line. No motion blur, lens distortion, or chromatic aberration is visible. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Three patterns for the price of one - the leaf veins are my favorite of the three. Which one stopped you first?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgt2PVgmzIJ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "adam.allgood.1",
@@ -105,10 +182,21 @@
           "photos": [
             "Description: A large metallic sculpture composed of vertical cylindrical tubes stands on a rocky platform, set against a clear blue sky with trees in the background. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s height. Bright sunlight illuminates the sculpture, casting distinct shadows on the ground. The sky is clear and vivid, with minimal cloud cover. The sculpture\u2019s surface reflects light, showing texture and form, though some areas appear slightly overexposed. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A forest of silver pipes against all that blue - it looks like the sky grew organ pipes. Do they make a sound when the wind moves through?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgt2QaiG94V",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "rajesh__dixit",
@@ -117,10 +205,21 @@
           "photos": [
             "Description: The photograph captures the interior ceiling and support structure of a modern architectural space, featuring a repeating geometric pattern of recessed panels and curved pillars. Large glass windows are visible below, with illuminated letter signs \u201cM\u201d and \u201cL\u201d on vertical structures. Photograph read: The image is in black and white, with high contrast between light and shadow. The ceiling\u2019s geometric pattern creates strong visual rhythm, and the lighting emphasizes the three-dimensional form of the ceiling panels and pillars. The composition is symmetrical around the central pillar, with the glass windows framing the lower portion of the image. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That ceiling is a grid that forgot how to be boring - the curve in the middle sells it. Where is this one?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgt2RgzG0Ej",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "detc.ig",
@@ -196,10 +295,21 @@
                   "text": "Sitting area in museum cafe",
                   "permalink": "https://www.threads.com/@camaze/post/DgtbxyCDXoA",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Three red chairs and a quiet corner - a museum cafe done right.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgt2SlFm-Ir",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -253,10 +363,21 @@
                   "text": "Not my garden, but my son's garden. It looks so fluffy. \ud83d\ude0a",
                   "permalink": "https://www.threads.com/@marinacasalribeiro/post/Dgtf-YgCNJa",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A fluffy cone in your son's garden - a lovely thing to have close by.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgt2Tfnm_E6",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -333,10 +454,21 @@
                   "text": "Thank you! It was a walk back to my hotel in Albania in April",
                   "permalink": "https://www.threads.com/@sahelstreams/post/DgtkUBKEZ3j",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A walk back to the hotel that turned into a keeper - Albania in April sounds lovely.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgt2UkXm6yz",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -369,10 +501,21 @@
                   "photos": [
                     "Description: The photograph captures an interior architectural space featuring a central glass-enclosed elevator shaft flanked by escalators, all under a large arched glass ceiling that reveals a bright blue sky. Photograph read: The image is taken from a low angle looking upward, emphasizing verticality and symmetry. Natural daylight floods the space through the glass ceiling, creating strong highlights on glass surfaces and casting defined shadows on concrete structures. The composition is geometric, with repeating curves and straight lines. Rendering is sharp, with clear delineation of structural elements. Photo type: Architectural"
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Circles on high and light pouring in - a fine atrium to wander through.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgt2VXvG37d",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -403,10 +546,21 @@
                   "text": "I don\u2019t actually know - taken in Shanghai",
                   "permalink": "https://www.threads.com/@elanel50/post/DgtbnDHCKd-",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Shanghai gave you a wall of lanterns anyway - a fine souvenir of a place.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgt2WaBGwBg",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -655,10 +809,21 @@
                   "text": "My grand kids went on it. They loved it.",
                   "permalink": "https://www.threads.com/@kidsdrs/post/DgtimaxmEv6",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Grandkids loving the ride is the best review that lattice could get.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgt2X4rjhXW",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -746,10 +911,21 @@
                   "text": "I think it had just shed it's skin and was drying in the sun because it never moved...I was probably two feet away...looked at the picture and when I looked up, it was gone",
                   "permalink": "https://www.threads.com/@marcinewiese/post/DgthnJQGI2m",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Two feet away from a fresh shed and then gone - a lucky, fleeting look.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgt2ZQ5lbjb",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1049,10 +1225,21 @@
                           "text": "Ha! I ALWAYS look\u203c\ufe0f I\u2019m a Virgo. Couldn\u2019t help but notice everything even if I tried.. \ud83d\ude06",
                           "permalink": "https://www.threads.com/@bojonvelvet2.0/post/DgteHgUEZWS",
                           "photos": [],
-                          "needs_response": true,
-                          "action": "reply",
+                          "needs_response": false,
+                          "action": null,
                           "hidden": false,
-                          "replies": []
+                          "replies": [
+                            {
+                              "username": "saars.foto",
+                              "text": "A Virgo eye and a good afternoon - the towers were lucky you looked.",
+                              "permalink": "https://www.threads.com/@saars.foto/post/Dgt2aQulbU4",
+                              "photos": [],
+                              "needs_response": false,
+                              "action": null,
+                              "hidden": false,
+                              "replies": []
+                            }
+                          ]
                         }
                       ]
                     }
@@ -1123,10 +1310,21 @@
                   "photos": [
                     "Description: A long-exposure photograph captures swirling golden light trails forming concentric circles on a wooden walkway beside a body of water at night. Distant city lights and reflections are visible across the water and in the background. Photograph read: The image features a central abstract light pattern created by a moving light source, with a dark wooden walkway and water in the foreground. Background elements include distant lights, trees, and a faint bridge or structure. The light trails are bright and dominate the frame, with some motion blur and slight softness in the surrounding scene. Photo type: Light painting"
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Steel wool sparks over the water - a walkway turned into light-writing.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgt2bi-ETTA",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 },
                 {
                   "username": "mcdonald6162",
@@ -1359,10 +1557,21 @@
                   "text": "kitchen. temp placement",
                   "permalink": "https://www.threads.com/@glindalove/post/DgtqRtkEUal",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A rug that brightens the kitchen, even in temp placement - a good spot for it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgt2cqQkSaI",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -3139,7 +3348,7 @@
     },
     {
       "id": "18123570329000157",
-      "label": "photograph, visible, photo, image",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th\u2026",
       "text": "I have always wanted to shoot a 7-Eleven - any 7-Eleven. There is something about a place that is always open, always lit, never in a hurry, that keeps pulling my camera toward it. So I took my time with this one. Some days the camera goes looking for the extraordinary. Some days it just keeps you company in the ordinary. Have a good weekend, everyone.",
@@ -3269,7 +3478,7 @@
     },
     {
       "id": "18393235264231833",
-      "label": "photograph, visible, photo, image",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Flower Friday favorites \ud83c\udfc6 5 flowers that stopped my scroll:\u2026",
       "text": "Flower Friday favorites \ud83c\udfc6 5 flowers that stopped my scroll: @julie.cameranz - flowers in droplets @posts.by.norman - lotus on black @steve.cozort - yellow strawflower @kk.sur26 - red hibiscus glow @nanceharder81 - purple tradescantia macro Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgjuITzp3Ck/",
