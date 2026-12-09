@@ -6,19 +6,23 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (11)
+## Needs Reply (13)
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
   - _Replying to: @nilesite The middle slide of the Pattern Tuesday favorites…_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **jolenes_perspective**: @wicked_garden_media this is a good one to follow :) ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1eVhDJrY))
 - **jolenes_perspective**:  ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1KQsm-oF))
   - Photo: Description: An outdoor amphitheater at night, with curved wooden seating ascending toward a large illuminated red rock face, flanked by dark trees under a deep blue sky. Photograph read: The image is taken from a low angle, emphasizing the sweeping curves of the seating. Warm artificial lighting illuminates the rock face and steps, while the sky remains dark. The foreground seating is in focus, with background elements softly blurred. Lighting creates contrast between illuminated surfaces and deep shadows. Photo type: Architectural
 - **special_ed04**: I cooked it and ate it. It was very good. ([link](https://www.threads.com/@special_ed04/post/Dgu0T_dmxoh))
   - _Replying to: Every spiral tucked inside a bigger one - geometry you can …_
 - **soirnouf_passmoilsel**: In fact it suprised me when I get my eye in a hole of the grid in the corner of the cabinet, in this small space, less than 100mm wide between wall lightly plastered and the grid. I was stuned by this feeling that this limited space contained an infinite universe. Whis is, in fact, a mathematical thruth, where infinite of dots are contained in a finite space… I love that !!! ([link](https://www.threads.com/@soirnouf_passmoilsel/post/Dgu0Iy8DeNb))
   - _Replying to: The grille and its shadow are doing the same pattern twice,…_
+- **winestains.ca**: “Mid-sentence” - that’s perfect! I felt like the building was speaking to me, especially that far wall. ([link](https://www.threads.com/@winestains.ca/post/Dgu11xrFgzx))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: A building mid-sentence, all beams and bright shadow - a lu…_
 - **mcdonald6162**: Walked it often. Haven’t done for a while now. There are two sections that go over the water. ([link](https://www.threads.com/@mcdonald6162/post/DgteCU_iP7R))
   - _Replying to: The colored panels bend around the water like a ribbon some…_
 - **debbiedunlap79**: They really did...thank you, I was pretty happy with it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtbzihFV_y))
