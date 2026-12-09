@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (19)
+## Needs Reply (21)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **nilesite**:  ([link](https://www.threads.com/@nilesite/post/DgtkPN8DIXo))
+  - Photo: (photo pending description - will be described on a future run)
 - **fadlhya**:  ([link](https://www.threads.com/@fadlhya/post/DgtjDzzkmZs))
   - Photo: Description: A macro photograph of a leaf’s surface, showing a central vein and branching venation against a dark green background. The leaf’s texture and vein structure are visible under bright, contrasting lighting. Photograph read: The image is a close-up with high contrast between the bright, glowing vein structures and the darker leaf surface. The central vein is prominent and vertically aligned. The composition is symmetrical around the vein. Lighting is directional, illuminating the veins from behind or above, creating a luminous effect. Photo type: Macro
   - Photo: Description: A modern building with a glass and panel facade, featuring a red vertical section and a white curved element, set against a clear blue sky with a single white cloud. Photograph read: The image is taken from a low angle, emphasizing the building’s geometric form. The glass reflects the sky and cloud, creating a mirrored effect. The lighting is bright and direct, casting sharp shadows and highlights. The camera metadata is visible at the bottom. Photo type: Architectural
@@ -21,6 +23,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Three red chairs, three white stools, and nobody sitting an…_
 - **marinacasalribeiro**: Not my garden, but my son's garden. It looks so fluffy. 😊 ([link](https://www.threads.com/@marinacasalribeiro/post/Dgtf-YgCNJa))
   - _Replying to: That fuzzy cone in the middle of all those green fans looks…_
+- **sahelstreams**: Thank you! It was a walk back to my hotel in Albania in April ([link](https://www.threads.com/@sahelstreams/post/DgtkUBKEZ3j))
+  - _Replying to: A row of palms standing to attention while the sky does its…_
 - **elanel50**: I don’t actually know - taken in Shanghai ([link](https://www.threads.com/@elanel50/post/DgtbnDHCKd-))
   - _Replying to: A wall of red lanterns, every one the same and none of them…_
 - **kidsdrs**: My grand kids went on it. They loved it. ([link](https://www.threads.com/@kidsdrs/post/DgtimaxmEv6))
