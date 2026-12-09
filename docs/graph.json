@@ -13,7 +13,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 38,
+      "reply_count": 52,
       "replies": [
         {
           "username": "snowdonman66",
@@ -22,10 +22,21 @@
           "photos": [
             "Description: A close-up shows a plant branch with multiple green leaves, each dotted with water droplets, set against a dark, out-of-focus background. Photograph read: The image features a shallow depth of field, with the central leaves in focus while the background and surrounding foliage are blurred. Lighting appears to come from the side, illuminating the water droplets and leaf surfaces. The rendering is soft, with visible bokeh and natural contrast between the lit leaves and dark surroundings. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Sunlight on wet leaves, and every drop lit from inside. How long did the light hold like that?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-YqAG29B",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "jh1962bike",
@@ -37,10 +48,21 @@
           "watch_outs": [
             "- Foreground puddles show distorted reflections due to surface ripples and uneven water depth, obscuring clear architectural detail. - Background pedestrians are motion-blurred, reducing identifiable detail and making their presence ambiguous."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The whole building upside down in the puddle, windows and all, while the real street walks past above it. What made you stop for this one?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-ZmCoJkc",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "kimspettel",
@@ -49,10 +71,21 @@
           "photos": [
             "Description: A runner wearing a black rain jacket and a beige cap with a \u201cLife is good\u201d logo walks on a wet, cobblestone street during rain. Other participants and spectators are visible in the background, with autumn trees and a \u201cWrong Way\u201d sign in view. Photograph read: The image has a shallow depth of field, with the runner in focus and background elements blurred. Lighting is diffuse and overcast, with reflections on wet pavement. The runner\u2019s bib number (2209) is legible, and the scene is rendered with natural, non-stylized detail. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Bib 2209, a Wrong Way sign, and a whole street turned to glass by the rain. How far in were you when the jacket stopped pretending to keep you dry?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-KUsFPIV",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "medium.gords7",
@@ -64,10 +97,21 @@
           "watch_outs": [
             "Rain droplets obscure the entire image, reducing clarity of fine details on the store\u2019s signage and pumps. The droplets create circular bokeh artifacts that interfere with reading text and distinguishing textures."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "How long did you wait for the drops to line up like that? The whole storefront goes soft behind them, and the red still punches through.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-OsCFL82",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "mari.d.zk",
@@ -76,10 +120,21 @@
           "photos": [
             "Description: The photograph shows a wet cobblestone surface reflecting colorful artificial lights, with a diagonal division between cooler and warmer tones. Photograph read: The image is composed with a low angle, capturing the textured surface of irregularly shaped stones. Lighting is diffuse and reflective, with prominent color reflections from ambient sources. Rendering appears smooth and slightly stylized, with no visible grain or motion blur. Photo type: Urban texture"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Gold, purple, red - the wet cobbles are holding the whole street's color at once. What made you stop at just that patch?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-QLemmYS",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "marcia.wills",
@@ -91,10 +146,21 @@
           "watch_outs": [
             "The left side of the image is underexposed, obscuring fine detail and reducing visibility of the plant\u2019s structure. The dark background lacks texture or context, limiting visual interest and subject clarity."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Each needle holding a drop, and the dark doing the rest of the work. Was this rain, or the morning after?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-RUXFqvK",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "manzoarnie",
@@ -105,10 +171,21 @@
             "Description: A close-up of a succulent with pale, fleshy leaves arranged in a rosette, resting in dark, granular soil. Several translucent water droplets cling to the center of the plant. Photograph read: The image is a macro shot with shallow depth of field, focusing sharply on the central leaves and droplets. Lighting is bright and even, highlighting surface texture and translucency. Background soil is blurred but discernible. No visible motion blur or chromatic aberration. Photo type: Macro",
             "Description: The photograph shows a close-up of a green cactus with prominent vertical ridges and clusters of yellowish spines radiating from each areole. The surface appears wet with small droplets visible. Photograph read: The image is a tight close-up with even, bright lighting that highlights the texture and structure of the cactus. The composition is uniform, filling the frame with repeating patterns of spines and ridges. Rendering is clear, with no visible motion blur or chromatic aberration. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A leaf, a succulent, and a cactus - three ways to wear the rain, and the drops sit differently on each one. Which of the three surprised you most?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-SY2mtJm",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "floresgeo_t",
@@ -117,10 +194,21 @@
           "photos": [
             "Description: The photograph shows close-up foliage with compound leaves, likely from a tree such as an acacia or mimosa, against a blurred background of light blue and white tones. The leaves are detailed with small, segmented leaflets and appear wet or dewy. Photograph read: The image has a shallow depth of field, with the foreground leaves in focus while the background is softly blurred. Lighting is even and diffused, illuminating the leaves without harsh shadows. The rendering preserves fine textures of the leaflets and surface moisture. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Those feathery leaves look dusted with glass. Did the rain leave them like that, or did you catch them mid-shower?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-TgGFTSg",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "jglass8",
@@ -129,10 +217,21 @@
           "photos": [
             "Description: A close-up of a pink rose with water droplets on its petals and surrounding leaves, set against a blurred green background with some dried rose remnants. Photograph read: The image has a shallow depth of field, with the rose in focus and the background softly blurred. Lighting is even and diffused, illuminating the droplets and petal texture. Rendering is clear on the main subject, with no visible noise or color distortion. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That rose is wearing the rain like jewelry - every petal beaded. What made this one the pick of the bush?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-UmtG0BW",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "auerbach_photos",
@@ -141,10 +240,21 @@
           "photos": [
             "Description: A nighttime street scene in a city, featuring a shop with illuminated displays of hookahs and a hotel entrance with a red neon sign. The wet pavement reflects the lights, and the scene includes outdoor seating, potted plants, and air conditioning units mounted above the shop. Photograph read: The image is taken at night with artificial lighting from shop signs and building fixtures. Reflections on the wet ground create visible color distortions. The composition is a street-level perspective, capturing storefronts and adjacent architecture. Lighting is uneven, with bright areas inside the shop contrasting with darker surroundings. Photo type: Urban night photography"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The hookah shop glowing, the red neon bleeding into the wet street - Istanbul at night does rain well. What drew you to this corner?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-VoUFZyn",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "paul.moorman91",
@@ -153,10 +263,21 @@
           "photos": [
             "Description: A nighttime scene at a theme park with wet pavement reflecting colorful lights, including green-lit palm trees and red neon signage. In the background, a castle and other illuminated structures are visible, with crowds of people walking or standing. Photograph read: The image captures a wide-angle view with artificial lighting from street lamps and decorative fixtures. Reflections on the wet ground create a glossy surface, enhancing color saturation. The composition is balanced, with foreground elements leading the eye toward the background structures. Lighting is consistent with nighttime illumination, and no visible motion blur or focus issues are apparent. Photo type: Night photography"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Did the castle pull you there, or the reflections? The whole plaza is a mirror tonight - green palms, red neon, all of it doubled.",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-WpDIGL8",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "p.a.tovo",
@@ -165,10 +286,21 @@
           "photos": [
             "Description: A close-up shows clusters of red berries on dark branches, with some leaves and water droplets visible, set against a blurred green background of trees and grass. Photograph read: The foreground is in focus with visible texture on berries and droplets, while the background is softly out of focus. Lighting is diffuse, with no harsh shadows or highlights. Color saturation is moderate, and the image has a natural, slightly grainy appearance. Photo type: Natural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Every berry holding a drop at its tip - the whole branch looks strung with tiny lanterns. How long did that shine last once the rain stopped?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgu-XsSFMIW",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "charhedman",
@@ -192,7 +324,18 @@
               "needs_response": true,
               "action": "reply",
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "charhedman",
+                  "text": "Thank you, Simona! From the car \ud83d\ude97",
+                  "permalink": "https://www.threads.com/@charhedman/post/Dgu-ROIGdm2",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "saars.foto",
@@ -294,10 +437,21 @@
                   "text": "They lasted till the next day. My mothers window, I asked about the drops next day and they were gone.",
                   "permalink": "https://www.threads.com/@hannele.heikkinen/post/Dgu7wdBgNpv",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Gone by morning, but you caught them at their best.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgu-a1OoIDO",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
