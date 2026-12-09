@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **mdalida378**:  ([link](https://www.threads.com/@mdalida378/post/DgvIHEem8Mm))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image captures concentric ripples spreading outward from multiple points of impact on a shallow pool of water, set against a dark, textured surface resembling asphalt or concrete. Photograph read: The composition is centered on the water’s surface, with ripples radiating from several points. Lighting reflects off the water’s surface, creating bright highlights and darker troughs. The rendering is clear enough to discern the pattern of ripples, but lacks sharpness or fine detail in the water’s texture or surrounding surface. Photo type: Abstract
 - **steve.cozort**: Fountains and Rome Piazza Navona ([link](https://www.threads.com/@steve.cozort/post/DgvH2wdHcWi))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up captures water splashing from a stone fountain structure, with blurred urban buildings and indistinct figures in the background. Photograph read: The foreground water is in focus, showing texture and droplets, while the background is softly out of focus. Lighting appears warm and directional, casting highlights on the water. Color rendering is saturated, with blue tones in the water and warm tones in the background. Photo type: Macro
 - **suzannecheavens**:  ([link](https://www.threads.com/@suzannecheavens/post/DgvEUYco-4j))
   - Photo: Description: A male mallard duck is swimming in shallow, murky water, with its head turned slightly to the left. Its bright yellow bill and iridescent green head are visible, along with its orange feet partially submerged. Photograph read: The image has moderate resolution with visible surface water ripples. Lighting is diffuse, casting soft reflections on the water. The duck’s body and head are in focus, but the water’s surface texture and background are indistinct. Photo type: Natural
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgvCsq9ADpJ))
