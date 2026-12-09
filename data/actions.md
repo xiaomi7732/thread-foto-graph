@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **jpkittycat**:  ([link](https://www.threads.com/@jpkittycat/post/DgtqWjlE3Am))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of a painted surface with a stylized bird’s eye and beak, set against a green background, with a metal gear-like structure and ropes in the blurred background. Photograph read: The foreground is in focus, revealing painted textures and bold outlines of the bird’s eye. The background is out of focus, with metallic and rope elements appearing as indistinct shapes. Lighting is even and diffuse, without harsh shadows or highlights. Photo type: Artistic
 - **winestains.ca**:  ([link](https://www.threads.com/@winestains.ca/post/DgtltKvlhqd))
   - Photo: Description: The photograph shows a close-up, low-angle view of a wooden structure, likely part of a roof or ceiling framework, with intersecting beams casting sharp, geometric shadows across its surface. Photograph read: The composition is dominated by repeating horizontal and diagonal lines formed by wooden beams and their shadows. Lighting is high-contrast, with bright areas and deep shadows creating a strong graphic pattern. The rendering is monochrome, emphasizing texture and form over color. Photo type: Abstract
 - **cheryla.krausnee**: A prism reflected on a wood grain paneling ([link](https://www.threads.com/@cheryla.krausnee/post/DgtlJ_yFjAy))
