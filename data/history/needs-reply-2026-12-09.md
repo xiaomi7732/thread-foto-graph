@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (57)
+## Needs Reply (58)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
@@ -39,6 +39,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Wonderful photo and City_
 - **trotta.james**: Ooh, I need to read. Outlander fan here and 20% Scottish myself. Lowlander. I need to get out there……more on this subject later. ([link](https://www.threads.com/@trotta.james/post/Dgvk9yWEf3U))
   - _Replying to: Thank you! Can hardly wait to get back. Just finished readi…_
+- **madremyers**: My husband and I were on a walk and I had about 30 seconds before he started walking away. 😁 No time for second guessing. ([link](https://www.threads.com/@madremyers/post/DgvwG-zEmvn))
+  - _Replying to: Every ring crossing the next one - the pavement turned into…_
 - **debbiedunlap79**: It was still sprinkling, but the heavier rain was done. ([link](https://www.threads.com/@debbiedunlap79/post/DgvnW7wlRik))
   - _Replying to: One brown leaf, holding its own against all that black shin…_
 - **bonfires_and_birdsong**: Lorain, OH ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk))
