@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (17)
+## Needs Reply (20)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **jglass8**: Raindrops and roses Two of my favorite things ([link](https://www.threads.com/@jglass8/post/Dgu7Z38GH4m))
+  - Photo: (photo pending description - will be described on a future run)
+- **auerbach_photos**: Dark rainy night in Istanbul ([link](https://www.threads.com/@auerbach_photos/post/Dgu7WpCluBi))
+  - Photo: (photo pending description - will be described on a future run)
+- **paul.moorman91**:  ([link](https://www.threads.com/@paul.moorman91/post/Dgu7HWTFLDK))
+  - Photo: (photo pending description - will be described on a future run)
 - **p.a.tovo**:  ([link](https://www.threads.com/@p.a.tovo/post/Dgu6vi2jeIM))
   - Photo: Description: A close-up shows clusters of red berries on dark branches, with some leaves and water droplets visible, set against a blurred green background of trees and grass. Photograph read: The foreground is in focus with visible texture on berries and droplets, while the background is softly out of focus. Lighting is diffuse, with no harsh shadows or highlights. Color saturation is moderate, and the image has a natural, slightly grainy appearance. Photo type: Natural
 
