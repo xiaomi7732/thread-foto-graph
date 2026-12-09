@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (26)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/Dgtq4zDDJok))
+  - Photo: (photo pending description - will be described on a future run)
 - **jpkittycat**:  ([link](https://www.threads.com/@jpkittycat/post/DgtqWjlE3Am))
   - Photo: Description: The photograph shows a close-up of a painted surface with a stylized bird’s eye and beak, set against a green background, with a metal gear-like structure and ropes in the blurred background. Photograph read: The foreground is in focus, revealing painted textures and bold outlines of the bird’s eye. The background is out of focus, with metallic and rope elements appearing as indistinct shapes. Lighting is even and diffuse, without harsh shadows or highlights. Photo type: Artistic
 - **winestains.ca**:  ([link](https://www.threads.com/@winestains.ca/post/DgtltKvlhqd))
