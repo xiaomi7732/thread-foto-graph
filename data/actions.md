@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/Dgvw2MDEq28))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A light-colored dog stands in a shallow, rain-slicked stream on a forest trail, surrounded by ferns and mossy ground. Raindrops create ripples on the water’s surface, and the dog appears to be sniffing or drinking. Photograph read: The image is taken from a slightly elevated angle, capturing the dog and the water surface. Lighting is diffuse and even, suggesting an overcast day. The water’s surface reflects the sky and ripples, with no visible lens flare or motion blur. The dog is in focus, though not sharply detailed. Photo type: Natural
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
   - Photo: Description: A cluster of small, vibrant blue flowers with dew droplets on their petals, set against a blurred background of green foliage and a textured ground surface. Photograph read: The main subject is in focus with visible petal texture and water droplets. Background elements are softly blurred. Lighting is even and diffused, illuminating the subject without harsh shadows or overexposure. Color saturation is high, particularly in the blue petals. Photo type: Macro
 - **glendagh25**:  ([link](https://www.threads.com/@glendagh25/post/Dgvo-QJjy3W))
