@@ -13,8 +13,32 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 31,
+      "reply_count": 34,
       "replies": [
+        {
+          "username": "kimspettel",
+          "text": "Turkey trot",
+          "permalink": "https://www.threads.com/@kimspettel/post/Dgu8hgQEdzp",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "medium.gords7",
+          "text": "",
+          "permalink": "https://www.threads.com/@medium.gords7/post/Dgu8f9Fm9pj",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "mari.d.zk",
           "text": "",
@@ -144,10 +168,21 @@
                   "text": "I was sitting in the car in the rain. I was hoping the right person would come by, and wanted the raindrops from the window included. The red umbrella was perfect.",
                   "permalink": "https://www.threads.com/@charhedman/post/Dgu7yuRmTeb",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Red umbrella is always perfect \ud83d\ude0c\ud83d\ude09",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dgu8ah1oyQX",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }

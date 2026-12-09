@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (26)
+## Needs Reply (27)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **kimspettel**: Turkey trot ([link](https://www.threads.com/@kimspettel/post/Dgu8hgQEdzp))
+  - Photo: (photo pending description - will be described on a future run)
+- **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/Dgu8f9Fm9pj))
+  - Photo: (photo pending description - will be described on a future run)
 - **mari.d.zk**:  ([link](https://www.threads.com/@mari.d.zk/post/Dgu73G-iLbL))
   - Photo: Description: The photograph shows a wet cobblestone surface reflecting colorful artificial lights, with a diagonal division between cooler and warmer tones. Photograph read: The image is composed with a low angle, capturing the textured surface of irregularly shaped stones. Lighting is diffuse and reflective, with prominent color reflections from ambient sources. Rendering appears smooth and slightly stylized, with no visible grain or motion blur. Photo type: Urban texture
 - **marcia.wills**:  ([link](https://www.threads.com/@marcia.wills/post/Dgu713kE1pl))
@@ -28,8 +32,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A nighttime scene at a theme park with wet pavement reflecting colorful lights, including green-lit palm trees and red neon signage. In the background, a castle and other illuminated structures are visible, with crowds of people walking or standing. Photograph read: The image captures a wide-angle view with artificial lighting from street lamps and decorative fixtures. Reflections on the wet ground create a glossy surface, enhancing color saturation. The composition is balanced, with foreground elements leading the eye toward the background structures. Lighting is consistent with nighttime illumination, and no visible motion blur or focus issues are apparent. Photo type: Night photography
 - **p.a.tovo**:  ([link](https://www.threads.com/@p.a.tovo/post/Dgu6vi2jeIM))
   - Photo: Description: A close-up shows clusters of red berries on dark branches, with some leaves and water droplets visible, set against a blurred green background of trees and grass. Photograph read: The foreground is in focus with visible texture on berries and droplets, while the background is softly out of focus. Lighting is diffuse, with no harsh shadows or highlights. Color saturation is moderate, and the image has a natural, slightly grainy appearance. Photo type: Natural
-- **charhedman**: I was sitting in the car in the rain. I was hoping the right person would come by, and wanted the raindrops from the window included. The red umbrella was perfect. ([link](https://www.threads.com/@charhedman/post/Dgu7yuRmTeb))
-  - _Replying to: Were you out in it, or watching from somewhere dry? That re…_
 - **hannele.heikkinen**: They lasted till the next day. My mothers window, I asked about the drops next day and they were gone. ([link](https://www.threads.com/@hannele.heikkinen/post/Dgu7wdBgNpv))
   - _Replying to: I think going black and white was a good call - the drops t…_
 
