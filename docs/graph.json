@@ -13,7 +13,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 97,
+      "reply_count": 99,
       "replies": [
         {
           "username": "suzannecheavens",
@@ -594,7 +594,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "manzoarnie",
+                  "text": "The leaf",
+                  "permalink": "https://www.threads.com/@manzoarnie/post/DgvGo95kV52",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -635,7 +646,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "floresgeo_t",
+                          "text": "Exactly!!! \ud83d\udc4d\ud83c\udffc \ud83d\ude0a",
+                          "permalink": "https://www.threads.com/@floresgeo_t/post/DgvGt2qH85w",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "like",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
