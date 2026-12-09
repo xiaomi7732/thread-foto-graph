@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **marina_brandao50**: Lisboa. Portugal. FotoMBL ([link](https://www.threads.com/@marina_brandao50/post/DgtX1PzkdJx))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An open paved area with a repeating star-patterned mosaic floor, surrounded by trees and benches, with buildings visible in the background under an overcast sky. Photograph read: The image is taken from a low angle, capturing the patterned ground in the foreground and trees in the midground. Lighting is diffuse and even, with no strong shadows. The sky is uniformly gray. The image appears sharp, with clear details in the mosaic and foliage. Photo type: Documentary
 - **camaze**:  ([link](https://www.threads.com/@camaze/post/DgtWhs_IxOB))
   - Photo: Description: The image shows three red, shell-shaped chairs and three cylindrical white stools arranged in a room with a textured wall and framed pictures. A wooden stool is partially visible in the background. Photograph read: The composition is centered on the chairs and stools, with a low-angle perspective. Lighting is dim and even, casting soft shadows. The image has a noticeable pixelated or screen-like texture, suggesting digital capture or compression. Photo type: Unclear
     - Watch-outs: Whole-image blur obscures fine detail across all subjects. The pixelation texture reduces clarity of edges and surfaces, especially on the red chairs and white stools.
