@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17935566762425654",
-      "label": "photograph, visible, photo, image",
+      "label": "photograph, image, visible, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -3495,7 +3495,7 @@
     },
     {
       "id": "18123570329000157",
-      "label": "photograph, visible, photo, image",
+      "label": "photograph, image, visible, read",
       "group": 0,
       "snippet": "I have always wanted to shoot a 7-Eleven - any 7-Eleven. Th\u2026",
       "text": "I have always wanted to shoot a 7-Eleven - any 7-Eleven. There is something about a place that is always open, always lit, never in a hurry, that keeps pulling my camera toward it. So I took my time with this one. Some days the camera goes looking for the extraordinary. Some days it just keeps you company in the ordinary. Have a good weekend, everyone.",
@@ -3622,230 +3622,12 @@
           "replies": []
         }
       ]
-    },
-    {
-      "id": "18393235264231833",
-      "label": "photograph, visible, photo, image",
-      "group": 0,
-      "snippet": "Flower Friday favorites \ud83c\udfc6 5 flowers that stopped my scroll:\u2026",
-      "text": "Flower Friday favorites \ud83c\udfc6 5 flowers that stopped my scroll: @julie.cameranz - flowers in droplets @posts.by.norman - lotus on black @steve.cozort - yellow strawflower @kk.sur26 - red hibiscus glow @nanceharder81 - purple tradescantia macro Beautiful work, all of you. Reel: https://www.instagram.com/reel/DgjuITzp3Ck/",
-      "permalink": "https://www.threads.com/@saars.foto/post/Dgjun1bm0zY",
-      "photos": [
-        "Description: Three teardrop-shaped water droplets, each containing a miniature reflection of a yellow flower, are suspended on thin stems against a uniformly bright yellow background. Photograph read: The droplets are in sharp focus, with clear internal reflections. The background is a smooth, out-of-focus yellow gradient. Lighting is even and bright, illuminating the droplets and their reflections without harsh shadows or overexposure. Photo type: Macro",
-        "Description: A lotus flower with pale pink and white petals, some bearing water droplets, is centered against a dark background of large, out-of-focus leaves. A green lotus seed pod is visible below the bloom. Photograph read: The subject is sharply focused with bright, direct lighting highlighting the petals and droplets, while the background is uniformly dark and blurred. The image has high contrast and appears to be a close-up shot with a shallow depth of field. Photo type: Portrait",
-        "Description: A close-up photograph features a bright yellow, daisy-like flower with a red center, set against a blurred green and blue background with a small unopened bud to the right. Photograph read: The main subject is in focus with visible petal texture and color, but the background is heavily blurred. Lighting highlights the flower\u2019s surface, and the rendering shows saturated colors with some visible digital artifacting along petal edges. Photo type: Digital macro",
-        "Description: A single red hibiscus flower is the central subject, with its petals and stamen visible against a dark background featuring scattered bright reflections. Photograph read: The flower is illuminated from the front, creating strong contrast with the dark background. Reflections appear as irregular, bright shapes in the upper right. The image has a high-contrast, stylized look with visible texture on the petals. Photo type: Stylized macro",
-        "Description: A close-up photograph shows a single purple flower with three petals and a cluster of yellow stamens at its center, set against a dark, out-of-focus background. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower\u2019s center. Lighting appears to be direct, illuminating the petals and stamens, though the background remains uniformly dark and indistinct. The petals show surface texture and minor specular highlights, but no sharp edges or fine structures are visible beyond the stamens. Photo type: Macro"
-      ],
-      "watch_outs": [
-        "",
-        "",
-        "- Background blur obscures any contextual detail beyond the flower. - Slight overexposure on the flower\u2019s center and petals causes loss of fine texture in those areas.",
-        "",
-        "- The background is uniformly dark and indistinct, obscuring context and depth. - The flower\u2019s petals exhibit visible surface texture and minor specular highlights, but no fine structural details are discernible beyond the stamens."
-      ],
-      "reply_count": 18,
-      "replies": [
-        {
-          "username": "steve.cozort",
-          "text": "Thank you! Always love seeing and participating in your photo \u201ccontest\u201d\u2019",
-          "permalink": "https://www.threads.com/@steve.cozort/post/DgkYR5tnXF5",
-          "photos": [],
-          "needs_response": true,
-          "action": "reply",
-          "hidden": false,
-          "replies": []
-        },
-        {
-          "username": "happygilmore912",
-          "text": "\ud83d\udc9b\ud83e\ude77\ud83e\udde1\u2764\ufe0f\ud83d\udc9c Gorgeous photos \ud83d\ude4f thank you and good morning \ud83c\udf1e",
-          "permalink": "https://www.threads.com/@happygilmore912/post/DgkB4FHEZvM",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": [
-            {
-              "username": "saars.foto",
-              "text": "Thank you and everyone whom actually come up with these amazing photos!",
-              "permalink": "https://www.threads.com/@saars.foto/post/Dgk602PGOzx",
-              "photos": [],
-              "needs_response": false,
-              "action": null,
-              "hidden": false,
-              "replies": []
-            }
-          ]
-        },
-        {
-          "username": "saars.foto",
-          "text": "My pleasure!",
-          "permalink": "https://www.threads.com/@saars.foto/post/Dgjv2OEny94",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": []
-        },
-        {
-          "username": "posts.by.norman",
-          "text": "Thank you so much, Saar, for this recognition. \u2593",
-          "permalink": "https://www.threads.com/@posts.by.norman/post/DgjvIh3k1jh",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": [
-            {
-              "username": "saars.foto",
-              "text": "Thank you for keeping crafting with me and sharing the great works \ud83d\udc4d",
-              "permalink": "https://www.threads.com/@saars.foto/post/DgjvuprH8Lg",
-              "photos": [],
-              "needs_response": false,
-              "action": null,
-              "hidden": false,
-              "replies": [
-                {
-                  "username": "posts.by.norman",
-                  "text": "Thank you, as well. It's always a pleasure.",
-                  "permalink": "https://www.threads.com/@posts.by.norman/post/Dgjw2Abk9VE",
-                  "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
-                  "hidden": false,
-                  "replies": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "username": "saars.foto",
-          "text": "@julie.cameranz Your droplets open the Flower Friday favorites - three drops, each holding a tiny yellow flower. How do you line up a shot like that, do you hunt for it after rain or set it up?",
-          "permalink": "https://www.threads.com/@saars.foto/post/Dgju0aMEdA8",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": []
-        },
-        {
-          "username": "saars.foto",
-          "text": "@posts.by.norman Slide two of the Flower Friday favorites is yours - the lotus lit against the dark, seed pod standing guard in front. Is the pod from the same plant, or a neighbor?",
-          "permalink": "https://www.threads.com/@saars.foto/post/DgjuyXunFX4",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": [
-            {
-              "username": "posts.by.norman",
-              "text": "Thanks a lot, Saar, for the selection. \u2593\u2593 Yes, the pod is from the same plant.",
-              "permalink": "https://www.threads.com/@posts.by.norman/post/DgjwqqxE544",
-              "photos": [],
-              "needs_response": false,
-              "action": null,
-              "hidden": false,
-              "replies": [
-                {
-                  "username": "saars.foto",
-                  "text": "Thank you for sharing the nice photo!",
-                  "permalink": "https://www.threads.com/@saars.foto/post/Dgk1nHpGGMn",
-                  "photos": [],
-                  "needs_response": false,
-                  "action": null,
-                  "hidden": false,
-                  "replies": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "username": "saars.foto",
-          "text": "@steve.cozort The middle slide of the Flower Friday favorites is yours - the yellow strawflower in full sun. Did it come home with you from the nursery, or is it still there waiting?",
-          "permalink": "https://www.threads.com/@saars.foto/post/DgjuwXPEfMt",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": [
-            {
-              "username": "steve.cozort",
-              "text": "So appreciative of you selecting my perspective of this flower!!! And I just captured its soul for moment..and left it for someone who could give it a good home..",
-              "permalink": "https://www.threads.com/@steve.cozort/post/DgkcUvdHYu8",
-              "photos": [],
-              "needs_response": false,
-              "action": null,
-              "hidden": false,
-              "replies": [
-                {
-                  "username": "saars.foto",
-                  "text": "Thank you for playing along and share the nice work. \ud83d\udc4d The pleasure is mine!",
-                  "permalink": "https://www.threads.com/@saars.foto/post/Dgk1bJ9mHGr",
-                  "photos": [],
-                  "needs_response": false,
-                  "action": null,
-                  "hidden": false,
-                  "replies": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "username": "saars.foto",
-          "text": "@kk.sur26 Slide four of the Flower Friday favorites is yours - the red hibiscus glowing out of the dark. Was that backlight planned, or did you catch it at just the right moment of the day?",
-          "permalink": "https://www.threads.com/@saars.foto/post/Dgjuuc0EZI2",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": []
-        },
-        {
-          "username": "saars.foto",
-          "text": "@nanceharder81 Yours closes the Flower Friday favorites - that tiny purple tradescantia with its crown of yellow stamens. How small is it in real life, and where did you find it?",
-          "permalink": "https://www.threads.com/@saars.foto/post/DgjusvSFkJK",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": [
-            {
-              "username": "nanceharder81",
-              "text": "Maybe 2cm across. It blooms on a plant I was gifted many years ago. She goes out in the summer, and indoors (to go dormant) in the winter. If you have great indoors light they grow and bloom year around. Not at my house though. Thanks for the recognition!",
-              "permalink": "https://www.threads.com/@nanceharder81/post/DglkEB-EQlo",
-              "photos": [],
-              "needs_response": false,
-              "action": null,
-              "hidden": false,
-              "replies": [
-                {
-                  "username": "saars.foto",
-                  "text": "Thanks for sharing the picture and the story \ud83d\udc4d",
-                  "permalink": "https://www.threads.com/@saars.foto/post/Dglog_3GMnp",
-                  "photos": [],
-                  "needs_response": false,
-                  "action": null,
-                  "hidden": false,
-                  "replies": []
-                }
-              ]
-            }
-          ]
-        }
-      ]
     }
   ],
   "edges": [
     {
       "from": "17935566762425654",
       "to": "18123570329000157"
-    },
-    {
-      "from": "17935566762425654",
-      "to": "18393235264231833"
     }
   ]
 }
