@@ -4,12 +4,13 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (12)
+## Needs Like (13)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - ritaveeps: Hayrides await… ([link](https://www.threads.com/@ritaveeps/post/DgtdHJfDlcE))
 - mike.bowden.garsten: Pale Ale 🍺 ([link](https://www.threads.com/@mike.bowden.garsten/post/DgthpoujG96))
 - nitisharma2086: Nice shot ([link](https://www.threads.com/@nitisharma2086/post/DguMTJ5o4-d))
+- mazpaz46: 🙏 ([link](https://www.threads.com/@mazpaz46/post/DguXTVjGRP3))
 - ashu_anu87: India ([link](https://www.threads.com/@ashu_anu87/post/DgtA18xmI6v))
 - janeannnorman: Thank you ([link](https://www.threads.com/@janeannnorman/post/DguGjAjiA9q))
 - snapper35boi: Interesting. ([link](https://www.threads.com/@snapper35boi/post/Dgs9855Ezkh))
