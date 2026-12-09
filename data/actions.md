@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **lesliezylstra**:  ([link](https://www.threads.com/@lesliezylstra/post/Dgu_9g_GPc0))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A dew-covered spiderweb hangs beneath a green mailbox, with a wooden post visible to the right. The background shows blurred greenery and a distant house. Photograph read: The image is taken at a close range with shallow depth of field, causing the background to be out of focus. Lighting is diffuse, likely from an overcast sky, illuminating the web evenly without harsh shadows. The web’s fine threads and dew droplets are visible, but the image lacks sharpness in the foreground. Photo type: Documentary
 - **grapej410**:  ([link](https://www.threads.com/@grapej410/post/Dgu_igfGi-v))
   - Photo: Description: A single yellow leaf rests on the wet, dark surface of a car hood, which is covered in raindrops and reflects a blurred background of trees and sky. Photograph read: The image is a close-up shot with even, diffused lighting. The leaf is in focus, contrasting with the slightly out-of-focus background reflections. The surface of the car is glossy and wet, with droplets clearly visible. The composition is centered on the leaf, with the car’s hood extending diagonally across the frame. Photo type: Still life
 - **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
