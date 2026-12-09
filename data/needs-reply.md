@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (20)
+## Needs Reply (21)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **soirnouf_passmoilsel**: Shall we never get confused between our « austere patterns » and our « Pater noster » …Title : " «All in H.A.L is just another grid in the wall » Nimes Rue de Condé 20261113 (Picture of a shadow of a metalic grid on a public shelter or kind of cabinet) ([link](https://www.threads.com/@soirnouf_passmoilsel/post/DguMTCgjVKt))
@@ -23,6 +23,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **jpkittycat**: 街邊創作 ([link](https://www.threads.com/@jpkittycat/post/Dgt_oNZE_SH))
   - Photo: Description: A vibrant, painted mural depicting stylized, swirling organic forms with large eyes and decorative patterns adorns a green wall. Above the mural, a row of bronze-colored metal sculptures resembling industrial or mechanical parts is mounted on the wall’s top edge. In the background, a white industrial building and parked vehicles are visible. Photograph read: The image is taken at eye level, with even, diffused daylight illuminating the scene. The mural’s colors are saturated and distinct, while the metal sculptures show reflective surfaces. The composition is horizontal, with the mural dominating the foreground and the background elements providing context. Depth of field is moderate, keeping both the mural and background reasonably in focus. Photo type: Street art
   - _Replying to: (photo reply, no text)_
+- **fadlhya**: Same here, the leaf veins 🌿 ([link](https://www.threads.com/@fadlhya/post/DguPVCgEvm4))
+  - _Replying to: Three patterns for the price of one - the leaf veins are my…_
 - **tiv34**: Remains at Herculaneum ! ([link](https://www.threads.com/@tiv34/post/DguL5rZiKz6))
   - _Replying to: It tried, and I think it worked - that diamond bite in the …_
 - **sinikkaromo**: The image shows a scale model of nuclear fuel assemblies inside a reactor core. ([link](https://www.threads.com/@sinikkaromo/post/DguBhYQDbr3))
