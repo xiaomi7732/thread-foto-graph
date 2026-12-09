@@ -13,8 +13,33 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 133,
+      "reply_count": 137,
       "replies": [
+        {
+          "username": "raquelrigal",
+          "text": "",
+          "permalink": "https://www.threads.com/@raquelrigal/post/DgvL3aAl_gj",
+          "photos": [
+            "(photo pending description - will be described on a future run)",
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "resnicklr",
+          "text": "Forest Drops",
+          "permalink": "https://www.threads.com/@resnicklr/post/DgvL3TrFcPE",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "wj.fox",
           "text": "",
@@ -155,7 +180,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "mdalida378",
+                  "text": "I did not count. Surprised to see it on my balcony one morning after the rain. Love the sun reflection too.",
+                  "permalink": "https://www.threads.com/@mdalida378/post/DgvMBYjm9Cv",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -367,7 +403,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "dontfollow_baugh",
+                  "text": "It WAS mesmerizing",
+                  "permalink": "https://www.threads.com/@dontfollow_baugh/post/DgvLzYLEq7F",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

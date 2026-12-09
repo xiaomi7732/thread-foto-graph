@@ -4,9 +4,14 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (42)
+## Needs Reply (46)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **raquelrigal**:  ([link](https://www.threads.com/@raquelrigal/post/DgvL3aAl_gj))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **resnicklr**: Forest Drops ([link](https://www.threads.com/@resnicklr/post/DgvL3TrFcPE))
+  - Photo: (photo pending description - will be described on a future run)
 - **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/DgvLOd7kX7t))
   - Photo: Description: A shallow puddle on a concrete sidewalk reflects a clear sky and a tall building, with the surrounding pavement showing cracks and minor debris. Photograph read: The puddle occupies the foreground, with reflections sharply visible against a muted, flat background. Lighting is diffuse, casting soft shadows and avoiding harsh contrast. The image has a cool, desaturated color palette with no visible lens distortion or chromatic aberration. Photo type: Urban still life
 - **dawnofriverranch**:  ([link](https://www.threads.com/@dawnofriverranch/post/DgvLGdjlXK4))
@@ -28,6 +33,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph captures ripples spreading across a dark, reflective water surface, with bright specular highlights from a light source. The water’s surface is disturbed by multiple impact points, creating concentric patterns and scattered glints. Photograph read: The image features high-contrast rendering between bright reflections and deep shadows. The water’s surface is the primary subject, with ripples and light refractions dominating the frame. The composition is centered on the most intense reflection, with surrounding ripples diminishing in intensity. No visible camera shake or motion blur is present. Photo type: Abstract
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgvIWVpCMZW))
   - Photo: Description: A cluster of white, bulbous berries hangs from a branch, partially covered in frost or ice, with dried, water-dappled leaves nearby. The background is out of focus, showing blurred green and purple tones. Photograph read: The image has a shallow depth of field, with the berries and adjacent leaves in focus. Lighting is diffuse, casting soft shadows. The rendering preserves surface texture and moisture on the leaves, with no visible digital artifacts or noise. Photo type: Macro
+- **mdalida378**: I did not count. Surprised to see it on my balcony one morning after the rain. Love the sun reflection too. ([link](https://www.threads.com/@mdalida378/post/DgvMBYjm9Cv))
+  - _Replying to: How many drops does it take to make a puddle look like that…_
 - **steve.cozort**: I was there in the mid to late afternoon…walking around looking for the angles, lighting and water patterns..and have a glass of wine! It’s one of my favorite places in Roma ([link](https://www.threads.com/@steve.cozort/post/DgvKpAQHQZI))
   - _Replying to: That orange umbrella in the blur is the whole piazza in one…_
 - **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/DgvKxVenbOm))
@@ -37,6 +44,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The drops on the glass are doing the framing here - and tha…_
 - **meservelee**: Moisture in the distance. ([link](https://www.threads.com/@meservelee/post/DgvCrf2mGOw))
   - _Replying to: (photo reply, no text)_
+- **dontfollow_baugh**: It WAS mesmerizing ([link](https://www.threads.com/@dontfollow_baugh/post/DgvLzYLEq7F))
+  - _Replying to: How long did you stand there watching the rings spread? Rai…_
 - **kelli_resende**: No, the rain had already ended. ([link](https://www.threads.com/@kelli_resende/post/DgvJ7jyCE0Z))
   - _Replying to: I think the white iris against all that hot pink is a perfe…_
 - **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
