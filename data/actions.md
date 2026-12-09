@@ -6,51 +6,25 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (44)
+## Needs Reply (32)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **photopattyrn**: My photo of a puddle! ([link](https://www.threads.com/@photopattyrn/post/DgvJOB_GKCz))
+  - Photo: (photo pending description - will be described on a future run)
+- **jcurtissvoss**:  ([link](https://www.threads.com/@jcurtissvoss/post/DgvI4aGmnD1))
+  - Photo: (photo pending description - will be described on a future run)
+- **cindi7741**:  ([link](https://www.threads.com/@cindi7741/post/DgvIwY2GdjH))
+  - Photo: (photo pending description - will be described on a future run)
 - **atabor66**:  ([link](https://www.threads.com/@atabor66/post/DgvIY8ZkbM5))
   - Photo: Description: The photograph captures ripples spreading across a dark, reflective water surface, with bright specular highlights from a light source. The water’s surface is disturbed by multiple impact points, creating concentric patterns and scattered glints. Photograph read: The image features high-contrast rendering between bright reflections and deep shadows. The water’s surface is the primary subject, with ripples and light refractions dominating the frame. The composition is centered on the most intense reflection, with surrounding ripples diminishing in intensity. No visible camera shake or motion blur is present. Photo type: Abstract
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgvIWVpCMZW))
   - Photo: Description: A cluster of white, bulbous berries hangs from a branch, partially covered in frost or ice, with dried, water-dappled leaves nearby. The background is out of focus, showing blurred green and purple tones. Photograph read: The image has a shallow depth of field, with the berries and adjacent leaves in focus. Lighting is diffuse, casting soft shadows. The rendering preserves surface texture and moisture on the leaves, with no visible digital artifacts or noise. Photo type: Macro
-- **mdalida378**:  ([link](https://www.threads.com/@mdalida378/post/DgvIHEem8Mm))
-  - Photo: Description: The image captures concentric ripples spreading outward from multiple points of impact on a shallow pool of water, set against a dark, textured surface resembling asphalt or concrete. Photograph read: The composition is centered on the water’s surface, with ripples radiating from several points. Lighting reflects off the water’s surface, creating bright highlights and darker troughs. The rendering is clear enough to discern the pattern of ripples, but lacks sharpness or fine detail in the water’s texture or surrounding surface. Photo type: Abstract
-- **steve.cozort**: Fountains and Rome Piazza Navona ([link](https://www.threads.com/@steve.cozort/post/DgvH2wdHcWi))
-  - Photo: Description: A close-up captures water splashing from a stone fountain structure, with blurred urban buildings and indistinct figures in the background. Photograph read: The foreground water is in focus, showing texture and droplets, while the background is softly out of focus. Lighting appears warm and directional, casting highlights on the water. Color rendering is saturated, with blue tones in the water and warm tones in the background. Photo type: Macro
-- **suzannecheavens**:  ([link](https://www.threads.com/@suzannecheavens/post/DgvEUYco-4j))
-  - Photo: Description: A male mallard duck is swimming in shallow, murky water, with its head turned slightly to the left. Its bright yellow bill and iridescent green head are visible, along with its orange feet partially submerged. Photograph read: The image has moderate resolution with visible surface water ripples. Lighting is diffuse, casting soft reflections on the water. The duck’s body and head are in focus, but the water’s surface texture and background are indistinct. Photo type: Natural
-- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DgvCsq9ADpJ))
-  - Photo: Description: A rain-splattered window frames a wet street scene with a solitary tree bearing reddish-brown leaves, set against a muted, overcast sky and distant hills. Photograph read: The image is viewed through a wet surface, with droplets obscuring the view. Lighting is flat and diffuse, with no strong directional light. The rendering is uniform in tone, with no visible contrast or sharpness beyond the droplet patterns. Photo type: Documentary
-    - Watch-outs: - The entire image is obscured by water droplets on the viewing surface, limiting clarity of all subjects. - The tree and background are indistinct due to the wet surface and low contrast, with no discernible texture or detail beyond the droplets.
-- **meservelee**:  ([link](https://www.threads.com/@meservelee/post/DgvCnoSGKaB))
-  - Photo: Description: A misty backyard features two bird feeders in the foreground, a large tree trunk to the right, and a wooden shed in the background, all partially obscured by fog. Photograph read: The image is captured in diffuse, overcast light with a hazy atmosphere. The foreground is relatively in focus, while the background is obscured by fog, reducing contrast and detail. The feeders are clearly visible, and the tree trunk shows texture, but distant elements are indistinct. Photo type: Natural
 - **meservelee**: Moisture in the distance. ([link](https://www.threads.com/@meservelee/post/DgvCrf2mGOw))
   - _Replying to: (photo reply, no text)_
-- **jan.powell.520125**:  ([link](https://www.threads.com/@jan.powell.520125/post/DgvCKHaGZ7o))
-  - Photo: Description: The image shows a small, greenish amphibian partially submerged in murky, algae-covered water, with scattered bubbles and a thin twig crossing the frame. The subject’s head and eyes are visible, but the surrounding environment is indistinct. Photograph read: The image is captured under artificial or low-light conditions, resulting in a greenish color cast and moderate overall contrast. Water surface reflections and bubbles create scattered highlights. The subject is centrally located but lacks fine detail due to shallow depth of field and low resolution. Photo type: Macro
-    - Watch-outs: - The amphibian’s features are indistinct due to shallow depth of field and low resolution, limiting readable detail on its skin texture and eye structure. - Background water surface is overexposed in areas with bubbles, obscuring underlying texture and reducing contrast for subject identification.
-- **alliruusphotography**:  ([link](https://www.threads.com/@alliruusphotography/post/DgvCBjqkQZq))
-  - Photo: Description: The image shows a close-up of numerous thin, spiky structures, likely plant spines or needles, with small water droplets clinging to their tips. The background is out of focus, showing muted tones and soft bokeh. Photograph read: The composition is dense with vertical spines, creating a textured field. Lighting is diffused, illuminating the droplets with soft highlights. Rendering is detailed on the spines and droplets, with shallow depth of field blurring the background. Photo type: Macro
-- **dontfollow_baugh**:  ([link](https://www.threads.com/@dontfollow_baugh/post/DgvCA_cknW8))
-  - Photo: Description: A pond surface with raindrops creating ripples, scattered lily pads, and emergent green vegetation along the edges. The water is dark blue-green, with some areas reflecting light. Photograph read: The image has a cool, desaturated color palette dominated by blues and greens. Ripples from raindrops are visible across the surface. Lily pads are dispersed, some partially submerged or overlapping. Vegetation is visible at the edges and in the foreground. The image lacks high-contrast detail and appears uniformly processed. Photo type: Abstract
-- **lavalley6225**:  ([link](https://www.threads.com/@lavalley6225/post/DgvBs3MG-5w))
-  - Photo: Description: The image shows close-up foliage with small, round water droplets clinging to green leaves and stems, set against a background of moss and some dried leaves. Photograph read: The image is in focus, with even, diffused lighting that highlights the droplets and leaf textures. The composition is dense with plant material, filling the frame. Rendering is clear, with natural color saturation and no visible distortion or overexposure. Photo type: Natural detail
-  - Photo: Description: The image shows close-up, out-of-focus plant structures with droplets of water clinging to them, set against a blurred natural background. Photograph read: The composition is tightly framed on plant stems and buds, with shallow depth of field causing foreground and background elements to be indistinct. Lighting appears diffuse, with highlights visible on water droplets. Rendering is soft and lacks sharp edges or defined textures. Photo type: Abstract
-    - Watch-outs: The entire image exhibits significant blur, obscuring fine detail on plant structures and water droplets. Background elements are indistinct, reducing context and subject clarity.
-  - Photo: Description: The image shows close-up droplets of water hanging from the fronds of a coniferous plant, with a dark, out-of-focus background. The foliage is green and textured, and the water droplets are spherical and reflective. Photograph read: The composition is a tight close-up with the plant fronds occupying the upper portion of the frame. Lighting appears to be diffused, creating soft highlights on the water droplets and subtle shadows on the foliage. The background is uniformly dark and blurred, with no discernible features. Rendering is smooth, with no visible noise or compression artifacts. Photo type: Macro
-  - Photo: Description: The image shows close-up foliage, likely coniferous, with water droplets clinging to the needles. The background is dark and out of focus, with bokeh circles visible. Photograph read: The foreground foliage is in focus, with visible texture and droplets. Lighting is diffused, creating soft highlights on the water. Depth of field is shallow, blurring the background into abstract shapes. Photo type: Macro
-- **mindybphotos**: Ate autumn leaves 🍂 through my car window during a brief downpour ([link](https://www.threads.com/@mindybphotos/post/DgvBdTEmFks))
-  - Photo: Description: The image displays a close-up, abstract surface with a textured, reflective appearance, dominated by reddish-brown and metallic silver tones, suggesting a wet or glossy material with irregular patterns. Photograph read: The composition is dense and chaotic, with no discernible focal point. Lighting appears diffuse, creating specular highlights and deep shadows across the surface. Rendering is uniform across the frame, with no visible depth or layering. Photo type: Abstract
-- **ljwilson52**: No just captured the photo ([link](https://www.threads.com/@ljwilson52/post/DgvCBuUndgB))
-  - _Replying to: That big drop holds the whole leaf inside it, veins and all…_
-- **lesliezylstra**: Went to get the mail and there it was. 😊 ([link](https://www.threads.com/@lesliezylstra/post/DgvDUGdGLkX))
-  - _Replying to: Dew or frost - either way, that web is wearing it beautiful…_
 - **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
   - Photo: Description: A black-and-white photograph shows a large, gnarled tree with sprawling branches and leaves in the foreground, set against a grassy, slightly sloped background with dense undergrowth. Photograph read: The image is rendered in monochrome, with high contrast between dark tree trunks and bright, sunlit areas in the background. The tree’s structure dominates the frame, with branches extending diagonally and vertically. The foreground grass shows fine texture, while the background is softer and less defined. Photo type: Nature
-- **rajeshwar8380**: It stayed there for quite sometime... Maybe the weight was not too heavy for quick fall... ([link](https://www.threads.com/@rajeshwar8380/post/DgvGZgBCDyO))
-  - _Replying to: How long did it hold before it fell? One drop, hanging on b…_
-- **jglass8**: I loved the perfection of the new rose, withstanding a drenching. ([link](https://www.threads.com/@jglass8/post/DgvCWoamAwv))
-  - _Replying to: That rose is wearing the rain like jewelry - every petal be…_
+- **mari.d.zk**: I was waiting for someone and it caught my eye :) ([link](https://www.threads.com/@mari.d.zk/post/DgvI7lbCEP_))
+  - _Replying to: (photo reply, no text)_
 - **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
   - _Replying to: (photo reply, no text)_
 - **charhedman**: Thank you, Simona! From the car 🚗 ([link](https://www.threads.com/@charhedman/post/Dgu-ROIGdm2))
@@ -61,12 +35,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A quarter of my pictures are from the car…I totally underst…_
 - **charhedman**: Yes! Except yesterday it was a blue umbrella and it worked pretty good too 😉 ([link](https://www.threads.com/@charhedman/post/Dgu9C-bGTm9))
   - _Replying to: Red umbrella is always perfect 😌😉_
-- **dianelynnturnbull**: Oregon rain or Oregon dew drops. Choose one! Or both! Pretty sure this was rain. Maybe? ([link](https://www.threads.com/@dianelynnturnbull/post/DgvEo78Ed1x))
-  - _Replying to: Every bead sitting right on the edge of a leaf - and that o…_
 - **dianelynnturnbull**: P.S. I love your comments on the photos we post. ([link](https://www.threads.com/@dianelynnturnbull/post/DgvEvw0EaZi))
   - _Replying to: Oregon rain or Oregon dew drops. Choose one! Or both! Prett…_
-- **jphbb**: I couldn’t say. I just know that since I have been taking photos, I have trained my eyes to see differently. ([link](https://www.threads.com/@jphbb/post/DgvB-2cDvXP))
-  - _Replying to: Gold light, smeared rain, dark trees - this one feels like …_
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
@@ -114,9 +84,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (16)
+## Needs Like (17)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- mindybphotos: Clear :) ([link](https://www.threads.com/@mindybphotos/post/DgvJO6CmIra))
 - manzoarnie: The leaf ([link](https://www.threads.com/@manzoarnie/post/DgvGo95kV52))
 - floresgeo_t: Exactly!!! 👍🏼 😊 ([link](https://www.threads.com/@floresgeo_t/post/DgvGt2qH85w))
 
