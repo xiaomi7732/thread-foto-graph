@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (27)
+## Needs Reply (28)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DgtzesljULm))
+  - Photo: (photo pending description - will be described on a future run)
 - **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/Dgtq4zDDJok))
   - Photo: Description: The photograph shows the ornate, multi-story facade of a brownstone-style building with arched windows and decorative cornices, featuring an American flag and a white flag with partial text. A “usbank” sign is visible at ground level. Photograph read: The image is taken at a low angle, emphasizing verticality and architectural detail. Lighting is directional, casting shadows across the facade, with sunlight illuminating parts of the brickwork and window frames. The rendering is clear, with visible texture and detail in the masonry and window trims. Photo type: Architectural
 - **jpkittycat**:  ([link](https://www.threads.com/@jpkittycat/post/DgtqWjlE3Am))
