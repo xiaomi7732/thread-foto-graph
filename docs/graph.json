@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18190455463419962",
-      "label": "photograph, visible, photo, type",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -20,7 +20,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@mari.d.zk/post/Dgu73G-iLbL",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows a wet cobblestone surface reflecting colorful artificial lights, with a diagonal division between cooler and warmer tones. Photograph read: The image is composed with a low angle, capturing the textured surface of irregularly shaped stones. Lighting is diffuse and reflective, with prominent color reflections from ambient sources. Rendering appears smooth and slightly stylized, with no visible grain or motion blur. Photo type: Urban texture"
           ],
           "needs_response": true,
           "action": "reply",
@@ -32,7 +32,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@marcia.wills/post/Dgu713kE1pl",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up of a plant with slender green needles and small droplets of water, set against a uniformly dark background. The subject is partially illuminated, with the right side of the frame showing more detail than the left. Photograph read: The image features a shallow depth of field, with the foreground plant in partial focus and the background completely dark. Lighting is directional, illuminating the droplets and needles from one side, creating highlights and shadows. The rendering is not uniformly sharp; some areas are slightly soft or blurred. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "The left side of the image is underexposed, obscuring fine detail and reducing visibility of the plant\u2019s structure. The dark background lacks texture or context, limiting visual interest and subject clarity."
           ],
           "needs_response": true,
           "action": "reply",
@@ -44,9 +47,9 @@
           "text": "",
           "permalink": "https://www.threads.com/@manzoarnie/post/Dgu7qgCkp2g",
           "photos": [
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)"
+            "Description: A green leaf with water droplets rests among rough, textured rocks. The leaf shows signs of wear and small holes, with droplets clinging to its surface and casting reflections. Photograph read: The image is a close-up shot with bright, direct lighting that creates specular highlights on the water droplets. The leaf and rocks are in focus, but the background rocks show minimal depth of field blur. Rendering is clear, with visible surface texture and color variation. Photo type: Macro",
+            "Description: A close-up of a succulent with pale, fleshy leaves arranged in a rosette, resting in dark, granular soil. Several translucent water droplets cling to the center of the plant. Photograph read: The image is a macro shot with shallow depth of field, focusing sharply on the central leaves and droplets. Lighting is bright and even, highlighting surface texture and translucency. Background soil is blurred but discernible. No visible motion blur or chromatic aberration. Photo type: Macro",
+            "Description: The photograph shows a close-up of a green cactus with prominent vertical ridges and clusters of yellowish spines radiating from each areole. The surface appears wet with small droplets visible. Photograph read: The image is a tight close-up with even, bright lighting that highlights the texture and structure of the cactus. The composition is uniform, filling the frame with repeating patterns of spines and ridges. Rendering is clear, with no visible motion blur or chromatic aberration. Photo type: Macro"
           ],
           "needs_response": true,
           "action": "reply",
@@ -58,7 +61,7 @@
           "text": "\u2728\u2614\ufe0f",
           "permalink": "https://www.threads.com/@floresgeo_t/post/Dgu7lSAn_2O",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows close-up foliage with compound leaves, likely from a tree such as an acacia or mimosa, against a blurred background of light blue and white tones. The leaves are detailed with small, segmented leaflets and appear wet or dewy. Photograph read: The image has a shallow depth of field, with the foreground leaves in focus while the background is softly blurred. Lighting is even and diffused, illuminating the leaves without harsh shadows. The rendering preserves fine textures of the leaflets and surface moisture. Photo type: Macro"
           ],
           "needs_response": true,
           "action": "reply",
@@ -393,7 +396,7 @@
     },
     {
       "id": "18110458286640849",
-      "label": "photograph, visible, photo, type",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
@@ -493,7 +496,7 @@
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, visible, photo, type",
+      "label": "photograph, visible, photo, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
