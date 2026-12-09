@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (15)
+## Needs Reply (19)
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **fadlhya**:  ([link](https://www.threads.com/@fadlhya/post/DgtjDzzkmZs))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **adam.allgood.1**:  ([link](https://www.threads.com/@adam.allgood.1/post/DgtiDROnzze))
+  - Photo: (photo pending description - will be described on a future run)
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgtfuhOkwds))
   - Photo: Description: The photograph captures the interior ceiling and support structure of a modern architectural space, featuring a repeating geometric pattern of recessed panels and curved pillars. Large glass windows are visible below, with illuminated letter signs “M” and “L” on vertical structures. Photograph read: The image is in black and white, with high contrast between light and shadow. The ceiling’s geometric pattern creates strong visual rhythm, and the lighting emphasizes the three-dimensional form of the ceiling panels and pillars. The composition is symmetrical around the central pillar, with the glass windows framing the lower portion of the image. Photo type: Architectural
 - **camaze**: Sitting area in museum cafe ([link](https://www.threads.com/@camaze/post/DgtbxyCDXoA))
@@ -15,6 +21,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That fuzzy cone in the middle of all those green fans looks…_
 - **elanel50**: I don’t actually know - taken in Shanghai ([link](https://www.threads.com/@elanel50/post/DgtbnDHCKd-))
   - _Replying to: A wall of red lanterns, every one the same and none of them…_
+- **kidsdrs**: My grand kids went on it. They loved it. ([link](https://www.threads.com/@kidsdrs/post/DgtimaxmEv6))
+  - _Replying to: All that white lattice holding up a red track - it looks li…_
+- **marcinewiese**: I think it had just shed it's skin and was drying in the sun because it never moved...I was probably two feet away...looked at the picture and when I looked up, it was gone ([link](https://www.threads.com/@marcinewiese/post/DgthnJQGI2m))
+  - _Replying to: Yellow stripes on black, coiled like a ribbon someone dropp…_
 - **bojonvelvet2.0**: Ha! I ALWAYS look‼️ I’m a Virgo. Couldn’t help but notice everything even if I tried.. 😆 ([link](https://www.threads.com/@bojonvelvet2.0/post/DgteHgUEZWS))
   - _Replying to: Some afternoons are made for looking - glad this one gave y…_
 - **mcdonald6162**: Shot this on there with my stepdaughter, playing with steel wool ([link](https://www.threads.com/@mcdonald6162/post/DgteJyUiJqA))
