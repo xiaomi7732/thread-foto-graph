@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **___nila.savitri**: Simplicity after the rain💧 ([link](https://www.threads.com/@___nila.savitri/post/Dgv0ZukkzCf))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single green grass stem with dew droplets along its length and a larger droplet hanging from a leaf, set against a solid black background. Photograph read: The subject is sharply defined with high contrast against a uniform black background. Lighting highlights the curvature of the stem and the spherical form of the droplets, creating specular reflections. The image is vertically oriented, with the stem diagonally extending from the lower left. Photo type: Macro
 - **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/Dgvw2MDEq28))
   - Photo: Description: A light-colored dog stands in a shallow, rain-slicked stream on a forest trail, surrounded by ferns and mossy ground. Raindrops create ripples on the water’s surface, and the dog appears to be sniffing or drinking. Photograph read: The image is taken from a slightly elevated angle, capturing the dog and the water surface. Lighting is diffuse and even, suggesting an overcast day. The water’s surface reflects the sky and ripples, with no visible lens flare or motion blur. The dog is in focus, though not sharply detailed. Photo type: Natural
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
