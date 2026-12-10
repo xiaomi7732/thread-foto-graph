@@ -4,9 +4,14 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (64)
+## Needs Reply (66)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **scorchthelost**: Alright. Bet. ([link](https://www.threads.com/@scorchthelost/post/Dgv4vZim5IJ))
+  - Photo: (photo pending description - will be described on a future run)
+- **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Alright. Bet._
 - **mullett.chris**:  ([link](https://www.threads.com/@mullett.chris/post/Dgv3B_xiMFI))
   - Photo: Description: A puddle on a paved surface reflects a vibrant sunset sky with clouds, set against a backdrop of hills, a large stone building, and a green shed. A stop sign and utility pole are visible on the right. Photograph read: The sky displays strong color gradients from orange to purple, reflected in the puddle. The foreground puddle is relatively clear, capturing the sky’s reflection. Background elements are silhouetted or dimly lit. A streetlight emits a green glow. Power lines and a fence are visible. No motion blur or chromatic aberration is evident. Photo type: Urban landscape
 - **___nila.savitri**: Simplicity after the rain💧 ([link](https://www.threads.com/@___nila.savitri/post/Dgv0ZukkzCf))

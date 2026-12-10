@@ -2,10 +2,14 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, type
+## Topic: photograph, photo, type, read
 
 - **Thread** [18190455463419962](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: Two small, bright red berries hang from thin, greenish-brown stems, each with a large, clear water droplet resting on its surface. The background is out of focus with soft, indistinct shapes and muted tones. Photograph read: The image is a close-up with shallow depth of field, focusing sharply on the berries and droplets. Lighting appears natural and diffused, illuminating the red color and the reflective surface of the water droplets. The background is uniformly blurred, lacking discernible features. Photo type: Macro
+  - **[NEEDS REPLY]** Reply by scorchthelost: Alright. Bet. ([link](https://www.threads.com/@scorchthelost/post/Dgv4vZim5IJ))
+    - Photo: (photo pending description - will be described on a future run)
+    - **[NEEDS REPLY]** Reply by scorchthelost: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
+      - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by mullett.chris:  ([link](https://www.threads.com/@mullett.chris/post/Dgv3B_xiMFI))
     - Photo: Description: A puddle on a paved surface reflects a vibrant sunset sky with clouds, set against a backdrop of hills, a large stone building, and a green shed. A stop sign and utility pole are visible on the right. Photograph read: The sky displays strong color gradients from orange to purple, reflected in the puddle. The foreground puddle is relatively clear, capturing the sky’s reflection. Background elements are silhouetted or dimly lit. A streetlight emits a green glow. Power lines and a fence are visible. No motion blur or chromatic aberration is evident. Photo type: Urban landscape
   - **[NEEDS REPLY]** Reply by ___nila.savitri: Simplicity after the rain💧 ([link](https://www.threads.com/@___nila.savitri/post/Dgv0ZukkzCf))
