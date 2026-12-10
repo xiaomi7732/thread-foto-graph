@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (77)
+## Needs Reply (81)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **powder_love_eat**:  ([link](https://www.threads.com/@powder_love_eat/post/Dgxo5y4Gl5g))
+  - Photo: (photo pending description - will be described on a future run)
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/Dgxn9AFALFx))
   - Photo: Description: A snow-covered landscape at sunset, with the sun low on the horizon casting prominent rays through a forested background. Snow blankets the ground and branches, with distant hills and a body of water visible. Photograph read: The sun is centrally positioned, emitting distinct rays that illuminate the snow. Foreground snow shows texture and undulations, with silhouetted trees and shrubs. Background trees are dark and partially obscured by the sun’s glare. The sky is a gradient of yellow to orange. Photo type: Landscape
 - **suzysilver_**:  ([link](https://www.threads.com/@suzysilver_/post/DgxntZfiGJZ))
@@ -34,6 +36,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: Two children stand on a wet beach with ocean waves receding behind them; distant sea stacks are visible under a cloudy sky. Photograph read: The image has a warm, slightly desaturated color cast with visible grain. Reflections of the children are visible on the wet sand. The sea stacks are silhouetted against the sky. The foreground is relatively in focus, while the midground and background show some softness. Photo type: Natural
 - **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DgxlM_RG9A3))
   - Photo: Description: A pink cocktail in a martini glass with a small orange garnish sits on a white tablecloth, casting a distinct shadow. Other table items, including a wine glass stem and a water glass, are partially visible in the background. Photograph read: The image is taken from a slightly elevated angle, with directional lighting casting a prominent, swirling shadow from the glass. The surface is uniformly lit, with soft shadows and no visible motion blur or chromatic aberration. Photo type: Still life
+- **pat.sipatsi**: Yesss..Do you want to see it? 😊 ([link](https://www.threads.com/@pat.sipatsi/post/DgxorNiGDop))
+  - _Replying to: Chasing it indoors counts - that stripe of sun across the f…_
 - **irishrose_3**:  ([link](https://www.threads.com/@irishrose_3/post/Dgxkvd0EbFN))
   - Photo: Description: The image shows a blurred, indistinct figure lying on a patterned surface, with a chain-link fence visible in the foreground. The background contains indistinct furniture or structures. Photograph read: The image is rendered in monochrome with low contrast and visible motion blur or soft focus. The composition is shallow, with the foreground fence and midground figure both out of focus. Lighting is flat and diffuse, lacking directional highlights or shadows. Photo type: Unclear
     - Watch-outs: Whole-image blur obscures fine detail across the subject and background. The main subject is indistinct, with no discernible facial features or body contours due to motion blur or soft focus.
@@ -45,6 +49,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The tree shadow climbs the castle wall like it is trying to…_
 - **mikapulk**: Snowballs, balls, stones—she fetched everything that was thrown.😊 ([link](https://www.threads.com/@mikapulk/post/DgxnjIshEZm))
   - _Replying to: Henny mid-leap, with just that small shadow underneath - wh…_
+- **mike.bowden.garsten**: Before stepping on. ([link](https://www.threads.com/@mike.bowden.garsten/post/DgxogfKEWjS))
+  - _Replying to: The railing shadows draw a second bridge right across the d…_
 - **rajeshwar8380**: It's was around sunset... The cafe was quite empty... ([link](https://www.threads.com/@rajeshwar8380/post/Dgxm3jViEaY))
   - _Replying to: That late sun turns the wooden chairs orange while the far …_
 - **subliminullzero**: I love black and white better. My brain process colors as a distraction. The first 2 image were from recent vacation while subsequent images were from recent morning soli photowalk after coffee ([link](https://www.threads.com/@subliminullzero/post/DgxnNAcmZlE))
@@ -75,6 +81,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @mullett.chris Your sunset puddle is slide two of the Wet W…_
 - **___nila.savitri**: Thank you so much for the feature! It was actually both—taken very early in the morning right after an overnight rain. Everything was still quiet and fresh. ([link](https://www.threads.com/@___nila.savitri/post/DgwuT_3GnPt))
   - _Replying to: @___nila.savitri Your beaded grass stem is the middle slide…_
+- **steve.cozort**: The wonder of things we find in a frame after we click the shutter! as for number of frames..I’d say around 7-10…or….Ha! ([link](https://www.threads.com/@steve.cozort/post/Dgxog3wHQdo))
+  - _Replying to: @steve.cozort Your Piazza Navona fountain closes the Wet We…_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
@@ -186,11 +194,16 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (31)
+## Needs Like (36)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/DgxowUdGt0D))
 - powder_love_eat: Love it ([link](https://www.threads.com/@powder_love_eat/post/DgxoRJwmpfc))
 - cornelisse74: Converted. ([link](https://www.threads.com/@cornelisse74/post/DgxnDvjFcpE))
+- powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/Dgxo0r_mqSt))
+- powder_love_eat: 😍👍 ([link](https://www.threads.com/@powder_love_eat/post/DgxopPAmvmh))
+- powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/Dgxohw8muX9))
+- powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/DgxotNImlmg))
 - 2killamockingbird: No problem... ([link](https://www.threads.com/@2killamockingbird/post/DgxfwNtAJmm))
 - bugs_eye_view_of_you: You're welcome 😊 🙏 ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgxevjEkX2O))
 

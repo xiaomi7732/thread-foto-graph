@@ -4,11 +4,16 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (31)
+## Needs Like (36)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/DgxowUdGt0D))
 - powder_love_eat: Love it ([link](https://www.threads.com/@powder_love_eat/post/DgxoRJwmpfc))
 - cornelisse74: Converted. ([link](https://www.threads.com/@cornelisse74/post/DgxnDvjFcpE))
+- powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/Dgxo0r_mqSt))
+- powder_love_eat: 😍👍 ([link](https://www.threads.com/@powder_love_eat/post/DgxopPAmvmh))
+- powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/Dgxohw8muX9))
+- powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/DgxotNImlmg))
 - 2killamockingbird: No problem... ([link](https://www.threads.com/@2killamockingbird/post/DgxfwNtAJmm))
 - bugs_eye_view_of_you: You're welcome 😊 🙏 ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgxevjEkX2O))
 
