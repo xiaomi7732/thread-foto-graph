@@ -6,16 +6,20 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (89)
+## Needs Reply (92)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/DgxxU09HCeL))
+  - Photo: (photo pending description - will be described on a future run)
+- **coccosphotos**:  ([link](https://www.threads.com/@coccosphotos/post/DgxxM9_pe3I))
+  - Photo: (photo pending description - will be described on a future run)
+- **gloriamayerlyblanco**:  ([link](https://www.threads.com/@gloriamayerlyblanco/post/Dgxw_RTm28I))
+  - Photo: (photo pending description - will be described on a future run)
 - **syldelteglia**: Trying to catch the eclipse, just got its tiny reflection. ([link](https://www.threads.com/@syldelteglia/post/Dgxw7HTnFdt))
   - Photo: Description: The image shows a bright sun low in the sky, silhouetting tree branches and the upper portion of a multi-story building against a gradient sky. A streetlight is visible to the left, and a small green lens flare appears near the center. Photograph read: The sun is overexposed, creating a bright disc and lens flare. The building and tree silhouettes are dark and lack detail. The sky transitions from bright near the sun to darker blue at the top. The composition is vertical, with the sun positioned left of center. Photo type: Urban silhouette
     - Watch-outs: - The sun’s brightness causes overexposure, obscuring detail in the sky and foreground. - Silhouettes of the building and trees lack texture or definition due to backlighting.
 - **valerie.gill.7777**:  ([link](https://www.threads.com/@valerie.gill.7777/post/Dgxwnr8laYC))
   - Photo: Description: Rows of white headstones in a cemetery stretch across a grassy field under a clear sky, each adorned with a wreath and red bow. Bare trees frame the scene, with a gentle slope visible in the background. Photograph read: The image is taken in bright daylight with clear visibility. Headstones are in focus and legible, though some text is small. Shadows are sharp and cast by the sun. The composition is wide, showing rows receding into the distance. No visible motion blur or chromatic aberration. Photo type: Documentary
-- **globetoppers**: Have a good week off with family. You'll be missed. Today's offering is a yellow bike in the shadows. Love the contast! ([link](https://www.threads.com/@globetoppers/post/Dgxwjb2jLe3))
-  - Photo: Description: A bicycle’s front wheel and basket are positioned against a bright yellow wall with ornate, embossed detailing. The basket contains a dark, possibly padded item, and the wheel’s spokes and tire are visible under direct sunlight. Photograph read: The image is a close-up with strong directional lighting casting sharp shadows. The foreground elements (wheel, basket) are in focus, while the background wall is brightly lit and textured. The composition is tight, emphasizing the contrast between the dark bicycle components and the vivid yellow wall. Photo type: Urban still life
 - **philwelch1961**: This robin seemed to crave the limelight. ([link](https://www.threads.com/@philwelch1961/post/DgxwFjII9J9))
   - Photo: Description: A small bird with a bright orange breast and dark head and wings perches on a thin, thorny branch. The background consists of out-of-focus green foliage. Photograph read: The bird is in focus relative to the background, which is softly blurred. Lighting appears diffused, casting even illumination on the bird without harsh shadows. The image has a shallow depth of field, with the bird sharply rendered against a smooth, green bokeh. Photo type: Natural
 - **tiv34**:  ([link](https://www.threads.com/@tiv34/post/DgxvpGriMK_))
@@ -88,6 +92,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A procession features a central figure in a bishop’s robe and mitre, holding a staff, flanked by figures in elaborate, hay-covered costumes. The scene occurs on a paved path under leafless trees, with a spectator’s arm and phone visible in the foreground. Photograph read: The image is taken in bright daylight with strong directional light casting shadows. The main subject is moderately in focus, but details are not sharp. Background trees are out of focus, and foreground elements are partially obscured by the spectator’s arm. The image has a shallow depth of field, with the subject in focus but surrounding elements blurred. Photo type: Cultural event documentation
     - Watch-outs: - Foreground spectator’s arm and phone obscure part of the lower-left frame, reducing context. - Background trees and distant figures are blurred, limiting detail in the environment and supporting characters.
   - _Replying to: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. …_
+- **consie18**: That was my goal and the top curve going the other direction ([link](https://www.threads.com/@consie18/post/DgxxO3yk2Nx))
+  - _Replying to: I think that shadow curve echoing the building is the shot.…_
 - **medium.gords7**: It was a rare moment I was up in time for sunrise. 😂😂 ([link](https://www.threads.com/@medium.gords7/post/Dgxj4jRmxqK))
   - _Replying to: Sunrise explains that glow beautifully. Thanks for catching…_
 - **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeRsOiNum))
@@ -215,10 +221,9 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (37)
+## Needs Like (36)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
-- syldelteglia:  ([link](https://www.threads.com/@syldelteglia/post/DgxvQH8AUIN))
 - powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/DgxowUdGt0D))
 - powder_love_eat: Love it ([link](https://www.threads.com/@powder_love_eat/post/DgxoRJwmpfc))
 - cornelisse74: Converted. ([link](https://www.threads.com/@cornelisse74/post/DgxnDvjFcpE))
