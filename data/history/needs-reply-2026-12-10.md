@@ -4,9 +4,26 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (62)
+## Needs Reply (66)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **rajeshwar8380**:  ([link](https://www.threads.com/@rajeshwar8380/post/DgxjBuNiIsH))
+  - Photo: (photo pending description - will be described on a future run)
+- **subliminullzero**:  ([link](https://www.threads.com/@subliminullzero/post/Dgxi2vMGUAX))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **deep__photography__moga**: Acabas de hacer que algo dormido se sienta despierto ([link](https://www.threads.com/@deep__photography__moga/post/Dgxir8cAFOc))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **mazpaz46**:  ([link](https://www.threads.com/@mazpaz46/post/DgxiS3MiPHc))
   - Photo: Description: A cyclist rides along a city street with tram tracks, under strong directional light casting deep shadows. A tram is visible in the distance, and tall buildings frame the scene in black and white. Photograph read: The image is high-contrast with sharp shadows and bright highlights. The composition uses leading lines of the tracks and street to draw the eye toward the cyclist and tram. Rendering is crisp in the illuminated areas, with clear edges and textures. Photo type: Urban street photography
 - **kelzkidz03**:  ([link](https://www.threads.com/@kelzkidz03/post/DgxiFsWEVu-))
@@ -25,6 +42,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Dots on dots - the screen is printing its own shadow patter…_
 - **matt.wilson.gc**: So many great sunsets on Rapa Nui. Have been 4 times over the years and always get something special. I have a timelapse of this on a hard drive back in Chile. Must dig it out when I am back in Jan ([link](https://www.threads.com/@matt.wilson.gc/post/Dgxif-EDRIz))
   - _Replying to: Three moai, front row seats, and the sunbeams doing the sho…_
+- **tuckerstyle**: I tend to “see” in black and white. Especially in a moody shot like this. I shot this out of my 12th floor window. ([link](https://www.threads.com/@tuckerstyle/post/Dgxi0caGNHQ))
+  - _Replying to: One tower catches the sky and the rest go dark - quite the …_
 - **brianroffe**: Last of the day. It's my grandson ([link](https://www.threads.com/@brianroffe/post/DgxiP96CMff))
   - _Replying to: That glitter path does all the work - sun to shoreline in o…_
 - **ulrike6417**: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. und 6.Dezember kommt der Nikolaus mit seinen Krampusen! ([link](https://www.threads.com/@ulrike6417/post/Dgxhn7IgLpL))
