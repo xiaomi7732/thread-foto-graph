@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (61)
+## Needs Reply (64)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **mullett.chris**:  ([link](https://www.threads.com/@mullett.chris/post/Dgv3B_xiMFI))
+  - Photo: (photo pending description - will be described on a future run)
 - **___nila.savitri**: Simplicity after the rain💧 ([link](https://www.threads.com/@___nila.savitri/post/Dgv0ZukkzCf))
   - Photo: Description: A single green grass stem with dew droplets along its length and a larger droplet hanging from a leaf, set against a solid black background. Photograph read: The subject is sharply defined with high contrast against a uniform black background. Lighting highlights the curvature of the stem and the spherical form of the droplets, creating specular reflections. The image is vertically oriented, with the stem diagonally extending from the lower left. Photo type: Macro
 - **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/Dgvw2MDEq28))
@@ -23,6 +25,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That pink flower doubled in the wet - the reflection does h…_
 - **philwelch1961**: 🤣 It had just come up from a dive, which explains the ripples. And the droplets on its back. ([link](https://www.threads.com/@philwelch1961/post/Dgvl-8eAKtS))
   - _Replying to: That yellow eye against all that black and white - and the …_
+- **welperson**: Yes, after a full on foggy morning which is where the moisture came from. ([link](https://www.threads.com/@welperson/post/Dgv3hjxCJQr))
+  - _Replying to: Every needle holding a drop, and those red buds right in th…_
 - **_briannaburnett**: unbelievably, this was actually at Animal Kingdom , Walt Disney World! ([link](https://www.threads.com/@_briannaburnett/post/Dgvlz_wFd3A))
   - _Replying to: A waterfall tucked into all that green - the pool below doi…_
 - **brandy_fletcher004**: I was on my way to an appointment when I saw these gorgeous trees, sweet friend. I ran over and captured the moment. 🙏🏼🌸🦋🌷🌿☺️🍵☕️ ([link](https://www.threads.com/@brandy_fletcher004/post/DgvmF2QkqvG))
@@ -55,6 +59,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The tower upside down in the puddle, clouds and all - the p…_
 - **shirley.anthony.165**: Thank you so much. To be totally honest I just pointed my cellphone at it and pushed the button 🙃 😃 ([link](https://www.threads.com/@shirley.anthony.165/post/DgvxmotEQR5))
   - _Replying to: White petals, yellow center, and drops on every one of them…_
+- **cindi7741**: It's actually icicles.. ([link](https://www.threads.com/@cindi7741/post/Dgv20ffkbgT))
+  - _Replying to: Water coming straight out of the moss - thin streams everyw…_
 - **atabor66**: Thank you! 😊 It was a street light. ([link](https://www.threads.com/@atabor66/post/DgvlyhhpR49))
   - _Replying to: Just light and ripples on black water - nothing else needed…_
 - **demidova_nadezda**: It was a warming day, and it's already been three weeks of winter. ([link](https://www.threads.com/@demidova_nadezda/post/Dgvl7S_COTL))
