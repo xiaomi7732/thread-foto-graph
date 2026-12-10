@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (112)
+## Needs Reply (113)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **jeaniebarnett**:  ([link](https://www.threads.com/@jeaniebarnett/post/Dgx6aOqGAkK))
+  - Photo: (photo pending description - will be described on a future run)
 - **brodpetearrow**:  ([link](https://www.threads.com/@brodpetearrow/post/Dgx2z0UG7VA))
   - Photo: Description: A close-up shows a dark, textured surface with numerous water droplets, centered around a square panel with circular indentations. The background is dark and indistinct, with blurred green foliage visible to the right. Photograph read: The image is illuminated by a focused light source, creating specular highlights on the water droplets and the panel. The main subject is in relatively sharp focus, but the surrounding area and background are out of focus. The lighting emphasizes texture and moisture, with no visible signs of motion blur or lens distortion. Photo type: Macro
 - **cynthia_radcliff**:  ([link](https://www.threads.com/@cynthia_radcliff/post/Dgx2L6-FLDL))
