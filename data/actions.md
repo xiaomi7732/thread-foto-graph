@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **galriez2084**:  ([link](https://www.threads.com/@galriez2084/post/DgyWtI7j3-k))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A bed with striped bedding occupies the foreground, with sunlight filtering through sheer curtains and a diamond-patterned window behind. The walls are painted a solid teal color. Photograph read: The image is vertically oriented, with strong directional light casting linear shadows across the bedspread. The window and curtains are centered, creating a narrow vertical frame. The bed occupies the lower third, and the walls frame the scene. The image appears to be a single exposure without visible lens distortion or chromatic aberration. Photo type: Still life
 - **akibopppoy**:  ([link](https://www.threads.com/@akibopppoy/post/DgyVEjIkvAZ))
   - Photo: Description: A round, light-colored tabletop with three dark legs sits on a paved surface next to a low-profile lounge bed with a gray cushion and wooden frame. Behind them is a green lawn with two circular in-ground covers. Photograph read: The image is taken in bright daylight, casting sharp shadows. The composition places the table as the central subject, with the lounge bed to its right. The pavement has a speckled, polished finish with visible seams. Lighting is direct, creating high contrast between illuminated areas and deep shadows. Photo type: Architectural
 - **kjx3d**:  ([link](https://www.threads.com/@kjx3d/post/DgyURStiIRk))
