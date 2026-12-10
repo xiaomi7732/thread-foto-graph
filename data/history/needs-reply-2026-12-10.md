@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (81)
+## Needs Reply (84)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **philwelch1961**: This robin seemed to crave the limelight. ([link](https://www.threads.com/@philwelch1961/post/DgxwFjII9J9))
+  - Photo: (photo pending description - will be described on a future run)
 - **tiv34**:  ([link](https://www.threads.com/@tiv34/post/DgxvpGriMK_))
   - Photo: Description: Two tabby cats are lying on a light-colored wooden floor, bathed in sunlight from a window, casting distinct shadows. One cat is positioned diagonally, the other more horizontally, both in relaxed postures. Photograph read: The image is split into two vertical panels. Bright sunlight creates strong directional shadows across the floor, with high contrast between illuminated and shaded areas. The cats are in focus, but the image lacks fine detail in the fur texture due to lighting and resolution. No visible lens distortion or chromatic aberration. Photo type: Documentary
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgxvhjrmLp4))
@@ -23,8 +25,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows silhouettes of a streetlamp and a person on a textured wall, with a bright, diffuse light source casting a rectangular highlight across the surface. Photograph read: The image is monochrome, with high contrast between the dark silhouettes and the bright, textured wall. The composition is static, with the silhouettes positioned vertically and horizontally. The wall’s surface shows visible grain or texture, and the lighting creates a strong chiaroscuro effect. Photo type: Abstraction
 - **george.s.photo**: Yes, I waited for a while. I'm glad I was able to capture this before the light went away. ([link](https://www.threads.com/@george.s.photo/post/DgxuBwAGMZB))
   - _Replying to: One bright strip of pavement and the whole city goes dark a…_
+- **abertsyview**: Thankfully not icy, more a case of keeping your feet dry! ([link](https://www.threads.com/@abertsyview/post/DgxwO_3ADN3))
+  - _Replying to: The cave mouth frames everyone like a stage set. How icy wa…_
 - **lluvia3487**: Yes, there was a gentle sea breeze, but the shadows stayed still long enough for me to capture them. Thank you for noticing the details! ([link](https://www.threads.com/@lluvia3487/post/DgxuJrbGNhh))
   - _Replying to: Leaf shadows scribbled right across the growth rings. Did t…_
+- **abertsyview**: Sadly not, its in a National Trust property I visited ([link](https://www.threads.com/@abertsyview/post/DgxwTe-AKcP))
+  - _Replying to: That red frame turns the garden into a picture already hung…_
 - **verdantrn**: No! People were swimming, there were too many people for this old gal to skinny dip but it was quite warm out in October after a 4 km hike to get there. I wanted to swim ([link](https://www.threads.com/@verdantrn/post/DgxtxkZmLNW))
   - _Replying to: Half the pool sits in deep shade while the falls catch the …_
 - **powder_love_eat**: The bollard shadows caught my eye first. ([link](https://www.threads.com/@powder_love_eat/post/DgxugQWmikp))
