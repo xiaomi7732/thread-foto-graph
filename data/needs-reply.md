@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **loramere**:  ([link](https://www.threads.com/@loramere/post/DgyJVmCkybQ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph captures a beachside scene with silhouetted palm trees and closed umbrellas in the foreground, set against a bright blue sky with dramatic cloud formations and sun rays visible. People are scattered across the beach and seating area, with the ocean and horizon in the distance. Photograph read: The image is taken from a slightly elevated perspective, with strong backlighting creating silhouettes of foreground objects. The sky dominates the frame, with visible sun rays emanating from behind clouds. The foreground elements are dark and underexposed, while the sky and distant horizon are brightly lit. Photo type: Landscape
 - **syahri_ramadhan215**:  ([link](https://www.threads.com/@syahri_ramadhan215/post/DgyI1vQEyFo))
   - Photo: Description: A high-contrast black-and-white photograph shows the shadow of a person walking across a paved surface, with a “PEDESTRIANS” sign and a directional button panel visible. The ground features textured tiles and a metal grate. Photograph read: The image is composed diagonally, with strong directional lighting casting sharp shadows. The rendering is high-contrast, emphasizing textures and geometric forms. The shadow is elongated and detailed, while the foreground button panel is in focus. Photo type: Architectural
 - **wakefieldalice**:  ([link](https://www.threads.com/@wakefieldalice/post/DgyIjHzk9lq))
