@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/DgyEPT9GLW9))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A large, leafless tree with moss-covered branches stands in a sunlit grassy field, casting long, distinct shadows. Behind it, a dense forest of evergreens and deciduous trees forms a dark backdrop under a partly cloudy sky. Photograph read: The image is taken from a low angle, emphasizing the tree’s silhouette and shadow patterns. Bright sunlight illuminates the grass and tree trunk, while the background remains darker. The tree’s branches are detailed, and the grass shows texture and color variation. No visible motion blur or focus issues are present. Photo type: Natural landscape
 - **onehat62**:  ([link](https://www.threads.com/@onehat62/post/DgyDh9BCGlE))
   - Photo: Description: The photograph captures a sunset over a calm body of water, with silhouettes of chairs, bean bags, and a rocky outcrop in the foreground. Distant hills are visible on the horizon under a hazy, golden sky. Photograph read: The sun’s reflection creates a bright, elongated path across the water’s surface. Foreground elements are rendered as dark silhouettes against the bright background. The image has a warm, monochromatic color cast with high contrast between the illuminated water and dark foreground objects. Photo type: Landscape
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DgyCEwfk_T9))
