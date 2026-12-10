@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (104)
+## Needs Reply (105)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **akibopppoy**:  ([link](https://www.threads.com/@akibopppoy/post/DgyVEjIkvAZ))
+  - Photo: (photo pending description - will be described on a future run)
 - **kjx3d**:  ([link](https://www.threads.com/@kjx3d/post/DgyURStiIRk))
   - Photo: Description: A narrow urban alleyway features a brick building with graffiti and a green-painted entrance, adjacent to a larger, multi-story beige building. A street sign for “Essex Street West” is visible, and a seagull stands on the pavement near the shadowed base of the structure. Photograph read: The image is characterized by high contrast between brightly lit areas and deep shadows. Strong directional sunlight casts sharp shadows across the scene, obscuring details on the right side of the frame. The composition is asymmetrical, with the alleyway leading the eye toward the larger building. The rendering appears natural, without visible digital artifacts or distortion. Photo type: Urban documentary
 - **32groove**: Light and shadow in Upper Antelope Canyon, Arizona. ([link](https://www.threads.com/@32groove/post/DgyT-n6iGmf))
