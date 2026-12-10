@@ -6,74 +6,50 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (73)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **storycatcher52**: Self portrait 😊 ([link](https://www.threads.com/@storycatcher52/post/Dgxt25rFCK2))
+  - Photo: (photo pending description - will be described on a future run)
+- **clairewnutt**: Oaxaca ([link](https://www.threads.com/@clairewnutt/post/DgxtyNzCNSt))
+  - Photo: (photo pending description - will be described on a future run)
 - **jeffkurvink**:  ([link](https://www.threads.com/@jeffkurvink/post/DgxtSbCj2yO))
   - Photo: Description: The photograph shows silhouettes of a streetlamp and a person on a textured wall, with a bright, diffuse light source casting a rectangular highlight across the surface. Photograph read: The image is monochrome, with high contrast between the dark silhouettes and the bright, textured wall. The composition is static, with the silhouettes positioned vertically and horizontally. The wall’s surface shows visible grain or texture, and the lighting creates a strong chiaroscuro effect. Photo type: Abstraction
-- **lesliezylstra**:  ([link](https://www.threads.com/@lesliezylstra/post/Dgxs7WIGM7z))
-  - Photo: Description: The image shows a bird feeder with a small yellow bird perched on it, alongside a decorative wire sculpture with two teal glass orbs. A dark silhouette of a bird is visible on a vertical pole to the left. Photograph read: The image has a high-contrast composition with a white background and dark foreground elements. Lighting appears to be direct, casting strong shadows. The rendering is somewhat grainy and lacks fine detail, particularly in the wire sculpture and the bird feeder. Photo type: Still life
-    - Watch-outs: - The wire sculpture’s intricate details are obscured by soft focus and low contrast, making the wire patterns indistinct. - The bird feeder’s ornamental design and the bird’s features are partially obscured by the image’s overall softness and lack of sharpness.
-- **pamelahudson1012**:  ([link](https://www.threads.com/@pamelahudson1012/post/Dgxs5qOFA8l))
-  - Photo: Description: The photograph shows a landscaped yard with palm trees and a dense green hedge, bathed in warm, low-angle sunlight, with a partly cloudy sky above. Photograph read: The scene is composed with the hedge as a mid-ground element, casting shadows of palm fronds onto its surface. Lighting is directional, creating strong contrast between illuminated and shaded areas. The foreground includes a small flowering bush and a low retaining wall. The image appears to be taken from a fixed position, with no visible motion blur or distortion. Photo type: Landscape
-- **aryn.fritz**:  ([link](https://www.threads.com/@aryn.fritz/post/Dgxss8jILjN))
-  - Photo: Description: A lighthouse stands on a rocky base in the water, with a distant shoreline featuring buildings and industrial structures under a twilight sky with orange clouds. Photograph read: The image has a grainy texture and muted color palette. The sky shows a gradient from gray to orange, with the lighthouse and distant landmasses appearing as silhouettes or low-contrast forms. The water surface is relatively flat and indistinct. Photo type: Unclear
-    - Watch-outs: The entire image exhibits visible grain, reducing fine detail across all areas. The lighthouse structure and surrounding water show lack of sharpness, making textures and edges indistinct.
-- **george.s.photo**: Here's one ⚫⚪📸 ([link](https://www.threads.com/@george.s.photo/post/Dgxq3sJGCOv))
-  - Photo: Description: A lone figure walks along a brightly lit concrete ledge in an urban environment, with tall buildings framing the scene in shadow and high contrast. Photograph read: The image is black and white, with a narrow band of light illuminating the subject and ledge, while the rest of the frame is dark. The subject is a silhouette, and a shadow of a seated or crouching form is cast on the ledge. The buildings show geometric patterns of windows and facades. Photo type: High-contrast urban silhouette
-- **prefers_rain**: One of my personal favorites. 🧡 ([link](https://www.threads.com/@prefers_rain/post/DgxqnDMFR_f))
-  - Photo: Description: The photograph shows a decaying interior staircase with ornate wrought-iron railings and peeling paint, set against a textured, reddish-brown wall. Photograph read: The composition is diagonally framed, with strong directional lighting casting shadows and highlights. The rendering shows visible texture in the cracked paint and weathered wood, with a contrast between warm tones on the left and cooler tones on the right. Photo type: Aesthetic
-- **kes_ward**: That’s me in the frame with a remote in my pocket. 😁 This was under a pier on the east coast. ([link](https://www.threads.com/@kes_ward/post/DgxsDeDjekG))
-  - _Replying to: A forest of pillars and one silhouette standing guard in th…_
-- **scassetta51**: It was shining that whole day ! ☀️ Sunny but chilly. ([link](https://www.threads.com/@scassetta51/post/DgxnyFekZJs))
-  - _Replying to: The chairs are drawing their own shadows across the deck, v…_
-- **amaginings**: Yes, the shadow was the focal point for the image. ([link](https://www.threads.com/@amaginings/post/DgxqWyqBLr0))
-  - _Replying to: That shadow figure on the church wall is enormous, arms out…_
-- **phiggins210963**: Pentax K2/35mm 📷. Kodachrome 🎞 25. Hoya UV and polaroid. ([link](https://www.threads.com/@phiggins210963/post/Dgxn7XWDWLG))
-  - Photo: Description: A silhouetted tree with slender branches and elongated leaves dominates the foreground, set against a body of water reflecting a bright, diffuse light source. The water surface shows gentle ripples and a horizontal band of brighter illumination. Photograph read: The image is characterized by high contrast between the dark silhouette of the tree and the luminous, textured water surface. The water’s reflection creates a pattern of light and shadow across the frame. The overall color palette is cool, dominated by teal and dark tones, with the brightest area near the center. Photo type: Silhouette
-  - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
+- **george.s.photo**: Yes, I waited for a while. I'm glad I was able to capture this before the light went away. ([link](https://www.threads.com/@george.s.photo/post/DgxuBwAGMZB))
+  - _Replying to: One bright strip of pavement and the whole city goes dark a…_
+- **verdantrn**: No! People were swimming, there were too many people for this old gal to skinny dip but it was quite warm out in October after a 4 km hike to get there. I wanted to swim ([link](https://www.threads.com/@verdantrn/post/DgxtxkZmLNW))
+  - _Replying to: Half the pool sits in deep shade while the falls catch the …_
+- **tuenmongluk**: Musée d'Orsay, Paris ([link](https://www.threads.com/@tuenmongluk/post/DgxtwSyDePt))
+  - _Replying to: Everyone turned into silhouettes by that clock - the buildi…_
+- **nicolasmacpherson**: What drew me to them is that the entire bank of the creek was covered in them but these stuck out because they were absolutely covered in webs, and the shimmer from them was visible as they swayed in the breeze. ([link](https://www.threads.com/@nicolasmacpherson/post/Dgxt6T_lqCa))
+  - _Replying to: (photo reply, no text)_
+- **smilingjeannie**: Oh! How I wish this were my view! It was actually taken in Mary, Queen of Scots’ bedroom at Falkland, a royal hunting lodge in Scotland. Quite the view… ([link](https://www.threads.com/@smilingjeannie/post/DgxuCAEEXg5))
+  - _Replying to: A room with a view, and the window grid drawing its own pic…_
+- **demidova_nadezda**: Chance, a quick shot, cold. ([link](https://www.threads.com/@demidova_nadezda/post/DgxtzLriOve))
+  - _Replying to: Those tree shadows stripe the whole snowy path. Was the fig…_
+- **phiggins210963**: Yes, great film 🎞. I spent 6 months in Australia in 1995. Kodachromes 25, 64 and 200. This is Uluru 🪃 ([link](https://www.threads.com/@phiggins210963/post/DgxuEscjZ_u))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Kodachrome 25, 31 years on, and it still glows. Thanks for …_
 - **phiggins210963**: Oh...can't remember now, it was 31 years ago 😅 ([link](https://www.threads.com/@phiggins210963/post/DgxnsOuDfZq))
   - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
 - **island1bob**:  ([link](https://www.threads.com/@island1bob/post/DgxlZvElOFb))
   - Photo: Description: Two children stand on a wet beach with ocean waves receding behind them; distant sea stacks are visible under a cloudy sky. Photograph read: The image has a warm, slightly desaturated color cast with visible grain. Reflections of the children are visible on the wet sand. The sea stacks are silhouetted against the sky. The foreground is relatively in focus, while the midground and background show some softness. Photo type: Natural
-- **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DgxlM_RG9A3))
-  - Photo: Description: A pink cocktail in a martini glass with a small orange garnish sits on a white tablecloth, casting a distinct shadow. Other table items, including a wine glass stem and a water glass, are partially visible in the background. Photograph read: The image is taken from a slightly elevated angle, with directional lighting casting a prominent, swirling shadow from the glass. The surface is uniformly lit, with soft shadows and no visible motion blur or chromatic aberration. Photo type: Still life
 - **pat.sipatsi**:  ([link](https://www.threads.com/@pat.sipatsi/post/Dgxq0cXGE73))
   - Photo: Description: The photograph captures a dramatic sky at dusk or dawn, with layered clouds illuminated in warm tones against a cooler blue background, framed by silhouettes of trees and urban structures at the bottom. Photograph read: The sky dominates the frame, with cloud formations exhibiting strong contrast between lit edges and darker interiors. Lighting is directional, casting highlights on cloud masses. Rendering shows natural color transitions and visible texture in the clouds, with minimal visible digital artifacts or compression. Photo type: Aesthetic landscape
   - _Replying to: Of course 👌_
 - **irishrose_3**:  ([link](https://www.threads.com/@irishrose_3/post/Dgxkvd0EbFN))
   - Photo: Description: The image shows a blurred, indistinct figure lying on a patterned surface, with a chain-link fence visible in the foreground. The background contains indistinct furniture or structures. Photograph read: The image is rendered in monochrome with low contrast and visible motion blur or soft focus. The composition is shallow, with the foreground fence and midground figure both out of focus. Lighting is flat and diffuse, lacking directional highlights or shadows. Photo type: Unclear
     - Watch-outs: Whole-image blur obscures fine detail across the subject and background. The main subject is indistinct, with no discernible facial features or body contours due to motion blur or soft focus.
-- **martta333**: lol! Me because I run faster! This is me and my husband. Neither one of us is very tall, but the shadow gives us that effect. ([link](https://www.threads.com/@martta333/post/DgxnAbfluEr))
-  - _Replying to: Two very tall shadows, and one of them is celebrating. Who …_
-- **rajesh__dixit**: Actually light stopped me. That beam of light was looking so nice ([link](https://www.threads.com/@rajesh__dixit/post/DgxnBLfk0cZ))
-  - _Replying to: The blue door at the end pulls you right past the scooter. …_
-- **mommatex**: This was in Old Town Rhodes, Greece ([link](https://www.threads.com/@mommatex/post/Dgxm-VOmGXb))
-  - _Replying to: The tree shadow climbs the castle wall like it is trying to…_
-- **mikapulk**: Snowballs, balls, stones—she fetched everything that was thrown.😊 ([link](https://www.threads.com/@mikapulk/post/DgxnjIshEZm))
-  - _Replying to: Henny mid-leap, with just that small shadow underneath - wh…_
-- **cbacinello**: Yes, this was an alley in Scotland. I only had to wait about 10 minutes for someone to come along. ([link](https://www.threads.com/@cbacinello/post/DgxpKAclRDj))
-  - _Replying to: One figure, one bright end to the alley, and the wet ground…_
-- **mike.bowden.garsten**: Before stepping on. ([link](https://www.threads.com/@mike.bowden.garsten/post/DgxogfKEWjS))
-  - _Replying to: The railing shadows draw a second bridge right across the d…_
-- **rajeshwar8380**: It's was around sunset... The cafe was quite empty... ([link](https://www.threads.com/@rajeshwar8380/post/Dgxm3jViEaY))
-  - _Replying to: That late sun turns the wooden chairs orange while the far …_
-- **subliminullzero**: I love black and white better. My brain process colors as a distraction. The first 2 image were from recent vacation while subsequent images were from recent morning soli photowalk after coffee ([link](https://www.threads.com/@subliminullzero/post/DgxnNAcmZlE))
-  - _Replying to: A whole set in black and white, and the pier underside open…_
 - **deep__photography__moga**: Acabas de hacer que algo dormido se sienta despierto ([link](https://www.threads.com/@deep__photography__moga/post/Dgxir8cAFOc))
   - Photo: Description: The image displays a digital screenshot of a webpage article, featuring text about a new platform from MrBeast, overlaid with a faint background image of a man in a suit and the word "TIME" in large letters. Photograph read: The image is a composite screenshot with visible browser UI elements, including a navigation bar and tabs. The text is legible but partially obscured by intersecting colored lines and semi-transparent overlays. The lighting is flat and uniform, typical of a digital screen capture. Photo type: Composite
   - Photo: Description: The image displays multiple large bouquets of roses in various colors—pink, purple, blue—arranged in woven baskets on a textured surface, with a light-colored curtain in the background. Photograph read: The image exhibits a layered, semi-transparent overlay effect, with multiple instances of the same floral arrangement visible in varying degrees of opacity. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is not sharp, showing soft focus and blending between layers. Photo type: Abstract
     - Watch-outs: The entire image is affected by a visible semi-transparent overlay, causing all subjects to appear blurred and indistinct. The layered effect obscures fine detail in petals and basket textures, reducing clarity across the entire frame.
 - **mazpaz46**: Ty so much. I waited for about minutes to get a solo rider . ([link](https://www.threads.com/@mazpaz46/post/DgxtJQ6iBsD))
   - _Replying to: The cyclist is tiny against that wall of shadow, which is e…_
-- **rooa721122**: 那對情侶剛好站在櫃檯點餐 人影反射倒映在窗戶玻璃上 幸福瞬間把他們紀錄了下來 ([link](https://www.threads.com/@rooa721122/post/Dgxm0gskm4m))
-  - _Replying to: That arch turns the sunset into a doorway, and the two silh…_
 - **lilnotenica**: Jailed by the sun ([link](https://www.threads.com/@lilnotenica/post/DgxpOU3o9Qn))
   - _Replying to: (photo reply, no text)_
 - **instantsglanes**: Oui, c'est sur le retour de ma promenade habituelle 🥰 ([link](https://www.threads.com/@instantsglanes/post/DgxkAMKiFG7))
   - _Replying to: (photo reply, no text)_
-- **tuckerstyle**: I tend to “see” in black and white. Especially in a moody shot like this. I shot this out of my 12th floor window. ([link](https://www.threads.com/@tuckerstyle/post/Dgxi0caGNHQ))
-  - _Replying to: One tower catches the sky and the rest go dark - quite the …_
 - **ulrike6417**: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. und 6.Dezember kommt der Nikolaus mit seinen Krampusen! ([link](https://www.threads.com/@ulrike6417/post/Dgxhn7IgLpL))
   - _Replying to: Long shadows, furry giants - quite an entrance. What event …_
 - **medium.gords7**: It was a rare moment I was up in time for sunrise. 😂😂 ([link](https://www.threads.com/@medium.gords7/post/Dgxj4jRmxqK))
