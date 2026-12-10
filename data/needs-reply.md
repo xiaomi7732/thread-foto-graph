@@ -27,7 +27,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **mtqiwoman**: Sort of a brave walk, i was wearing ice cleats and poles. This trail gets pretty icy ([link](https://www.threads.com/@mtqiwoman/post/DgyKca5sor8))
   - _Replying to: Your shadow leading the way down the snow path. Skiing, sno…_
 - **glendagh25**: Spring is best - cherry tree with a weeping cherry in front ([link](https://www.threads.com/@glendagh25/post/DgyM2sajwCS))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A large tree in full bloom with pink blossoms dominates the frame against a clear blue sky, with the upper portion of a brick building visible on the right. Photograph read: The image is taken from a low angle, with bright, direct sunlight illuminating the blossoms and casting shadows on the building. The tree’s branches and flowers are in focus, with no visible motion blur or distortion. The sky is uniform and clear, and the building’s window and brickwork are sharp and legible. Photo type: Landscape
   - _Replying to: Bare branches drawing all over the sky. Do you prefer them …_
 - **jenwgrieve**: Honestly, I'm rarely up that early, so I have no idea. I just happened to catch this and loved the light. ([link](https://www.threads.com/@jenwgrieve/post/DgyJoCBpXZA))
   - _Replying to: Blind stripes on red blankets - the sun redecorated for you…_
