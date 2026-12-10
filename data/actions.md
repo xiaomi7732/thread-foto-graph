@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (79)
+## Needs Reply (81)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **monaw17**:  ([link](https://www.threads.com/@monaw17/post/DgyKgUsmIyO))
@@ -19,6 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows the sunlit, weathered stone walls of an ancient, multi-roomed structure with rectangular openings and crenellated tops, set against a clear blue sky. Photograph read: The image is taken from a low angle, emphasizing the verticality of the walls. Strong sunlight casts deep shadows, creating high contrast between illuminated surfaces and shaded recesses. The texture of the stone is visible, with irregular masonry and small openings. The sky is a uniform, unobstructed blue. Photo type: Architectural
 - **aimeeday5883**: No, just a beautiful tree I saw on a walk in a local park. ([link](https://www.threads.com/@aimeeday5883/post/DgyKrFIkoYz))
   - _Replying to: Branch shadows fanning across the grass like a second tree.…_
+- **thedaveatkins**: It's a morning shot, and the angles change as the season progress. The light snuck through that day. ([link](https://www.threads.com/@thedaveatkins/post/DgyLrSBmDMB))
+  - _Replying to: Window light painting soft shapes over the armchair. Is tha…_
 - **mtqiwoman**: Sort of a brave walk, i was wearing ice cleats and poles. This trail gets pretty icy ([link](https://www.threads.com/@mtqiwoman/post/DgyKca5sor8))
   - _Replying to: Your shadow leading the way down the snow path. Skiing, sno…_
 - **jenwgrieve**: Honestly, I'm rarely up that early, so I have no idea. I just happened to catch this and loved the light. ([link](https://www.threads.com/@jenwgrieve/post/DgyJoCBpXZA))
@@ -28,6 +30,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
   - Photo: Description: A two-story white house with dark trim and two chimneys stands in a field of tall grass, silhouetted against a sunset sky with orange and pale blue gradients. Photograph read: The house is centered in the frame, with the horizon line low. Warm ambient light from the sunset illuminates the sky and casts a golden hue on the foreground grass. Windows on the house are lit from within, creating visible glows. The house and surrounding vegetation are in silhouette against the bright sky. Photo type: Landscape
   - _Replying to: (photo reply, no text)_
+- **wj.fox**: No it isn’t me and my wife were just exploring and looking for interesting things to shoot. We walked about four miles that day searching. ([link](https://www.threads.com/@wj.fox/post/DgyLrKYHMCr))
+  - _Replying to: Railing shadows marching up those steps in step. Is that a …_
 - **tiv34**: Yes but they don’t always realise the sun has moved. ([link](https://www.threads.com/@tiv34/post/DgyJPmtii_j))
   - _Replying to: Two cats, two sun patches, zero negotiation needed. Do they…_
 - **bojonvelvet2.0**: I took the photo, so I guess that would be me. This was at the end of a pier in Durban watching a surfing competition. ([link](https://www.threads.com/@bojonvelvet2.0/post/DgyKyw3GHVe))
