@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (95)
+## Needs Reply (98)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **lesliezylstra**:  ([link](https://www.threads.com/@lesliezylstra/post/Dgxs7WIGM7z))
+  - Photo: (photo pending description - will be described on a future run)
+- **pamelahudson1012**:  ([link](https://www.threads.com/@pamelahudson1012/post/Dgxs5qOFA8l))
+  - Photo: (photo pending description - will be described on a future run)
+- **aryn.fritz**:  ([link](https://www.threads.com/@aryn.fritz/post/Dgxss8jILjN))
+  - Photo: (photo pending description - will be described on a future run)
 - **george.s.photo**: Here's one ⚫⚪📸 ([link](https://www.threads.com/@george.s.photo/post/Dgxq3sJGCOv))
   - Photo: Description: A lone figure walks along a brightly lit concrete ledge in an urban environment, with tall buildings framing the scene in shadow and high contrast. Photograph read: The image is black and white, with a narrow band of light illuminating the subject and ledge, while the rest of the frame is dark. The subject is a silhouette, and a shadow of a seated or crouching form is cast on the ledge. The buildings show geometric patterns of windows and facades. Photo type: High-contrast urban silhouette
 - **prefers_rain**: One of my personal favorites. 🧡 ([link](https://www.threads.com/@prefers_rain/post/DgxqnDMFR_f))
