@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **mullett.chris**:  ([link](https://www.threads.com/@mullett.chris/post/Dgv3B_xiMFI))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A puddle on a paved surface reflects a vibrant sunset sky with clouds, set against a backdrop of hills, a large stone building, and a green shed. A stop sign and utility pole are visible on the right. Photograph read: The sky displays strong color gradients from orange to purple, reflected in the puddle. The foreground puddle is relatively clear, capturing the sky’s reflection. Background elements are silhouetted or dimly lit. A streetlight emits a green glow. Power lines and a fence are visible. No motion blur or chromatic aberration is evident. Photo type: Urban landscape
 - **___nila.savitri**: Simplicity after the rain💧 ([link](https://www.threads.com/@___nila.savitri/post/Dgv0ZukkzCf))
   - Photo: Description: A single green grass stem with dew droplets along its length and a larger droplet hanging from a leaf, set against a solid black background. Photograph read: The subject is sharply defined with high contrast against a uniform black background. Lighting highlights the curvature of the stem and the spherical form of the droplets, creating specular reflections. The image is vertically oriented, with the stem diagonally extending from the lower left. Photo type: Macro
 - **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/Dgvw2MDEq28))
