@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18050045357835934",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Light and Shadow Thursday \ud83c\udf13 Today's prompt is light and sha\u2026",
       "text": "Light and Shadow Thursday \ud83c\udf13 Today's prompt is light and shadow - where the sun does half the composing for you. Mine is a front door in low sun, light cut clean across the wood, a plant's shadow on the siding. Show me ONE photo where light and shadow do the work: long shadows, window light, silhouettes. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -17,7 +17,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@rajeshwar8380/post/DgxjBuNiIsH",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: An indoor restaurant setting with wooden tables and chairs, a brick wall, and large windows. A chandelier and hanging lanterns are visible, along with a Christmas tree in the background. Photograph read: The image is taken from a seated perspective, with natural light entering through windows. The composition is linear, following the row of tables. Lighting is even but subdued, with some shadows cast by furniture. Rendering is clear enough to identify objects and their arrangement. Photo type: Interior"
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,17 +29,30 @@
           "text": "",
           "permalink": "https://www.threads.com/@subliminullzero/post/Dgxi2vMGUAX",
           "photos": [
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)"
+            "Description: A black-and-white photograph shows the underside of a pier with concrete pillars extending into water, with rocky terrain in the foreground and a distant hill and boat visible beyond. Photograph read: The image is composed with strong linear perspective from the pier\u2019s structure, featuring high contrast between dark beams and bright pillars. Lighting appears to be natural daylight, casting distinct shadows and highlights. Rendering is monochromatic, with visible texture in the rocks and pillars. Photo type: Architectural",
+            "Description: A black-and-white photograph shows a multi-story building with balconies, partially obscured by the dark silhouette of a large tree trunk and branches in the foreground. Photograph read: The image is high-contrast, with deep blacks dominating the foreground and midground, while the building\u2019s windows and balconies are rendered in mid-tones. The tree\u2019s silhouette is sharply defined against the brighter building. The composition is framed by the tree, creating a diagonal visual element. No visible motion blur or focus issues are present. Photo type: Architectural silhouette",
+            "Description: A black-and-white photograph shows a modern, tent-like canopy structure in an urban park setting, with trees framing the top and a tall building visible in the background. Photograph read: The image features high contrast between bright canopy surfaces and deep shadows on the ground. The canopy\u2019s geometric structure is clearly defined, and the background building is visible but not sharply detailed. The foreground is dark, with tree shadows cast across the pavement. Photo type: Architectural",
+            "Description: A black-and-white interior scene shows several chairs and a small table near a window, with a framed picture of coffee cherries on the wall. Sunlight casts sharp shadows across the floor and furniture. Photograph read: The image is composed with strong contrast between bright highlights and deep shadows. Light enters from the right, creating defined shadows and highlights on the chairs and floor. The rendering is monochromatic, with visible texture on the wall and floor, and the framed picture is the only clearly illuminated element. Photo type: Still Life",
+            "Description: A black-and-white interior shot shows a corner with two round tables and chairs, a long bench, and a large window revealing an outdoor garden. A sharp diagonal beam of sunlight illuminates the wall and floor, casting strong shadows. Photograph read: The composition is defined by strong geometric contrasts between light and shadow. The window frame and sunlight create a triangular highlight on the wall. A framed portrait hangs on the wall, partially in shadow. The rendering is high-contrast, with deep blacks and bright highlights, suggesting a controlled lighting setup. Photo type: Architectural still life",
+            "Description: A low-angle black-and-white photograph shows a tiled floor with faint, irregular etchings or wear patterns, intersected by the shadow of a dark, cylindrical object, likely a table leg. Photograph read: The image is composed with strong diagonal lines from the shadow and tile grout, creating geometric contrast against the textured floor. Lighting is directional, casting deep shadows and highlighting surface irregularities. Rendering is monochromatic with high contrast between the dark shadow and lighter floor areas. Photo type: Abstract",
+            "Description: A person holding a large dark umbrella walks away from the camera on a paved path, with a white tent labeled \u201cFILINVEST CITY\u201d visible in the background under trees. Photograph read: The image is in black and white, with strong contrast between bright areas of the tent and shadows cast by foliage. The foreground path shows distinct leaf shadows, and the subject is a silhouette. The background includes trees and shrubs, with some motion blur or soft focus on the person. Photo type: Urban silhouette",
+            "Description: A cyclist in a helmet rides a bicycle on a paved path beneath a large, sprawling tree. A pedestrian walks on the same path to the left, partially obscured by shadows and distance. Photograph read: The image is in black and white, with strong contrast between the dark tree canopy and lighter ground and sky. The cyclist is in partial silhouette, and the background includes a long, low structure and more trees. Lighting suggests midday sun filtering through leaves, casting dappled shadows. Photo type: Documentary",
+            "Description: A black-and-white photograph shows pedestrians crossing a street, some holding umbrellas, with a white van and a pedestrian crossing signal visible in the background. The scene is high-contrast, with deep shadows and bright highlights. Photograph read: The image is composed with strong backlighting, creating silhouettes of people and vehicles. A digital pedestrian signal displays \u201c28\u201d and a walking figure. The van has partial text visible. The foreground is dark, and the background is mostly obscured by shadow. Photo type: High-contrast urban street photography",
+            "Description: A black-and-white photograph shows a street scene with a uniformed individual holding an umbrella, standing near traffic barriers in front of a building labeled \u201cNeil\u2019s Kitchen.\u201d Modern high-rise buildings are visible in the background. Photograph read: The image is in monochrome, with strong contrast between bright walls and deep shadows. Lighting creates sharp shadows from trees and structures. Composition places the figure centrally in the foreground, with the building as a mid-ground anchor. The image appears sharp, with clear edges and readable text on the building. Photo type: Architectural",
+            "Description: A streetlamp and building silhouettes are visible against a uniformly gray sky. The lamp is prominent in the upper right, with a smaller, less distinct fixture on a building roof to the left. Photograph read: The image is monochrome with high contrast between the dark silhouettes and the mid-gray sky. The composition is diagonal, with the lamp arm extending from the right. No visible motion blur or focus issues are present; the subjects are sharply defined against the background. Photo type: Silhouette"
+          ],
+          "watch_outs": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "- Foreground and midground subjects are heavily silhouetted, obscuring facial features and clothing details. - Background elements, including the van\u2019s text and the signal display, are partially or fully obscured by darkness or low contrast.",
+            "",
+            ""
           ],
           "needs_response": true,
           "action": "reply",
@@ -51,8 +64,12 @@
           "text": "Acabas de hacer que algo dormido se sienta despierto",
           "permalink": "https://www.threads.com/@deep__photography__moga/post/Dgxir8cAFOc",
           "photos": [
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)"
+            "Description: The image displays a digital screenshot of a webpage article, featuring text about a new platform from MrBeast, overlaid with a faint background image of a man in a suit and the word \"TIME\" in large letters. Photograph read: The image is a composite screenshot with visible browser UI elements, including a navigation bar and tabs. The text is legible but partially obscured by intersecting colored lines and semi-transparent overlays. The lighting is flat and uniform, typical of a digital screen capture. Photo type: Composite",
+            "Description: The image displays multiple large bouquets of roses in various colors\u2014pink, purple, blue\u2014arranged in woven baskets on a textured surface, with a light-colored curtain in the background. Photograph read: The image exhibits a layered, semi-transparent overlay effect, with multiple instances of the same floral arrangement visible in varying degrees of opacity. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is not sharp, showing soft focus and blending between layers. Photo type: Abstract"
+          ],
+          "watch_outs": [
+            "",
+            "The entire image is affected by a visible semi-transparent overlay, causing all subjects to appear blurred and indistinct. The layered effect obscures fine detail in petals and basket textures, reducing clarity across the entire frame."
           ],
           "needs_response": true,
           "action": "reply",
@@ -1214,7 +1231,7 @@
     },
     {
       "id": "17920333446502352",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scro\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scroll: @globetoppers - blue jay splash @mullett.chris - sunset puddle reflection @___nila.savitri - droplets on a stem @mojojodi - sunset surf light @steve.cozort - fountain over stone Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgwsu0JvjOb/",
@@ -1325,7 +1342,7 @@
     },
     {
       "id": "18190455463419962",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -5114,7 +5131,7 @@
     },
     {
       "id": "18110458286640849",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
@@ -5246,7 +5263,7 @@
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
