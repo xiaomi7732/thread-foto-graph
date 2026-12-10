@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (96)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **bikeskirepeat**:  ([link](https://www.threads.com/@bikeskirepeat/post/DgyQvQqEb1-))
+  - Photo: (photo pending description - will be described on a future run)
+- **nancyaroll**:  ([link](https://www.threads.com/@nancyaroll/post/DgyQk19oM0a))
+  - Photo: (photo pending description - will be described on a future run)
 - **cbcreativedigital**: From a recent boudoir shoot! ([link](https://www.threads.com/@cbcreativedigital/post/DgyQG7VEY7c))
   - Photo: Description: A person in a black lace garment stands with arms raised, back to the camera, against a plain wall illuminated by sharp, geometric light patterns. Photograph read: The image uses high-contrast lighting, casting distinct rectangular shadows across the wall. The subject’s silhouette is mostly dark, with limited visible detail on the skin and garment. Hands are visible with jewelry, but the rest of the body is obscured by shadow. Photo type: Studio portrait
 - **joetom333**:  ([link](https://www.threads.com/@joetom333/post/DgyO7JBkbSP))
@@ -109,6 +113,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A procession features a central figure in a bishop’s robe and mitre, holding a staff, flanked by figures in elaborate, hay-covered costumes. The scene occurs on a paved path under leafless trees, with a spectator’s arm and phone visible in the foreground. Photograph read: The image is taken in bright daylight with strong directional light casting shadows. The main subject is moderately in focus, but details are not sharp. Background trees are out of focus, and foreground elements are partially obscured by the spectator’s arm. The image has a shallow depth of field, with the subject in focus but surrounding elements blurred. Photo type: Cultural event documentation
     - Watch-outs: - Foreground spectator’s arm and phone obscure part of the lower-left frame, reducing context. - Background trees and distant figures are blurred, limiting detail in the environment and supporting characters.
   - _Replying to: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. …_
+- **lilik_chen**: Saya melihat daun yg disinari cahaya matahari pagi , ternyata indah untuk di foto ([link](https://www.threads.com/@lilik_chen/post/DgyQy4LE7w-))
+  - _Replying to: That backlight turns the hanging leaves into a little lante…_
 - **craigkeepingbusy**: In a word….. Magical . ([link](https://www.threads.com/@craigkeepingbusy/post/Dgx6ZXim-dd))
   - _Replying to: Twenty minutes of that, and she walked away on her own term…_
 - **amygfoodie**: Also, I’m a food photographer who is obsessed with produce. The light is from a window, my favorite light source. ([link](https://www.threads.com/@amygfoodie/post/DgyLFrfGJ0E))
