@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (114)
+## Needs Reply (115)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **jeaniebarnett**:  ([link](https://www.threads.com/@jeaniebarnett/post/Dgx6aOqGAkK))
@@ -120,6 +120,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **irishrose_3**:  ([link](https://www.threads.com/@irishrose_3/post/Dgxkvd0EbFN))
   - Photo: Description: The image shows a blurred, indistinct figure lying on a patterned surface, with a chain-link fence visible in the foreground. The background contains indistinct furniture or structures. Photograph read: The image is rendered in monochrome with low contrast and visible motion blur or soft focus. The composition is shallow, with the foreground fence and midground figure both out of focus. Lighting is flat and diffuse, lacking directional highlights or shadows. Photo type: Unclear
     - Watch-outs: Whole-image blur obscures fine detail across the subject and background. The main subject is indistinct, with no discernible facial features or body contours due to motion blur or soft focus.
+- **floresgeo_t**: I just took a random pic, actually is the frame of my parents picture. ✨😊 ([link](https://www.threads.com/@floresgeo_t/post/Dgx8kFzn8p3))
+  - _Replying to: I like that the frame is mostly out of frame, leaving its s…_
 - **deep__photography__moga**: Acabas de hacer que algo dormido se sienta despierto ([link](https://www.threads.com/@deep__photography__moga/post/Dgxir8cAFOc))
   - Photo: Description: The image displays a digital screenshot of a webpage article, featuring text about a new platform from MrBeast, overlaid with a faint background image of a man in a suit and the word "TIME" in large letters. Photograph read: The image is a composite screenshot with visible browser UI elements, including a navigation bar and tabs. The text is legible but partially obscured by intersecting colored lines and semi-transparent overlays. The lighting is flat and uniform, typical of a digital screen capture. Photo type: Composite
   - Photo: Description: The image displays multiple large bouquets of roses in various colors—pink, purple, blue—arranged in woven baskets on a textured surface, with a light-colored curtain in the background. Photograph read: The image exhibits a layered, semi-transparent overlay effect, with multiple instances of the same floral arrangement visible in varying degrees of opacity. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is not sharp, showing soft focus and blending between layers. Photo type: Abstract
