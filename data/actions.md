@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **silmarillioncollector**:  ([link](https://www.threads.com/@silmarillioncollector/post/DgxbI6ECAqQ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A partially illuminated moon is visible against a uniform black background, showing surface features such as craters and maria. Photograph read: The moon occupies the right side of the frame, with a clear terminator line separating light and shadow. Surface textures are visible but not sharply defined. The image lacks visible noise or distortion. Photo type: Astrophotography
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - **wiolapolan**: Absolutely beautiful pictures!👏👏👏📸📸📸📸📸📸📸📸 ([link](https://www.threads.com/@wiolapolan/post/Dgw18zGRsSV))
