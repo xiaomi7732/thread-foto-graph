@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (106)
+## Needs Reply (107)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **akibopppoy**:  ([link](https://www.threads.com/@akibopppoy/post/DgyVEjIkvAZ))
@@ -153,6 +153,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - **___nila.savitri**: Thank you! Always worth waking up early for moments like that. 💧😊 ([link](https://www.threads.com/@___nila.savitri/post/DgyQLkoE4GW))
   - _Replying to: That early quiet comes right through the frame. Thanks for …_
+- **steve.cozort**: Thank you for appreciating my work and art! ([link](https://www.threads.com/@steve.cozort/post/DgyWJL3nWso))
+  - _Replying to: That fountain earned every frame. Thanks for telling us how…_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
