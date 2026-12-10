@@ -6,17 +6,23 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (76)
+## Needs Reply (74)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **monaw17**:  ([link](https://www.threads.com/@monaw17/post/DgyKgUsmIyO))
+  - Photo: (photo pending description - will be described on a future run)
 - **loramere**:  ([link](https://www.threads.com/@loramere/post/DgyJVmCkybQ))
   - Photo: Description: The photograph captures a beachside scene with silhouetted palm trees and closed umbrellas in the foreground, set against a bright blue sky with dramatic cloud formations and sun rays visible. People are scattered across the beach and seating area, with the ocean and horizon in the distance. Photograph read: The image is taken from a slightly elevated perspective, with strong backlighting creating silhouettes of foreground objects. The sky dominates the frame, with visible sun rays emanating from behind clouds. The foreground elements are dark and underexposed, while the sky and distant horizon are brightly lit. Photo type: Landscape
 - **syahri_ramadhan215**:  ([link](https://www.threads.com/@syahri_ramadhan215/post/DgyI1vQEyFo))
   - Photo: Description: A high-contrast black-and-white photograph shows the shadow of a person walking across a paved surface, with a “PEDESTRIANS” sign and a directional button panel visible. The ground features textured tiles and a metal grate. Photograph read: The image is composed diagonally, with strong directional lighting casting sharp shadows. The rendering is high-contrast, emphasizing textures and geometric forms. The shadow is elongated and detailed, while the foreground button panel is in focus. Photo type: Architectural
 - **wakefieldalice**:  ([link](https://www.threads.com/@wakefieldalice/post/DgyIjHzk9lq))
   - Photo: Description: The photograph shows the sunlit, weathered stone walls of an ancient, multi-roomed structure with rectangular openings and crenellated tops, set against a clear blue sky. Photograph read: The image is taken from a low angle, emphasizing the verticality of the walls. Strong sunlight casts deep shadows, creating high contrast between illuminated surfaces and shaded recesses. The texture of the stone is visible, with irregular masonry and small openings. The sky is a uniform, unobstructed blue. Photo type: Architectural
+- **mtqiwoman**: Sort of a brave walk, i was wearing ice cleats and poles. This trail gets pretty icy ([link](https://www.threads.com/@mtqiwoman/post/DgyKca5sor8))
+  - _Replying to: Your shadow leading the way down the snow path. Skiing, sno…_
 - **jenwgrieve**: Honestly, I'm rarely up that early, so I have no idea. I just happened to catch this and loved the light. ([link](https://www.threads.com/@jenwgrieve/post/DgyJoCBpXZA))
   - _Replying to: Blind stripes on red blankets - the sun redecorated for you…_
+- **marinacasalribeiro**: It was during a Harley Davidson motorcycle meet one weekend in Cascais, Portugal. ([link](https://www.threads.com/@marinacasalribeiro/post/DgyKjPGCNGQ))
+  - _Replying to: A castle wall as a billboard, with a guitarist shadow for s…_
 - **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
   - Photo: Description: A two-story white house with dark trim and two chimneys stands in a field of tall grass, silhouetted against a sunset sky with orange and pale blue gradients. Photograph read: The house is centered in the frame, with the horizon line low. Warm ambient light from the sunset illuminates the sky and casts a golden hue on the foreground grass. Windows on the house are lit from within, creating visible glows. The house and surrounding vegetation are in silhouette against the bright sky. Photo type: Landscape
   - _Replying to: (photo reply, no text)_
@@ -24,6 +30,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two cats, two sun patches, zero negotiation needed. Do they…_
 - **pamelahudson1012**: Lucky catch. Only happens with the winter ☀️ ([link](https://www.threads.com/@pamelahudson1012/post/DgxyCWrhBVW))
   - _Replying to: (photo reply, no text)_
+- **verdantrn**: It was… remarkable. I’m 70. The oldest one on the tour that took a few of us WAY out of Porto. I’m so fortunate to be living this life the way I want ([link](https://www.threads.com/@verdantrn/post/DgyKK7JmBtx))
+  - _Replying to: Four kilometers well spent, then. That lagoon light looks w…_
 - **suzysilver_**: As I saw it and I loved how the sun cut the view in half and changed the perspective completely ([link](https://www.threads.com/@suzysilver_/post/DgxvrdoCAdq))
   - _Replying to: (photo reply, no text)_
 - **flannelsandphotos**: I adore this! ([link](https://www.threads.com/@flannelsandphotos/post/Dgx9nlbEQv-))
@@ -70,16 +78,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **jh1962bike**: Thanks for the prompts. ([link](https://www.threads.com/@jh1962bike/post/Dgxe8Y9iNF9))
   - _Replying to: Quick note from me: after today's prompt I'm taking some ti…_
 
-### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
-- **mullett.chris**: Thank you! It lasted long enough to see it from multiple spots around this little Appalachian town I was visiting that weekend. ([link](https://www.threads.com/@mullett.chris/post/DgxQ54Rkfdk))
-  - _Replying to: @mullett.chris Your sunset puddle is slide two of the Wet W…_
-- **___nila.savitri**: Thank you so much for the feature! It was actually both—taken very early in the morning right after an overnight rain. Everything was still quiet and fresh. ([link](https://www.threads.com/@___nila.savitri/post/DgwuT_3GnPt))
-  - _Replying to: @___nila.savitri Your beaded grass stem is the middle slide…_
-- **mojojodi**: Thank you so much! yes, I shot this beach, this spot very often. 😊 ([link](https://www.threads.com/@mojojodi/post/Dgx2ayOmHHZ))
-  - _Replying to: @mojojodi Your sunset surf is slide four of the Wet Wednesd…_
-- **steve.cozort**: The wonder of things we find in a frame after we click the shutter! as for number of frames..I’d say around 7-10…or….Ha! ([link](https://www.threads.com/@steve.cozort/post/Dgxog3wHQdo))
-  - _Replying to: @steve.cozort Your Piazza Navona fountain closes the Wet We…_
-
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
   - _Replying to: (photo reply, no text)_
@@ -119,12 +117,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Red umbrella is always perfect 😌😉_
 - **dianelynnturnbull**: P.S. I love your comments on the photos we post. ([link](https://www.threads.com/@dianelynnturnbull/post/DgvEvw0EaZi))
   - _Replying to: Oregon rain or Oregon dew drops. Choose one! Or both! Prett…_
-
-### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
-- **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
-  - _Replying to: @nilesite The middle slide of the Pattern Tuesday favorites…_
-- **jeffrwells**: This just happened and I loved the look. ([link](https://www.threads.com/@jeffrwells/post/Dgu87UQHy_N))
-  - _Replying to: @jeffrwells Yours closes the Pattern Tuesday favorites - a …_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **signhildthomas**:  ([link](https://www.threads.com/@signhildthomas/post/DgwZyVDjU0C))
