@@ -1,37 +1,46 @@
 # Needs Outward
 
-Generated 2026-12-09T10:41:56.847158-08:00 for @saars.foto. 120 of 235 registered replies checked (last 14 days; limit 120).
+Generated 2026-12-10T06:26:32.557317-08:00 for @saars.foto. 120 of 231 registered replies checked (last 14 days; limit 120).
 
 _API-only pilot. Full answer text; no photo descriptions or Threads writes. Target authors and styles come from the registry. New means first observed since the previous published snapshot, not unread._
 
-Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 60 discovery IDs not registered.
+Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 62 discovery IDs not registered.
 
 **Scope capped: older registered replies were not checked.**
 
-## New Answers (7)
+## New Answers (5)
 
-- **@winestains.ca**: The texture seemed so unusual. ([answer](<https://www.threads.com/@winestains.ca/post/DgvOlL2EyJR>))
-  - Our comment: Was it the light or the streaks that made you stop and shoot? The sun pushing through in black and white, the clouds pulling in every direction at once. ([our reply](<https://www.threads.com/@saars.foto/post/Dgu8y8gkYc_>)); answered after 2.6h.
+- **@wiolapolan**: Very long. They can stay still until the feathers will dry out after diving. 🤗 ([answer](<https://www.threads.com/@wiolapolan/post/Dgw12RbxCI0>))
+  - Our comment: A cormorant on a bare branch with the whole sunrise behind it, the mist doing the softening and the water carrying the gold. How long did it hold that pose before it moved on? ([our reply](<https://www.threads.com/@saars.foto/post/Dgu80CNFXbW>)); answered after 17.6h.
 
-- **@myahya09**: I think about 3 to 4 hours ([answer](<https://www.threads.com/@myahya09/post/DgvIGX5jOxu>))
-  - Our comment: The lone tree against the orange sky, the dunes gone black and white, the camels walking the ridge - a whole road trip in one set. How long were you out in the desert before the light turned orange like that? ([our reply](<https://www.threads.com/@saars.foto/post/Dgu1-TBDjRG>)); answered after 2.6h.
+- **@world\_of\_niladri**: Sir i used a Skyvik Macro lens and took the photo from approx 10cm distance. ([answer](<https://www.threads.com/@world_of_niladri/post/DgwQhKhCGcY>))
+  - Our comment: The ant on a tightrope of stamens, droplets doing the sparkle work. How close did you get before it noticed you? ([our reply](<https://www.threads.com/@saars.foto/post/DgvWAmpmVv7>)); answered after 8.5h.
 
-- **@liverpool\_jon**: It was fine mist when I took it. But it had been raining quite heavily about an hour prior. ([answer](<https://www.threads.com/@liverpool_jon/post/Dgu9Im5CNkt>))
-  - Our comment: Every leaf holding its own little row of drops, the spikes doing the framing. Did you shoot it in the rain, or just after it stopped? ([our reply](<https://www.threads.com/@saars.foto/post/Dgu17GOlFWB>)); answered after 1.0h.
+- **@lysandra\_jmr**: It was surprisingly patient! It hung out on my hand for a good couple of minutes before finally flying off. Truly felt like holding a tiny piece of living jewelry! ✨ ([answer](<https://www.threads.com/@lysandra_jmr/post/DgwNkiFE6UF>))
+  - Our comment: Gold, small enough to sit on a fingertip - that is a find. How long did it sit still for the set before it wandered off? ([our reply](<https://www.threads.com/@saars.foto/post/DgvWECMD7C9>)); answered after 8.1h.
 
-- **@andytpfung**: Thank you so much, it's the reflection of the other window. ([answer](<https://www.threads.com/@andytpfung/post/Dgu8EZMII17>))
-  - Our comment: Pink raindrops, eight frames of them - the big drops doing the bold work while the little ones fill every gap, the streaks cutting clean diagonals through it all. What is the pink surface underneath? ([our reply](<https://www.threads.com/@saars.foto/post/Dgu155ZlE-F>)); answered after 0.9h.
+- **@traynormain**: I’m still here, brother! ([answer](<https://www.threads.com/@traynormain/post/Dgvblm8GIVh>))
+  - Our comment: That ceiling of gills with the trees framing it - the view from underneath really is the whole magic. How long did you linger after the shot was in the bag? ([our reply](<https://www.threads.com/@saars.foto/post/DgvV8AfoEJZ>)); answered after 0.8h.
 
-- **@1of1images**: Maybe 200? ([answer](<https://www.threads.com/@1of1images/post/Dgu7rgVFH6Q>))
-  - Our comment: A whole frozen star in under a millimetre, the ridges catching the light like cut glass. How many crystals did you shoot before this one became the favourite? ([our reply](<https://www.threads.com/@saars.foto/post/Dgu18KNkUKA>)); answered after 0.8h.
+- **@leighw.photos**: It was there all day - an absolute playground and I made the most of every second! ([answer](<https://www.threads.com/@leighw.photos/post/DgvW0eHDQe3>))
+  - Our comment: How long did that light hold before the street went soft again? Harsh is right - the long shadows do half the composition and the sunburst does the rest. ([our reply](<https://www.threads.com/@saars.foto/post/DgvV-aPlMry>)); answered after 0.1h.
 
-- **@junyaharada1118**: Thank you so much for your thoughtful feedback! 😊🙏 I hadn’t actually intended to photograph the train; I was busy capturing raindrops on the glass window when the train happened to enter the frame, so I took the shot. I spent two hours taking photos! 👍 ([answer](<https://www.threads.com/@junyaharada1118/post/Dgu5kVwEgxK>))
-  - Our comment: The red front doing all the colour work while the grey does the rest, the train coming straight down the tracks at you through the rain. How long did you stand in it before the red showed up? ([our reply](<https://www.threads.com/@saars.foto/post/Dgu12cnFoD0>)); answered after 0.5h.
+## Needs Reply (56)
 
-- **@srravi**: Many thanks 😊 hibiscus 🌺 of course since it’s red in colour and welcomes me as soon as I open the door to my terrace … ([answer](<https://www.threads.com/@srravi/post/Dgu2MxVEUFc>))
-  - Our comment: The red hibiscus doing all the loud work, the frangipani answering in white and yellow - simple flowers, shot close enough to count the pollen. Did the hibiscus or the frangipani stop you first? ([our reply](<https://www.threads.com/@saars.foto/post/Dgu148OETAZ>)); answered after 0.0h.
+- **@wiolapolan**: Very long. They can stay still until the feathers will dry out after diving. 🤗 ([answer](<https://www.threads.com/@wiolapolan/post/Dgw12RbxCI0>))
+  - Our comment: A cormorant on a bare branch with the whole sunrise behind it, the mist doing the softening and the water carrying the gold. How long did it hold that pose before it moved on? ([our reply](<https://www.threads.com/@saars.foto/post/Dgu80CNFXbW>)); answered after 17.6h.
 
-## Needs Reply (54)
+- **@world\_of\_niladri**: Sir i used a Skyvik Macro lens and took the photo from approx 10cm distance. ([answer](<https://www.threads.com/@world_of_niladri/post/DgwQhKhCGcY>))
+  - Our comment: The ant on a tightrope of stamens, droplets doing the sparkle work. How close did you get before it noticed you? ([our reply](<https://www.threads.com/@saars.foto/post/DgvWAmpmVv7>)); answered after 8.5h.
+
+- **@lysandra\_jmr**: It was surprisingly patient! It hung out on my hand for a good couple of minutes before finally flying off. Truly felt like holding a tiny piece of living jewelry! ✨ ([answer](<https://www.threads.com/@lysandra_jmr/post/DgwNkiFE6UF>))
+  - Our comment: Gold, small enough to sit on a fingertip - that is a find. How long did it sit still for the set before it wandered off? ([our reply](<https://www.threads.com/@saars.foto/post/DgvWECMD7C9>)); answered after 8.1h.
+
+- **@traynormain**: I’m still here, brother! ([answer](<https://www.threads.com/@traynormain/post/Dgvblm8GIVh>))
+  - Our comment: That ceiling of gills with the trees framing it - the view from underneath really is the whole magic. How long did you linger after the shot was in the bag? ([our reply](<https://www.threads.com/@saars.foto/post/DgvV8AfoEJZ>)); answered after 0.8h.
+
+- **@leighw.photos**: It was there all day - an absolute playground and I made the most of every second! ([answer](<https://www.threads.com/@leighw.photos/post/DgvW0eHDQe3>))
+  - Our comment: How long did that light hold before the street went soft again? Harsh is right - the long shadows do half the composition and the sunburst does the rest. ([our reply](<https://www.threads.com/@saars.foto/post/DgvV-aPlMry>)); answered after 0.1h.
 
 - **@winestains.ca**: The texture seemed so unusual. ([answer](<https://www.threads.com/@winestains.ca/post/DgvOlL2EyJR>))
   - Our comment: Was it the light or the streaks that made you stop and shoot? The sun pushing through in black and white, the clouds pulling in every direction at once. ([our reply](<https://www.threads.com/@saars.foto/post/Dgu8y8gkYc_>)); answered after 2.6h.
@@ -185,16 +194,6 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - **@kylabylilabe**: I just grabbed a single row from the edge of the respective petals and pulled and fiddled until I was happy with the result ([answer](<https://www.threads.com/@kylabylilabe/post/DgihCiHOylo>))
   - Our comment: How far did you push the stretch before the petals turned into ribbons? That blue against the soft green, the yellow stamens still holding the middle. ([our reply](<https://www.threads.com/@saars.foto/post/Dgh-4ClGw35>)); answered after 5.0h.
 
-- **@ashu\_anu87**: I was waking on the beach taking some pics and came across these shells there were more I captured I posted below ([answer](<https://www.threads.com/@ashu_anu87/post/Dgie5VNmCLb>))
-  - Our comment: Did you spot it mid-walk or were you out hunting for shells? One scallop, all that sand, and it still found you. ([our reply](<https://www.threads.com/@saars.foto/post/DgidJuAD-zS>)); answered after 0.3h.
-  - Photo present; open the answer to view it.
-
-- **@mark.kench**: I have a few of them framed. The frozen sunrise was so colourful that morning thatI had to desaturate a bit to make it more believable! ([answer](<https://www.threads.com/@mark.kench/post/DgidmJ4iJIt>))
-  - Our comment: The frozen sunrise stopped me first - bare trees, red sky, frost catching the light. Ten frames for the award and not a wasted one: which one goes on the wall? ([our reply](<https://www.threads.com/@saars.foto/post/DgidLFUj76e>)); answered after 0.1h.
-
-- **@paulo.a.d.fernandes**: Thank's for your words🙏 I wait just a couple of minutes. ([answer](<https://www.threads.com/@paulo.a.d.fernandes/post/DgiP9elgm5r>))
-  - Our comment: Lost and found indeed - one figure caught in the one patch of light on a whole dark corner, the tram tracks leading the eye down. How long did you wait for the street to empty like that? ([our reply](<https://www.threads.com/@saars.foto/post/DgfcNG5Ebsl>)); answered after 26.2h.
-
 - **@iamweebler**: I was walking by and noticed it. Snagged the photo then. Love how you always ask a question. Appreciate it. ([answer](<https://www.threads.com/@iamweebler/post/Dgh_G2Qkc70>))
   - Our comment: A whole wall of red blocks and the sun carving triangles out of every one. How long did you wait for the shadows to go that sharp? ([our reply](<https://www.threads.com/@saars.foto/post/Dgh-3CRlANR>)); answered after 0.0h.
 
@@ -220,7 +219,7 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - [Our reply](<https://www.threads.com/@saars.foto/post/Dgu12cnFoD0>) (2026-12-09T14:54:59+0000): **answered_by_author**; likes: 1; answers: 1.
   - The red front doing all the colour work while the grey does the rest, the train coming straight down the tracks at you through the rain. How long did you stand in it before the red showed up?
   - Target: @junyaharada1118; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgu13jWIB5H>) (2026-12-09T14:55:09+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgu13jWIB5H>) (2026-12-09T14:55:09+0000): **no_answer**; likes: 1; answers: 0.
   - How long did that light hold before the sun moved on? The sunburst doing all the work through the leaf, the droplets lined up along the twig catching it one by one.
   - Target: @ashu\_anu87; style: question; source: outward-batch-early.
 - [Our reply](<https://www.threads.com/@saars.foto/post/Dgu148OETAZ>) (2026-12-09T14:55:19+0000): **answered_by_author**; likes: 2; answers: 1.
@@ -241,7 +240,7 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - [Our reply](<https://www.threads.com/@saars.foto/post/Dgu1-TBDjRG>) (2026-12-09T14:56:03+0000): **answered_by_author**; likes: 0; answers: 1.
   - The lone tree against the orange sky, the dunes gone black and white, the camels walking the ridge - a whole road trip in one set. How long were you out in the desert before the light turned orange like that?
   - Target: @myahya09; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgu1_QolXH8>) (2026-12-09T14:56:11+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgu1_QolXH8>) (2026-12-09T14:56:11+0000): **no_answer**; likes: 1; answers: 0.
   - December light doing all the talking, the sun hanging over the towers and one bird crossing the whole frame. Chicago, held exactly as it woke up.
   - Target: @barrybutler9; style: closer; source: outward-batch-early.
 - [Our reply](<https://www.threads.com/@saars.foto/post/Dgu8x5dmwMd>) (2026-12-09T15:55:31+0000): **no_answer**; likes: 0; answers: 0.
@@ -250,15 +249,36 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - [Our reply](<https://www.threads.com/@saars.foto/post/Dgu8y8gkYc_>) (2026-12-09T15:55:40+0000): **answered_by_author**; likes: 1; answers: 1.
   - Was it the light or the streaks that made you stop and shoot? The sun pushing through in black and white, the clouds pulling in every direction at once.
   - Target: @winestains.ca; style: question; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgu80CNFXbW>) (2026-12-09T15:55:49+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dgu80CNFXbW>) (2026-12-09T15:55:49+0000): **answered_by_author**; likes: 1; answers: 1.
   - A cormorant on a bare branch with the whole sunrise behind it, the mist doing the softening and the water carrying the gold. How long did it hold that pose before it moved on?
   - Target: @wiolapolan; style: question; source: morning-briefing.
 - [Our reply](<https://www.threads.com/@saars.foto/post/Dgu81PQGqHg>) (2026-12-09T15:55:59+0000): **no_answer**; likes: 1; answers: 0.
   - The heron opening the set and the sunset closing it, five frames of late light. A walk worth taking slowly.
   - Target: @paul.moorman91; style: closer; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgvGXTNIO4f>) (2026-12-09T17:19:17+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgvGXTNIO4f>) (2026-12-09T17:19:17+0000): **no_answer**; likes: 1; answers: 0.
   - The valet stand is doing crowd control for a mural that steals the whole frame - all that dark concrete around it just makes the colors glow harder. Does that wall catch light like this all day, or is there a short window where it lights up?
   - Target: @iamweebler; style: question; source: main-chat.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgvV8AfoEJZ>) (2026-12-09T19:35:22+0000): **answered_by_author**; likes: 1; answers: 1.
+  - That ceiling of gills with the trees framing it - the view from underneath really is the whole magic. How long did you linger after the shot was in the bag?
+  - Target: @traynormain; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgvV9QgD-iW>) (2026-12-09T19:35:32+0000): **no_answer**; likes: 0; answers: 0.
+  - Wrapped in sunset light is right - the black-and-white frames do the drama and the color ones do the warmth. That wide shot of her standing in the surf is the keeper for me. How long did the light hold like that?
+  - Target: @vydrenkova.art; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgvV-aPlMry>) (2026-12-09T19:35:41+0000): **answered_by_author**; likes: 1; answers: 1.
+  - How long did that light hold before the street went soft again? Harsh is right - the long shadows do half the composition and the sunburst does the rest.
+  - Target: @leighw.photos; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgvV_f1n-Ej>) (2026-12-09T19:35:50+0000): **no_answer**; likes: 0; answers: 0.
+  - Spring onions, gift-wrapped in red ribbon - the most practical present under the tree. Who is getting this one, or is it staying in the kitchen?
+  - Target: @millennium\_images; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgvWAmpmVv7>) (2026-12-09T19:36:07+0000): **answered_by_author**; likes: 1; answers: 1.
+  - The ant on a tightrope of stamens, droplets doing the sparkle work. How close did you get before it noticed you?
+  - Target: @world\_of\_niladri; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgvWCs5IFEC>) (2026-12-09T19:36:17+0000): **no_answer**; likes: 1; answers: 0.
+  - A piano on its back and a Living English book still holding its title. A whole school, kept exactly as it was left.
+  - Target: @darren\_white\_photography; style: closer; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DgvWECMD7C9>) (2026-12-09T19:36:28+0000): **answered_by_author**; likes: 1; answers: 1.
+  - Gold, small enough to sit on a fingertip - that is a find. How long did it sit still for the set before it wandered off?
+  - Target: @lysandra\_jmr; style: question; source: outward-batch.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DgsQLT4Fecj>) (2026-12-08T14:47:19+0000): **no_answer**; likes: 0; answers: 0.
   - The hummingbird sitting out the rain on its post, all green back and attitude against the soft green behind it. How long did it stay put before it zipped off?
   - Target: @ashu\_anu87; style: question; source: outward-batch-early.
@@ -556,24 +576,3 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - [Our reply](<https://www.threads.com/@saars.foto/post/DgidIS3n74U>) (2026-12-04T19:28:06+0000): **no_answer**; likes: 0; answers: 0.
   - Warm light spilling out of the TEXTILE house while the whole street goes blue around it. That escalator heading down out of frame - where does it actually take you?
   - Target: @vlajce1; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgidJuAD-zS>) (2026-12-04T19:28:17+0000): **answered_by_author**; likes: 1; answers: 1.
-  - Did you spot it mid-walk or were you out hunting for shells? One scallop, all that sand, and it still found you.
-  - Target: @ashu\_anu87; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgidLFUj76e>) (2026-12-04T19:28:28+0000): **answered_by_author**; likes: 5; answers: 1.
-  - The frozen sunrise stopped me first - bare trees, red sky, frost catching the light. Ten frames for the award and not a wasted one: which one goes on the wall?
-  - Target: @mark.kench; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgfcK-fkdbD>) (2026-12-03T15:21:59+0000): **no_answer**; likes: 0; answers: 0.
-  - One of them mid-shout with the beak wide open, the other turned away like it heard enough. Through a kitchen window and still this close - how long did the pair keep you at the glass?
-  - Target: @tanya\_kreil; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgfcMG3EdJO>) (2026-12-03T15:22:08+0000): **no_answer**; likes: 0; answers: 0.
-  - A whole coffee ritual in one hand - the rosetta holding its shape, the watch, the dark all around it. Was the black and white the plan, or did the colour just get in the way?
-  - Target: @vlajce1; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgfcNG5Ebsl>) (2026-12-03T15:22:16+0000): **answered_by_author**; likes: 1; answers: 1.
-  - Lost and found indeed - one figure caught in the one patch of light on a whole dark corner, the tram tracks leading the eye down. How long did you wait for the street to empty like that?
-  - Target: @paulo.a.d.fernandes; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgfcOMHoDKy>) (2026-12-03T15:22:26+0000): **no_answer**; likes: 0; answers: 0.
-  - Mist and gold leaves doing all the work, the trunks standing like they have all the time in the world. A forest that earns the early walk.
-  - Target: @adamburtonphotography; style: closer; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgfcPYFHCsy>) (2026-12-03T15:22:35+0000): **no_answer**; likes: 0; answers: 0.
-  - That close-up in slide two is the reward - every feather sharp, the orange against all that blue. How long before a regular starts posing like it knows the camera?
-  - Target: @photographyliss; style: question; source: outward-batch.
