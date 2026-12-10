@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (71)
+## Needs Reply (76)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgxkLPMgLRt))
+  - Photo: (photo pending description - will be described on a future run)
+- **mommatex**:  ([link](https://www.threads.com/@mommatex/post/Dgxj-8QGDgp))
+  - Photo: (photo pending description - will be described on a future run)
 - **mikapulk**: My late dog Henny loved running after snowballs. I like the shadow brought by movement and the whiteness of the snow. ([link](https://www.threads.com/@mikapulk/post/DgxjmnEkWpx))
   - Photo: Description: A brown dog is captured mid-leap in a snowy field, with snow particles kicked up around its legs. The background consists of a pale, overcast sky and a flat, white snow surface. Photograph read: The image has a shallow depth of field, with the dog in focus and the background softly blurred. Lighting is diffuse and even, casting a faint shadow beneath the dog. The snow surface appears smooth and uniformly lit, with no visible texture or detail beyond the dog’s motion. Photo type: Action
 - **keltainentalorannalla**:  ([link](https://www.threads.com/@keltainentalorannalla/post/DgxjlX5CDF0))
@@ -54,6 +58,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Dots on dots - the screen is printing its own shadow patter…_
 - **matt.wilson.gc**: So many great sunsets on Rapa Nui. Have been 4 times over the years and always get something special. I have a timelapse of this on a hard drive back in Chile. Must dig it out when I am back in Jan ([link](https://www.threads.com/@matt.wilson.gc/post/Dgxif-EDRIz))
   - _Replying to: Three moai, front row seats, and the sunbeams doing the sho…_
+- **instantsglanes**: Oui, c'est sur le retour de ma promenade habituelle 🥰 ([link](https://www.threads.com/@instantsglanes/post/DgxkAMKiFG7))
+  - _Replying to: (photo reply, no text)_
+- **pappaga11a**: It’s a ruin! Rubble and missing walls on the other side. ([link](https://www.threads.com/@pappaga11a/post/DgxkCtmkdO_))
+  - _Replying to: That window glows like the one room the sun still visits. D…_
 - **tuckerstyle**: I tend to “see” in black and white. Especially in a moody shot like this. I shot this out of my 12th floor window. ([link](https://www.threads.com/@tuckerstyle/post/Dgxi0caGNHQ))
   - _Replying to: One tower catches the sky and the rest go dark - quite the …_
 - **brianroffe**: Last of the day. It's my grandson ([link](https://www.threads.com/@brianroffe/post/DgxiP96CMff))
@@ -66,6 +74,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: She has clearly not decided about you yet. How long did the…_
 - **donna_e_mcarthur**: No, I was walking on the beach in Vietnam and saw the interesting shadow, so I got my phone out to get a snapshot . ([link](https://www.threads.com/@donna_e_mcarthur/post/DgxiQMLkUoJ))
   - _Replying to: I think the palm shadow stretched across the sand is the re…_
+- **medium.gords7**: It was a rare moment I was up in time for sunrise. 😂😂 ([link](https://www.threads.com/@medium.gords7/post/Dgxj4jRmxqK))
+  - _Replying to: Sunrise explains that glow beautifully. Thanks for catching…_
 - **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeRsOiNum))
   - _Replying to: The terminator line is the whole show - craters sharpening …_
 - **silmarillioncollector**: Thank you for your comments. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeoaKiDiS))
