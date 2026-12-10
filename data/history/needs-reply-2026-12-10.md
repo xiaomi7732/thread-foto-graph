@@ -12,7 +12,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **light_bluelight_**:  ([link](https://www.threads.com/@light_bluelight_/post/DgwwP94CEFo))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single dried, orange-brown leaf with visible veins lies atop a surface covered in crystalline frost. Surrounding the leaf are other frost-covered leaves and dark, indistinct organic matter. Photograph read: The image is a close-up, top-down view with high contrast between the white frost and the leaf’s color. Frost crystals are sharply defined, while the leaf’s surface shows some texture. Lighting appears even, with no obvious shadows or highlights. The image has a cool color cast and a slight vignette effect. Photo type: Macro
 - **tamara.p.smith**: Meniscus. The slightest breeze woulve ruined it ([link](https://www.threads.com/@tamara.p.smith/post/DgwlO9lmygv))
   - _Replying to: Every drop sitting right on the pod like it was placed ther…_
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
