@@ -4,24 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (59)
+## Needs Reply (57)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **instantsglanes**:  ([link](https://www.threads.com/@instantsglanes/post/DgxfuV_iEQT))
+  - Photo: (photo pending description - will be described on a future run)
+- **pappaga11a**:  ([link](https://www.threads.com/@pappaga11a/post/DgxfhoiEYeW))
+  - Photo: (photo pending description - will be described on a future run)
+- **tuckerstyle**:  ([link](https://www.threads.com/@tuckerstyle/post/DgxfclSGPNu))
+  - Photo: (photo pending description - will be described on a future run)
 - **brianroffe**:  ([link](https://www.threads.com/@brianroffe/post/Dgxe3LMCD3q))
   - Photo: Description: A child stands on a beach, gazing toward the ocean where another child is swimming. The sun is low on the horizon, casting a bright reflection across the water. Photograph read: The image is in black and white, with high contrast between the bright sun reflection and dark silhouettes. The composition places the child on the right, with the ocean and horizon dominating the frame. The sun’s glare creates a strong specular highlight on the water and sand. Photo type: Silhouette
-- **jh1962bike**:  ([link](https://www.threads.com/@jh1962bike/post/Dgxe3FeCDpS))
-  - Photo: Description: A nighttime train station platform viewed from a central pillar, with two illuminated clocks mounted on it, flanked by symmetrical, darkly lit canopies and tracks receding into the distance. Photograph read: The image is characterized by high contrast between bright artificial lights and deep shadows. The central pillar and clocks are sharply defined against the dark background, while the platform and distant station structures are dimly lit. The composition is symmetrical, with the platform lines converging toward the center. Lighting is primarily from overhead fixtures and clock illumination. Photo type: Architecture
-- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/Dgxe2fbAIYi))
-  - Photo: Description: Two costumed figures, resembling mythical or forest creatures, walk along a paved path lined with bare trees, with a crowd of onlookers gathered on either side. Photograph read: The image is taken in bright daylight with strong directional shadows cast across the path. The composition places the figures centrally, with the crowd and trees forming a backdrop. The foreground shows scattered dry twigs and leaves. The image appears to be a standard digital photograph with no visible signs of distortion or aberration. Photo type: Documentary
-- **road_sidedaisy**:  ([link](https://www.threads.com/@road_sidedaisy/post/Dgxel9zHGs5))
-  - Photo: Description: A weathered wooden chair with a curved back and vertical spindles sits on a wooden floor against a horizontally paneled wall. The chair shows signs of wear, including chipped paint and visible wood grain. Photograph read: The image is in black and white, with moderate contrast and visible grain. Lighting appears to come from the left, casting soft shadows across the chair and wall. The chair is centrally framed, with the wall and floor providing a simple, repetitive background. Photo type: Documentary
-- **lilik_chen**:  ([link](https://www.threads.com/@lilik_chen/post/DgxeO8JE3I0))
-  - Photo: Description: A single, dried, yellowish flower hangs in shallow focus against a dark, blurred background of green foliage. A leaf with brown decay is visible above it, and bokeh circles are present in the background. Photograph read: The main subject is illuminated from behind, creating a silhouette with translucency. The background is out of focus with circular bokeh. The foreground subject is partially obscured by shadow and lacks fine detail. The image has a shallow depth of field. Photo type: Portrait
-    - Watch-outs: - The main subject (flower) is partially obscured by shadow and lacks fine detail, especially on the upper petals. - Background bokeh is visible but does not obscure the subject; however, the depth of field limits clarity of the flower’s texture and structure.
-- **newblueday**: I was frequently by that house, and really liked the chair. I was walking by one afternoon and saw this. ([link](https://www.threads.com/@newblueday/post/DgxevgYEZ1w))
-  - _Replying to: Yellow door, yellow chair, and the tree shadow scribbling o…_
-- **2killamockingbird**: I took it last year... ([link](https://www.threads.com/@2killamockingbird/post/Dgxe1DSgKNd))
-  - _Replying to: The frost is catching every bit of light the fern can hold.…_
+- **medium.gords7**: It was a sunrise. ([link](https://www.threads.com/@medium.gords7/post/DgxfknAmy2X))
+  - _Replying to: That red turns a tree shadow into stained glass. Is that co…_
 - **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeRsOiNum))
   - _Replying to: The terminator line is the whole show - craters sharpening …_
 - **silmarillioncollector**: Thank you for your comments. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeoaKiDiS))
