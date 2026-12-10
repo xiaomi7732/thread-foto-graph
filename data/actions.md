@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **charhedman**:  ([link](https://www.threads.com/@charhedman/post/DgxgVSbFAVI))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of architectural elements, including perforated metal panels and structural beams, with shadows cast by the perforations onto the surfaces. Photograph read: The image features strong diagonal lines created by structural beams and shadows. Light passes through the perforated panels, casting repeating circular patterns. The rendering is in muted tones with high contrast between light and shadow areas. Photo type: Architectural
 - **matt.wilson.gc**:  ([link](https://www.threads.com/@matt.wilson.gc/post/Dgxf6wBjSU3))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Three silhouetted moai statues stand on a shore facing a body of water under a dramatic sky with sunbeams piercing clouds. Photograph read: The image features strong backlighting creating silhouettes of the statues against a golden-hued sea and sky. Sun rays are visible breaking through clouds, casting light across the water. The statues are in sharp silhouette, with no discernible texture or detail on their surfaces. Photo type: Landscape
 - **instantsglanes**:  ([link](https://www.threads.com/@instantsglanes/post/DgxfuV_iEQT))
   - Photo: Description: The photograph shows a cluster of bare trees casting long shadows across a grassy field under a bright sun, with a field and distant hills in the background. Photograph read: The sun is positioned high and to the upper right, creating strong backlighting that renders tree trunks and branches as dark silhouettes. Shadows stretch across the foreground grass, which shows some texture and color variation. The background field and hills are moderately in focus but appear less detailed due to distance and lighting contrast. Photo type: Natural landscape
 - **pappaga11a**:  ([link](https://www.threads.com/@pappaga11a/post/DgxfhoiEYeW))
