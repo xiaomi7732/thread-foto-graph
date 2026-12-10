@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (46)
+## Needs Reply (48)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **tamara.p.smith**: Meniscus. The slightest breeze woulve ruined it ([link](https://www.threads.com/@tamara.p.smith/post/DgwlO9lmygv))
+  - _Replying to: Every drop sitting right on the pod like it was placed ther…_
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
   - _Replying to: (photo reply, no text)_
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
@@ -24,6 +26,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Thank you! Can hardly wait to get back. Just finished readi…_
 - **bonfires_and_birdsong**: Lorain, OH ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk))
   - Photo: Description: A brick archway with “EAST BEACH” lettering and decorative elements frames a view of a body of water and a distant lighthouse. Bare trees and a paved walkway are visible in the foreground. Photograph read: The image is taken under bright, clear daylight with a blue sky. The archway is in focus, and the background elements are discernible, though slightly softened. The lighting is even, with no visible shadows or overexposed areas. Photo type: Documentary
+- **raquelrigal**: First was the “Colonne de Juillet” with the angel on top, at place de la Bastille in Paris. Then the leaves from the street in front of the high school where I teach in the 17tj arrondissement ([link](https://www.threads.com/@raquelrigal/post/Dgwmh4BODoq))
+  - _Replying to: A carpet of wet leaves, then dark water holding a whole gre…_
 - **shirley.anthony.165**: It was worth the stop 😃 ([link](https://www.threads.com/@shirley.anthony.165/post/DgwCsjzEaic))
   - _Replying to: Point, push, and the daisy did the rest - a lovely honest s…_
 - **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/DgvKxVenbOm))
