@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (96)
+## Needs Reply (98)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
+  - Photo: (photo pending description - will be described on a future run)
+- **mcintosh8187**:  ([link](https://www.threads.com/@mcintosh8187/post/DgyRTqUkVtE))
+  - Photo: (photo pending description - will be described on a future run)
 - **bikeskirepeat**:  ([link](https://www.threads.com/@bikeskirepeat/post/DgyQvQqEb1-))
   - Photo: Description: A fat bike stands on a snow-covered hillside, casting a long, distinct shadow across the snow, with footprints nearby and rolling, snow-dusted hills in the background under a bright sky. Photograph read: The image is in black and white, with high contrast between the bright snow and deep shadows. The bike is silhouetted against the sky, and the shadow stretches diagonally across the foreground. The snow surface shows texture and footprints, while distant hills are softly defined. The sky is clear and bright, with a visible lens flare in the upper right. Photo type: High-contrast landscape
 - **nancyaroll**:  ([link](https://www.threads.com/@nancyaroll/post/DgyQk19oM0a))
