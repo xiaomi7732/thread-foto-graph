@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (95)
+## Needs Reply (100)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **jenwgrieve**: Caught the sun coming in through the blinds, making stripes on the blankets. ([link](https://www.threads.com/@jenwgrieve/post/Dgxyb_9Jela))
+  - Photo: (photo pending description - will be described on a future run)
+- **marinacasalribeiro**:  ([link](https://www.threads.com/@marinacasalribeiro/post/DgxyZIQCOVW))
+  - Photo: (photo pending description - will be described on a future run)
+- **bird_in_the_north**:  ([link](https://www.threads.com/@bird_in_the_north/post/DgxyT8tDrTQ))
+  - Photo: (photo pending description - will be described on a future run)
 - **broup11**:  ([link](https://www.threads.com/@broup11/post/Dgxx1W-GUP9))
   - Photo: Description: A black-and-white photograph shows bare trees standing in shallow water, with their reflections visible on the surface. The scene is composed of vertical trunks and tangled branches, creating a patterned, repetitive visual field. Photograph read: The image is rendered in monochrome, with high contrast between dark tree trunks and lighter sky and water reflections. Composition is dominated by vertical lines and intersecting branches. Lighting appears even, with no obvious directional shadows or highlights. Reflections are clear but slightly distorted by water surface ripples. Photo type: Abstract
 - **southernartgirl**:  ([link](https://www.threads.com/@southernartgirl/post/DgxxhBnDHgy))
@@ -51,8 +57,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows silhouettes of a streetlamp and a person on a textured wall, with a bright, diffuse light source casting a rectangular highlight across the surface. Photograph read: The image is monochrome, with high contrast between the dark silhouettes and the bright, textured wall. The composition is static, with the silhouettes positioned vertically and horizontally. The wall’s surface shows visible grain or texture, and the lighting creates a strong chiaroscuro effect. Photo type: Abstraction
 - **pamelahudson1012**: Lucky catch. Only happens with the winter ☀️ ([link](https://www.threads.com/@pamelahudson1012/post/DgxyCWrhBVW))
   - _Replying to: (photo reply, no text)_
+- **aryn.fritz**: 5 maybe ten minutes tops I was on a harbor cruise with 150 other photographers ([link](https://www.threads.com/@aryn.fritz/post/Dgxyic9ILjR))
+  - _Replying to: Those pink rays fanning out behind the lighthouse look pain…_
 - **george.s.photo**: Yes, I waited for a while. I'm glad I was able to capture this before the light went away. ([link](https://www.threads.com/@george.s.photo/post/DgxuBwAGMZB))
   - _Replying to: One bright strip of pavement and the whole city goes dark a…_
+- **t.d.wake**: The staircase! At least when it came to capturing the shadows. ([link](https://www.threads.com/@t.d.wake/post/Dgxyn13mJnD))
+  - _Replying to: Three very different shadows in one set - I think the fire …_
 - **abertsyview**: Thankfully not icy, more a case of keeping your feet dry! ([link](https://www.threads.com/@abertsyview/post/DgxwO_3ADN3))
   - _Replying to: The cave mouth frames everyone like a stage set. How icy wa…_
 - **lluvia3487**: Yes, there was a gentle sea breeze, but the shadows stayed still long enough for me to capture them. Thank you for noticing the details! ([link](https://www.threads.com/@lluvia3487/post/DgxuJrbGNhh))
