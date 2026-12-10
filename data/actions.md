@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (92)
+## Needs Reply (94)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **george.s.photo**: Here's one ⚫⚪📸 ([link](https://www.threads.com/@george.s.photo/post/Dgxq3sJGCOv))
+  - Photo: (photo pending description - will be described on a future run)
 - **prefers_rain**: One of my personal favorites. 🧡 ([link](https://www.threads.com/@prefers_rain/post/DgxqnDMFR_f))
   - Photo: Description: The photograph shows a decaying interior staircase with ornate wrought-iron railings and peeling paint, set against a textured, reddish-brown wall. Photograph read: The composition is diagonally framed, with strong directional lighting casting shadows and highlights. The rendering shows visible texture in the cracked paint and weathered wood, with a contrast between warm tones on the left and cooler tones on the right. Photo type: Aesthetic
 - **t.d.wake**: A few shots with shadows ([link](https://www.threads.com/@t.d.wake/post/DgxqTF-mBsS))
@@ -58,6 +60,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: Two children stand on a wet beach with ocean waves receding behind them; distant sea stacks are visible under a cloudy sky. Photograph read: The image has a warm, slightly desaturated color cast with visible grain. Reflections of the children are visible on the wet sand. The sea stacks are silhouetted against the sky. The foreground is relatively in focus, while the midground and background show some softness. Photo type: Natural
 - **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DgxlM_RG9A3))
   - Photo: Description: A pink cocktail in a martini glass with a small orange garnish sits on a white tablecloth, casting a distinct shadow. Other table items, including a wine glass stem and a water glass, are partially visible in the background. Photograph read: The image is taken from a slightly elevated angle, with directional lighting casting a prominent, swirling shadow from the glass. The surface is uniformly lit, with soft shadows and no visible motion blur or chromatic aberration. Photo type: Still life
+- **pat.sipatsi**:  ([link](https://www.threads.com/@pat.sipatsi/post/Dgxq0cXGE73))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Of course 👌_
 - **irishrose_3**:  ([link](https://www.threads.com/@irishrose_3/post/Dgxkvd0EbFN))
   - Photo: Description: The image shows a blurred, indistinct figure lying on a patterned surface, with a chain-link fence visible in the foreground. The background contains indistinct furniture or structures. Photograph read: The image is rendered in monochrome with low contrast and visible motion blur or soft focus. The composition is shallow, with the foreground fence and midground figure both out of focus. Lighting is flat and diffuse, lacking directional highlights or shadows. Photo type: Unclear
     - Watch-outs: Whole-image blur obscures fine detail across the subject and background. The main subject is indistinct, with no discernible facial features or body contours due to motion blur or soft focus.
