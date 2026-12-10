@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (61)
+## Needs Reply (63)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **orancejat**:  ([link](https://www.threads.com/@orancejat/post/DgxgzQQGNBi))
+  - Photo: (photo pending description - will be described on a future run)
+- **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/DgxgeCoFpzo))
+  - Photo: (photo pending description - will be described on a future run)
 - **charhedman**:  ([link](https://www.threads.com/@charhedman/post/DgxgVSbFAVI))
   - Photo: Description: The photograph shows a close-up of architectural elements, including perforated metal panels and structural beams, with shadows cast by the perforations onto the surfaces. Photograph read: The image features strong diagonal lines created by structural beams and shadows. Light passes through the perforated panels, casting repeating circular patterns. The rendering is in muted tones with high contrast between light and shadow areas. Photo type: Architectural
 - **matt.wilson.gc**:  ([link](https://www.threads.com/@matt.wilson.gc/post/Dgxf6wBjSU3))
