@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (124)
+## Needs Reply (125)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/DgyEPT9GLW9))
+  - Photo: (photo pending description - will be described on a future run)
 - **onehat62**:  ([link](https://www.threads.com/@onehat62/post/DgyDh9BCGlE))
   - Photo: Description: The photograph captures a sunset over a calm body of water, with silhouettes of chairs, bean bags, and a rocky outcrop in the foreground. Distant hills are visible on the horizon under a hazy, golden sky. Photograph read: The sun’s reflection creates a bright, elongated path across the water’s surface. Foreground elements are rendered as dark silhouettes against the bright background. The image has a warm, monochromatic color cast with high contrast between the illuminated water and dark foreground objects. Photo type: Landscape
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DgyCEwfk_T9))
