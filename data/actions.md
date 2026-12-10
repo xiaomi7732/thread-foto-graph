@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (105)
+## Needs Reply (106)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **akibopppoy**:  ([link](https://www.threads.com/@akibopppoy/post/DgyVEjIkvAZ))
@@ -82,6 +82,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Railing shadows marching up those steps in step. Is that a …_
 - **syldelteglia**: I caught a glimpse of it, but no pics. I knew it would be that way but I wanted to remember this day. ([link](https://www.threads.com/@syldelteglia/post/DgyUjrjgEYK))
   - _Replying to: The tiny green reflection is a lovely consolation prize. Di…_
+- **valerie.gill.7777**: I think it was right after a couple if days. But thats why we were there. Christmas ([link](https://www.threads.com/@valerie.gill.7777/post/DgyVL7XgV1l))
+  - _Replying to: The wreaths and those long rows make for a quiet, powerful …_
 - **tiv34**: Yes but they don’t always realise the sun has moved. ([link](https://www.threads.com/@tiv34/post/DgyJPmtii_j))
   - _Replying to: Two cats, two sun patches, zero negotiation needed. Do they…_
 - **bojonvelvet2.0**: I took the photo, so I guess that would be me. This was at the end of a pier in Durban watching a surfing competition. ([link](https://www.threads.com/@bojonvelvet2.0/post/DgyKyw3GHVe))
@@ -256,9 +258,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (44)
+## Needs Like (45)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- abrams_ibnu:  ([link](https://www.threads.com/@abrams_ibnu/post/DgyVeTYE2TO))
 - loramere: Oahu, Hawaii ([link](https://www.threads.com/@loramere/post/DgyJVI_Exrt))
 - onehat62: Very definitely ([link](https://www.threads.com/@onehat62/post/DgyN5N6iHUJ))
 - bumpy120: Salerno Italy. ([link](https://www.threads.com/@bumpy120/post/DgyL9WPFSzK))
