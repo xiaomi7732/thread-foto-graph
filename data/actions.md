@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **r0ssabraham**:  ([link](https://www.threads.com/@r0ssabraham/post/Dgx-dwgkfTi))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black-and-white photograph shows an abandoned, arched stone room with peeling walls, a single illuminated window, and a discarded wooden shelf on the floor. Photograph read: The image is lit by a single overhead light source, casting strong shadows and creating high contrast. The walls are textured with peeling plaster and exposed stone. A wall-mounted spotlight is visible on the left. The composition is centered on the window and the shelf below it. Photo type: Architectural
 - **bumpy120**:  ([link](https://www.threads.com/@bumpy120/post/Dgx9Wu5Fc0N))
   - Photo: Description: A bronze statue of a nude figure with arms raised, holding abstract, blade-like structures, stands on a circular base atop a patterned cobblestone plaza. In the background, a waterfront promenade with railings, umbrellas, and a distant hotel sign is visible under a bright, overcast sky. Photograph read: The image is taken from a low angle, capturing the statue as the central subject. Lighting is diffuse, casting soft shadows. The cobblestone pattern is clearly visible, and the statue’s form is recognizable despite its metallic surface. Background elements are in focus but appear slightly less detailed due to distance. Photo type: Documentary
 - **mtqiwoman**:  ([link](https://www.threads.com/@mtqiwoman/post/Dgx9R8nkXZS))
