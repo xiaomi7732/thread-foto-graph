@@ -4,11 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (55)
+## Needs Reply (58)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
-- **welperson**:  ([link](https://www.threads.com/@welperson/post/Dgxb2Vtm-mN))
-  - Photo: Description: A man stands on a dirt path in a dense forest of tall coniferous trees, with ferns and fallen logs visible at the base. Sunlight filters through the canopy, casting dappled shadows on the path. Photograph read: The image is taken with natural daylight, showing strong contrast between sunlit areas and deep shadows. The path curves gently, flanked by massive tree trunks. The man is centered in the frame, with clear visibility of his clothing and posture. The foreground and midground are in focus, while background trees show some atmospheric softness. Photo type: Natural landscape
+- **bugs_eye_view_of_you**:  ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgxcvH9kahT))
+  - Photo: (photo pending description - will be described on a future run)
+- **consie18**:  ([link](https://www.threads.com/@consie18/post/DgxcuUDJUfE))
+  - Photo: (photo pending description - will be described on a future run)
+- **taracee_2017**:  ([link](https://www.threads.com/@taracee_2017/post/Dgxcs7bHNjH))
+  - Photo: (photo pending description - will be described on a future run)
+- **amygfoodie**: Red pears on my grandmother’s old tin pan. ([link](https://www.threads.com/@amygfoodie/post/DgxcY5PpSd2))
+  - Photo: (photo pending description - will be described on a future run)
 - **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/DgxbuKEG_m9))
   - Photo: Description: The image shows a corner where a rough stone wall meets a vertically paneled wooden surface, both illuminated by intense red light, casting tree-like shadows across the wood. Photograph read: The composition is divided diagonally, with the stone wall on the left and the shadowed wood on the right. Lighting is saturated red, with high contrast between illuminated areas and deep shadows. The wood’s grain and the stone’s irregular texture are visible, though not sharply defined. Photo type: Abstract
 - **mix4tv**:  ([link](https://www.threads.com/@mix4tv/post/DgxbrLmm2Kl))
