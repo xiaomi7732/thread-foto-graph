@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (55)
+## Needs Reply (49)
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - **wiolapolan**: Absolutely beautiful pictures!👏👏👏📸📸📸📸📸📸📸📸 ([link](https://www.threads.com/@wiolapolan/post/Dgw18zGRsSV))
@@ -16,27 +16,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @___nila.savitri Your beaded grass stem is the middle slide…_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
-- **katnealey**:  ([link](https://www.threads.com/@katnealey/post/DgxRAyOpY_N))
-  - Photo: Description: A close-up shows a large, translucent, amber-colored droplet hanging from a branch, with a blurred natural background. The droplet reflects its surroundings, including tree branches and sky. Photograph read: The droplet is the central focus, with shallow depth of field blurring the background. Lighting is diffuse, casting soft highlights and shadows across the droplet’s surface. The image has a slightly grainy or textured appearance, possibly from sensor or post-processing. Photo type: Macro
-    - Watch-outs: The droplet’s surface shows minor imperfections and small dark specks, which reduce clarity of texture. The background blur obscures context, limiting environmental storytelling.
-- **aperol1**:  ([link](https://www.threads.com/@aperol1/post/DgwzDAPDreD))
-  - Photo: Description: The photograph shows close-up, overlapping dried grass blades with numerous water droplets clinging to their surfaces. The blades are dark brown and textured, with some showing faint greenish or grayish streaks. Photograph read: The composition is dense with intersecting blades, creating a layered, tangled pattern. Lighting is subdued, with highlights reflecting off the droplets, suggesting a directional or diffused light source. The rendering is detailed, with visible surface texture and droplet shapes, though contrast is moderate. Photo type: Macro
-  - Photo: Description: A close-up of a green leaf with water droplets resting on its surface, showing visible veins and minor blemishes. The background is dark and out of focus. Photograph read: The image is a macro shot with shallow depth of field, focusing on the leaf’s surface. Lighting is subdued, creating soft reflections on the droplets. The leaf’s texture and vein patterns are discernible, but some areas are darker and less defined. Photo type: Macro
-  - Photo: Description: A close-up of a wet leaf, partially submerged in water, with visible veins and water droplets reflecting light. The background is uniformly dark, obscuring context. Photograph read: The image is a macro shot with shallow depth of field, focusing on the leaf’s surface. Lighting is directional, creating highlights on water and leaf texture. Rendering shows natural surface detail and reflections, with no visible digital artifacts. Photo type: Macro
-  - Photo: Description: A close-up shows young, fuzzy green leaves with water droplets clinging to their surfaces, set against a dark, out-of-focus background. Photograph read: The subject is centrally framed with shallow depth of field, isolating the leaves. Lighting is diffused, creating soft highlights on the droplets and leaf surfaces. The image has a cool, muted color tone with visible texture in the leaves’ fuzzy surface. Photo type: Macro
-  - Photo: Description: The image shows a close-up of green plant stems or fronds covered in numerous water droplets, set against a dark, uniform background. Photograph read: The composition is vertical, with stems arranged in overlapping layers. Lighting highlights the droplets and stems with a greenish-yellow hue, creating specular reflections. The rendering is sharp on the droplets and stems, with a shallow depth of field blurring the background and some distant elements. Photo type: Macro
-  - Photo: Description: The photograph shows several glossy, red and black berries hanging from thin, dark branches against a blurred, dark background. The berries appear wet, with visible water droplets and reflections. Photograph read: The composition is centered on the berries, with shallow depth of field blurring the background. Lighting highlights the glossy surfaces of the berries, creating bright specular reflections. The image has a stylized, high-contrast look with saturated reds against dark tones. Photo type: Stylized macro
-- **light_bluelight_**:  ([link](https://www.threads.com/@light_bluelight_/post/DgwwP94CEFo))
-  - Photo: Description: A single dried, orange-brown leaf with visible veins lies atop a surface covered in crystalline frost. Surrounding the leaf are other frost-covered leaves and dark, indistinct organic matter. Photograph read: The image is a close-up, top-down view with high contrast between the white frost and the leaf’s color. Frost crystals are sharply defined, while the leaf’s surface shows some texture. Lighting appears even, with no obvious shadows or highlights. The image has a cool color cast and a slight vignette effect. Photo type: Macro
-- **tamara.p.smith**: Meniscus. The slightest breeze woulve ruined it ([link](https://www.threads.com/@tamara.p.smith/post/DgwlO9lmygv))
-  - _Replying to: Every drop sitting right on the pod like it was placed ther…_
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
   - _Replying to: (photo reply, no text)_
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
   - Photo: Description: A small white flower with a yellow center is centered in the frame, surrounded by green grass blades and some dry stems. The background is softly blurred, indicating a shallow depth of field. Photograph read: The image has a shallow depth of field, with the flower in focus and the surrounding grass blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering is natural, with no visible digital artifacts or color distortion. Photo type: Nature macro
   - _Replying to: Alright. Bet._
-- **greghillman11**: It was a video filming for a music video so the lights were constant. I was paid to do bts images, it was a cool shoot and I bagged a lot of good photos. The water was from a hose 😁 ([link](https://www.threads.com/@greghillman11/post/DgxBxr5kxpW))
-  - _Replying to: The light does all the work here - the rain shows up as a w…_
 - **shiawasemainichi5**: Thank you. No matter what religion you practice or where you go in the world, I like to find a "peaceful form." I think that's really a matter of human emotion. ([link](https://www.threads.com/@shiawasemainichi5/post/DgwbP84IydJ))
   - _Replying to: A shrine basin holding the flowers twice over - a lovely th…_
 - **trotta.james**: Wonderful photo and City ([link](https://www.threads.com/@trotta.james/post/DgvZtP2ER7-))
@@ -47,8 +31,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Thank you! Can hardly wait to get back. Just finished readi…_
 - **bonfires_and_birdsong**: Lorain, OH ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk))
   - Photo: Description: A brick archway with “EAST BEACH” lettering and decorative elements frames a view of a body of water and a distant lighthouse. Bare trees and a paved walkway are visible in the foreground. Photograph read: The image is taken under bright, clear daylight with a blue sky. The archway is in focus, and the background elements are discernible, though slightly softened. The lighting is even, with no visible shadows or overexposed areas. Photo type: Documentary
-- **raquelrigal**: First was the “Colonne de Juillet” with the angel on top, at place de la Bastille in Paris. Then the leaves from the street in front of the high school where I teach in the 17tj arrondissement ([link](https://www.threads.com/@raquelrigal/post/Dgwmh4BODoq))
-  - _Replying to: A carpet of wet leaves, then dark water holding a whole gre…_
 - **shirley.anthony.165**: It was worth the stop 😃 ([link](https://www.threads.com/@shirley.anthony.165/post/DgwCsjzEaic))
   - _Replying to: Point, push, and the daisy did the rest - a lovely honest s…_
 - **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/DgvKxVenbOm))

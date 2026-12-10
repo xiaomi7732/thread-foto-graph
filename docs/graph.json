@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17920333446502352",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scro\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scroll: @globetoppers - blue jay splash @mullett.chris - sunset puddle reflection @___nila.savitri - droplets on a stem @mojojodi - sunset surf light @steve.cozort - fountain over stone Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgwsu0JvjOb/",
@@ -102,7 +102,7 @@
     },
     {
       "id": "18190455463419962",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -113,7 +113,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 319,
+      "reply_count": 325,
       "replies": [
         {
           "username": "katnealey",
@@ -125,10 +125,21 @@
           "watch_outs": [
             "The droplet\u2019s surface shows minor imperfections and small dark specks, which reduce clarity of texture. The background blur obscures context, limiting environmental storytelling."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "How long did that drop hang there before it fell? It has the branches caught inside it, tucked under all that gold.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxXfqNFEAP",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "aperol1",
@@ -142,10 +153,21 @@
             "Description: The image shows a close-up of green plant stems or fronds covered in numerous water droplets, set against a dark, uniform background. Photograph read: The composition is vertical, with stems arranged in overlapping layers. Lighting highlights the droplets and stems with a greenish-yellow hue, creating specular reflections. The rendering is sharp on the droplets and stems, with a shallow depth of field blurring the background and some distant elements. Photo type: Macro",
             "Description: The photograph shows several glossy, red and black berries hanging from thin, dark branches against a blurred, dark background. The berries appear wet, with visible water droplets and reflections. Photograph read: The composition is centered on the berries, with shallow depth of field blurring the background. Lighting highlights the glossy surfaces of the berries, creating bright specular reflections. The image has a stylized, high-contrast look with saturated reds against dark tones. Photo type: Stylized macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Six small worlds, all beaded - I think the red berries at the end are the ones that stopped me longest. Were these all from the same walk?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxXgq2kZ1Z",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "light_bluelight_",
@@ -154,10 +176,21 @@
           "photos": [
             "Description: A single dried, orange-brown leaf with visible veins lies atop a surface covered in crystalline frost. Surrounding the leaf are other frost-covered leaves and dark, indistinct organic matter. Photograph read: The image is a close-up, top-down view with high contrast between the white frost and the leaf\u2019s color. Frost crystals are sharply defined, while the leaf\u2019s surface shows some texture. Lighting appears even, with no obvious shadows or highlights. The image has a cool color cast and a slight vignette effect. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Frost counts in my book when it looks like this - one orange leaf holding its color in a field of crystals. Was the whole patch like that, or just this corner?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxXiBWETHm",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "tamara.p.smith",
@@ -184,10 +217,21 @@
                   "text": "Meniscus. The slightest breeze woulve ruined it",
                   "permalink": "https://www.threads.com/@tamara.p.smith/post/DgwlO9lmygv",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Glad the air stayed still for it - a fragile little balance, beautifully kept.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgxXjPJoHAa",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             },
@@ -568,10 +612,21 @@
                   "text": "It was a video filming for a music video so the lights were constant. I was paid to do bts images, it was a cool shoot and I bagged a lot of good photos. The water was from a hose \ud83d\ude01",
                   "permalink": "https://www.threads.com/@greghillman11/post/DgxBxr5kxpW",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "That explains the perfect rain - thanks for the behind-the-scenes peek.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgxXlgclopL",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1607,10 +1662,21 @@
                   "text": "First was the \u201cColonne de Juillet\u201d with the angel on top, at place de la Bastille in Paris. Then the leaves from the street in front of the high school where I teach in the 17tj arrondissement",
                   "permalink": "https://www.threads.com/@raquelrigal/post/Dgwmh4BODoq",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A very Paris pair - thanks for bringing both.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgxXkaBlupH",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -3803,7 +3869,7 @@
     },
     {
       "id": "18110458286640849",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
@@ -3935,7 +4001,7 @@
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
