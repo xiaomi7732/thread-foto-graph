@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (107)
+## Needs Reply (108)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **galriez2084**:  ([link](https://www.threads.com/@galriez2084/post/DgyWtI7j3-k))
+  - Photo: (photo pending description - will be described on a future run)
 - **akibopppoy**:  ([link](https://www.threads.com/@akibopppoy/post/DgyVEjIkvAZ))
   - Photo: Description: A round, light-colored tabletop with three dark legs sits on a paved surface next to a low-profile lounge bed with a gray cushion and wooden frame. Behind them is a green lawn with two circular in-ground covers. Photograph read: The image is taken in bright daylight, casting sharp shadows. The composition places the table as the central subject, with the lounge bed to its right. The pavement has a speckled, polished finish with visible seams. Lighting is direct, creating high contrast between illuminated areas and deep shadows. Photo type: Architectural
 - **kjx3d**:  ([link](https://www.threads.com/@kjx3d/post/DgyURStiIRk))
