@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (94)
+## Needs Reply (95)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **george.s.photo**: Here's one ⚫⚪📸 ([link](https://www.threads.com/@george.s.photo/post/Dgxq3sJGCOv))
@@ -47,6 +47,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a spiral staircase with ornate black iron railings and warm-toned walls, viewed from below looking upward toward a bright, circular skylight. Photograph read: The composition is a low-angle, circular perspective emphasizing the spiral’s curvature. Lighting is directional, with strong contrast between the bright skylight and deep shadows in the stairwell. The rendering shows visible texture in the railings and wall trim, with some areas appearing slightly soft or out of focus. Photo type: Architectural
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgxmX4yCNfA))
   - Photo: Description: A snow-covered path winds uphill through a winter forest of bare trees, with the sun visible behind branches on the left. A lone figure walks away from the camera, and distant buildings are visible on the hilltop. Photograph read: The sun is positioned behind tree branches, creating a bright glare and long, distinct shadows across the snow. The image has a clear depth of field, with foreground snow and midground trees in focus. The sky is a uniform blue with no visible clouds or atmospheric distortion. Photo type: Natural landscape
+- **kes_ward**: That’s me in the frame with a remote in my pocket. 😁 This was under a pier on the east coast. ([link](https://www.threads.com/@kes_ward/post/DgxsDeDjekG))
+  - _Replying to: A forest of pillars and one silhouette standing guard in th…_
 - **scassetta51**: It was shining that whole day ! ☀️ Sunny but chilly. ([link](https://www.threads.com/@scassetta51/post/DgxnyFekZJs))
   - _Replying to: The chairs are drawing their own shadows across the deck, v…_
 - **amaginings**: Yes, the shadow was the focal point for the image. ([link](https://www.threads.com/@amaginings/post/DgxqWyqBLr0))
