@@ -10,7 +10,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **bedford__lisa**:  ([link](https://www.threads.com/@bedford__lisa/post/DgyA7ejk92U))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A house with illuminated windows is nestled among trees on a hillside, with a bright sun disc partially obscuring the view. The foreground is dark and indistinct, with a power line pole visible on the right. Photograph read: The image features a low-contrast, sunlit scene with a strong backlight from the sun, creating a glare that partially obscures the house. Trees and foreground elements are dark and lack detail. A power line pole and wires occupy the right edge. Photo type: Landscape
+    - Watch-outs: - The sun disc is bright and partially obscures the house, reducing visibility of its features. - Foreground and midground are dark and indistinct, limiting detail and readability of the terrain and vegetation.
 - **julie.cameranz**: Light and shadow ([link](https://www.threads.com/@julie.cameranz/post/Dgx_zwQEg1K))
   - Photo: Description: The photograph shows a close-up of a concrete staircase and metal railing, with strong diagonal shadows cast across the surfaces. Some text is visible on the staircase, partially obscured by shadows. Photograph read: The image features high-contrast lighting with sharp, angular shadows from vertical bars. The surfaces are textured, and the composition is dominated by geometric lines and planes. Rendering is crisp in the illuminated areas, with deep shadows defining form. Photo type: Abstract
 - **thedaveatkins**:  ([link](https://www.threads.com/@thedaveatkins/post/Dgx_FFWGLgq))
