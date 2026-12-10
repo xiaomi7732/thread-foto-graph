@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **cbcreativedigital**: From a recent boudoir shoot! ([link](https://www.threads.com/@cbcreativedigital/post/DgyQG7VEY7c))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A person in a black lace garment stands with arms raised, back to the camera, against a plain wall illuminated by sharp, geometric light patterns. Photograph read: The image uses high-contrast lighting, casting distinct rectangular shadows across the wall. The subject’s silhouette is mostly dark, with limited visible detail on the skin and garment. Hands are visible with jewelry, but the rest of the body is obscured by shadow. Photo type: Studio portrait
 - **joetom333**:  ([link](https://www.threads.com/@joetom333/post/DgyO7JBkbSP))
   - Photo: Description: A black-and-white photograph shows the angular, textured concrete walls of an elevated roadway or parking structure, with a patch of bright sky and clouds visible at the top. Photograph read: The image features strong contrast between illuminated and shadowed areas, with diagonal light rays casting sharp shadows across the concrete surfaces. A horizontal pipe and a small box-like fixture are mounted on the wall. The composition is geometric, dominated by straight lines and planes. Photo type: Architectural
 - **davidwlarsenphotos**:  ([link](https://www.threads.com/@davidwlarsenphotos/post/DgyMJ-Wo9E9))
