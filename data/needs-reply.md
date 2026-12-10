@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (44)
+## Needs Reply (45)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **tamara.p.smith**:  ([link](https://www.threads.com/@tamara.p.smith/post/DgwALP9CIN9))
@@ -23,6 +23,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Alright. Bet._
 - **mullett.chris**: I was looking for a good foreground for the sunset, and came upon this giant puddle covering the whole street. ([link](https://www.threads.com/@mullett.chris/post/DgwAXpIiDRf))
   - _Replying to: The sky put on the whole show twice - once up there, once i…_
+- **michelpbeaudry**: I picked the spot. There were many other water ‘hazards’ for us today. But this one offered the best rain rings. My dog is a practiced photo-bomber but I liked the effect he made on the shot (I took another without him but it didn’t do it for me). ([link](https://www.threads.com/@michelpbeaudry/post/DgwCEtrIKT9))
+  - _Replying to: I think letting the dog wander in was the right call - the …_
 - **gingertom43**: The reflection...the way it caught the light...there is a sadness in the leaves. ([link](https://www.threads.com/@gingertom43/post/Dgv_y_cDdgj))
   - _Replying to: The brick wall doing a better job reflected in the puddle t…_
 - **trotta.james**: Wonderful photo and City ([link](https://www.threads.com/@trotta.james/post/DgvZtP2ER7-))

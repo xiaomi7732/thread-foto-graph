@@ -13,7 +13,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 292,
+      "reply_count": 293,
       "replies": [
         {
           "username": "tamara.p.smith",
@@ -195,7 +195,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "michelpbeaudry",
+                  "text": "I picked the spot. There were many other water \u2018hazards\u2019 for us today. But this one offered the best rain rings. My dog is a practiced photo-bomber but I liked the effect he made on the shot (I took another without him but it didn\u2019t do it for me).",
+                  "permalink": "https://www.threads.com/@michelpbeaudry/post/DgwCEtrIKT9",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
