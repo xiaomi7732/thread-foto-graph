@@ -4,9 +4,22 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (92)
+## Needs Reply (95)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **broup11**:  ([link](https://www.threads.com/@broup11/post/Dgxx1W-GUP9))
+  - Photo: (photo pending description - will be described on a future run)
+- **southernartgirl**:  ([link](https://www.threads.com/@southernartgirl/post/DgxxhBnDHgy))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: (photo reply, no text)_
 - **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/DgxxU09HCeL))
   - Photo: Description: A wide staircase with green metal railings leads upward through a campus setting, flanked by trees with autumn foliage and ivy. At the top, a banner reads “Penn Engineering, University of Pennsylvania,” with brick buildings visible in the background. Photograph read: The image is taken in bright daylight with clear shadows cast by the railings. The staircase and surrounding foliage are in focus, with no visible motion blur or chromatic aberration. The composition is symmetrical, leading the eye toward the banner. Photo type: Documentary
 - **coccosphotos**:  ([link](https://www.threads.com/@coccosphotos/post/DgxxM9_pe3I))
@@ -34,6 +47,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a stone wall with varied masonry and a patterned brick and grass ground, intersected by strong diagonal shadows cast by an unseen object. Photograph read: The image features high-contrast lighting with sharp, geometric shadows across a textured stone surface and patterned ground. The shadows are cast at an angle, creating a grid-like pattern on the wall and ground. The rendering is clear, with visible surface texture and defined edges. Photo type: Architectural
 - **jeffkurvink**:  ([link](https://www.threads.com/@jeffkurvink/post/DgxtSbCj2yO))
   - Photo: Description: The photograph shows silhouettes of a streetlamp and a person on a textured wall, with a bright, diffuse light source casting a rectangular highlight across the surface. Photograph read: The image is monochrome, with high contrast between the dark silhouettes and the bright, textured wall. The composition is static, with the silhouettes positioned vertically and horizontally. The wall’s surface shows visible grain or texture, and the lighting creates a strong chiaroscuro effect. Photo type: Abstraction
+- **pamelahudson1012**: Lucky catch. Only happens with the winter ☀️ ([link](https://www.threads.com/@pamelahudson1012/post/DgxyCWrhBVW))
+  - _Replying to: (photo reply, no text)_
 - **george.s.photo**: Yes, I waited for a while. I'm glad I was able to capture this before the light went away. ([link](https://www.threads.com/@george.s.photo/post/DgxuBwAGMZB))
   - _Replying to: One bright strip of pavement and the whole city goes dark a…_
 - **abertsyview**: Thankfully not icy, more a case of keeping your feet dry! ([link](https://www.threads.com/@abertsyview/post/DgxwO_3ADN3))
@@ -47,8 +62,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **powder_love_eat**: The bollard shadows caught my eye first. ([link](https://www.threads.com/@powder_love_eat/post/DgxugQWmikp))
   - Photo: Description: A high-contrast black-and-white image shows a paved sidewalk with a large, dark shadow cast diagonally across it, accompanied by smaller, teardrop-shaped shadows. A circular manhole cover is prominent in the foreground, and white pedestrian crossing lines are visible at the top edge. Photograph read: The image is rendered in monochrome with strong contrast between light and dark areas. The shadow is sharply defined, casting distinct shapes on the tiled surface. The texture of the pavement is visible, and the manhole cover appears as a solid black disc. Lighting is directional, creating deep shadows and bright highlights. Photo type: Abstract
   - _Replying to: The bollard shadows look like exclamation marks scattered o…_
-- **hannele.heikkinen**: Not so cold, -15 degrees ([link](https://www.threads.com/@hannele.heikkinen/post/DgxvwHLAJ7z))
-  - _Replying to: The sun is pouring straight across the snow. How cold was i…_
 - **suzysilver_**: As I saw it and I loved how the sun cut the view in half and changed the perspective completely ([link](https://www.threads.com/@suzysilver_/post/DgxvrdoCAdq))
   - _Replying to: (photo reply, no text)_
 - **tuenmongluk**: Musée d'Orsay, Paris ([link](https://www.threads.com/@tuenmongluk/post/DgxtwSyDePt))
