@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18050045357835934",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Light and Shadow Thursday \ud83c\udf13 Today's prompt is light and sha\u2026",
       "text": "Light and Shadow Thursday \ud83c\udf13 Today's prompt is light and shadow - where the sun does half the composing for you. Mine is a front door in low sun, light cut clean across the wood, a plant's shadow on the siding. Show me ONE photo where light and shadow do the work: long shadows, window light, silhouettes. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -17,7 +17,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@yvonnepevie/post/Dgxk0-akReN",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A pair of snowshoes rests upright in deep snow, casting long, geometric shadows. The background consists of a vast, flat snowy expanse under a partly cloudy sky, with a distant tree line on the horizon. Photograph read: The snowshoes are in sharp focus, with visible mesh and frame details. The shadows are crisp and elongated, indicating strong, low-angle sunlight. The sky shows distinct cloud formations, and the snow surface has a textured, granular appearance. The image has high contrast between the dark snowshoes and bright snow. Photo type: Landscape"
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +29,7 @@
           "text": "Chasing the golden hour...",
           "permalink": "https://www.threads.com/@pat.sipatsi/post/DgxkxVFGDpz",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: An interior space with rows of dark chairs and round tables, a staircase with a modern railing, and large windows revealing an outdoor view. A curved wooden structure with a logo is visible in the background. Photograph read: The image features strong directional lighting casting long shadows across the floor, with recessed ceiling lights providing ambient illumination. The composition leads the eye from the foreground chairs toward the staircase and windows. The rendering shows a contrast between brightly lit areas and deep shadows. Photo type: Interior Architecture"
           ],
           "needs_response": true,
           "action": "reply",
@@ -41,7 +41,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@irishrose_3/post/Dgxkvd0EbFN",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image shows a blurred, indistinct figure lying on a patterned surface, with a chain-link fence visible in the foreground. The background contains indistinct furniture or structures. Photograph read: The image is rendered in monochrome with low contrast and visible motion blur or soft focus. The composition is shallow, with the foreground fence and midground figure both out of focus. Lighting is flat and diffuse, lacking directional highlights or shadows. Photo type: Unclear"
+          ],
+          "watch_outs": [
+            "Whole-image blur obscures fine detail across the subject and background. The main subject is indistinct, with no discernible facial features or body contours due to motion blur or soft focus."
           ],
           "needs_response": true,
           "action": "reply",
@@ -53,7 +56,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@martta333/post/DgxkgNjFkPk",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A bright green paved path runs alongside a black asphalt road, with two distinct human shadows cast upon the green surface. The scene is set outdoors under clear skies, with bare trees and grassy areas visible in the background. Photograph read: The image is taken from a low angle, emphasizing the shadows. Strong sunlight creates high-contrast silhouettes. The green path has a textured surface, and white lane markings are visible on the adjacent road. The background includes utility poles, power lines, and distant parked vehicles. Photo type: Documentary"
           ],
           "needs_response": true,
           "action": "reply",
@@ -65,7 +68,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@floresgeo_t/post/Dgxkf8eFFQp",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows the top edge of an ornate, carved frame resting against a textured, off-white wall. The frame features leaf-like motifs and a decorative border. Photograph read: The image is taken from a low angle, capturing the frame\u2019s upper portion and the wall below. Lighting is even but subdued, casting a soft shadow beneath the frame. The wall\u2019s texture is visible, and the frame\u2019s details are discernible but not sharply defined. Photo type: Still life"
           ],
           "needs_response": true,
           "action": "reply",
@@ -1406,7 +1409,7 @@
     },
     {
       "id": "17920333446502352",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scro\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scroll: @globetoppers - blue jay splash @mullett.chris - sunset puddle reflection @___nila.savitri - droplets on a stem @mojojodi - sunset surf light @steve.cozort - fountain over stone Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgwsu0JvjOb/",
@@ -1517,7 +1520,7 @@
     },
     {
       "id": "18190455463419962",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -5306,7 +5309,7 @@
     },
     {
       "id": "18110458286640849",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
@@ -5438,7 +5441,7 @@
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, photo, type, read",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
