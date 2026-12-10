@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (98)
+## Needs Reply (99)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
@@ -107,6 +107,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The image displays a digital screenshot of a webpage article, featuring text about a new platform from MrBeast, overlaid with a faint background image of a man in a suit and the word "TIME" in large letters. Photograph read: The image is a composite screenshot with visible browser UI elements, including a navigation bar and tabs. The text is legible but partially obscured by intersecting colored lines and semi-transparent overlays. The lighting is flat and uniform, typical of a digital screen capture. Photo type: Composite
   - Photo: Description: The image displays multiple large bouquets of roses in various colors—pink, purple, blue—arranged in woven baskets on a textured surface, with a light-colored curtain in the background. Photograph read: The image exhibits a layered, semi-transparent overlay effect, with multiple instances of the same floral arrangement visible in varying degrees of opacity. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is not sharp, showing soft focus and blending between layers. Photo type: Abstract
     - Watch-outs: The entire image is affected by a visible semi-transparent overlay, causing all subjects to appear blurred and indistinct. The layered effect obscures fine detail in petals and basket textures, reducing clarity across the entire frame.
+- **mazpaz46**: Ty, much appreciated ([link](https://www.threads.com/@mazpaz46/post/DgyR61zCD6E))
+  - _Replying to: Worth every minute of that wait. The solo rider makes the s…_
 - **lilnotenica**: Jailed by the sun ([link](https://www.threads.com/@lilnotenica/post/DgxpOU3o9Qn))
   - _Replying to: (photo reply, no text)_
 - **instantsglanes**: Oui, c'est sur le retour de ma promenade habituelle 🥰 ([link](https://www.threads.com/@instantsglanes/post/DgxkAMKiFG7))
