@@ -6,9 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (66)
+## Needs Reply (71)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **mikapulk**: My late dog Henny loved running after snowballs. I like the shadow brought by movement and the whiteness of the snow. ([link](https://www.threads.com/@mikapulk/post/DgxjmnEkWpx))
+  - Photo: (photo pending description - will be described on a future run)
+- **keltainentalorannalla**:  ([link](https://www.threads.com/@keltainentalorannalla/post/DgxjlX5CDF0))
+  - Photo: (photo pending description - will be described on a future run)
+- **cbacinello**:  ([link](https://www.threads.com/@cbacinello/post/DgxjXc_FVLe))
+  - Photo: (photo pending description - will be described on a future run)
+- **mike.bowden.garsten**:  ([link](https://www.threads.com/@mike.bowden.garsten/post/DgxjSJ-EUQd))
+  - Photo: (photo pending description - will be described on a future run)
 - **rajeshwar8380**:  ([link](https://www.threads.com/@rajeshwar8380/post/DgxjBuNiIsH))
   - Photo: Description: An indoor restaurant setting with wooden tables and chairs, a brick wall, and large windows. A chandelier and hanging lanterns are visible, along with a Christmas tree in the background. Photograph read: The image is taken from a seated perspective, with natural light entering through windows. The composition is linear, following the row of tables. Lighting is even but subdued, with some shadows cast by furniture. Rendering is clear enough to identify objects and their arrangement. Photo type: Interior
 - **subliminullzero**:  ([link](https://www.threads.com/@subliminullzero/post/Dgxi2vMGUAX))
@@ -42,6 +50,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A paved walkway runs under a long, arched structure made of interwoven metallic strips, casting complex shadows on the ground. Lush green trees are visible beyond the structure, and scattered dry leaves line the right edge of the path. Photograph read: The image is taken from a low angle looking down the path, with sunlight filtering through the structure’s openings. Shadows are sharply defined on the pavement, and the metallic structure’s pattern is consistent and detailed. The image appears in focus, with no visible motion blur or chromatic aberration. Photo type: Architectural
   - Photo: Description: A collection of red fabric pouches with black Chinese characters, tied with red strings, are piled in a shallow container. The scene is illuminated by direct sunlight, casting shadows on a light-colored surface. Photograph read: The image is brightly lit with strong directional sunlight, creating sharp highlights and deep shadows. The pouches are in focus, but the background is indistinct. The red strings hang loosely, creating a textured foreground. The container’s interior is visible, but the background elements are blurred. Photo type: Cultural artifact
   - Photo: Description: The photograph shows a metal railing with numerous padlocks attached, primarily heart-shaped, along a walkway. The scene is brightly lit by sunlight, casting distinct shadows on the paved surface, with a building and distant landscape visible in the background. Photograph read: The image is taken from a low angle, emphasizing the railing and padlocks. Bright sunlight creates strong contrast and sharp shadows. The focus is generally sharp on the padlocks and railing, with no visible motion blur or chromatic aberration. The composition follows a diagonal line from the foreground to the background. Photo type: Documentary
+- **auerbach_photos**: The shell was not empty. It was slowly moving . ([link](https://www.threads.com/@auerbach_photos/post/DgxjxvmFomR))
+  - _Replying to: One shell, and the shadow does the traveling for it. Was th…_
 - **charhedman**: I don't know, honestly. I just got so excited seeing all those patterns from light and shadow, I just wanted to shoot from every angle. ([link](https://www.threads.com/@charhedman/post/DgxioZGmQg4))
   - _Replying to: Dots on dots - the screen is printing its own shadow patter…_
 - **matt.wilson.gc**: So many great sunsets on Rapa Nui. Have been 4 times over the years and always get something special. I have a timelapse of this on a hard drive back in Chile. Must dig it out when I am back in Jan ([link](https://www.threads.com/@matt.wilson.gc/post/Dgxif-EDRIz))
