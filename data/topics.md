@@ -2,6 +2,18 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
+## Topic: wet, wednesday, favorites, sunset
+
+- **Thread** [17920333446502352](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq): Wet Wednesday favorites 🏆 5 wet scenes that stopped my scroll: @globetoppers - blue jay splash @mullett.chris - sunset puddle reflection @___nila.savitri - droplets on a stem @mojojodi - sunset surf light @steve.cozort - fountain over stone Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgwsu0JvjOb/
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Reply by saars.foto: @___nila.savitri Your beaded grass stem is the middle slide of the Wet Wednesday favorites - one drop hanging on at the very tip. Was this right after rain, or a morning-dew find? ([link](https://www.threads.com/@saars.foto/post/DgwtDnEkaIi))
+    - **[NEEDS REPLY]** Reply by ___nila.savitri: Thank you so much for the feature! It was actually both—taken very early in the morning right after an overnight rain. Everything was still quiet and fresh. ([link](https://www.threads.com/@___nila.savitri/post/DgwuT_3GnPt))
+  _(+4 more replies elsewhere in this thread already answered, see [full thread](threads/17920333446502352.md))_
+
 ## Topic: photograph, photo, read, type
 
 - **Thread** [18190455463419962](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
@@ -120,7 +132,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     _(+3 more replies already answered under this, see archive)_
     - **[NEEDS LIKE]** Reply by ttonthehill: Beautiful ([link](https://www.threads.com/@ttonthehill/post/DgvMkx2lCAE))
       - **[NEEDS LIKE]** Reply by 2killamockingbird: Thank you so much... ([link](https://www.threads.com/@2killamockingbird/post/DgvuB3pAHLM))
-  _(+223 more replies elsewhere in this thread already answered, see [full thread](threads/18190455463419962.md))_
+  _(+222 more replies elsewhere in this thread already answered, see [full thread](threads/18190455463419962.md))_
 - **Thread** [18110458286640849](https://www.threads.com/@saars.foto/post/DguEibclZT2): Pattern Tuesday favorites 🏆 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/
   - Photo: Description: A narrow corridor with a staircase leading upward, flanked by walls painted with bold, angled stripes of multiple colors, and a dark ceiling with recessed lighting. Photograph read: The composition is a straight-on perspective down the corridor, with the staircase centered. Lighting is even and artificial, illuminating the walls and steps without harsh shadows. The image is sharp, with clear definition of stripes and edges. Photo type: Architectural
   - Photo: Description: A long-exposure photograph shows swirling golden light trails forming a spiral pattern over a wooden walkway beside a body of water at night, with distant city lights and reflections visible. Photograph read: The image features concentric light trails created by a moving light source, superimposed over a dark wooden walkway and water surface. Background elements include distant illuminated buildings and trees, with reflections on the water. The trails are bright and well-defined against the darker surroundings. Photo type: Light painting

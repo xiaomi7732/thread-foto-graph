@@ -1,9 +1,88 @@
 {
   "nodes": [
     {
+      "id": "17920333446502352",
+      "label": "wet, wednesday, favorites, sunset",
+      "group": 0,
+      "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scro\u2026",
+      "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scroll: @globetoppers - blue jay splash @mullett.chris - sunset puddle reflection @___nila.savitri - droplets on a stem @mojojodi - sunset surf light @steve.cozort - fountain over stone Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgwsu0JvjOb/",
+      "permalink": "https://www.threads.com/@saars.foto/post/Dgws-OYnHpq",
+      "photos": [
+        "(photo pending description - will be described on a future run)",
+        "(photo pending description - will be described on a future run)",
+        "(photo pending description - will be described on a future run)",
+        "(photo pending description - will be described on a future run)",
+        "(photo pending description - will be described on a future run)"
+      ],
+      "reply_count": 6,
+      "replies": [
+        {
+          "username": "saars.foto",
+          "text": "@globetoppers Your blue jay splash opens the Wet Wednesday favorites - crest up, water flying everywhere. How long had you been watching the birdbath before it put on this show?",
+          "permalink": "https://www.threads.com/@saars.foto/post/DgwtHcylV08",
+          "photos": [],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "saars.foto",
+          "text": "@mullett.chris Your sunset puddle is slide two of the Wet Wednesday favorites - the whole sky doubled in a flooded street. How long did the color last before the light gave out?",
+          "permalink": "https://www.threads.com/@saars.foto/post/DgwtFk3nJmp",
+          "photos": [],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "saars.foto",
+          "text": "@___nila.savitri Your beaded grass stem is the middle slide of the Wet Wednesday favorites - one drop hanging on at the very tip. Was this right after rain, or a morning-dew find?",
+          "permalink": "https://www.threads.com/@saars.foto/post/DgwtDnEkaIi",
+          "photos": [],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": [
+            {
+              "username": "___nila.savitri",
+              "text": "Thank you so much for the feature! It was actually both\u2014taken very early in the morning right after an overnight rain. Everything was still quiet and fresh.",
+              "permalink": "https://www.threads.com/@___nila.savitri/post/DgwuT_3GnPt",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
+        },
+        {
+          "username": "saars.foto",
+          "text": "@mojojodi Your sunset surf is slide four of the Wet Wednesday favorites - every curl catching the light from inside. Do you shoot this beach often, or was this a one-evening stop?",
+          "permalink": "https://www.threads.com/@saars.foto/post/DgwtBw0FYk2",
+          "photos": [],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "saars.foto",
+          "text": "@steve.cozort Your Piazza Navona fountain closes the Wet Wednesday favorites - water sheeting over the stone, that orange umbrella glowing behind it. How many frames did the fountain get before this one lined up?",
+          "permalink": "https://www.threads.com/@saars.foto/post/Dgws_zglUqN",
+          "photos": [],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": []
+        }
+      ]
+    },
+    {
       "id": "18190455463419962",
       "label": "photograph, photo, read, type",
-      "group": 0,
+      "group": 1,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
       "permalink": "https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k",
@@ -13,7 +92,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 316,
+      "reply_count": 315,
       "replies": [
         {
           "username": "tamara.p.smith",
@@ -3643,23 +3722,13 @@
               ]
             }
           ]
-        },
-        {
-          "username": "saars.foto",
-          "text": "Pattern Tuesday favorites are up - the day's best, featured here: https://www.threads.com/@saars.foto/post/DguEibclZT2",
-          "permalink": "https://www.threads.com/@saars.foto/post/Dgu2VlJlNXg",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": []
         }
       ]
     },
     {
       "id": "18110458286640849",
       "label": "photograph, photo, read, type",
-      "group": 0,
+      "group": 1,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
       "permalink": "https://www.threads.com/@saars.foto/post/DguEibclZT2",
@@ -3791,7 +3860,7 @@
     {
       "id": "17935566762425654",
       "label": "photograph, photo, read, type",
-      "group": 0,
+      "group": 1,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
       "permalink": "https://www.threads.com/@saars.foto/post/DgsRd6vESLv",
