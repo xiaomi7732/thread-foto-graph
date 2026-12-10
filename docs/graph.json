@@ -13,7 +13,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 300,
+      "reply_count": 301,
       "replies": [
         {
           "username": "tamara.p.smith",
@@ -1587,7 +1587,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "jcurtissvoss",
+                  "text": "Just luck!",
+                  "permalink": "https://www.threads.com/@jcurtissvoss/post/DgwPQZmmvn7",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
