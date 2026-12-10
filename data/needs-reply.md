@@ -4,27 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (58)
+## Needs Reply (54)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
-- **bugs_eye_view_of_you**:  ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgxcvH9kahT))
-  - Photo: Description: A close-up shows a caterpillar with yellow and black stripes resting on a green leaf, with its head and antennae visible. The leaf’s surface texture and veins are discernible. Photograph read: The image is a macro shot with shallow depth of field, focusing on the caterpillar. Lighting is bright and directional, casting highlights on the caterpillar’s body and leaf surface. The background is out of focus, and the leaf’s surface shows fine texture. Photo type: Macro
+- **donna_e_mcarthur**:  ([link](https://www.threads.com/@donna_e_mcarthur/post/DgxdDX2ESV_))
+  - Photo: (photo pending description - will be described on a future run)
+- **artiekay2**: In the spotlight. ([link](https://www.threads.com/@artiekay2/post/Dgxc9gMkTFk))
+  - Photo: (photo pending description - will be described on a future run)
+- **bugs_eye_view_of_you**: Not long, that's what caught my eye the half sun and shade. ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgxdanjEWxQ))
+  - _Replying to: Half in sun, half in shade, and still the stripes win. How …_
 - **consie18**:  ([link](https://www.threads.com/@consie18/post/DgxcuUDJUfE))
   - Photo: Description: A black-and-white photograph captures a modern architectural complex with curved concrete structures and glass facades, featuring a lone figure standing in the shadowed courtyard. Photograph read: The image exhibits high contrast with sharp delineation of architectural forms and strong shadows. The composition uses leading lines and curves to guide the eye. Rendering is clean and well-defined, with no visible motion blur or chromatic aberration. Photo type: Architectural
-- **taracee_2017**:  ([link](https://www.threads.com/@taracee_2017/post/Dgxcs7bHNjH))
-  - Photo: Description: A bright sun dominates the sky above a coastal promenade with silhouetted palm trees and a large sail-like sculpture. A car is partially visible in the foreground, and a paved area leads toward the sea. Photograph read: The sun is overexposed, creating a bright glare that washes out detail in the sky and foreground. Silhouettes of trees and the sculpture are sharply defined against the sky. The sea reflects the sun’s glare. The foreground pavement shows some specular reflection from the sun’s light. Photo type: Silhouette
-- **amygfoodie**: Red pears on my grandmother’s old tin pan. ([link](https://www.threads.com/@amygfoodie/post/DgxcY5PpSd2))
-  - Photo: Description: Two red pears rest on a dark, textured surface against a solid black background. One pear stands upright, the other lies on its side, both displaying natural skin texture and stem details. Photograph read: The image features strong directional lighting from the left, creating bright highlights and deep shadows. The pears are in sharp focus, with the surface showing subtle reflections. The background is uniformly black, isolating the subjects. Photo type: Still life
-- **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/DgxbuKEG_m9))
-  - Photo: Description: The image shows a corner where a rough stone wall meets a vertically paneled wooden surface, both illuminated by intense red light, casting tree-like shadows across the wood. Photograph read: The composition is divided diagonally, with the stone wall on the left and the shadowed wood on the right. Lighting is saturated red, with high contrast between illuminated areas and deep shadows. The wood’s grain and the stone’s irregular texture are visible, though not sharply defined. Photo type: Abstract
-- **mix4tv**:  ([link](https://www.threads.com/@mix4tv/post/DgxbrLmm2Kl))
-  - Photo: Description: An aerial view shows a vast expanse of clouds below, with a narrow band of bright sky and sunlit horizon visible above the cloud layer. Darker, layered clouds dominate the upper portion of the frame. Photograph read: The composition is dominated by cloud mass with strong contrast between illuminated and shadowed areas. Light sources appear to be low-angle, casting golden highlights on cloud tops and deep shadows in valleys. Rendering shows textured cloud surfaces with visible depth and volume. Photo type: Aerial landscape
-- **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/DgxbqGcGFGz))
-  - Photo: Description: A person walks across a grassy hill under a bright sun, with trees and a flag visible in the background. The sun is positioned behind a tree, creating a silhouette of the person and casting long shadows. Photograph read: The sun is directly behind a tree, causing lens flare and overexposure in the sky area. The foreground grass is in shadow, while the midground is brightly lit. The person is silhouetted, and details are not discernible. The composition is wide-angle, with a low viewpoint. Photo type: Landscape
-- **nilesite**: A subway station or a cathedral. ([link](https://www.threads.com/@nilesite/post/DgxbjwQEcoP))
-  - Photo: Description: The photograph shows an interior subway station with turnstiles, tiled floors, brick walls, and glass block windows. A sign above the turnstiles indicates an exit to 72 Street, Broadway, and Amsterdam Avenue. A few people are visible near the exits and stairs. Photograph read: The image is taken from a central vantage point, with strong sunlight casting sharp shadows across the floor. The ceiling features exposed metal beams and hanging fixtures. The composition is symmetrical around the turnstiles, with the exit sign prominently positioned. Lighting is directional, creating high contrast between sunlit areas and shaded zones. Photo type: Documentary
-- **silmarillioncollector**:  ([link](https://www.threads.com/@silmarillioncollector/post/DgxbI6ECAqQ))
-  - Photo: Description: A partially illuminated moon is visible against a uniform black background, showing surface features such as craters and maria. Photograph read: The moon occupies the right side of the frame, with a clear terminator line separating light and shadow. Surface textures are visible but not sharply defined. The image lacks visible noise or distortion. Photo type: Astrophotography
+- **mix4tv**: Not too long... Pretty spectacular eh? ([link](https://www.threads.com/@mix4tv/post/DgxdeCOmyr_))
+  - _Replying to: A whole shadowed landscape, and not a bit of land in it. We…_
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - **wiolapolan**: Absolutely beautiful pictures!👏👏👏📸📸📸📸📸📸📸📸 ([link](https://www.threads.com/@wiolapolan/post/Dgw18zGRsSV))
