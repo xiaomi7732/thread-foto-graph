@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/Dgxn9AFALFx))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A snow-covered landscape at sunset, with the sun low on the horizon casting prominent rays through a forested background. Snow blankets the ground and branches, with distant hills and a body of water visible. Photograph read: The sun is centrally positioned, emitting distinct rays that illuminate the snow. Foreground snow shows texture and undulations, with silhouetted trees and shrubs. Background trees are dark and partially obscured by the sun’s glare. The sky is a gradient of yellow to orange. Photo type: Landscape
 - **suzysilver_**:  ([link](https://www.threads.com/@suzysilver_/post/DgxntZfiGJZ))
   - Photo: Description: The image captures a wide-angle view of the Plaza de España in Seville, Spain, featuring its iconic semi-circular architecture, a central fountain, and a canal. A few pedestrians are visible on the paved walkways under a clear blue sky. Photograph read: The photograph is taken from an elevated, covered walkway, with the foreground dominated by a colonnade and tiled floor. The scene is brightly lit by direct sunlight, casting long shadows. The composition is panoramic, capturing the full arc of the plaza and its buildings. The image appears to be a wide-angle shot, with some distortion at the edges. Photo type: Panoramic
 - **tuenmongluk**:  ([link](https://www.threads.com/@tuenmongluk/post/DgxnpY6jV0q))
@@ -24,7 +24,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **scassetta51**: It was shining that whole day ! ☀️ Sunny but chilly. ([link](https://www.threads.com/@scassetta51/post/DgxnyFekZJs))
   - _Replying to: The chairs are drawing their own shadows across the deck, v…_
 - **phiggins210963**: Pentax K2/35mm 📷. Kodachrome 🎞 25. Hoya UV and polaroid. ([link](https://www.threads.com/@phiggins210963/post/Dgxn7XWDWLG))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A silhouetted tree with slender branches and elongated leaves dominates the foreground, set against a body of water reflecting a bright, diffuse light source. The water surface shows gentle ripples and a horizontal band of brighter illumination. Photograph read: The image is characterized by high contrast between the dark silhouette of the tree and the luminous, textured water surface. The water’s reflection creates a pattern of light and shadow across the frame. The overall color palette is cool, dominated by teal and dark tones, with the brightest area near the center. Photo type: Silhouette
   - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
 - **phiggins210963**: Oh...can't remember now, it was 31 years ago 😅 ([link](https://www.threads.com/@phiggins210963/post/DgxnsOuDfZq))
   - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
