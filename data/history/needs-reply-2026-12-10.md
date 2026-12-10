@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **orancejat**:  ([link](https://www.threads.com/@orancejat/post/DgxgzQQGNBi))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A gray and white cat peeks out from behind the leg of a reddish-orange upholstered piece of furniture, with strong diagonal shadows cast across the floor and rug. Photograph read: The image features high-contrast lighting with sharp, parallel shadows from a window or similar source. The cat’s face is partially illuminated, while the area behind it is dark. The rug has a geometric blue pattern, and the floor is wood-grain laminate. The furniture’s fabric texture is visible, and the cat’s eyes are clear. Photo type: Still life
 - **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/DgxgeCoFpzo))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single snail shell rests on a rough, textured surface, casting a long, distinct shadow. The shell displays spiral patterns and mottled coloration. Photograph read: The image is taken from a high angle, with strong directional lighting casting a long, vertical shadow. The surface texture is visible in detail, and the shell’s contours are clear. The image appears sharp and well-exposed. Photo type: Documentary
 - **charhedman**:  ([link](https://www.threads.com/@charhedman/post/DgxgVSbFAVI))
   - Photo: Description: The photograph shows a close-up of architectural elements, including perforated metal panels and structural beams, with shadows cast by the perforations onto the surfaces. Photograph read: The image features strong diagonal lines created by structural beams and shadows. Light passes through the perforated panels, casting repeating circular patterns. The rendering is in muted tones with high contrast between light and shadow areas. Photo type: Architectural
 - **matt.wilson.gc**:  ([link](https://www.threads.com/@matt.wilson.gc/post/Dgxf6wBjSU3))
