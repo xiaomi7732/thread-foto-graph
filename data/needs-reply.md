@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (120)
+## Needs Reply (121)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **julie.cameranz**: Light and shadow ([link](https://www.threads.com/@julie.cameranz/post/Dgx_zwQEg1K))
+  - Photo: (photo pending description - will be described on a future run)
 - **thedaveatkins**:  ([link](https://www.threads.com/@thedaveatkins/post/Dgx_FFWGLgq))
   - Photo: Description: The photograph shows the upper portion of a dark leather armchair in the foreground, with a textured wall behind it. The wall is marked by soft, irregular light patterns, likely from a window or screen, casting diffuse highlights and shadows. Photograph read: The composition is a close-up, focusing on the armchair’s backrest and armrest. Lighting is directional, creating contrast between illuminated and shadowed areas. The rendering is smooth, with no visible grain or digital artifacts, but lacks sharpness in the background patterns. Photo type: Still Life
 - **r0ssabraham**:  ([link](https://www.threads.com/@r0ssabraham/post/Dgx-dwgkfTi))
