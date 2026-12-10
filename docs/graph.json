@@ -102,7 +102,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 317,
+      "reply_count": 318,
       "replies": [
         {
           "username": "aperol1",
@@ -536,7 +536,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "greghillman11",
+                  "text": "It was a video filming for a music video so the lights were constant. I was paid to do bts images, it was a cool shoot and I bagged a lot of good photos. The water was from a hose \ud83d\ude01",
+                  "permalink": "https://www.threads.com/@greghillman11/post/DgxBxr5kxpW",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

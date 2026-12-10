@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (52)
+## Needs Reply (53)
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - **wiolapolan**: Absolutely beautiful pictures!👏👏👏📸📸📸📸📸📸📸📸 ([link](https://www.threads.com/@wiolapolan/post/Dgw18zGRsSV))
@@ -28,6 +28,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
   - Photo: Description: A small white flower with a yellow center is centered in the frame, surrounded by green grass blades and some dry stems. The background is softly blurred, indicating a shallow depth of field. Photograph read: The image has a shallow depth of field, with the flower in focus and the surrounding grass blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering is natural, with no visible digital artifacts or color distortion. Photo type: Nature macro
   - _Replying to: Alright. Bet._
+- **greghillman11**: It was a video filming for a music video so the lights were constant. I was paid to do bts images, it was a cool shoot and I bagged a lot of good photos. The water was from a hose 😁 ([link](https://www.threads.com/@greghillman11/post/DgxBxr5kxpW))
+  - _Replying to: The light does all the work here - the rain shows up as a w…_
 - **shiawasemainichi5**: Thank you. No matter what religion you practice or where you go in the world, I like to find a "peaceful form." I think that's really a matter of human emotion. ([link](https://www.threads.com/@shiawasemainichi5/post/DgwbP84IydJ))
   - _Replying to: A shrine basin holding the flowers twice over - a lovely th…_
 - **trotta.james**: Wonderful photo and City ([link](https://www.threads.com/@trotta.james/post/DgvZtP2ER7-))
