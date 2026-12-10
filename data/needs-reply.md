@@ -4,73 +4,28 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (68)
+## Needs Reply (46)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
-- **giarti52**:  ([link](https://www.threads.com/@giarti52/post/Dgv6Y-_kVAL))
-  - Photo: Description: A grasshopper perches on a wet plant stem, with dew droplets clinging to leaves and stems. The background is uniformly dark and out of focus. Photograph read: The image has a shallow depth of field, with the grasshopper and adjacent foliage in relative focus. Lighting is subdued, with no strong directional source, and the overall tonal range is low-contrast. The background is uniformly blurred, lacking discernible detail. Photo type: Macro
-    - Watch-outs: The grasshopper’s body and legs are partially obscured by shadow and low contrast, reducing visible texture. Dew droplets on leaves are visible but lack sharp definition due to overall softness and limited contrast.
-- **scorchthelost**: Alright. Bet. ([link](https://www.threads.com/@scorchthelost/post/Dgv4vZim5IJ))
-  - Photo: Description: A close-up shows a white flower with dew droplets on its petals and a yellow center, set against a blurred green background with a visible leaf. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center and petals. Lighting is even and diffused, illuminating the dew droplets clearly. The background is uniformly out of focus, creating a soft green bokeh. Photo type: Macro
+- **tamara.p.smith**:  ([link](https://www.threads.com/@tamara.p.smith/post/DgwALP9CIN9))
+  - Photo: (photo pending description - will be described on a future run)
+- **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
+  - _Replying to: (photo reply, no text)_
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
   - Photo: Description: A small white flower with a yellow center is centered in the frame, surrounded by green grass blades and some dry stems. The background is softly blurred, indicating a shallow depth of field. Photograph read: The image has a shallow depth of field, with the flower in focus and the surrounding grass blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering is natural, with no visible digital artifacts or color distortion. Photo type: Nature macro
   - _Replying to: Alright. Bet._
-- **mullett.chris**:  ([link](https://www.threads.com/@mullett.chris/post/Dgv3B_xiMFI))
-  - Photo: Description: A puddle on a paved surface reflects a vibrant sunset sky with clouds, set against a backdrop of hills, a large stone building, and a green shed. A stop sign and utility pole are visible on the right. Photograph read: The sky displays strong color gradients from orange to purple, reflected in the puddle. The foreground puddle is relatively clear, capturing the sky’s reflection. Background elements are silhouetted or dimly lit. A streetlight emits a green glow. Power lines and a fence are visible. No motion blur or chromatic aberration is evident. Photo type: Urban landscape
-- **___nila.savitri**: Simplicity after the rain💧 ([link](https://www.threads.com/@___nila.savitri/post/Dgv0ZukkzCf))
-  - Photo: Description: A single green grass stem with dew droplets along its length and a larger droplet hanging from a leaf, set against a solid black background. Photograph read: The subject is sharply defined with high contrast against a uniform black background. Lighting highlights the curvature of the stem and the spherical form of the droplets, creating specular reflections. The image is vertically oriented, with the stem diagonally extending from the lower left. Photo type: Macro
-- **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/Dgvw2MDEq28))
-  - Photo: Description: A light-colored dog stands in a shallow, rain-slicked stream on a forest trail, surrounded by ferns and mossy ground. Raindrops create ripples on the water’s surface, and the dog appears to be sniffing or drinking. Photograph read: The image is taken from a slightly elevated angle, capturing the dog and the water surface. Lighting is diffuse and even, suggesting an overcast day. The water’s surface reflects the sky and ripples, with no visible lens flare or motion blur. The dog is in focus, though not sharply detailed. Photo type: Natural
-- **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
-  - Photo: Description: A cluster of small, vibrant blue flowers with dew droplets on their petals, set against a blurred background of green foliage and a textured ground surface. Photograph read: The main subject is in focus with visible petal texture and water droplets. Background elements are softly blurred. Lighting is even and diffused, illuminating the subject without harsh shadows or overexposure. Color saturation is high, particularly in the blue petals. Photo type: Macro
-- **glendagh25**:  ([link](https://www.threads.com/@glendagh25/post/Dgvo-QJjy3W))
-  - Photo: Description: A wet stone plaza features a prominent equestrian statue in the foreground, with a large historic stone building behind it. To the right, a fountain with sculptural elements is partially visible, and several pedestrians with umbrellas are scattered across the scene. Photograph read: The image is taken under overcast, diffused lighting, with reflections visible on the wet pavement. The composition centers the statue, with the building occupying the background. The fountain and people are positioned to the right, creating a diagonal visual flow. The image appears to be a standard digital capture with no visible distortion or color aberration. Photo type: Documentary
-- **reallivenature**: Newly opened ([link](https://www.threads.com/@reallivenature/post/DgvknD9HSjg))
-  - Photo: Description: A close-up shows a green leaf with water droplets in the foreground, with blurred pink and white flowers and green stems in the background. Photograph read: The foreground leaf is in focus, displaying water droplets and surface texture. Background elements are out of focus, creating a shallow depth of field. Lighting is bright and direct, casting highlights on the droplets and leaf surface. Photo type: Macro
-- **greghillman11**:  ([link](https://www.threads.com/@greghillman11/post/Dgvkjc7E_rf))
-  - Photo: Description: A solitary figure stands in a dark, rain-splashed environment, illuminated by a strong light source from the front-left, with their head tilted upward and arms crossed. The ground is wet and reflective, and a distant light source is visible on the right. Photograph read: The image is black and white, with high contrast between the illuminated subject and the dark background. Rain droplets are visible as bright specks against the dark backdrop. The subject is partially silhouetted, with the light source creating a halo effect around them. The composition is asymmetrical, with the subject positioned on the left and the distant light on the right. Photo type: High-contrast drama
-- **shiawasemainichi5**: Thank you. The photo shows "Sasanqua" flowers reflected in the water basin (temizuya) at the shrine. ([link](https://www.threads.com/@shiawasemainichi5/post/Dgvosb-E4pC))
-  - _Replying to: That pink flower doubled in the wet - the reflection does h…_
-- **philwelch1961**: 🤣 It had just come up from a dive, which explains the ripples. And the droplets on its back. ([link](https://www.threads.com/@philwelch1961/post/Dgvl-8eAKtS))
-  - _Replying to: That yellow eye against all that black and white - and the …_
-- **welperson**: Yes, after a full on foggy morning which is where the moisture came from. ([link](https://www.threads.com/@welperson/post/Dgv3hjxCJQr))
-  - _Replying to: Every needle holding a drop, and those red buds right in th…_
-- **_briannaburnett**: unbelievably, this was actually at Animal Kingdom , Walt Disney World! ([link](https://www.threads.com/@_briannaburnett/post/Dgvlz_wFd3A))
-  - _Replying to: A waterfall tucked into all that green - the pool below doi…_
-- **brandy_fletcher004**: I was on my way to an appointment when I saw these gorgeous trees, sweet friend. I ran over and captured the moment. 🙏🏼🌸🦋🌷🌿☺️🍵☕️ ([link](https://www.threads.com/@brandy_fletcher004/post/DgvmF2QkqvG))
-  - _Replying to: That whole street shining wet under the autumn trees - the …_
-- **roseandribelle**: I'm not sure. I was walking a 3 mile stretch so kept moving. ([link](https://www.threads.com/@roseandribelle/post/DgvoWaYjfBP))
-  - _Replying to: Mist over the whole beach, and that sea stack just standing…_
-- **neilgrantham57**: I was working in that room most of the day and the rain was incessant ([link](https://www.threads.com/@neilgrantham57/post/DgvtKaWEdCa))
-  - _Replying to: Drops all over the glass and the whole street gone soft beh…_
-- **eclectriccuriosities**: It had. This is malabar spinach, it's such a beautiful vine! ([link](https://www.threads.com/@eclectriccuriosities/post/Dgv7da8jpGK))
-  - _Replying to: Those leaves are holding every drop - and the little pink b…_
-- **semolacarla**: No, it had stopped shortly before. I took this while walking on the Riverwalk in San Antonio. ([link](https://www.threads.com/@semolacarla/post/DgvnRAqI58N))
-  - _Replying to: Black and white suits it - the wet metal turns into a whole…_
-- **johnnycerveza64**: Definitely the quiet ([link](https://www.threads.com/@johnnycerveza64/post/DgvnVi8mL9r))
-  - _Replying to: That bend in the river holds the whole forest twice over - …_
-- **smilingjeannie**: I caught this when the rain had temporarily taken a break. ([link](https://www.threads.com/@smilingjeannie/post/DgvrP9aEoWp))
-  - _Replying to: All that gold and red against rain-darkened stone - the sig…_
+- **mullett.chris**: I was looking for a good foreground for the sunset, and came upon this giant puddle covering the whole street. ([link](https://www.threads.com/@mullett.chris/post/DgwAXpIiDRf))
+  - _Replying to: The sky put on the whole show twice - once up there, once i…_
+- **gingertom43**: The reflection...the way it caught the light...there is a sadness in the leaves. ([link](https://www.threads.com/@gingertom43/post/Dgv_y_cDdgj))
+  - _Replying to: The brick wall doing a better job reflected in the puddle t…_
 - **trotta.james**: Wonderful photo and City ([link](https://www.threads.com/@trotta.james/post/DgvZtP2ER7-))
   - _Replying to: The grey building stones made even more so after a rain whi…_
 - **smilingjeannie**: Thank you! Can hardly wait to get back. Just finished reading John of John which takes place in the Outer Hebrides. ([link](https://www.threads.com/@smilingjeannie/post/Dgvcp2_kqBU))
   - _Replying to: Wonderful photo and City_
 - **trotta.james**: Ooh, I need to read. Outlander fan here and 20% Scottish myself. Lowlander. I need to get out there……more on this subject later. ([link](https://www.threads.com/@trotta.james/post/Dgvk9yWEf3U))
   - _Replying to: Thank you! Can hardly wait to get back. Just finished readi…_
-- **madremyers**: My husband and I were on a walk and I had about 30 seconds before he started walking away. 😁 No time for second guessing. ([link](https://www.threads.com/@madremyers/post/DgvwG-zEmvn))
-  - _Replying to: Every ring crossing the next one - the pavement turned into…_
-- **debbiedunlap79**: It was still sprinkling, but the heavier rain was done. ([link](https://www.threads.com/@debbiedunlap79/post/DgvnW7wlRik))
-  - _Replying to: One brown leaf, holding its own against all that black shin…_
 - **bonfires_and_birdsong**: Lorain, OH ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk))
   - Photo: Description: A brick archway with “EAST BEACH” lettering and decorative elements frames a view of a body of water and a distant lighthouse. Bare trees and a paved walkway are visible in the foreground. Photograph read: The image is taken under bright, clear daylight with a blue sky. The archway is in focus, and the background elements are discernible, though slightly softened. The lighting is even, with no visible shadows or overexposed areas. Photo type: Documentary
-- **resnicklr**: Olympic National Park rainforest leaves. ([link](https://www.threads.com/@resnicklr/post/DgvowgvADDb))
-  - _Replying to: The whole frame is fizzing with light - every bubble holdin…_
-- **wj.fox**: Out walking in Philadelphia and checking out every puddle I saw for the right composition ([link](https://www.threads.com/@wj.fox/post/DgvrANJEWRz))
-  - _Replying to: The tower upside down in the puddle, clouds and all - the p…_
-- **shirley.anthony.165**: Thank you so much. To be totally honest I just pointed my cellphone at it and pushed the button 🙃 😃 ([link](https://www.threads.com/@shirley.anthony.165/post/DgvxmotEQR5))
-  - _Replying to: White petals, yellow center, and drops on every one of them…_
-- **cindi7741**: It's actually icicles.. ([link](https://www.threads.com/@cindi7741/post/Dgv20ffkbgT))
-  - _Replying to: Water coming straight out of the moss - thin streams everyw…_
 - **atabor66**: Thank you! 😊 It was a street light. ([link](https://www.threads.com/@atabor66/post/DgvlyhhpR49))
   - _Replying to: Just light and ripples on black water - nothing else needed…_
 - **demidova_nadezda**: It was a warming day, and it's already been three weeks of winter. ([link](https://www.threads.com/@demidova_nadezda/post/Dgvl7S_COTL))
