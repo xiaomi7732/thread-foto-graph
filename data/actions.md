@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **arrowood**:  ([link](https://www.threads.com/@arrowood/post/DgxpZhmkf90))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An empty, dimly lit interior room with wooden walls and floor, featuring a single window at the far end that casts a grid of light onto the floor. Photograph read: The composition is centered on the window, with strong contrast between the bright light from the window and the darkened room. The light creates a distinct pattern on the floor. The rendering preserves texture of the wood surfaces, though some areas are underexposed. Photo type: Still Life
 - **verdantrn**: Lagoons of GẽresNational Park, Portugal ([link](https://www.threads.com/@verdantrn/post/DgxpHXsmDTO))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A waterfall cascades down a rocky cliff into a calm, dark pool below, with sparse vegetation clinging to the rock surfaces. Photograph read: The image is taken in bright daylight, with strong contrast between sunlit rock faces and shadowed areas. Reflections of the waterfall and rock are visible on the water’s surface. The composition is framed from an elevated perspective, looking down into the pool. The waterfall is centrally located, with surrounding rock textures and vegetation clearly visible. Photo type: Natural landscape
 - **powder_love_eat**:  ([link](https://www.threads.com/@powder_love_eat/post/Dgxo5y4Gl5g))
   - Photo: Description: A low-angle black-and-white shot captures a pedestrian’s silhouette standing on a paved sidewalk near a crosswalk, with long, sharp shadows cast across the tiles and manhole covers. Photograph read: The image is high-contrast, with deep blacks and bright whites. Strong diagonal shadows dominate the frame, intersecting with geometric patterns of paving stones and manhole covers. The composition is angular and directional, emphasizing lines and shapes over form. Photo type: Abstract
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/Dgxn9AFALFx))
