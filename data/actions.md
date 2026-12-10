@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (91)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **joetom333**:  ([link](https://www.threads.com/@joetom333/post/DgyO7JBkbSP))
+  - Photo: (photo pending description - will be described on a future run)
 - **davidwlarsenphotos**:  ([link](https://www.threads.com/@davidwlarsenphotos/post/DgyMJ-Wo9E9))
   - Photo: Description: Three people are seated at tables in an indoor space with exposed brick walls; one person is silhouetted against bright light, while others are partially illuminated and engaged with a laptop. Photograph read: Strong backlighting creates a high-contrast scene with a prominent silhouette and bright highlights on the wall. The composition features diagonal light rays and a framed picture on the wall. Foreground tables and chairs are dark and partially obscured. Photo type: Indoor candid
     - Watch-outs: Silhouetted figure’s facial features and gestures are not discernible due to backlighting. The laptop screen and red cup are visible but lack detail in the mid-ground due to lighting contrast.
@@ -30,6 +32,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: One shaft of light in that peeling room, and everything els…_
 - **mtqiwoman**: Sort of a brave walk, i was wearing ice cleats and poles. This trail gets pretty icy ([link](https://www.threads.com/@mtqiwoman/post/DgyKca5sor8))
   - _Replying to: Your shadow leading the way down the snow path. Skiing, sno…_
+- **cynthia_radcliff**: There is a no parking sign on the fence which is bent with age. I thought the shadow looked vaguely Batman ish ([link](https://www.threads.com/@cynthia_radcliff/post/DgyOkdeGCNA))
+  - _Replying to: Fence shadows plus one small mystery shadow on the pavement…_
 - **glendagh25**: Spring is best - cherry tree with a weeping cherry in front ([link](https://www.threads.com/@glendagh25/post/DgyM2sajwCS))
   - Photo: Description: A large tree in full bloom with pink blossoms dominates the frame against a clear blue sky, with the upper portion of a brick building visible on the right. Photograph read: The image is taken from a low angle, with bright, direct sunlight illuminating the blossoms and casting shadows on the building. The tree’s branches and flowers are in focus, with no visible motion blur or distortion. The sky is uniform and clear, and the building’s window and brickwork are sharp and legible. Photo type: Landscape
   - _Replying to: Bare branches drawing all over the sky. Do you prefer them …_
@@ -43,8 +47,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A frozen river or lake with snow-covered ground and bare trees in the foreground. Ice sheets are partially broken and resting against tree trunks, with shadows cast across the snow. Photograph read: The image is taken in bright daylight with strong directional shadows. The foreground shows textured snow and ice, while the midground features a partially frozen surface. Tree trunks are prominent, with ice clinging to their bases. The background is a mix of ice and snow-covered banks with sparse vegetation. Photo type: Natural landscape
   - Photo: Description: A winter scene shows snow-covered ground and a partially frozen river, framed by bare trees against a clear blue sky. The foreground features tree trunks and snow piles, with ice fragments visible near the water’s edge. Photograph read: The image has strong contrast between bright snow and dark tree trunks. Shadows cast by trees are sharp and elongated, indicating direct sunlight. The rendering is clear, with visible textures in snow and bark, and the water surface shows ripples and ice patterns. Photo type: Natural landscape
   - _Replying to: Trees and their reflections, and the water quietly doubles …_
-- **broup11**: Yes, it’s a less well known park in Louisville KY. There’s a pond that floods with heavy rain, but can totally dry up in the summer. ([link](https://www.threads.com/@broup11/post/DgyM23rmcrZ))
+- **broup11**: Yes, it’s a less well known area of Tom Sawyer State Park in Louisville KY. There’s a pond that floods with heavy rain, but can totally dry up in the summer. I like to go there after a big rain. ([link](https://www.threads.com/@broup11/post/DgyM23rmcrZ))
   - _Replying to: Trees and their reflections, and the water quietly doubles …_
+- **broup11**: Spring ([link](https://www.threads.com/@broup11/post/DgyOt5WGUIF))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Yes, it’s a less well known area of Tom Sawyer State Park i…_
 - **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
   - Photo: Description: A two-story white house with dark trim and two chimneys stands in a field of tall grass, silhouetted against a sunset sky with orange and pale blue gradients. Photograph read: The house is centered in the frame, with the horizon line low. Warm ambient light from the sunset illuminates the sky and casts a golden hue on the foreground grass. Windows on the house are lit from within, creating visible glows. The house and surrounding vegetation are in silhouette against the bright sky. Photo type: Landscape
   - _Replying to: (photo reply, no text)_
@@ -73,6 +85,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
 - **island1bob**:  ([link](https://www.threads.com/@island1bob/post/DgxlZvElOFb))
   - Photo: Description: Two children stand on a wet beach with ocean waves receding behind them; distant sea stacks are visible under a cloudy sky. Photograph read: The image has a warm, slightly desaturated color cast with visible grain. Reflections of the children are visible on the wet sand. The sea stacks are silhouetted against the sky. The foreground is relatively in focus, while the midground and background show some softness. Photo type: Natural
+- **randal_mcintyre**: This is a good reminder there’s only a stairway to heaven, but a highway to hell. ([link](https://www.threads.com/@randal_mcintyre/post/DgyOhHdkbn7))
+  - _Replying to: (photo reply, no text)_
 - **pat.sipatsi**:  ([link](https://www.threads.com/@pat.sipatsi/post/Dgxq0cXGE73))
   - Photo: Description: The photograph captures a dramatic sky at dusk or dawn, with layered clouds illuminated in warm tones against a cooler blue background, framed by silhouettes of trees and urban structures at the bottom. Photograph read: The sky dominates the frame, with cloud formations exhibiting strong contrast between lit edges and darker interiors. Lighting is directional, casting highlights on cloud masses. Rendering shows natural color transitions and visible texture in the clouds, with minimal visible digital artifacts or compression. Photo type: Aesthetic landscape
   - _Replying to: Of course 👌_
