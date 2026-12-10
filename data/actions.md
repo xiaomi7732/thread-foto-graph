@@ -6,37 +6,16 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (53)
+## Needs Reply (46)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
-- **tamara.p.smith**:  ([link](https://www.threads.com/@tamara.p.smith/post/DgwALP9CIN9))
-  - Photo: Description: A close-up shows a dew-covered poppy seed pod atop a slender stem, with a blurred background of green foliage and distant flowers. Photograph read: The image has a shallow depth of field, with the seed pod in focus and the background softly blurred. Lighting is even and diffused, likely from an overcast sky. The rendering preserves surface texture and water droplets on the pod. Photo type: Macro
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
   - _Replying to: (photo reply, no text)_
-- **scorchthelost**: The crop. But its because the dew is what caught my eye. I like refraction and reflection. Have a few more. ([link](https://www.threads.com/@scorchthelost/post/DgwAqNZG8DF))
-  - Photo: Description: A close-up shows a red, textured surface with a white letter “L” and a water droplet hanging from its edge. The background is out of focus with warm, indistinct tones. Photograph read: The image is a macro shot with shallow depth of field, focusing on the red surface and droplet. Lighting is even, illuminating the texture and droplet’s reflection. The droplet’s surface is clear and reflective, capturing a distorted view of the background. Photo type: Macro
-  - Photo: Description: The image shows a shallow depth-of-field view of fallen leaves and dry grass, with a central, blurred reflection of bare tree branches in water. Photograph read: The composition is dominated by foreground foliage, with a central area of water reflecting tree branches against a pale sky. Lighting appears diffuse, with muted tones and soft contrast. Rendering is characterized by significant blur across the entire frame, obscuring fine detail. Photo type: Abstract
-    - Watch-outs: Whole image is blurred, obscuring all fine detail and subject definition. Reflections and foreground elements are indistinct due to lack of sharp focus.
-  - Photo: Description: The image shows a blurred reflection of foliage and sky on a surface, with indistinct shapes and warm tones against a cool background. The subject is ambiguous due to motion blur and lack of focus. Photograph read: The composition is diagonal, with streaks of motion blur suggesting movement or a long exposure. Lighting appears diffuse, with a cool blue sky reflected against warmer, out-of-focus foreground elements. Rendering is soft and abstract, with no discernible sharp edges or textures. Photo type: Abstract
-    - Watch-outs: Whole image is blurred, obscuring all fine detail and subject clarity. Reflections and background elements are indistinct, making identification of the scene impossible.
-  - _Replying to: The close crop makes the dew the whole story, and the wide …_
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
   - Photo: Description: A small white flower with a yellow center is centered in the frame, surrounded by green grass blades and some dry stems. The background is softly blurred, indicating a shallow depth of field. Photograph read: The image has a shallow depth of field, with the flower in focus and the surrounding grass blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering is natural, with no visible digital artifacts or color distortion. Photo type: Nature macro
   - _Replying to: Alright. Bet._
-- **mullett.chris**: I was looking for a good foreground for the sunset, and came upon this giant puddle covering the whole street. ([link](https://www.threads.com/@mullett.chris/post/DgwAXpIiDRf))
-  - _Replying to: The sky put on the whole show twice - once up there, once i…_
-- **___nila.savitri**: Just a few precious seconds—I felt so lucky to catch it right before gravity took over! ✨ ([link](https://www.threads.com/@___nila.savitri/post/DgwFCICk8PN))
-  - _Replying to: One stem, one drop hanging on at the end, and nothing else …_
-- **michelpbeaudry**: I picked the spot. There were many other water ‘hazards’ for us today. But this one offered the best rain rings. My dog is a practiced photo-bomber but I liked the effect he made on the shot (I took another without him but it didn’t do it for me). ([link](https://www.threads.com/@michelpbeaudry/post/DgwCEtrIKT9))
-  - _Replying to: I think letting the dog wander in was the right call - the …_
-- **posts.by.norman**: Maybe its strength and resilience. It's just one of the few from among the stretch that withstood the heavy downpour overnight. ([link](https://www.threads.com/@posts.by.norman/post/DgwEgwDE_HC))
-  - _Replying to: That blue against the green is almost too vivid, and every …_
-- **glendagh25**: It was the meeting point for our group to walk back to the Florence train station. I was standing under an overhang to stay out of the rain. ([link](https://www.threads.com/@glendagh25/post/DgwKx05p-bH))
-  - _Replying to: What made you stop at this corner of the square? The statue…_
-- **gingertom43**: The reflection...the way it caught the light...there is a sadness in the leaves. ([link](https://www.threads.com/@gingertom43/post/Dgv_y_cDdgj))
-  - _Replying to: The brick wall doing a better job reflected in the puddle t…_
-- **julie.cameranz**: It was reasonably large. I love going to that area after rain. It's very puddly. ([link](https://www.threads.com/@julie.cameranz/post/DgwLvtIFm2m))
-  - _Replying to: Couldn't resist is right - the whole shop flipped upside do…_
+- **shiawasemainichi5**: Thank you. No matter what religion you practice or where you go in the world, I like to find a "peaceful form." I think that's really a matter of human emotion. ([link](https://www.threads.com/@shiawasemainichi5/post/DgwbP84IydJ))
+  - _Replying to: A shrine basin holding the flowers twice over - a lovely th…_
 - **trotta.james**: Wonderful photo and City ([link](https://www.threads.com/@trotta.james/post/DgvZtP2ER7-))
   - _Replying to: The grey building stones made even more so after a rain whi…_
 - **smilingjeannie**: Thank you! Can hardly wait to get back. Just finished reading John of John which takes place in the Outer Hebrides. ([link](https://www.threads.com/@smilingjeannie/post/Dgvcp2_kqBU))
@@ -54,8 +33,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The drops on the glass are doing the framing here - and tha…_
 - **meservelee**: Moisture in the distance. ([link](https://www.threads.com/@meservelee/post/DgvCrf2mGOw))
   - _Replying to: (photo reply, no text)_
-- **artiekay2**: This is actually a purple kick ball with the reflection of our home. The pink glow is the sun shining through from the other side. ([link](https://www.threads.com/@artiekay2/post/DgwKwAegKhj))
-  - _Replying to: What is that pink glow on the other side of the glass? The …_
 - **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
   - Photo: Description: A black-and-white photograph shows a large, gnarled tree with sprawling branches and leaves in the foreground, set against a grassy, slightly sloped background with dense undergrowth. Photograph read: The image is rendered in monochrome, with high contrast between dark tree trunks and bright, sunlit areas in the background. The tree’s structure dominates the frame, with branches extending diagonally and vertically. The foreground grass shows fine texture, while the background is softer and less defined. Photo type: Nature
 - **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
@@ -80,11 +57,15 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @jeffrwells Yours closes the Pattern Tuesday favorites - a …_
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
+- **signhildthomas**:  ([link](https://www.threads.com/@signhildthomas/post/DgwZyVDjU0C))
+  - Photo: (photo pending description - will be described on a future run)
 - **philwelch1961**:  ([link](https://www.threads.com/@philwelch1961/post/Dgvf_xzgCqB))
   - Photo: Description: A black-and-white photograph shows a receding series of arched passageways with hanging lanterns, leading toward a distant building entrance with two figures visible. Photograph read: The image is composed as a linear perspective through repeating arches. Lighting is even and diffused, with no harsh shadows or highlights. Rendering is monochromatic, with clear architectural detail and moderate contrast. Photo type: Architectural
 - **jolenes_perspective**: @wicked_garden_media this is a good one to follow :) ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1eVhDJrY))
 - **jolenes_perspective**:  ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1KQsm-oF))
   - Photo: Description: An outdoor amphitheater at night, with curved wooden seating ascending toward a large illuminated red rock face, flanked by dark trees under a deep blue sky. Photograph read: The image is taken from a low angle, emphasizing the sweeping curves of the seating. Warm artificial lighting illuminates the rock face and steps, while the sky remains dark. The foreground seating is in focus, with background elements softly blurred. Lighting creates contrast between illuminated surfaces and deep shadows. Photo type: Architectural
+- **lbatti**: The walls, it’s overwhelming! ([link](https://www.threads.com/@lbatti/post/DgwYkLbFVX7))
+  - _Replying to: The dots even took over the sculpture in the middle - total…_
 - **philiptuminelli**: No idea. Pole is near ball field complex in town, and I never saw anything stapled to it that I can remember in over 20 years that I was involved in the facility. Just happened to notice the staples on a walk and thought it looked pretty cool and out of place. ([link](https://www.threads.com/@philiptuminelli/post/Dgu_CiwkbQX))
   - _Replying to: Hundreds of staples, and not a single bill left standing - …_
 - **special_ed04**: I cooked it and ate it. It was very good. ([link](https://www.threads.com/@special_ed04/post/Dgu0T_dmxoh))
@@ -139,12 +120,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - debbiedunlap79: Thank you so much 🤗 ([link](https://www.threads.com/@debbiedunlap79/post/DgwBVM4lQEa))
-- jcurtissvoss: Just luck! ([link](https://www.threads.com/@jcurtissvoss/post/DgwPQZmmvn7))
 - atabor66: Thank you! 😊 ([link](https://www.threads.com/@atabor66/post/DgwLVlDkc8x))
 - mindybphotos: Clear :) ([link](https://www.threads.com/@mindybphotos/post/DgvJO6CmIra))
 - marcia.wills: Rain🙏 ([link](https://www.threads.com/@marcia.wills/post/Dgvpobyk24w))
 - manzoarnie: The leaf ([link](https://www.threads.com/@manzoarnie/post/DgvGo95kV52))
 - floresgeo_t: Exactly!!! 👍🏼 😊 ([link](https://www.threads.com/@floresgeo_t/post/DgvGt2qH85w))
+- creative_spark_by_victoria: Thank You! ([link](https://www.threads.com/@creative_spark_by_victoria/post/DgwYiUjGxzl))
 - ttonthehill: Beautiful ([link](https://www.threads.com/@ttonthehill/post/DgvMkx2lCAE))
 - 2killamockingbird: Thank you so much... ([link](https://www.threads.com/@2killamockingbird/post/DgvuB3pAHLM))
 

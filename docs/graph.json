@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18190455463419962",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -13,7 +13,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 301,
+      "reply_count": 314,
       "replies": [
         {
           "username": "tamara.p.smith",
@@ -22,10 +22,20 @@
           "photos": [
             "Description: A close-up shows a dew-covered poppy seed pod atop a slender stem, with a blurred background of green foliage and distant flowers. Photograph read: The image has a shallow depth of field, with the seed pod in focus and the background softly blurred. Lighting is even and diffused, likely from an overcast sky. The rendering preserves surface texture and water droplets on the pod. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Every drop sitting right on the pod like it was placed there. What caught your eye first, the meniscus on top or the beads all over?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgwbGI2lM7g",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "tamara.p.smith",
               "text": "A poppy pod meniscus, after the rain",
@@ -98,10 +108,21 @@
                     "Whole image is blurred, obscuring all fine detail and subject definition. Reflections and foreground elements are indistinct due to lack of sharp focus.",
                     "Whole image is blurred, obscuring all fine detail and subject clarity. Reflections and background elements are indistinct, making identification of the scene impossible."
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "I think the crop was the right call - the dew gets the whole frame to itself.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwbG8UG0mS",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             },
@@ -144,10 +165,21 @@
                   "text": "I was looking for a good foreground for the sunset, and came upon this giant puddle covering the whole street.",
                   "permalink": "https://www.threads.com/@mullett.chris/post/DgwAXpIiDRf",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A whole street turned into a mirror for one sunset - a fine find.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwbH2ym9Hb",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -178,10 +210,21 @@
                   "text": "Just a few precious seconds\u2014I felt so lucky to catch it right before gravity took over! \u2728",
                   "permalink": "https://www.threads.com/@___nila.savitri/post/DgwFCICk8PN",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Seconds to spare, and the drop held for you - a lovely catch.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwbItgG-YX",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -212,10 +255,21 @@
                   "text": "I picked the spot. There were many other water \u2018hazards\u2019 for us today. But this one offered the best rain rings. My dog is a practiced photo-bomber but I liked the effect he made on the shot (I took another without him but it didn\u2019t do it for me).",
                   "permalink": "https://www.threads.com/@michelpbeaudry/post/DgwCEtrIKT9",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "The dog earned his place in the frame - the rings did the rest.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwbJvGG_-V",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -246,10 +300,21 @@
                   "text": "Maybe its strength and resilience. It's just one of the few from among the stretch that withstood the heavy downpour overnight.",
                   "permalink": "https://www.threads.com/@posts.by.norman/post/DgwEgwDE_HC",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "One that stood through the whole downpour - a fine survivor to find.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwbKnjm8Sk",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -280,10 +345,21 @@
                   "text": "It was the meeting point for our group to walk back to the Florence train station. I was standing under an overhang to stay out of the rain.",
                   "permalink": "https://www.threads.com/@glendagh25/post/DgwKx05p-bH",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A fine corner to wait the rain out in - worth the stop.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwbLlMFGMA",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -421,7 +497,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "shiawasemainichi5",
+                          "text": "Thank you. No matter what religion you practice or where you go in the world, I like to find a \"peaceful form.\" I think that's really a matter of human emotion.",
+                          "permalink": "https://www.threads.com/@shiawasemainichi5/post/DgwbP84IydJ",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -869,10 +956,21 @@
                   "text": "The reflection...the way it caught the light...there is a sadness in the leaves.",
                   "permalink": "https://www.threads.com/@gingertom43/post/Dgv_y_cDdgj",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Sadness and shine in the same reflection - a lovely, quiet frame.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwbNJZkWGa",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -994,10 +1092,21 @@
                   "text": "It was reasonably large. I love going to that area after rain. It's very puddly.",
                   "permalink": "https://www.threads.com/@julie.cameranz/post/DgwLvtIFm2m",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Very puddly indeed - a fine patch to keep coming back to.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwbOdoFqgV",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1593,10 +1702,21 @@
                   "text": "Just luck!",
                   "permalink": "https://www.threads.com/@jcurtissvoss/post/DgwPQZmmvn7",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "like",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Luck, then - a fine loop to catch by chance.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwbQ0QjjtN",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -2194,10 +2314,21 @@
                   "text": "This is actually a purple kick ball with the reflection of our home. The pink glow is the sun shining through from the other side.",
                   "permalink": "https://www.threads.com/@artiekay2/post/DgwKwAegKhj",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A kick ball turned planetarium - the sun did the rest.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwbPiQnJId",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -3165,7 +3296,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "creative_spark_by_victoria",
+                          "text": "Thank You!",
+                          "permalink": "https://www.threads.com/@creative_spark_by_victoria/post/DgwYiUjGxzl",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "like",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -3494,7 +3636,7 @@
     },
     {
       "id": "18110458286640849",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
@@ -3626,7 +3768,7 @@
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -3634,8 +3776,20 @@
       "photos": [
         "Description: A multi-colored chime instrument with cylindrical tubes of orange, red, yellow, blue, and teal is mounted on a central pole, set against a blurred outdoor background featuring grass, trees, and concrete steps. Photograph read: The image has a shallow depth of field, with the chime instrument in focus and the background significantly blurred. Lighting is diffuse and even, suggesting an overcast day. The rendering is clear on the instrument\u2019s surfaces, but background elements are indistinct. Photo type: Outdoor object photography"
       ],
-      "reply_count": 370,
+      "reply_count": 372,
       "replies": [
+        {
+          "username": "signhildthomas",
+          "text": "",
+          "permalink": "https://www.threads.com/@signhildthomas/post/DgwZyVDjU0C",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "philwelch1961",
           "text": "",
@@ -3689,7 +3843,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "lbatti",
+                  "text": "The walls, it\u2019s overwhelming!",
+                  "permalink": "https://www.threads.com/@lbatti/post/DgwYkLbFVX7",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
