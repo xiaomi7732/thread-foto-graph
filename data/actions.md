@@ -6,9 +6,21 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (81)
+## Needs Reply (87)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **phiggins210963**: Shadow of clouds on the sea in the State of Victoria 🦘 ([link](https://www.threads.com/@phiggins210963/post/DgxlfuADRqo))
+  - Photo: (photo pending description - will be described on a future run)
+- **island1bob**:  ([link](https://www.threads.com/@island1bob/post/DgxlZvElOFb))
+  - Photo: (photo pending description - will be described on a future run)
+- **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DgxlM_RG9A3))
+  - Photo: (photo pending description - will be described on a future run)
+- **kelli_resende**:  ([link](https://www.threads.com/@kelli_resende/post/DgxlIA8CCIP))
+  - Photo: (photo pending description - will be described on a future run)
+- **tamara.p.smith**: Doorway in Prague ([link](https://www.threads.com/@tamara.p.smith/post/Dgxk-T5G-vc))
+  - Photo: (photo pending description - will be described on a future run)
+- **cornelisse74**:  ([link](https://www.threads.com/@cornelisse74/post/Dgxk9f-FStI))
+  - Photo: (photo pending description - will be described on a future run)
 - **yvonnepevie**:  ([link](https://www.threads.com/@yvonnepevie/post/Dgxk0-akReN))
   - Photo: Description: A pair of snowshoes rests upright in deep snow, casting long, geometric shadows. The background consists of a vast, flat snowy expanse under a partly cloudy sky, with a distant tree line on the horizon. Photograph read: The snowshoes are in sharp focus, with visible mesh and frame details. The shadows are crisp and elongated, indicating strong, low-angle sunlight. The sky shows distinct cloud formations, and the snow surface has a textured, granular appearance. The image has high contrast between the dark snowshoes and bright snow. Photo type: Landscape
 - **pat.sipatsi**: Chasing the golden hour... ([link](https://www.threads.com/@pat.sipatsi/post/DgxkxVFGDpz))
