@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgxmX4yCNfA))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A snow-covered path winds uphill through a winter forest of bare trees, with the sun visible behind branches on the left. A lone figure walks away from the camera, and distant buildings are visible on the hilltop. Photograph read: The sun is positioned behind tree branches, creating a bright glare and long, distinct shadows across the snow. The image has a clear depth of field, with foreground snow and midground trees in focus. The sky is a uniform blue with no visible clouds or atmospheric distortion. Photo type: Natural landscape
 - **kes_ward**:  ([link](https://www.threads.com/@kes_ward/post/Dgxl3omjU5z))
   - Photo: Description: A silhouetted figure stands centrally beneath a pier, framed by repeating vertical supports. The scene is illuminated by cool blue light from behind, casting reflections on a wet surface. Photograph read: The composition is symmetrical, with repeating pillars creating a grid-like pattern. Lighting is high-contrast, with the subject in silhouette against a bright, blue-hued background. Reflections are visible on the wet floor. No visible lens distortion or chromatic aberration. Photo type: Silhouette
 - **scassetta51**: The shadow chairs ([link](https://www.threads.com/@scassetta51/post/Dgxl2YnEX4-))
