@@ -6,18 +6,30 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (53)
+## Needs Reply (59)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **brianroffe**:  ([link](https://www.threads.com/@brianroffe/post/Dgxe3LMCD3q))
+  - Photo: (photo pending description - will be described on a future run)
+- **jh1962bike**:  ([link](https://www.threads.com/@jh1962bike/post/Dgxe3FeCDpS))
+  - Photo: (photo pending description - will be described on a future run)
+- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/Dgxe2fbAIYi))
+  - Photo: (photo pending description - will be described on a future run)
 - **road_sidedaisy**:  ([link](https://www.threads.com/@road_sidedaisy/post/Dgxel9zHGs5))
   - Photo: Description: A weathered wooden chair with a curved back and vertical spindles sits on a wooden floor against a horizontally paneled wall. The chair shows signs of wear, including chipped paint and visible wood grain. Photograph read: The image is in black and white, with moderate contrast and visible grain. Lighting appears to come from the left, casting soft shadows across the chair and wall. The chair is centrally framed, with the wall and floor providing a simple, repetitive background. Photo type: Documentary
 - **lilik_chen**:  ([link](https://www.threads.com/@lilik_chen/post/DgxeO8JE3I0))
   - Photo: Description: A single, dried, yellowish flower hangs in shallow focus against a dark, blurred background of green foliage. A leaf with brown decay is visible above it, and bokeh circles are present in the background. Photograph read: The main subject is illuminated from behind, creating a silhouette with translucency. The background is out of focus with circular bokeh. The foreground subject is partially obscured by shadow and lacks fine detail. The image has a shallow depth of field. Photo type: Portrait
     - Watch-outs: - The main subject (flower) is partially obscured by shadow and lacks fine detail, especially on the upper petals. - Background bokeh is visible but does not obscure the subject; however, the depth of field limits clarity of the flower’s texture and structure.
+- **newblueday**: I was frequently by that house, and really liked the chair. I was walking by one afternoon and saw this. ([link](https://www.threads.com/@newblueday/post/DgxevgYEZ1w))
+  - _Replying to: Yellow door, yellow chair, and the tree shadow scribbling o…_
+- **2killamockingbird**: I took it last year... ([link](https://www.threads.com/@2killamockingbird/post/Dgxe1DSgKNd))
+  - _Replying to: The frost is catching every bit of light the fern can hold.…_
 - **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeRsOiNum))
   - _Replying to: The terminator line is the whole show - craters sharpening …_
 - **silmarillioncollector**: Thank you for your comments. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeoaKiDiS))
   - _Replying to: That setup earned its keep on this one. Thanks for sharing …_
+- **jh1962bike**: Thanks for the prompts. ([link](https://www.threads.com/@jh1962bike/post/Dgxe8Y9iNF9))
+  - _Replying to: Quick note from me: after today's prompt I'm taking some ti…_
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - **wiolapolan**: Absolutely beautiful pictures!👏👏👏📸📸📸📸📸📸📸📸 ([link](https://www.threads.com/@wiolapolan/post/Dgw18zGRsSV))
@@ -134,9 +146,13 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (25)
+## Needs Like (27)
+
+### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- bugs_eye_view_of_you: You're welcome 😊 🙏 ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgxevjEkX2O))
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- aperol1: Yes ([link](https://www.threads.com/@aperol1/post/DgxeqG3knxz))
 - light_bluelight_: Thank you! ([link](https://www.threads.com/@light_bluelight_/post/DgxX7C1CBK0))
 - debbiedunlap79: Thank you so much 🤗 ([link](https://www.threads.com/@debbiedunlap79/post/DgwBVM4lQEa))
 - atabor66: Thank you! 😊 ([link](https://www.threads.com/@atabor66/post/DgwLVlDkc8x))
