@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (76)
+## Needs Reply (77)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **c_m_cee**:  ([link](https://www.threads.com/@c_m_cee/post/DgxvCQJkSTQ))
+  - Photo: (photo pending description - will be described on a future run)
 - **mleew2052**:  ([link](https://www.threads.com/@mleew2052/post/Dgxue_vjaR4))
   - Photo: Description: The photograph shows a sunlit forest scene with trees displaying autumnal yellow and green foliage, viewed from a low angle looking upward. A bright sunburst is visible through the branches on the right. Photograph read: The composition is vertical, with tree trunks framing the center and right. Light is strong and directional, creating lens flare and bright highlights on leaves and bark. Rendering is detailed in the illuminated areas, with visible leaf textures and tree bark patterns. Photo type: Natural landscape
 - **storycatcher52**: Self portrait 😊 ([link](https://www.threads.com/@storycatcher52/post/Dgxt25rFCK2))
