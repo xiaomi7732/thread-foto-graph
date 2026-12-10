@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (125)
+## Needs Reply (126)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **syahri_ramadhan215**:  ([link](https://www.threads.com/@syahri_ramadhan215/post/DgyI1vQEyFo))
+  - Photo: (photo pending description - will be described on a future run)
+- **wakefieldalice**:  ([link](https://www.threads.com/@wakefieldalice/post/DgyIjHzk9lq))
+  - Photo: (photo pending description - will be described on a future run)
 - **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/DgyEPT9GLW9))
   - Photo: Description: A large, leafless tree with moss-covered branches stands in a sunlit grassy field, casting long, distinct shadows. Behind it, a dense forest of evergreens and deciduous trees forms a dark backdrop under a partly cloudy sky. Photograph read: The image is taken from a low angle, emphasizing the tree’s silhouette and shadow patterns. Bright sunlight illuminates the grass and tree trunk, while the background remains darker. The tree’s branches are detailed, and the grass shows texture and color variation. No visible motion blur or focus issues are present. Photo type: Natural landscape
 - **onehat62**:  ([link](https://www.threads.com/@onehat62/post/DgyDh9BCGlE))
@@ -85,10 +89,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a sunlit forest scene with trees displaying autumnal yellow and green foliage, viewed from a low angle looking upward. A bright sunburst is visible through the branches on the right. Photograph read: The composition is vertical, with tree trunks framing the center and right. Light is strong and directional, creating lens flare and bright highlights on leaves and bark. Rendering is detailed in the illuminated areas, with visible leaf textures and tree bark patterns. Photo type: Natural landscape
 - **storycatcher52**: Self portrait 😊 ([link](https://www.threads.com/@storycatcher52/post/Dgxt25rFCK2))
   - Photo: Description: A forest floor covered in dense green foliage and small white flowers, with a prominent tree trunk in the center casting a shadow. Other trees and shrubs fill the background. Photograph read: The image is taken from a low angle, with sunlight illuminating the right side of the central tree trunk and casting a distinct shadow on its left. The foreground foliage is in focus, while background elements are softer. The lighting creates contrast between bright sunlit areas and shaded regions. Photo type: Natural
-- **clairewnutt**: Oaxaca ([link](https://www.threads.com/@clairewnutt/post/DgxtyNzCNSt))
-  - Photo: Description: The photograph shows a stone wall with varied masonry and a patterned brick and grass ground, intersected by strong diagonal shadows cast by an unseen object. Photograph read: The image features high-contrast lighting with sharp, geometric shadows across a textured stone surface and patterned ground. The shadows are cast at an angle, creating a grid-like pattern on the wall and ground. The rendering is clear, with visible surface texture and defined edges. Photo type: Architectural
-- **jeffkurvink**:  ([link](https://www.threads.com/@jeffkurvink/post/DgxtSbCj2yO))
-  - Photo: Description: The photograph shows silhouettes of a streetlamp and a person on a textured wall, with a bright, diffuse light source casting a rectangular highlight across the surface. Photograph read: The image is monochrome, with high contrast between the dark silhouettes and the bright, textured wall. The composition is static, with the silhouettes positioned vertically and horizontally. The wall’s surface shows visible grain or texture, and the lighting creates a strong chiaroscuro effect. Photo type: Abstraction
 - **pamelahudson1012**: Lucky catch. Only happens with the winter ☀️ ([link](https://www.threads.com/@pamelahudson1012/post/DgxyCWrhBVW))
   - _Replying to: (photo reply, no text)_
 - **aryn.fritz**: 5 maybe ten minutes tops I was on a harbor cruise with 150 other photographers ([link](https://www.threads.com/@aryn.fritz/post/Dgxyic9ILjR))
@@ -133,6 +133,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
 - **island1bob**:  ([link](https://www.threads.com/@island1bob/post/DgxlZvElOFb))
   - Photo: Description: Two children stand on a wet beach with ocean waves receding behind them; distant sea stacks are visible under a cloudy sky. Photograph read: The image has a warm, slightly desaturated color cast with visible grain. Reflections of the children are visible on the wet sand. The sea stacks are silhouetted against the sky. The foreground is relatively in focus, while the midground and background show some softness. Photo type: Natural
+- **newtoem**: Yes, i loved it! ([link](https://www.threads.com/@newtoem/post/DgyImzHG3Hc))
+  - _Replying to: The glass casts a better pattern than most coasters could d…_
 - **pat.sipatsi**:  ([link](https://www.threads.com/@pat.sipatsi/post/Dgxq0cXGE73))
   - Photo: Description: The photograph captures a dramatic sky at dusk or dawn, with layered clouds illuminated in warm tones against a cooler blue background, framed by silhouettes of trees and urban structures at the bottom. Photograph read: The sky dominates the frame, with cloud formations exhibiting strong contrast between lit edges and darker interiors. Lighting is directional, casting highlights on cloud masses. Rendering shows natural color transitions and visible texture in the clouds, with minimal visible digital artifacts or compression. Photo type: Aesthetic landscape
   - _Replying to: Of course 👌_
