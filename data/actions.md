@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (103)
+## Needs Reply (76)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **loramere**:  ([link](https://www.threads.com/@loramere/post/DgyJVmCkybQ))
@@ -15,23 +15,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A high-contrast black-and-white photograph shows the shadow of a person walking across a paved surface, with a “PEDESTRIANS” sign and a directional button panel visible. The ground features textured tiles and a metal grate. Photograph read: The image is composed diagonally, with strong directional lighting casting sharp shadows. The rendering is high-contrast, emphasizing textures and geometric forms. The shadow is elongated and detailed, while the foreground button panel is in focus. Photo type: Architectural
 - **wakefieldalice**:  ([link](https://www.threads.com/@wakefieldalice/post/DgyIjHzk9lq))
   - Photo: Description: The photograph shows the sunlit, weathered stone walls of an ancient, multi-roomed structure with rectangular openings and crenellated tops, set against a clear blue sky. Photograph read: The image is taken from a low angle, emphasizing the verticality of the walls. Strong sunlight casts deep shadows, creating high contrast between illuminated surfaces and shaded recesses. The texture of the stone is visible, with irregular masonry and small openings. The sky is a uniform, unobstructed blue. Photo type: Architectural
-- **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/DgyEPT9GLW9))
-  - Photo: Description: A large, leafless tree with moss-covered branches stands in a sunlit grassy field, casting long, distinct shadows. Behind it, a dense forest of evergreens and deciduous trees forms a dark backdrop under a partly cloudy sky. Photograph read: The image is taken from a low angle, emphasizing the tree’s silhouette and shadow patterns. Bright sunlight illuminates the grass and tree trunk, while the background remains darker. The tree’s branches are detailed, and the grass shows texture and color variation. No visible motion blur or focus issues are present. Photo type: Natural landscape
-- **onehat62**:  ([link](https://www.threads.com/@onehat62/post/DgyDh9BCGlE))
-  - Photo: Description: The photograph captures a sunset over a calm body of water, with silhouettes of chairs, bean bags, and a rocky outcrop in the foreground. Distant hills are visible on the horizon under a hazy, golden sky. Photograph read: The sun’s reflection creates a bright, elongated path across the water’s surface. Foreground elements are rendered as dark silhouettes against the bright background. The image has a warm, monochromatic color cast with high contrast between the illuminated water and dark foreground objects. Photo type: Landscape
-- **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DgyCEwfk_T9))
-  - Photo: Description: A black-and-white image shows a cyclist approaching the end of a dark, brick-lined tunnel, with bright sunlight and trees visible beyond the exit. Photograph read: The image features high contrast between deep shadows inside the tunnel and bright, sunlit areas outside. The composition leads the eye toward the cyclist and the open path. A window on the right wall is visible, and the tunnel’s ceiling and walls show texture. Photo type: High-contrast urban landscape
-- **bedford__lisa**:  ([link](https://www.threads.com/@bedford__lisa/post/DgyA7ejk92U))
-  - Photo: Description: A house with illuminated windows is nestled among trees on a hillside, with a bright sun disc partially obscuring the view. The foreground is dark and indistinct, with a power line pole visible on the right. Photograph read: The image features a low-contrast, sunlit scene with a strong backlight from the sun, creating a glare that partially obscures the house. Trees and foreground elements are dark and lack detail. A power line pole and wires occupy the right edge. Photo type: Landscape
-    - Watch-outs: - The sun disc is bright and partially obscures the house, reducing visibility of its features. - Foreground and midground are dark and indistinct, limiting detail and readability of the terrain and vegetation.
-- **julie.cameranz**: Light and shadow ([link](https://www.threads.com/@julie.cameranz/post/Dgx_zwQEg1K))
-  - Photo: Description: The photograph shows a close-up of a concrete staircase and metal railing, with strong diagonal shadows cast across the surfaces. Some text is visible on the staircase, partially obscured by shadows. Photograph read: The image features high-contrast lighting with sharp, angular shadows from vertical bars. The surfaces are textured, and the composition is dominated by geometric lines and planes. Rendering is crisp in the illuminated areas, with deep shadows defining form. Photo type: Abstract
-- **thedaveatkins**:  ([link](https://www.threads.com/@thedaveatkins/post/Dgx_FFWGLgq))
-  - Photo: Description: The photograph shows the upper portion of a dark leather armchair in the foreground, with a textured wall behind it. The wall is marked by soft, irregular light patterns, likely from a window or screen, casting diffuse highlights and shadows. Photograph read: The composition is a close-up, focusing on the armchair’s backrest and armrest. Lighting is directional, creating contrast between illuminated and shadowed areas. The rendering is smooth, with no visible grain or digital artifacts, but lacks sharpness in the background patterns. Photo type: Still Life
-- **r0ssabraham**:  ([link](https://www.threads.com/@r0ssabraham/post/Dgx-dwgkfTi))
-  - Photo: Description: A black-and-white photograph shows an abandoned, arched stone room with peeling walls, a single illuminated window, and a discarded wooden shelf on the floor. Photograph read: The image is lit by a single overhead light source, casting strong shadows and creating high contrast. The walls are textured with peeling plaster and exposed stone. A wall-mounted spotlight is visible on the left. The composition is centered on the window and the shelf below it. Photo type: Architectural
-- **bumpy120**:  ([link](https://www.threads.com/@bumpy120/post/Dgx9Wu5Fc0N))
-  - Photo: Description: A bronze statue of a nude figure with arms raised, holding abstract, blade-like structures, stands on a circular base atop a patterned cobblestone plaza. In the background, a waterfront promenade with railings, umbrellas, and a distant hotel sign is visible under a bright, overcast sky. Photograph read: The image is taken from a low angle, capturing the statue as the central subject. Lighting is diffuse, casting soft shadows. The cobblestone pattern is clearly visible, and the statue’s form is recognizable despite its metallic surface. Background elements are in focus but appear slightly less detailed due to distance. Photo type: Documentary
+- **jenwgrieve**: Honestly, I'm rarely up that early, so I have no idea. I just happened to catch this and loved the light. ([link](https://www.threads.com/@jenwgrieve/post/DgyJoCBpXZA))
+  - _Replying to: Blind stripes on red blankets - the sun redecorated for you…_
 - **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
   - Photo: Description: A two-story white house with dark trim and two chimneys stands in a field of tall grass, silhouetted against a sunset sky with orange and pale blue gradients. Photograph read: The house is centered in the frame, with the horizon line low. Warm ambient light from the sunset illuminates the sky and casts a golden hue on the foreground grass. Windows on the house are lit from within, creating visible glows. The house and surrounding vegetation are in silhouette against the bright sky. Photo type: Landscape
   - _Replying to: (photo reply, no text)_
@@ -39,41 +24,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two cats, two sun patches, zero negotiation needed. Do they…_
 - **pamelahudson1012**: Lucky catch. Only happens with the winter ☀️ ([link](https://www.threads.com/@pamelahudson1012/post/DgxyCWrhBVW))
   - _Replying to: (photo reply, no text)_
-- **aryn.fritz**: 5 maybe ten minutes tops I was on a harbor cruise with 150 other photographers ([link](https://www.threads.com/@aryn.fritz/post/Dgxyic9ILjR))
-  - _Replying to: Those pink rays fanning out behind the lighthouse look pain…_
-- **george.s.photo**: Yes, I waited for a while. I'm glad I was able to capture this before the light went away. ([link](https://www.threads.com/@george.s.photo/post/DgxuBwAGMZB))
-  - _Replying to: One bright strip of pavement and the whole city goes dark a…_
-- **prefers_rain**: A very old, very abandoned house in New England. ([link](https://www.threads.com/@prefers_rain/post/Dgx8FdNFRMn))
-  - _Replying to: No wonder it is a favorite, that railing shadow is doing ca…_
-- **t.d.wake**: The staircase! At least when it came to capturing the shadows. ([link](https://www.threads.com/@t.d.wake/post/Dgxyn13mJnD))
-  - _Replying to: Three very different shadows in one set - I think the fire …_
-- **abertsyview**: Thankfully not icy, more a case of keeping your feet dry! ([link](https://www.threads.com/@abertsyview/post/DgxwO_3ADN3))
-  - _Replying to: The cave mouth frames everyone like a stage set. How icy wa…_
-- **lluvia3487**: Yes, there was a gentle sea breeze, but the shadows stayed still long enough for me to capture them. Thank you for noticing the details! ([link](https://www.threads.com/@lluvia3487/post/DgxuJrbGNhh))
-  - _Replying to: Leaf shadows scribbled right across the growth rings. Did t…_
-- **abertsyview**: Sadly not, its in a National Trust property I visited ([link](https://www.threads.com/@abertsyview/post/DgxwTe-AKcP))
-  - _Replying to: That red frame turns the garden into a picture already hung…_
-- **michelpbeaudry**: That’s the way I set it up for Christmas. Gotta be cosy for the Holidays ;) ([link](https://www.threads.com/@michelpbeaudry/post/Dgxzb3MGEzl))
-  - _Replying to: Tree lights against the pale window light, the room is runn…_
-- **verdantrn**: No! People were swimming, there were too many people for this old gal to skinny dip but it was quite warm out in October after a 4 km hike to get there. I wanted to swim ([link](https://www.threads.com/@verdantrn/post/DgxtxkZmLNW))
-  - _Replying to: Half the pool sits in deep shade while the falls catch the …_
-- **powder_love_eat**: The bollard shadows caught my eye first. ([link](https://www.threads.com/@powder_love_eat/post/DgxugQWmikp))
-  - Photo: Description: A high-contrast black-and-white image shows a paved sidewalk with a large, dark shadow cast diagonally across it, accompanied by smaller, teardrop-shaped shadows. A circular manhole cover is prominent in the foreground, and white pedestrian crossing lines are visible at the top edge. Photograph read: The image is rendered in monochrome with strong contrast between light and dark areas. The shadow is sharply defined, casting distinct shapes on the tiled surface. The texture of the pavement is visible, and the manhole cover appears as a solid black disc. Lighting is directional, creating deep shadows and bright highlights. Photo type: Abstract
-  - _Replying to: The bollard shadows look like exclamation marks scattered o…_
 - **suzysilver_**: As I saw it and I loved how the sun cut the view in half and changed the perspective completely ([link](https://www.threads.com/@suzysilver_/post/DgxvrdoCAdq))
   - _Replying to: (photo reply, no text)_
-- **tuenmongluk**: Musée d'Orsay, Paris ([link](https://www.threads.com/@tuenmongluk/post/DgxtwSyDePt))
-  - _Replying to: Everyone turned into silhouettes by that clock - the buildi…_
 - **flannelsandphotos**: I adore this! ([link](https://www.threads.com/@flannelsandphotos/post/Dgx9nlbEQv-))
   - _Replying to: (photo reply, no text)_
 - **nicolasmacpherson**: What drew me to them is that the entire bank of the creek was covered in them but these stuck out because they were absolutely covered in webs, and the shimmer from them was visible as they swayed in the breeze. ([link](https://www.threads.com/@nicolasmacpherson/post/Dgxt6T_lqCa))
   - _Replying to: (photo reply, no text)_
-- **smilingjeannie**: Oh! How I wish this were my view! It was actually taken in Mary, Queen of Scots’ bedroom at Falkland, a royal hunting lodge in Scotland. Quite the view… ([link](https://www.threads.com/@smilingjeannie/post/DgxuCAEEXg5))
-  - _Replying to: A room with a view, and the window grid drawing its own pic…_
-- **mannydr**: Er…just once. ([link](https://www.threads.com/@mannydr/post/Dgxy8LwE8sb))
-  - _Replying to: The curve keeps pulling my eye up to that bright ring. How …_
-- **demidova_nadezda**: Chance, a quick shot, cold. ([link](https://www.threads.com/@demidova_nadezda/post/DgxtzLriOve))
-  - _Replying to: Those tree shadows stripe the whole snowy path. Was the fig…_
 - **phiggins210963**: Yes, great film 🎞. I spent 6 months in Australia in 1995. Kodachromes 25, 64 and 200. This is Uluru 🪃 ([link](https://www.threads.com/@phiggins210963/post/DgxuEscjZ_u))
   - Photo: Description: A large, reddish-orange rock formation dominates the mid-ground against a pale sky, with dark foreground vegetation silhouetted against the illuminated rock. Photograph read: The rock is lit from the side, casting deep shadows on its left flank and foreground. The sky transitions from pale blue to yellow near the horizon. The foreground is dark and indistinct, with no visible texture or detail. The rock’s surface shows faint vertical striations. Photo type: Landscape
   - _Replying to: Kodachrome 25, 31 years on, and it still glows. Thanks for …_
@@ -81,24 +37,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
 - **island1bob**:  ([link](https://www.threads.com/@island1bob/post/DgxlZvElOFb))
   - Photo: Description: Two children stand on a wet beach with ocean waves receding behind them; distant sea stacks are visible under a cloudy sky. Photograph read: The image has a warm, slightly desaturated color cast with visible grain. Reflections of the children are visible on the wet sand. The sea stacks are silhouetted against the sky. The foreground is relatively in focus, while the midground and background show some softness. Photo type: Natural
-- **newtoem**: Yes, i loved it! ([link](https://www.threads.com/@newtoem/post/DgyImzHG3Hc))
-  - _Replying to: The glass casts a better pattern than most coasters could d…_
 - **pat.sipatsi**:  ([link](https://www.threads.com/@pat.sipatsi/post/Dgxq0cXGE73))
   - Photo: Description: The photograph captures a dramatic sky at dusk or dawn, with layered clouds illuminated in warm tones against a cooler blue background, framed by silhouettes of trees and urban structures at the bottom. Photograph read: The sky dominates the frame, with cloud formations exhibiting strong contrast between lit edges and darker interiors. Lighting is directional, casting highlights on cloud masses. Rendering shows natural color transitions and visible texture in the clouds, with minimal visible digital artifacts or compression. Photo type: Aesthetic landscape
   - _Replying to: Of course 👌_
 - **irishrose_3**:  ([link](https://www.threads.com/@irishrose_3/post/Dgxkvd0EbFN))
   - Photo: Description: The image shows a blurred, indistinct figure lying on a patterned surface, with a chain-link fence visible in the foreground. The background contains indistinct furniture or structures. Photograph read: The image is rendered in monochrome with low contrast and visible motion blur or soft focus. The composition is shallow, with the foreground fence and midground figure both out of focus. Lighting is flat and diffuse, lacking directional highlights or shadows. Photo type: Unclear
     - Watch-outs: Whole-image blur obscures fine detail across the subject and background. The main subject is indistinct, with no discernible facial features or body contours due to motion blur or soft focus.
-- **floresgeo_t**: I just took a random pic, actually is the frame of my parents picture. ✨😊 ([link](https://www.threads.com/@floresgeo_t/post/Dgx8kFzn8p3))
-  - _Replying to: I like that the frame is mostly out of frame, leaving its s…_
 - **deep__photography__moga**: Acabas de hacer que algo dormido se sienta despierto ([link](https://www.threads.com/@deep__photography__moga/post/Dgxir8cAFOc))
   - Photo: Description: The image displays a digital screenshot of a webpage article, featuring text about a new platform from MrBeast, overlaid with a faint background image of a man in a suit and the word "TIME" in large letters. Photograph read: The image is a composite screenshot with visible browser UI elements, including a navigation bar and tabs. The text is legible but partially obscured by intersecting colored lines and semi-transparent overlays. The lighting is flat and uniform, typical of a digital screen capture. Photo type: Composite
   - Photo: Description: The image displays multiple large bouquets of roses in various colors—pink, purple, blue—arranged in woven baskets on a textured surface, with a light-colored curtain in the background. Photograph read: The image exhibits a layered, semi-transparent overlay effect, with multiple instances of the same floral arrangement visible in varying degrees of opacity. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is not sharp, showing soft focus and blending between layers. Photo type: Abstract
     - Watch-outs: The entire image is affected by a visible semi-transparent overlay, causing all subjects to appear blurred and indistinct. The layered effect obscures fine detail in petals and basket textures, reducing clarity across the entire frame.
-- **mazpaz46**: Ty so much. I waited for about minutes to get a solo rider . ([link](https://www.threads.com/@mazpaz46/post/DgxtJQ6iBsD))
-  - _Replying to: The cyclist is tiny against that wall of shadow, which is e…_
-- **johnnyscirocco**: I saw it all at once, I was actually photographing a woman sweeping in front and then waited for her to go inside ([link](https://www.threads.com/@johnnyscirocco/post/Dgx1HuIFUdd))
-  - _Replying to: That lamppost shadow standing guard by the blue doors - did…_
 - **lilnotenica**: Jailed by the sun ([link](https://www.threads.com/@lilnotenica/post/DgxpOU3o9Qn))
   - _Replying to: (photo reply, no text)_
 - **instantsglanes**: Oui, c'est sur le retour de ma promenade habituelle 🥰 ([link](https://www.threads.com/@instantsglanes/post/DgxkAMKiFG7))
@@ -113,8 +61,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. …_
 - **craigkeepingbusy**: In a word….. Magical . ([link](https://www.threads.com/@craigkeepingbusy/post/Dgx6ZXim-dd))
   - _Replying to: Twenty minutes of that, and she walked away on her own term…_
-- **consie18**: That was my goal and the top curve going the other direction ([link](https://www.threads.com/@consie18/post/DgxxO3yk2Nx))
-  - _Replying to: I think that shadow curve echoing the building is the shot.…_
 - **medium.gords7**: It was a rare moment I was up in time for sunrise. 😂😂 ([link](https://www.threads.com/@medium.gords7/post/Dgxj4jRmxqK))
   - _Replying to: Sunrise explains that glow beautifully. Thanks for catching…_
 - **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeRsOiNum))
@@ -175,8 +121,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Oregon rain or Oregon dew drops. Choose one! Or both! Prett…_
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
-- **janeannnorman**: They definitely felt bold and vibrant ([link](https://www.threads.com/@janeannnorman/post/DgvYhn2iDQz))
-  - _Replying to: @janeannnorman Your striped corridor opens the Pattern Tues…_
 - **nilesite**: It’s the subway at Yankee Stadium. My regular route :-) ([link](https://www.threads.com/@nilesite/post/DguYXJEkQmw))
   - _Replying to: @nilesite The middle slide of the Pattern Tuesday favorites…_
 - **jeffrwells**: This just happened and I loved the look. ([link](https://www.threads.com/@jeffrwells/post/Dgu87UQHy_N))
