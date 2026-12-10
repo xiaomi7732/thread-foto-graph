@@ -8,9 +8,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **road_sidedaisy**:  ([link](https://www.threads.com/@road_sidedaisy/post/Dgxel9zHGs5))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A weathered wooden chair with a curved back and vertical spindles sits on a wooden floor against a horizontally paneled wall. The chair shows signs of wear, including chipped paint and visible wood grain. Photograph read: The image is in black and white, with moderate contrast and visible grain. Lighting appears to come from the left, casting soft shadows across the chair and wall. The chair is centrally framed, with the wall and floor providing a simple, repetitive background. Photo type: Documentary
 - **lilik_chen**:  ([link](https://www.threads.com/@lilik_chen/post/DgxeO8JE3I0))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single, dried, yellowish flower hangs in shallow focus against a dark, blurred background of green foliage. A leaf with brown decay is visible above it, and bokeh circles are present in the background. Photograph read: The main subject is illuminated from behind, creating a silhouette with translucency. The background is out of focus with circular bokeh. The foreground subject is partially obscured by shadow and lacks fine detail. The image has a shallow depth of field. Photo type: Portrait
+    - Watch-outs: - The main subject (flower) is partially obscured by shadow and lacks fine detail, especially on the upper petals. - Background bokeh is visible but does not obscure the subject; however, the depth of field limits clarity of the flower’s texture and structure.
 - **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeRsOiNum))
   - _Replying to: The terminator line is the whole show - craters sharpening …_
 - **silmarillioncollector**: Thank you for your comments. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeoaKiDiS))
