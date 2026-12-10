@@ -2,7 +2,15 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, type
+## Topic: light, shadow, week, featured
+
+- **Thread** [18050045357835934](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf): Light and Shadow Thursday 🌓 Today's prompt is light and shadow - where the sun does half the composing for you. Mine is a front door in low sun, light cut clean across the wood, a plant's shadow on the siding. Show me ONE photo where light and shadow do the work: long shadows, window light, silhouettes. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
+  - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by silmarillioncollector:  ([link](https://www.threads.com/@silmarillioncollector/post/DgxbI6ECAqQ))
+    - Photo: (photo pending description - will be described on a future run)
+  _(+2 more replies elsewhere in this thread already answered, see [full thread](threads/18050045357835934.md))_
+
+## Topic: photograph, read, type, description
 
 - **Thread** [17920333446502352](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq): Wet Wednesday favorites 🏆 5 wet scenes that stopped my scroll: @globetoppers - blue jay splash @mullett.chris - sunset puddle reflection @___nila.savitri - droplets on a stem @mojojodi - sunset surf light @steve.cozort - fountain over stone Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgwsu0JvjOb/
   - Photo: Description: A bird with dark plumage and a prominent crest is in a shallow, tiled water container, splashing water that sprays upward and outward. Photograph read: The image has a shallow depth of field with the bird in focus and the background blurred; water droplets are frozen in motion. Lighting is bright and even, with visible color saturation and some chromatic fringing near the water’s edge. Photo type: Nature photography
