@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **jeaniebarnett**:  ([link](https://www.threads.com/@jeaniebarnett/post/Dgx6aOqGAkK))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A house with illuminated windows is nestled among tall trees at night, with a bright moon visible through the canopy above. Photograph read: The image features a low-angle view through tree trunks, with the house’s warm interior lights contrasting against a dark blue sky. The moon is prominent and slightly overexposed, with visible lens flare or atmospheric haze. The foreground is dark and indistinct, with foliage and rocks barely discernible. Photo type: Night landscape
+    - Watch-outs: - Foreground foliage and rocks are indistinct due to darkness and low contrast, limiting detail visibility. - Moon is overexposed, causing loss of texture and detail in the sky area directly beneath it.
 - **brodpetearrow**:  ([link](https://www.threads.com/@brodpetearrow/post/Dgx2z0UG7VA))
   - Photo: Description: A close-up shows a dark, textured surface with numerous water droplets, centered around a square panel with circular indentations. The background is dark and indistinct, with blurred green foliage visible to the right. Photograph read: The image is illuminated by a focused light source, creating specular highlights on the water droplets and the panel. The main subject is in relatively sharp focus, but the surrounding area and background are out of focus. The lighting emphasizes texture and moisture, with no visible signs of motion blur or lens distortion. Photo type: Macro
 - **cynthia_radcliff**:  ([link](https://www.threads.com/@cynthia_radcliff/post/Dgx2L6-FLDL))
