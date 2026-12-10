@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (85)
+## Needs Reply (87)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **davidwlarsenphotos**:  ([link](https://www.threads.com/@davidwlarsenphotos/post/DgyMJ-Wo9E9))
@@ -24,6 +24,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Cyclist heading for the bright end of the tunnel. Did you t…_
 - **thedaveatkins**: It's a morning shot, and the angles change as the season progress. The light snuck through that day. ([link](https://www.threads.com/@thedaveatkins/post/DgyLrSBmDMB))
   - _Replying to: Window light painting soft shapes over the armchair. Is tha…_
+- **r0ssabraham**: It is one of the cell blocks at Eastern State Penitentiary in Philadelphia. Opened in 1829 and closed in 1971. Years later it was turned into a museum. A must stop if you’re ever passing through Philly. It’s a photographers paradise! ([link](https://www.threads.com/@r0ssabraham/post/DgyNYOxkQ_r))
+  - _Replying to: One shaft of light in that peeling room, and everything els…_
 - **mtqiwoman**: Sort of a brave walk, i was wearing ice cleats and poles. This trail gets pretty icy ([link](https://www.threads.com/@mtqiwoman/post/DgyKca5sor8))
   - _Replying to: Your shadow leading the way down the snow path. Skiing, sno…_
 - **glendagh25**: Spring is best - cherry tree with a weeping cherry in front ([link](https://www.threads.com/@glendagh25/post/DgyM2sajwCS))
@@ -33,6 +35,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Blind stripes on red blankets - the sun redecorated for you…_
 - **marinacasalribeiro**: It was during a Harley Davidson motorcycle meet one weekend in Cascais, Portugal. ([link](https://www.threads.com/@marinacasalribeiro/post/DgyKjPGCNGQ))
   - _Replying to: A castle wall as a billboard, with a guitarist shadow for s…_
+- **broup11**: Some winter shots from the same place ([link](https://www.threads.com/@broup11/post/DgyNGhvmZPD))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Trees and their reflections, and the water quietly doubles …_
 - **broup11**: Yes, it’s a less well known park in Louisville KY. There’s a pond that floods with heavy rain, but can totally dry up in the summer. ([link](https://www.threads.com/@broup11/post/DgyM23rmcrZ))
   - _Replying to: Trees and their reflections, and the water quietly doubles …_
 - **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
