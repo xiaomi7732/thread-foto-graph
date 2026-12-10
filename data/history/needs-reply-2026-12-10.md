@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (103)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **garnome**:  ([link](https://www.threads.com/@garnome/post/DgxyzqhFAxw))
+  - Photo: (photo pending description - will be described on a future run)
+- **needlemade_designs**: With the right light, this nearly dead cholla becomes a rabbit! 😂😂 ([link](https://www.threads.com/@needlemade_designs/post/Dgxyy8alOLl))
+  - Photo: (photo pending description - will be described on a future run)
 - **jenwgrieve**: Caught the sun coming in through the blinds, making stripes on the blankets. ([link](https://www.threads.com/@jenwgrieve/post/Dgxyb_9Jela))
   - Photo: Description: A wicker basket lined with white fabric contains two rolled red blankets, positioned against a dark wall and a wooden surface. A red light source illuminates the scene from the upper right, casting reflections on the wood. Photograph read: The image is lit by a strong, directional red light source from the upper right, creating bright highlights on the blankets and reflections on the wooden surface. The basket’s woven texture and the fabric’s folds are visible, but the lighting creates high contrast with deep shadows in the background and under the basket. Photo type: Still life
 - **marinacasalribeiro**:  ([link](https://www.threads.com/@marinacasalribeiro/post/DgxyZIQCOVW))
@@ -80,6 +84,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **smilingjeannie**: Oh! How I wish this were my view! It was actually taken in Mary, Queen of Scots’ bedroom at Falkland, a royal hunting lodge in Scotland. Quite the view… ([link](https://www.threads.com/@smilingjeannie/post/DgxuCAEEXg5))
   - _Replying to: A room with a view, and the window grid drawing its own pic…_
+- **mannydr**: Er…just once. ([link](https://www.threads.com/@mannydr/post/Dgxy8LwE8sb))
+  - _Replying to: The curve keeps pulling my eye up to that bright ring. How …_
 - **demidova_nadezda**: Chance, a quick shot, cold. ([link](https://www.threads.com/@demidova_nadezda/post/DgxtzLriOve))
   - _Replying to: Those tree shadows stripe the whole snowy path. Was the fig…_
 - **phiggins210963**: Yes, great film 🎞. I spent 6 months in Australia in 1995. Kodachromes 25, 64 and 200. This is Uluru 🪃 ([link](https://www.threads.com/@phiggins210963/post/DgxuEscjZ_u))
