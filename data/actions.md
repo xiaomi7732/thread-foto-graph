@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (119)
+## Needs Reply (120)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **thedaveatkins**:  ([link](https://www.threads.com/@thedaveatkins/post/Dgx_FFWGLgq))
+  - Photo: (photo pending description - will be described on a future run)
 - **r0ssabraham**:  ([link](https://www.threads.com/@r0ssabraham/post/Dgx-dwgkfTi))
   - Photo: Description: A black-and-white photograph shows an abandoned, arched stone room with peeling walls, a single illuminated window, and a discarded wooden shelf on the floor. Photograph read: The image is lit by a single overhead light source, casting strong shadows and creating high contrast. The walls are textured with peeling plaster and exposed stone. A wall-mounted spotlight is visible on the left. The composition is centered on the window and the shelf below it. Photo type: Architectural
 - **bumpy120**:  ([link](https://www.threads.com/@bumpy120/post/Dgx9Wu5Fc0N))
