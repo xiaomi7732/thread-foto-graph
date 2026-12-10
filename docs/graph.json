@@ -2,17 +2,17 @@
   "nodes": [
     {
       "id": "17920333446502352",
-      "label": "wet, wednesday, favorites, sunset",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scro\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scroll: @globetoppers - blue jay splash @mullett.chris - sunset puddle reflection @___nila.savitri - droplets on a stem @mojojodi - sunset surf light @steve.cozort - fountain over stone Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgwsu0JvjOb/",
       "permalink": "https://www.threads.com/@saars.foto/post/Dgws-OYnHpq",
       "photos": [
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)"
+        "Description: A bird with dark plumage and a prominent crest is in a shallow, tiled water container, splashing water that sprays upward and outward. Photograph read: The image has a shallow depth of field with the bird in focus and the background blurred; water droplets are frozen in motion. Lighting is bright and even, with visible color saturation and some chromatic fringing near the water\u2019s edge. Photo type: Nature photography",
+        "Description: A puddle on a wet asphalt surface reflects a vibrant sunset sky with pink, orange, and purple clouds, set against a backdrop of dark hills, a large stone building, and a yellow shed with a stop sign. Photograph read: The composition is centered on the puddle\u2019s reflection, with the sky and distant hills forming a mirrored image. Lighting is low, with the sky illuminated by sunset and artificial light from a streetlamp. The image has a shallow depth of field, with the puddle in focus and background elements slightly softer. Photo type: Landscape",
+        "Description: A single green grass blade with multiple water droplets clinging to it, set against a solid black background. Photograph read: The subject is sharply focused with high contrast between the green blade and the black background. Lighting highlights the droplets\u2019 spherical shape and surface reflections. The image is vertically oriented with minimal background detail. Photo type: Macro",
+        "Description: A wave breaks near the shore under a vibrant orange sunset, with the sun partially obscured by clouds on the horizon; distant silhouettes of people and structures are visible on the beach. Photograph read: The composition features a foreground wave crashing, with the sun casting warm, directional light across the water and sky; the sky shows layered clouds with varying saturation, and the beach is visible in the distance. Photo type: Landscape",
+        "Description: A close-up shot captures water cascading from a stone fountain spout, with a blurred background of buildings and indistinct figures under umbrellas. Photograph read: The foreground water and stone are in focus, showing texture and motion, while the background is softly out of focus. Lighting appears natural and diffused, with warm tones on the buildings and cooler tones in the water. Rendering is sharp in the foreground and smooth in the background. Photo type: Portrait"
       ],
       "reply_count": 6,
       "replies": [
@@ -82,7 +82,7 @@
     {
       "id": "18190455463419962",
       "label": "photograph, photo, read, type",
-      "group": 1,
+      "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
       "permalink": "https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k",
@@ -3728,7 +3728,7 @@
     {
       "id": "18110458286640849",
       "label": "photograph, photo, read, type",
-      "group": 1,
+      "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
       "permalink": "https://www.threads.com/@saars.foto/post/DguEibclZT2",
@@ -3860,7 +3860,7 @@
     {
       "id": "17935566762425654",
       "label": "photograph, photo, read, type",
-      "group": 1,
+      "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
       "permalink": "https://www.threads.com/@saars.foto/post/DgsRd6vESLv",
@@ -8114,11 +8114,15 @@
   ],
   "edges": [
     {
-      "from": "18190455463419962",
+      "from": "17920333446502352",
+      "to": "18190455463419962"
+    },
+    {
+      "from": "17920333446502352",
       "to": "18110458286640849"
     },
     {
-      "from": "18190455463419962",
+      "from": "17920333446502352",
       "to": "17935566762425654"
     }
   ]
