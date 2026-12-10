@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **mleew2052**:  ([link](https://www.threads.com/@mleew2052/post/Dgxue_vjaR4))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a sunlit forest scene with trees displaying autumnal yellow and green foliage, viewed from a low angle looking upward. A bright sunburst is visible through the branches on the right. Photograph read: The composition is vertical, with tree trunks framing the center and right. Light is strong and directional, creating lens flare and bright highlights on leaves and bark. Rendering is detailed in the illuminated areas, with visible leaf textures and tree bark patterns. Photo type: Natural landscape
 - **storycatcher52**: Self portrait 😊 ([link](https://www.threads.com/@storycatcher52/post/Dgxt25rFCK2))
   - Photo: Description: A forest floor covered in dense green foliage and small white flowers, with a prominent tree trunk in the center casting a shadow. Other trees and shrubs fill the background. Photograph read: The image is taken from a low angle, with sunlight illuminating the right side of the central tree trunk and casting a distinct shadow on its left. The foreground foliage is in focus, while background elements are softer. The lighting creates contrast between bright sunlit areas and shaded regions. Photo type: Natural
 - **clairewnutt**: Oaxaca ([link](https://www.threads.com/@clairewnutt/post/DgxtyNzCNSt))
@@ -24,7 +24,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **verdantrn**: No! People were swimming, there were too many people for this old gal to skinny dip but it was quite warm out in October after a 4 km hike to get there. I wanted to swim ([link](https://www.threads.com/@verdantrn/post/DgxtxkZmLNW))
   - _Replying to: Half the pool sits in deep shade while the falls catch the …_
 - **powder_love_eat**: The bollard shadows caught my eye first. ([link](https://www.threads.com/@powder_love_eat/post/DgxugQWmikp))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A high-contrast black-and-white image shows a paved sidewalk with a large, dark shadow cast diagonally across it, accompanied by smaller, teardrop-shaped shadows. A circular manhole cover is prominent in the foreground, and white pedestrian crossing lines are visible at the top edge. Photograph read: The image is rendered in monochrome with strong contrast between light and dark areas. The shadow is sharply defined, casting distinct shapes on the tiled surface. The texture of the pavement is visible, and the manhole cover appears as a solid black disc. Lighting is directional, creating deep shadows and bright highlights. Photo type: Abstract
   - _Replying to: The bollard shadows look like exclamation marks scattered o…_
 - **tuenmongluk**: Musée d'Orsay, Paris ([link](https://www.threads.com/@tuenmongluk/post/DgxtwSyDePt))
   - _Replying to: Everyone turned into silhouettes by that clock - the buildi…_
