@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **powder_love_eat**:  ([link](https://www.threads.com/@powder_love_eat/post/Dgxo5y4Gl5g))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A low-angle black-and-white shot captures a pedestrian’s silhouette standing on a paved sidewalk near a crosswalk, with long, sharp shadows cast across the tiles and manhole covers. Photograph read: The image is high-contrast, with deep blacks and bright whites. Strong diagonal shadows dominate the frame, intersecting with geometric patterns of paving stones and manhole covers. The composition is angular and directional, emphasizing lines and shapes over form. Photo type: Abstract
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/Dgxn9AFALFx))
   - Photo: Description: A snow-covered landscape at sunset, with the sun low on the horizon casting prominent rays through a forested background. Snow blankets the ground and branches, with distant hills and a body of water visible. Photograph read: The sun is centrally positioned, emitting distinct rays that illuminate the snow. Foreground snow shows texture and undulations, with silhouetted trees and shrubs. Background trees are dark and partially obscured by the sun’s glare. The sky is a gradient of yellow to orange. Photo type: Landscape
 - **suzysilver_**:  ([link](https://www.threads.com/@suzysilver_/post/DgxntZfiGJZ))
