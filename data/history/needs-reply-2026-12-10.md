@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (111)
+## Needs Reply (112)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **brodpetearrow**:  ([link](https://www.threads.com/@brodpetearrow/post/Dgx2z0UG7VA))
@@ -133,6 +133,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A procession features a central figure in a bishop’s robe and mitre, holding a staff, flanked by figures in elaborate, hay-covered costumes. The scene occurs on a paved path under leafless trees, with a spectator’s arm and phone visible in the foreground. Photograph read: The image is taken in bright daylight with strong directional light casting shadows. The main subject is moderately in focus, but details are not sharp. Background trees are out of focus, and foreground elements are partially obscured by the spectator’s arm. The image has a shallow depth of field, with the subject in focus but surrounding elements blurred. Photo type: Cultural event documentation
     - Watch-outs: - Foreground spectator’s arm and phone obscure part of the lower-left frame, reducing context. - Background trees and distant figures are blurred, limiting detail in the environment and supporting characters.
   - _Replying to: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. …_
+- **craigkeepingbusy**: In a word….. Magical . ([link](https://www.threads.com/@craigkeepingbusy/post/Dgx6ZXim-dd))
+  - _Replying to: Twenty minutes of that, and she walked away on her own term…_
 - **consie18**: That was my goal and the top curve going the other direction ([link](https://www.threads.com/@consie18/post/DgxxO3yk2Nx))
   - _Replying to: I think that shadow curve echoing the building is the shot.…_
 - **medium.gords7**: It was a rare moment I was up in time for sunrise. 😂😂 ([link](https://www.threads.com/@medium.gords7/post/Dgxj4jRmxqK))
