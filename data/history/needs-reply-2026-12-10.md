@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (85)
+## Needs Reply (88)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **abertsyview**:  ([link](https://www.threads.com/@abertsyview/post/Dgxp6E9gJAl))
+  - Photo: (photo pending description - will be described on a future run)
+- **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/DgxprCnmPMs))
+  - Photo: (photo pending description - will be described on a future run)
+- **need_mojo**:  ([link](https://www.threads.com/@need_mojo/post/DgxpihRFrzj))
+  - Photo: (photo pending description - will be described on a future run)
 - **arrowood**:  ([link](https://www.threads.com/@arrowood/post/DgxpZhmkf90))
   - Photo: Description: An empty, dimly lit interior room with wooden walls and floor, featuring a single window at the far end that casts a grid of light onto the floor. Photograph read: The composition is centered on the window, with strong contrast between the bright light from the window and the darkened room. The light creates a distinct pattern on the floor. The rendering preserves texture of the wood surfaces, though some areas are underexposed. Photo type: Still Life
 - **verdantrn**: Lagoons of GẽresNational Park, Portugal ([link](https://www.threads.com/@verdantrn/post/DgxpHXsmDTO))
