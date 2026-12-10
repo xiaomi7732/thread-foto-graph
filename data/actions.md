@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DgyCEwfk_T9))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black-and-white image shows a cyclist approaching the end of a dark, brick-lined tunnel, with bright sunlight and trees visible beyond the exit. Photograph read: The image features high contrast between deep shadows inside the tunnel and bright, sunlit areas outside. The composition leads the eye toward the cyclist and the open path. A window on the right wall is visible, and the tunnel’s ceiling and walls show texture. Photo type: High-contrast urban landscape
 - **bedford__lisa**:  ([link](https://www.threads.com/@bedford__lisa/post/DgyA7ejk92U))
   - Photo: Description: A house with illuminated windows is nestled among trees on a hillside, with a bright sun disc partially obscuring the view. The foreground is dark and indistinct, with a power line pole visible on the right. Photograph read: The image features a low-contrast, sunlit scene with a strong backlight from the sun, creating a glare that partially obscures the house. Trees and foreground elements are dark and lack detail. A power line pole and wires occupy the right edge. Photo type: Landscape
     - Watch-outs: - The sun disc is bright and partially obscures the house, reducing visibility of its features. - Foreground and midground are dark and indistinct, limiting detail and readability of the terrain and vegetation.
