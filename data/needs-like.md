@@ -4,9 +4,11 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (38)
+## Needs Like (40)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- loramere: Oahu, Hawaii ([link](https://www.threads.com/@loramere/post/DgyJVI_Exrt))
+- coccosphotos: Before ([link](https://www.threads.com/@coccosphotos/post/DgyJcS8E6ty))
 - hannele.heikkinen: 😀 ([link](https://www.threads.com/@hannele.heikkinen/post/Dgx0nG9gATH))
 - powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/DgxowUdGt0D))
 - powder_love_eat: Love it ([link](https://www.threads.com/@powder_love_eat/post/DgxoRJwmpfc))
