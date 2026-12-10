@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **donna_e_mcarthur**:  ([link](https://www.threads.com/@donna_e_mcarthur/post/DgxdDX2ESV_))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A sandy beach with palm trees, boats moored near the shore, and distant high-rise buildings under a clear sky. People are scattered across the beach and water. Photograph read: The image is taken from a low angle, with a prominent palm tree trunk in the foreground. Lighting is bright and even, casting clear shadows. The image appears reasonably sharp, with visible texture in sand and tree bark. No signs of motion blur or focus issues. Photo type: Documentary
 - **artiekay2**: In the spotlight. ([link](https://www.threads.com/@artiekay2/post/Dgxc9gMkTFk))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A forest floor with moss, fallen leaves, and a mossy tree stump is illuminated by a bright patch of light, with a small chipmunk visible near the stump. A tree trunk stands in the background, partially in shadow. Photograph read: The image exhibits high contrast between brightly lit areas and deep shadows. The foreground is detailed with texture, while the background is dark and indistinct. The chipmunk is visible but small within the frame. The rendering appears to be a digital capture with visible color saturation and contrast enhancement. Photo type: Natural
 - **bugs_eye_view_of_you**: Not long, that's what caught my eye the half sun and shade. ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgxdanjEWxQ))
   - _Replying to: Half in sun, half in shade, and still the stripes win. How …_
 - **consie18**:  ([link](https://www.threads.com/@consie18/post/DgxcuUDJUfE))
