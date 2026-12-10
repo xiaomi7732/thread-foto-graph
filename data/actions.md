@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (108)
+## Needs Reply (111)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **brodpetearrow**:  ([link](https://www.threads.com/@brodpetearrow/post/Dgx2z0UG7VA))
+  - Photo: (photo pending description - will be described on a future run)
+- **cynthia_radcliff**:  ([link](https://www.threads.com/@cynthia_radcliff/post/Dgx2L6-FLDL))
+  - Photo: (photo pending description - will be described on a future run)
 - **glendagh25**: My trees after leaves have mostly dropped. ([link](https://www.threads.com/@glendagh25/post/Dgx1_8PjysL))
   - Photo: Description: A large, leafless tree dominates the foreground, its dark branches silhouetted against a partly cloudy sky. Behind it, a brick and siding house with a shingled roof is partially visible. Photograph read: The image is taken from a low angle, with the tree’s branches framing the sky and house. Sunlight is visible behind the tree’s structure, creating a bright backlight. The tree’s silhouette is sharp, while the house shows moderate detail. The sky is visible through the branches, with some clouds and patches of blue. Photo type: Natural
 - **scottcmatheny**: Flatiron Building in NYC ([link](https://www.threads.com/@scottcmatheny/post/Dgx1_wsGwtP))
@@ -147,6 +151,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @mullett.chris Your sunset puddle is slide two of the Wet W…_
 - **___nila.savitri**: Thank you so much for the feature! It was actually both—taken very early in the morning right after an overnight rain. Everything was still quiet and fresh. ([link](https://www.threads.com/@___nila.savitri/post/DgwuT_3GnPt))
   - _Replying to: @___nila.savitri Your beaded grass stem is the middle slide…_
+- **mojojodi**: Thank you so much! yes, I shot this beach, this spot very often. 😊 ([link](https://www.threads.com/@mojojodi/post/Dgx2ayOmHHZ))
+  - _Replying to: @mojojodi Your sunset surf is slide four of the Wet Wednesd…_
 - **steve.cozort**: The wonder of things we find in a frame after we click the shutter! as for number of frames..I’d say around 7-10…or….Ha! ([link](https://www.threads.com/@steve.cozort/post/Dgxog3wHQdo))
   - _Replying to: @steve.cozort Your Piazza Navona fountain closes the Wet We…_
 
