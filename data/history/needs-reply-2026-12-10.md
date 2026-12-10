@@ -4,9 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (92)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **prefers_rain**: One of my personal favorites. 🧡 ([link](https://www.threads.com/@prefers_rain/post/DgxqnDMFR_f))
+  - Photo: (photo pending description - will be described on a future run)
+- **t.d.wake**: A few shots with shadows ([link](https://www.threads.com/@t.d.wake/post/DgxqTF-mBsS))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **abertsyview**:  ([link](https://www.threads.com/@abertsyview/post/DgxqJ5sAC9B))
+  - Photo: (photo pending description - will be described on a future run)
+- **lluvia3487**: When light becomes the artist and shadows tell the story. ([link](https://www.threads.com/@lluvia3487/post/DgxqJWQGGF1))
+  - Photo: (photo pending description - will be described on a future run)
 - **abertsyview**:  ([link](https://www.threads.com/@abertsyview/post/Dgxp6E9gJAl))
   - Photo: Description: A red-framed, multi-paned window with black mullions is set into a pale wall, offering a view of a green garden with trees, shrubs, and a lawn. Photograph read: The window is centered in the frame, with sunlight casting shadows on the left side of the frame. The glass panes are clear, and the garden outside is visible with moderate detail. The image is in focus and well-lit, with no apparent distortion or color aberration. Photo type: Documentary
 - **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/DgxprCnmPMs))
@@ -35,6 +45,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A snow-covered path winds uphill through a winter forest of bare trees, with the sun visible behind branches on the left. A lone figure walks away from the camera, and distant buildings are visible on the hilltop. Photograph read: The sun is positioned behind tree branches, creating a bright glare and long, distinct shadows across the snow. The image has a clear depth of field, with foreground snow and midground trees in focus. The sky is a uniform blue with no visible clouds or atmospheric distortion. Photo type: Natural landscape
 - **scassetta51**: It was shining that whole day ! ☀️ Sunny but chilly. ([link](https://www.threads.com/@scassetta51/post/DgxnyFekZJs))
   - _Replying to: The chairs are drawing their own shadows across the deck, v…_
+- **amaginings**: Yes, the shadow was the focal point for the image. ([link](https://www.threads.com/@amaginings/post/DgxqWyqBLr0))
+  - _Replying to: That shadow figure on the church wall is enormous, arms out…_
 - **phiggins210963**: Pentax K2/35mm 📷. Kodachrome 🎞 25. Hoya UV and polaroid. ([link](https://www.threads.com/@phiggins210963/post/Dgxn7XWDWLG))
   - Photo: Description: A silhouetted tree with slender branches and elongated leaves dominates the foreground, set against a body of water reflecting a bright, diffuse light source. The water surface shows gentle ripples and a horizontal band of brighter illumination. Photograph read: The image is characterized by high contrast between the dark silhouette of the tree and the luminous, textured water surface. The water’s reflection creates a pattern of light and shadow across the frame. The overall color palette is cool, dominated by teal and dark tones, with the brightest area near the center. Photo type: Silhouette
   - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
@@ -44,8 +56,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: Two children stand on a wet beach with ocean waves receding behind them; distant sea stacks are visible under a cloudy sky. Photograph read: The image has a warm, slightly desaturated color cast with visible grain. Reflections of the children are visible on the wet sand. The sea stacks are silhouetted against the sky. The foreground is relatively in focus, while the midground and background show some softness. Photo type: Natural
 - **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DgxlM_RG9A3))
   - Photo: Description: A pink cocktail in a martini glass with a small orange garnish sits on a white tablecloth, casting a distinct shadow. Other table items, including a wine glass stem and a water glass, are partially visible in the background. Photograph read: The image is taken from a slightly elevated angle, with directional lighting casting a prominent, swirling shadow from the glass. The surface is uniformly lit, with soft shadows and no visible motion blur or chromatic aberration. Photo type: Still life
-- **pat.sipatsi**: Yesss..Do you want to see it? 😊 ([link](https://www.threads.com/@pat.sipatsi/post/DgxorNiGDop))
-  - _Replying to: Chasing it indoors counts - that stripe of sun across the f…_
 - **irishrose_3**:  ([link](https://www.threads.com/@irishrose_3/post/Dgxkvd0EbFN))
   - Photo: Description: The image shows a blurred, indistinct figure lying on a patterned surface, with a chain-link fence visible in the foreground. The background contains indistinct furniture or structures. Photograph read: The image is rendered in monochrome with low contrast and visible motion blur or soft focus. The composition is shallow, with the foreground fence and midground figure both out of focus. Lighting is flat and diffuse, lacking directional highlights or shadows. Photo type: Unclear
     - Watch-outs: Whole-image blur obscures fine detail across the subject and background. The main subject is indistinct, with no discernible facial features or body contours due to motion blur or soft focus.
