@@ -4,9 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (76)
+## Needs Reply (81)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **yvonnepevie**:  ([link](https://www.threads.com/@yvonnepevie/post/Dgxk0-akReN))
+  - Photo: (photo pending description - will be described on a future run)
+- **pat.sipatsi**: Chasing the golden hour... ([link](https://www.threads.com/@pat.sipatsi/post/DgxkxVFGDpz))
+  - Photo: (photo pending description - will be described on a future run)
+- **irishrose_3**:  ([link](https://www.threads.com/@irishrose_3/post/Dgxkvd0EbFN))
+  - Photo: (photo pending description - will be described on a future run)
+- **martta333**:  ([link](https://www.threads.com/@martta333/post/DgxkgNjFkPk))
+  - Photo: (photo pending description - will be described on a future run)
+- **floresgeo_t**:  ([link](https://www.threads.com/@floresgeo_t/post/Dgxkf8eFFQp))
+  - Photo: (photo pending description - will be described on a future run)
 - **rajesh__dixit**:  ([link](https://www.threads.com/@rajesh__dixit/post/DgxkLPMgLRt))
   - Photo: Description: A weathered scooter is parked in a narrow, dimly lit alleyway, with a faded blue door visible at the far end. The walls are rough and stained, and the scene is framed by blurred foreground elements. Photograph read: The image is taken from a narrow vantage point, with shallow depth of field blurring the foreground. A single light source illuminates the scooter and door, casting shadows and creating contrast. The scooter’s rear and handlebars are in focus, while surrounding elements are out of focus. Photo type: Urban still life
 - **mommatex**:  ([link](https://www.threads.com/@mommatex/post/Dgxj-8QGDgp))
