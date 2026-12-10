@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **onehat62**:  ([link](https://www.threads.com/@onehat62/post/DgyDh9BCGlE))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph captures a sunset over a calm body of water, with silhouettes of chairs, bean bags, and a rocky outcrop in the foreground. Distant hills are visible on the horizon under a hazy, golden sky. Photograph read: The sun’s reflection creates a bright, elongated path across the water’s surface. Foreground elements are rendered as dark silhouettes against the bright background. The image has a warm, monochromatic color cast with high contrast between the illuminated water and dark foreground objects. Photo type: Landscape
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DgyCEwfk_T9))
   - Photo: Description: A black-and-white image shows a cyclist approaching the end of a dark, brick-lined tunnel, with bright sunlight and trees visible beyond the exit. Photograph read: The image features high contrast between deep shadows inside the tunnel and bright, sunlit areas outside. The composition leads the eye toward the cyclist and the open path. A window on the right wall is visible, and the tunnel’s ceiling and walls show texture. Photo type: High-contrast urban landscape
 - **bedford__lisa**:  ([link](https://www.threads.com/@bedford__lisa/post/DgyA7ejk92U))
