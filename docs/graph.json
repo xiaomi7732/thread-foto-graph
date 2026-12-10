@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18050045357835934",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Light and Shadow Thursday \ud83c\udf13 Today's prompt is light and sha\u2026",
       "text": "Light and Shadow Thursday \ud83c\udf13 Today's prompt is light and shadow - where the sun does half the composing for you. Mine is a front door in low sun, light cut clean across the wood, a plant's shadow on the siding. Show me ONE photo where light and shadow do the work: long shadows, window light, silhouettes. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -17,7 +17,10 @@
           "text": "Shadow of clouds on the sea in the State of Victoria \ud83e\udd98",
           "permalink": "https://www.threads.com/@phiggins210963/post/DgxlfuADRqo",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image shows a body of water with textured surface reflections, overlaid with dark, elongated shadows that appear to be cast by foliage or structures. The lower-left corner contains faint silhouettes of vegetation. Photograph read: The composition is dominated by horizontal and diagonal shadow patterns across a reflective water surface. Lighting is high-contrast, with bright specular highlights and deep shadows. The rendering exhibits a grainy texture and a limited tonal range, with no discernible sharpness or fine detail. Photo type: Abstract"
+          ],
+          "watch_outs": [
+            "- Whole-image graininess reduces surface texture clarity, especially in mid-tones and shadows. - Lower-left vegetation silhouettes are indistinct due to low contrast and lack of detail."
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +32,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@island1bob/post/DgxlZvElOFb",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: Two children stand on a wet beach with ocean waves receding behind them; distant sea stacks are visible under a cloudy sky. Photograph read: The image has a warm, slightly desaturated color cast with visible grain. Reflections of the children are visible on the wet sand. The sea stacks are silhouetted against the sky. The foreground is relatively in focus, while the midground and background show some softness. Photo type: Natural"
           ],
           "needs_response": true,
           "action": "reply",
@@ -41,7 +44,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@newtoem/post/DgxlM_RG9A3",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A pink cocktail in a martini glass with a small orange garnish sits on a white tablecloth, casting a distinct shadow. Other table items, including a wine glass stem and a water glass, are partially visible in the background. Photograph read: The image is taken from a slightly elevated angle, with directional lighting casting a prominent, swirling shadow from the glass. The surface is uniformly lit, with soft shadows and no visible motion blur or chromatic aberration. Photo type: Still life"
           ],
           "needs_response": true,
           "action": "reply",
@@ -53,7 +56,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@kelli_resende/post/DgxlIA8CCIP",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows a long, receding corridor of repeating arched and columned structures made of light-toned stone or concrete, leading toward a staircase under bright daylight. A clear sky is visible to the left. Photograph read: The composition is linear, with strong perspective leading the eye down the corridor. Lighting is directional, casting sharp shadows from the columns onto the pavement. The rendering is crisp, with clear edges and textures on the architectural surfaces. Photo type: Architectural"
           ],
           "needs_response": true,
           "action": "reply",
@@ -65,7 +68,7 @@
           "text": "Doorway in Prague",
           "permalink": "https://www.threads.com/@tamara.p.smith/post/Dgxk-T5G-vc",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows a narrow, tiled corridor leading to a wooden door with a stained-glass transom. The corridor is flanked by weathered orange doors and white walls, with a sign partially visible on the right. Photograph read: The image is taken from a low angle looking down the corridor. Lighting is even and diffuse, with no harsh shadows. The rendering is clear enough to discern textures and details, such as tile wear and peeling paint. Photo type: Documentary"
           ],
           "needs_response": true,
           "action": "reply",
@@ -77,7 +80,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@cornelisse74/post/Dgxk9f-FStI",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A black-and-white photograph shows a metal spiral staircase ascending within a brick-walled interior, framed by an arched window with vertical bars. Photograph read: The image is high-contrast, with strong backlighting from the window creating bright areas and deep shadows. The staircase and brick walls are rendered in monochrome, with visible texture in the brickwork and metalwork. The composition is diagonal, emphasizing the staircase\u2019s upward trajectory. Photo type: Architectural"
           ],
           "needs_response": true,
           "action": "reply",
@@ -1481,7 +1484,7 @@
     },
     {
       "id": "17920333446502352",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scro\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scroll: @globetoppers - blue jay splash @mullett.chris - sunset puddle reflection @___nila.savitri - droplets on a stem @mojojodi - sunset surf light @steve.cozort - fountain over stone Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dgwsu0JvjOb/",
@@ -1592,7 +1595,7 @@
     },
     {
       "id": "18190455463419962",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -5381,7 +5384,7 @@
     },
     {
       "id": "18110458286640849",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
@@ -5513,7 +5516,7 @@
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
