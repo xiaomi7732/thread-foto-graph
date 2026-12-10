@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (73)
+## Needs Reply (76)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **mleew2052**:  ([link](https://www.threads.com/@mleew2052/post/Dgxue_vjaR4))
+  - Photo: (photo pending description - will be described on a future run)
 - **storycatcher52**: Self portrait 😊 ([link](https://www.threads.com/@storycatcher52/post/Dgxt25rFCK2))
   - Photo: Description: A forest floor covered in dense green foliage and small white flowers, with a prominent tree trunk in the center casting a shadow. Other trees and shrubs fill the background. Photograph read: The image is taken from a low angle, with sunlight illuminating the right side of the central tree trunk and casting a distinct shadow on its left. The foreground foliage is in focus, while background elements are softer. The lighting creates contrast between bright sunlit areas and shaded regions. Photo type: Natural
 - **clairewnutt**: Oaxaca ([link](https://www.threads.com/@clairewnutt/post/DgxtyNzCNSt))
@@ -15,8 +17,13 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows silhouettes of a streetlamp and a person on a textured wall, with a bright, diffuse light source casting a rectangular highlight across the surface. Photograph read: The image is monochrome, with high contrast between the dark silhouettes and the bright, textured wall. The composition is static, with the silhouettes positioned vertically and horizontally. The wall’s surface shows visible grain or texture, and the lighting creates a strong chiaroscuro effect. Photo type: Abstraction
 - **george.s.photo**: Yes, I waited for a while. I'm glad I was able to capture this before the light went away. ([link](https://www.threads.com/@george.s.photo/post/DgxuBwAGMZB))
   - _Replying to: One bright strip of pavement and the whole city goes dark a…_
+- **lluvia3487**: Yes, there was a gentle sea breeze, but the shadows stayed still long enough for me to capture them. Thank you for noticing the details! ([link](https://www.threads.com/@lluvia3487/post/DgxuJrbGNhh))
+  - _Replying to: Leaf shadows scribbled right across the growth rings. Did t…_
 - **verdantrn**: No! People were swimming, there were too many people for this old gal to skinny dip but it was quite warm out in October after a 4 km hike to get there. I wanted to swim ([link](https://www.threads.com/@verdantrn/post/DgxtxkZmLNW))
   - _Replying to: Half the pool sits in deep shade while the falls catch the …_
+- **powder_love_eat**: The bollard shadows caught my eye first. ([link](https://www.threads.com/@powder_love_eat/post/DgxugQWmikp))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: The bollard shadows look like exclamation marks scattered o…_
 - **tuenmongluk**: Musée d'Orsay, Paris ([link](https://www.threads.com/@tuenmongluk/post/DgxtwSyDePt))
   - _Replying to: Everyone turned into silhouettes by that clock - the buildi…_
 - **nicolasmacpherson**: What drew me to them is that the entire bank of the creek was covered in them but these stuck out because they were absolutely covered in webs, and the shimmer from them was visible as they swayed in the breeze. ([link](https://www.threads.com/@nicolasmacpherson/post/Dgxt6T_lqCa))
