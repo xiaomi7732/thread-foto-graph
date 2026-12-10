@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (91)
+## Needs Reply (93)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **cbcreativedigital**: From a recent boudoir shoot! ([link](https://www.threads.com/@cbcreativedigital/post/DgyQG7VEY7c))
+  - Photo: (photo pending description - will be described on a future run)
 - **joetom333**:  ([link](https://www.threads.com/@joetom333/post/DgyO7JBkbSP))
   - Photo: Description: A black-and-white photograph shows the angular, textured concrete walls of an elevated roadway or parking structure, with a patch of bright sky and clouds visible at the top. Photograph read: The image features strong contrast between illuminated and shadowed areas, with diagonal light rays casting sharp shadows across the concrete surfaces. A horizontal pipe and a small box-like fixture are mounted on the wall. The composition is geometric, dominated by straight lines and planes. Photo type: Architectural
 - **davidwlarsenphotos**:  ([link](https://www.threads.com/@davidwlarsenphotos/post/DgyMJ-Wo9E9))
@@ -121,6 +123,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That setup earned its keep on this one. Thanks for sharing …_
 - **jh1962bike**: Thanks for the prompts. ([link](https://www.threads.com/@jh1962bike/post/Dgxe8Y9iNF9))
   - _Replying to: Quick note from me: after today's prompt I'm taking some ti…_
+
+### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
+- **___nila.savitri**: Thank you! Always worth waking up early for moments like that. 💧😊 ([link](https://www.threads.com/@___nila.savitri/post/DgyQLkoE4GW))
+  - _Replying to: That early quiet comes right through the frame. Thanks for …_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
