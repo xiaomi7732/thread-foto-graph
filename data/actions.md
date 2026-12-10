@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (89)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **syldelteglia**: Trying to catch the eclipse, just got its tiny reflection. ([link](https://www.threads.com/@syldelteglia/post/Dgxw7HTnFdt))
+  - Photo: (photo pending description - will be described on a future run)
+- **valerie.gill.7777**:  ([link](https://www.threads.com/@valerie.gill.7777/post/Dgxwnr8laYC))
+  - Photo: (photo pending description - will be described on a future run)
+- **globetoppers**: Have a good week off with family. You'll be missed. Today's offering is a yellow bike in the shadows. Love the contast! ([link](https://www.threads.com/@globetoppers/post/Dgxwjb2jLe3))
+  - Photo: (photo pending description - will be described on a future run)
 - **philwelch1961**: This robin seemed to crave the limelight. ([link](https://www.threads.com/@philwelch1961/post/DgxwFjII9J9))
   - Photo: Description: A small bird with a bright orange breast and dark head and wings perches on a thin, thorny branch. The background consists of out-of-focus green foliage. Photograph read: The bird is in focus relative to the background, which is softly blurred. Lighting appears diffused, casting even illumination on the bird without harsh shadows. The image has a shallow depth of field, with the bird sharply rendered against a smooth, green bokeh. Photo type: Natural
 - **tiv34**:  ([link](https://www.threads.com/@tiv34/post/DgxvpGriMK_))
@@ -73,8 +79,13 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **instantsglanes**: Oui, c'est sur le retour de ma promenade habituelle 🥰 ([link](https://www.threads.com/@instantsglanes/post/DgxkAMKiFG7))
   - _Replying to: (photo reply, no text)_
+- **theblackhillsstudios**: Love this image, bro ([link](https://www.threads.com/@theblackhillsstudios/post/Dgxw63vFYSf))
+  - _Replying to: (photo reply, no text)_
 - **ulrike6417**: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. und 6.Dezember kommt der Nikolaus mit seinen Krampusen! ([link](https://www.threads.com/@ulrike6417/post/Dgxhn7IgLpL))
   - _Replying to: Long shadows, furry giants - quite an entrance. What event …_
+- **ulrike6417**: Die gibt es auch in Stroh eingebunden! ([link](https://www.threads.com/@ulrike6417/post/Dgxwi0-kZEd))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. …_
 - **medium.gords7**: It was a rare moment I was up in time for sunrise. 😂😂 ([link](https://www.threads.com/@medium.gords7/post/Dgxj4jRmxqK))
   - _Replying to: Sunrise explains that glow beautifully. Thanks for catching…_
 - **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeRsOiNum))
