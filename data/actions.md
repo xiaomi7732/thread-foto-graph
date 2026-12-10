@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **julie.cameranz**: Light and shadow ([link](https://www.threads.com/@julie.cameranz/post/Dgx_zwQEg1K))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of a concrete staircase and metal railing, with strong diagonal shadows cast across the surfaces. Some text is visible on the staircase, partially obscured by shadows. Photograph read: The image features high-contrast lighting with sharp, angular shadows from vertical bars. The surfaces are textured, and the composition is dominated by geometric lines and planes. Rendering is crisp in the illuminated areas, with deep shadows defining form. Photo type: Abstract
 - **thedaveatkins**:  ([link](https://www.threads.com/@thedaveatkins/post/Dgx_FFWGLgq))
   - Photo: Description: The photograph shows the upper portion of a dark leather armchair in the foreground, with a textured wall behind it. The wall is marked by soft, irregular light patterns, likely from a window or screen, casting diffuse highlights and shadows. Photograph read: The composition is a close-up, focusing on the armchair’s backrest and armrest. Lighting is directional, creating contrast between illuminated and shadowed areas. The rendering is smooth, with no visible grain or digital artifacts, but lacks sharpness in the background patterns. Photo type: Still Life
 - **r0ssabraham**:  ([link](https://www.threads.com/@r0ssabraham/post/Dgx-dwgkfTi))
