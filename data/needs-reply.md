@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **storycatcher52**: Self portrait 😊 ([link](https://www.threads.com/@storycatcher52/post/Dgxt25rFCK2))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A forest floor covered in dense green foliage and small white flowers, with a prominent tree trunk in the center casting a shadow. Other trees and shrubs fill the background. Photograph read: The image is taken from a low angle, with sunlight illuminating the right side of the central tree trunk and casting a distinct shadow on its left. The foreground foliage is in focus, while background elements are softer. The lighting creates contrast between bright sunlit areas and shaded regions. Photo type: Natural
 - **clairewnutt**: Oaxaca ([link](https://www.threads.com/@clairewnutt/post/DgxtyNzCNSt))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a stone wall with varied masonry and a patterned brick and grass ground, intersected by strong diagonal shadows cast by an unseen object. Photograph read: The image features high-contrast lighting with sharp, geometric shadows across a textured stone surface and patterned ground. The shadows are cast at an angle, creating a grid-like pattern on the wall and ground. The rendering is clear, with visible surface texture and defined edges. Photo type: Architectural
 - **jeffkurvink**:  ([link](https://www.threads.com/@jeffkurvink/post/DgxtSbCj2yO))
   - Photo: Description: The photograph shows silhouettes of a streetlamp and a person on a textured wall, with a bright, diffuse light source casting a rectangular highlight across the surface. Photograph read: The image is monochrome, with high contrast between the dark silhouettes and the bright, textured wall. The composition is static, with the silhouettes positioned vertically and horizontally. The wall’s surface shows visible grain or texture, and the lighting creates a strong chiaroscuro effect. Photo type: Abstraction
 - **george.s.photo**: Yes, I waited for a while. I'm glad I was able to capture this before the light went away. ([link](https://www.threads.com/@george.s.photo/post/DgxuBwAGMZB))
@@ -26,7 +26,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **demidova_nadezda**: Chance, a quick shot, cold. ([link](https://www.threads.com/@demidova_nadezda/post/DgxtzLriOve))
   - _Replying to: Those tree shadows stripe the whole snowy path. Was the fig…_
 - **phiggins210963**: Yes, great film 🎞. I spent 6 months in Australia in 1995. Kodachromes 25, 64 and 200. This is Uluru 🪃 ([link](https://www.threads.com/@phiggins210963/post/DgxuEscjZ_u))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A large, reddish-orange rock formation dominates the mid-ground against a pale sky, with dark foreground vegetation silhouetted against the illuminated rock. Photograph read: The rock is lit from the side, casting deep shadows on its left flank and foreground. The sky transitions from pale blue to yellow near the horizon. The foreground is dark and indistinct, with no visible texture or detail. The rock’s surface shows faint vertical striations. Photo type: Landscape
   - _Replying to: Kodachrome 25, 31 years on, and it still glows. Thanks for …_
 - **phiggins210963**: Oh...can't remember now, it was 31 years ago 😅 ([link](https://www.threads.com/@phiggins210963/post/DgxnsOuDfZq))
   - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
