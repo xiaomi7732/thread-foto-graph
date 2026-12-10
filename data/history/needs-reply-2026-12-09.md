@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **scorchthelost**: Alright. Bet. ([link](https://www.threads.com/@scorchthelost/post/Dgv4vZim5IJ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows a white flower with dew droplets on its petals and a yellow center, set against a blurred green background with a visible leaf. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center and petals. Lighting is even and diffused, illuminating the dew droplets clearly. The background is uniformly out of focus, creating a soft green bokeh. Photo type: Macro
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A small white flower with a yellow center is centered in the frame, surrounded by green grass blades and some dry stems. The background is softly blurred, indicating a shallow depth of field. Photograph read: The image has a shallow depth of field, with the flower in focus and the surrounding grass blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering is natural, with no visible digital artifacts or color distortion. Photo type: Nature macro
   - _Replying to: Alright. Bet._
 - **mullett.chris**:  ([link](https://www.threads.com/@mullett.chris/post/Dgv3B_xiMFI))
   - Photo: Description: A puddle on a paved surface reflects a vibrant sunset sky with clouds, set against a backdrop of hills, a large stone building, and a green shed. A stop sign and utility pole are visible on the right. Photograph read: The sky displays strong color gradients from orange to purple, reflected in the puddle. The foreground puddle is relatively clear, capturing the sky’s reflection. Background elements are silhouetted or dimly lit. A streetlight emits a green glow. Power lines and a fence are visible. No motion blur or chromatic aberration is evident. Photo type: Urban landscape
