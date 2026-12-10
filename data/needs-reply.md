@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (75)
+## Needs Reply (77)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/Dgxn9AFALFx))
+  - Photo: (photo pending description - will be described on a future run)
 - **suzysilver_**:  ([link](https://www.threads.com/@suzysilver_/post/DgxntZfiGJZ))
   - Photo: Description: The image captures a wide-angle view of the Plaza de España in Seville, Spain, featuring its iconic semi-circular architecture, a central fountain, and a canal. A few pedestrians are visible on the paved walkways under a clear blue sky. Photograph read: The photograph is taken from an elevated, covered walkway, with the foreground dominated by a colonnade and tiled floor. The scene is brightly lit by direct sunlight, casting long shadows. The composition is panoramic, capturing the full arc of the plaza and its buildings. The image appears to be a wide-angle shot, with some distortion at the edges. Photo type: Panoramic
 - **tuenmongluk**:  ([link](https://www.threads.com/@tuenmongluk/post/DgxnpY6jV0q))
@@ -21,6 +23,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A snow-covered path winds uphill through a winter forest of bare trees, with the sun visible behind branches on the left. A lone figure walks away from the camera, and distant buildings are visible on the hilltop. Photograph read: The sun is positioned behind tree branches, creating a bright glare and long, distinct shadows across the snow. The image has a clear depth of field, with foreground snow and midground trees in focus. The sky is a uniform blue with no visible clouds or atmospheric distortion. Photo type: Natural landscape
 - **scassetta51**: It was shining that whole day ! ☀️ Sunny but chilly. ([link](https://www.threads.com/@scassetta51/post/DgxnyFekZJs))
   - _Replying to: The chairs are drawing their own shadows across the deck, v…_
+- **phiggins210963**: Pentax K2/35mm 📷. Kodachrome 🎞 25. Hoya UV and polaroid. ([link](https://www.threads.com/@phiggins210963/post/Dgxn7XWDWLG))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
 - **phiggins210963**: Oh...can't remember now, it was 31 years ago 😅 ([link](https://www.threads.com/@phiggins210963/post/DgxnsOuDfZq))
   - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
 - **island1bob**:  ([link](https://www.threads.com/@island1bob/post/DgxlZvElOFb))
