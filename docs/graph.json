@@ -89,9 +89,14 @@
                   "text": "The crop. But its because the dew is what caught my eye. I like refraction and reflection. Have a few more.",
                   "permalink": "https://www.threads.com/@scorchthelost/post/DgwAqNZG8DF",
                   "photos": [
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)"
+                    "Description: A close-up shows a red, textured surface with a white letter \u201cL\u201d and a water droplet hanging from its edge. The background is out of focus with warm, indistinct tones. Photograph read: The image is a macro shot with shallow depth of field, focusing on the red surface and droplet. Lighting is even, illuminating the texture and droplet\u2019s reflection. The droplet\u2019s surface is clear and reflective, capturing a distorted view of the background. Photo type: Macro",
+                    "Description: The image shows a shallow depth-of-field view of fallen leaves and dry grass, with a central, blurred reflection of bare tree branches in water. Photograph read: The composition is dominated by foreground foliage, with a central area of water reflecting tree branches against a pale sky. Lighting appears diffuse, with muted tones and soft contrast. Rendering is characterized by significant blur across the entire frame, obscuring fine detail. Photo type: Abstract",
+                    "Description: The image shows a blurred reflection of foliage and sky on a surface, with indistinct shapes and warm tones against a cool background. The subject is ambiguous due to motion blur and lack of focus. Photograph read: The composition is diagonal, with streaks of motion blur suggesting movement or a long exposure. Lighting appears diffuse, with a cool blue sky reflected against warmer, out-of-focus foreground elements. Rendering is soft and abstract, with no discernible sharp edges or textures. Photo type: Abstract"
+                  ],
+                  "watch_outs": [
+                    "",
+                    "Whole image is blurred, obscuring all fine detail and subject definition. Reflections and foreground elements are indistinct due to lack of sharp focus.",
+                    "Whole image is blurred, obscuring all fine detail and subject clarity. Reflections and background elements are indistinct, making identification of the scene impossible."
                   ],
                   "needs_response": true,
                   "action": "reply",
