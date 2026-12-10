@@ -114,13 +114,20 @@ fi
 if [[ -n "${TEST_PIPELINE_FAIL:-}" ]]; then exit 7; fi
 if [[ -n "${TEST_VISION_FAIL:-}" && "$stage" == vision ]]; then exit 7; fi
 if [[ -n "${TEST_OTHER:-}" && "$stage" == "${TEST_OTHER_STAGE:-vision}" ]]; then
-  other_path=data/needs-reply.md
+  other_path=${TEST_OTHER_PATH:-data/needs-reply.md}
   if [[ -n "${TEST_OTHER_UNRELATED:-}" ]]; then other_path=README.md; fi
   if [[ -n "${TEST_OTHER_PIPELINE:-}" ]]; then
     other_path=src/main.py
     mkdir -p "$TEST_OTHER/src"
   fi
+  mkdir -p "$(dirname "$TEST_OTHER/$other_path")"
   printf 'remote change' > "$TEST_OTHER/$other_path"
+  if [[ -n "${TEST_OTHER_OUTWARD:-}" ]]; then
+    for outward_file in needs-outward.json needs-outward.md outward-registry.json; do
+      printf 'remote outward change' > "$TEST_OTHER/data/$outward_file"
+      git -C "$TEST_OTHER" add "data/$outward_file"
+    done
+  fi
   git -C "$TEST_OTHER" add "$other_path"
   git -C "$TEST_OTHER" commit -m 'Concurrent output'
   git -C "$TEST_OTHER" push origin main
@@ -394,6 +401,52 @@ try { & (Join-Path $PSScriptRoot "run_daily.ps1") } finally { $held.Dispose() }
         self.assertIn("pipeline code changed", result.stderr)
         self.assertEqual(self.git("show", "origin/main:data/needs-reply.md").stdout, "")
         self.assertEqual((self.repo / "data/needs-reply.md").read_text(), "pending graph")
+        self.assertEqual(self.git("rev-list", "--count", "origin/main..HEAD").stdout.strip(), "1")
+
+    def test_graph_push_recovers_from_concurrent_outward_feed_and_history(self):
+        other = self.root / "other"
+        self.git("clone", "--branch", "main", str(self.remote), str(other))
+        self.identity(other)
+        history = "data/history/needs-outward-20261209T184156847158Z.json"
+        result = self.run_script(
+            "--publish", TEST_GRAPH_CHANGE="pending graph", TEST_CHANGE="enriched graph",
+            TEST_CHECK_GRAPH_PUSH="1", TEST_OTHER=str(other), TEST_OTHER_STAGE="graph",
+            TEST_OTHER_PATH=history, TEST_OTHER_OUTWARD="1",
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(self.git("show", "origin/main:data/needs-reply.md").stdout, "enriched graph")
+        for path in ("needs-outward.json", "needs-outward.md", "outward-registry.json"):
+            self.assertEqual(self.git("show", f"origin/main:data/{path}").stdout, "remote outward change")
+        self.assertEqual(self.git("show", f"origin/main:{history}").stdout, "remote change")
+        self.assertEqual(self.git("status", "--porcelain").stdout, "")
+
+    def test_vision_push_recovers_from_concurrent_outward_feed_and_history(self):
+        other = self.root / "other"
+        self.git("clone", "--branch", "main", str(self.remote), str(other))
+        self.identity(other)
+        history = "data/history/needs-outward-20261209T184156847158Z.json"
+        result = self.run_script(
+            "--publish", TEST_CHANGE="enriched graph", TEST_OTHER=str(other),
+            TEST_OTHER_PATH=history, TEST_OTHER_OUTWARD="1",
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(self.git("show", "origin/main:data/needs-reply.md").stdout, "enriched graph")
+        for path in ("needs-outward.json", "needs-outward.md", "outward-registry.json"):
+            self.assertEqual(self.git("show", f"origin/main:data/{path}").stdout, "remote outward change")
+        self.assertEqual(self.git("show", f"origin/main:{history}").stdout, "remote change")
+        self.assertEqual(self.git("status", "--porcelain").stdout, "")
+
+    def test_concurrent_graph_history_still_retains_local_commit(self):
+        other = self.root / "other"
+        self.git("clone", "--branch", "main", str(self.remote), str(other))
+        self.identity(other)
+        result = self.run_script(
+            "--publish", TEST_CHANGE="enriched graph", TEST_OTHER=str(other),
+            TEST_OTHER_PATH="data/history/needs-reply-2026-12-09.md",
+        )
+        self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("Concurrent generated output", result.stderr)
+        self.assertEqual((self.repo / "data/needs-reply.md").read_text(), "enriched graph")
         self.assertEqual(self.git("rev-list", "--count", "origin/main..HEAD").stdout.strip(), "1")
 
     def test_graph_recovery_does_not_overwrite_concurrent_generated_outputs(self):

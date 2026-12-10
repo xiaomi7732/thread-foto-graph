@@ -47,7 +47,8 @@ run_git() {
 
 generated_outputs=(data/needs-reply.md data/needs-like.md data/actions.md data/topics.md \
   data/threads data/history data/photo-styles.json data/photo-ratings.json docs/graph.json)
-recovery_paths=("${generated_outputs[@]}" src run_daily.sh run_daily.ps1 run_continuous.sh requirements.txt)
+recovery_paths=("${generated_outputs[@]}" src run_daily.sh run_daily.ps1 run_continuous.sh requirements.txt \
+  ':(exclude,glob)data/history/needs-outward-*.json')
 
 if "$publish"; then
   phase=git

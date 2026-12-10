@@ -489,6 +489,8 @@ attempts with bounded fetch/rebase recovery. An unresolved initial graph push
 failure stops before recognition. If the remote changed generated files during
 either stage, or changed pipeline code/dependencies, stop before rebasing so
 enrichment cannot overwrite/mix newer output or switch pipeline revisions.
+Independent outward-feed files, including `data/history/needs-outward-*.json`,
+do not block recovery; they are preserved by rebasing before retrying the push.
 Other rebase conflicts abort and retain the local commit and cache
 for manual recovery. Never force-push to resolve such failures.
 Each Git command, including credential-helper time, has a 110s limit
