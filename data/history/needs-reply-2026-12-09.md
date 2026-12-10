@@ -56,7 +56,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🔷 Today's prompt is patterns - the repeats … ([thread](https://www.threads.com/@saars.foto/post/DgsRd6vESLv))
 - **signhildthomas**:  ([link](https://www.threads.com/@signhildthomas/post/DgwZyVDjU0C))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A long bridge spans a wide body of water under a clear sky, with green grass in the foreground and distant landmasses visible on the horizon. Photograph read: The image is taken from a low angle, with the bridge extending horizontally across the frame. Lighting is bright and even, suggesting midday. The water shows gentle ripples, and the sky is mostly clear with a few scattered clouds. The bridge’s structure is clearly visible, including its piers and cable-stayed design. Photo type: Documentary
 - **philwelch1961**:  ([link](https://www.threads.com/@philwelch1961/post/Dgvf_xzgCqB))
   - Photo: Description: A black-and-white photograph shows a receding series of arched passageways with hanging lanterns, leading toward a distant building entrance with two figures visible. Photograph read: The image is composed as a linear perspective through repeating arches. Lighting is even and diffused, with no harsh shadows or highlights. Rendering is monochromatic, with clear architectural detail and moderate contrast. Photo type: Architectural
 - **jolenes_perspective**: @wicked_garden_media this is a good one to follow :) ([link](https://www.threads.com/@jolenes_perspective/post/Dgu1eVhDJrY))
