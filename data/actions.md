@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (90)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **kes_ward**:  ([link](https://www.threads.com/@kes_ward/post/Dgxl3omjU5z))
+  - Photo: (photo pending description - will be described on a future run)
+- **scassetta51**: The shadow chairs ([link](https://www.threads.com/@scassetta51/post/Dgxl2YnEX4-))
+  - Photo: (photo pending description - will be described on a future run)
+- **amaginings**:  ([link](https://www.threads.com/@amaginings/post/Dgxl0NUlPyT))
+  - Photo: (photo pending description - will be described on a future run)
 - **phiggins210963**: Shadow of clouds on the sea in the State of Victoria 🦘 ([link](https://www.threads.com/@phiggins210963/post/DgxlfuADRqo))
   - Photo: Description: The image shows a body of water with textured surface reflections, overlaid with dark, elongated shadows that appear to be cast by foliage or structures. The lower-left corner contains faint silhouettes of vegetation. Photograph read: The composition is dominated by horizontal and diagonal shadow patterns across a reflective water surface. Lighting is high-contrast, with bright specular highlights and deep shadows. The rendering exhibits a grainy texture and a limited tonal range, with no discernible sharpness or fine detail. Photo type: Abstract
     - Watch-outs: - Whole-image graininess reduces surface texture clarity, especially in mid-tones and shadows. - Lower-left vegetation silhouettes are indistinct due to low contrast and lack of detail.
