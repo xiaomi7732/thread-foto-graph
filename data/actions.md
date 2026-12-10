@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (81)
+## Needs Reply (83)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **davidwlarsenphotos**:  ([link](https://www.threads.com/@davidwlarsenphotos/post/DgyMJ-Wo9E9))
+  - Photo: (photo pending description - will be described on a future run)
 - **monaw17**:  ([link](https://www.threads.com/@monaw17/post/DgyKgUsmIyO))
   - Photo: Description: The photograph shows an interior space with classical architecture, featuring ornate columns, a checkered floor, and two chandeliers hanging from the ceiling. Sunlight casts sharp, geometric shadows across the walls and floor, suggesting a window with vertical slats or bars. Photograph read: The image is composed with strong directional lighting from the left, creating high-contrast areas and sharp shadows. The chandeliers and architectural elements are visible, but the lighting creates deep shadows in the right portion of the frame. The floor tiles reflect light, and a fire extinguisher is visible in the corner. The image appears to be a standard capture with no visible signs of digital or mechanical distortion. Photo type: Architectural
 - **loramere**:  ([link](https://www.threads.com/@loramere/post/DgyJVmCkybQ))
@@ -19,6 +21,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows the sunlit, weathered stone walls of an ancient, multi-roomed structure with rectangular openings and crenellated tops, set against a clear blue sky. Photograph read: The image is taken from a low angle, emphasizing the verticality of the walls. Strong sunlight casts deep shadows, creating high contrast between illuminated surfaces and shaded recesses. The texture of the stone is visible, with irregular masonry and small openings. The sky is a uniform, unobstructed blue. Photo type: Architectural
 - **aimeeday5883**: No, just a beautiful tree I saw on a walk in a local park. ([link](https://www.threads.com/@aimeeday5883/post/DgyKrFIkoYz))
   - _Replying to: Branch shadows fanning across the grass like a second tree.…_
+- **shiawasemainichi5**: Thank you. I took this photo in the morning light. Japanese people don't like having their faces in photos, so I tried to take it from as far away as possible. ([link](https://www.threads.com/@shiawasemainichi5/post/DgyL4JQk5In))
+  - _Replying to: Cyclist heading for the bright end of the tunnel. Did you t…_
 - **thedaveatkins**: It's a morning shot, and the angles change as the season progress. The light snuck through that day. ([link](https://www.threads.com/@thedaveatkins/post/DgyLrSBmDMB))
   - _Replying to: Window light painting soft shapes over the armchair. Is tha…_
 - **mtqiwoman**: Sort of a brave walk, i was wearing ice cleats and poles. This trail gets pretty icy ([link](https://www.threads.com/@mtqiwoman/post/DgyKca5sor8))
@@ -194,10 +198,11 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (41)
+## Needs Like (42)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - loramere: Oahu, Hawaii ([link](https://www.threads.com/@loramere/post/DgyJVI_Exrt))
+- bumpy120: Salerno Italy. ([link](https://www.threads.com/@bumpy120/post/DgyL9WPFSzK))
 - coccosphotos: Before ([link](https://www.threads.com/@coccosphotos/post/DgyJcS8E6ty))
 - george.s.photo: Thank you very much 🙏 ([link](https://www.threads.com/@george.s.photo/post/DgyLAf2GLlf))
 - hannele.heikkinen: 😀 ([link](https://www.threads.com/@hannele.heikkinen/post/Dgx0nG9gATH))
