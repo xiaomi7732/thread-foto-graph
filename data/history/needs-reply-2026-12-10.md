@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **thedaveatkins**:  ([link](https://www.threads.com/@thedaveatkins/post/Dgx_FFWGLgq))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the upper portion of a dark leather armchair in the foreground, with a textured wall behind it. The wall is marked by soft, irregular light patterns, likely from a window or screen, casting diffuse highlights and shadows. Photograph read: The composition is a close-up, focusing on the armchair’s backrest and armrest. Lighting is directional, creating contrast between illuminated and shadowed areas. The rendering is smooth, with no visible grain or digital artifacts, but lacks sharpness in the background patterns. Photo type: Still Life
 - **r0ssabraham**:  ([link](https://www.threads.com/@r0ssabraham/post/Dgx-dwgkfTi))
   - Photo: Description: A black-and-white photograph shows an abandoned, arched stone room with peeling walls, a single illuminated window, and a discarded wooden shelf on the floor. Photograph read: The image is lit by a single overhead light source, casting strong shadows and creating high contrast. The walls are textured with peeling plaster and exposed stone. A wall-mounted spotlight is visible on the left. The composition is centered on the window and the shelf below it. Photo type: Architectural
 - **bumpy120**:  ([link](https://www.threads.com/@bumpy120/post/Dgx9Wu5Fc0N))
