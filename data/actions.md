@@ -6,13 +6,22 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (64)
+## Needs Reply (68)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
-- **johnnyscirocco**:  ([link](https://www.threads.com/@johnnyscirocco/post/DgxhfeTFceN))
-  - Photo: Description: A sunlit colonial-style building with pale yellow walls and blue wooden doors and windows, viewed from a cobblestone street. A large arched doorway is open, revealing a dim interior with framed pictures. Photograph read: The image is taken in bright daylight with strong directional shadows cast by foliage and a lamppost. The foreground cobblestones are in sharp focus, while the building’s facade shows moderate contrast and texture. The blue doors and window grilles are painted with visible wear and nailhead details. The interior is dark, creating a contrast with the exterior. Photo type: Architectural
-- **orancejat**:  ([link](https://www.threads.com/@orancejat/post/DgxgzQQGNBi))
-  - Photo: Description: A gray and white cat peeks out from behind the leg of a reddish-orange upholstered piece of furniture, with strong diagonal shadows cast across the floor and rug. Photograph read: The image features high-contrast lighting with sharp, parallel shadows from a window or similar source. The cat’s face is partially illuminated, while the area behind it is dark. The rug has a geometric blue pattern, and the floor is wood-grain laminate. The furniture’s fabric texture is visible, and the cat’s eyes are clear. Photo type: Still life
+- **kelzkidz03**:  ([link](https://www.threads.com/@kelzkidz03/post/DgxiFsWEVu-))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **rooa721122**:  ([link](https://www.threads.com/@rooa721122/post/Dgxh5o_knwu))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **wisemangirl2**:  ([link](https://www.threads.com/@wisemangirl2/post/DgxhhqEFKml))
+  - Photo: (photo pending description - will be described on a future run)
 - **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/DgxgeCoFpzo))
   - Photo: Description: A single snail shell rests on a rough, textured surface, casting a long, distinct shadow. The shell displays spiral patterns and mottled coloration. Photograph read: The image is taken from a high angle, with strong directional lighting casting a long, vertical shadow. The surface texture is visible in detail, and the shell’s contours are clear. The image appears sharp and well-exposed. Photo type: Documentary
 - **charhedman**:  ([link](https://www.threads.com/@charhedman/post/DgxgVSbFAVI))
@@ -27,6 +36,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A black-and-white urban skyline featuring multiple high-rise buildings, including one with a visible “Comerica” sign, under an overcast sky. Lower structures and rooftop equipment are visible in the foreground. Photograph read: The image is rendered in monochrome with high contrast between illuminated windows and dark building facades. The composition is vertical, emphasizing height and density. Reflections and glare are visible on glass surfaces, particularly on the left building. Lighting appears diffuse, with no direct sunlight. Photo type: Architectural
 - **jh1962bike**: Yes I walked along the platform towards the end . No train and no people . Was looking to photograph something else but this stood out . ([link](https://www.threads.com/@jh1962bike/post/DgxgQkoCPPM))
   - _Replying to: Two clocks, two platforms, and the dark holding everything …_
+- **ulrike6417**: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. und 6.Dezember kommt der Nikolaus mit seinen Krampusen! ([link](https://www.threads.com/@ulrike6417/post/Dgxhn7IgLpL))
+  - _Replying to: Long shadows, furry giants - quite an entrance. What event …_
+- **road_sidedaisy**: Sitting there, in an old vacant country church. In the basement. Right time. Right place. ([link](https://www.threads.com/@road_sidedaisy/post/Dgxh51cnHXZ))
+  - _Replying to: How long had that chair been waiting for its light? The dia…_
+- **craigkeepingbusy**: This was after she walked up to me at about 8 feet. I’ve got about a hundred pictures and videos of her and her fawn. She gave me the entire show stomping her feet, bobbing her head, even snorting half a dozen times. The whole encounter lasted about 20 minutes. They eventually just walked away . ([link](https://www.threads.com/@craigkeepingbusy/post/Dgxh_0HGyS4))
+  - _Replying to: She has clearly not decided about you yet. How long did the…_
 - **artiekay2**: I came upon this as I was hiking. Did you notice what else is in the spotlight? ([link](https://www.threads.com/@artiekay2/post/Dgxg_DgkVyi))
   - _Replying to: In the spotlight is right - that one patch of sun picked it…_
 - **welperson**: My husband was waiting for the dog, who can't be seen here, as I walked ahead with a friend. I turned round to see what was keeping them and told him not to move while I got my phone out and took the photo. ([link](https://www.threads.com/@welperson/post/DgxgTuelHZH))
