@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (60)
+## Needs Reply (61)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **___nila.savitri**: Simplicity after the rain💧 ([link](https://www.threads.com/@___nila.savitri/post/Dgv0ZukkzCf))
+  - Photo: (photo pending description - will be described on a future run)
 - **michelpbeaudry**:  ([link](https://www.threads.com/@michelpbeaudry/post/Dgvw2MDEq28))
   - Photo: Description: A light-colored dog stands in a shallow, rain-slicked stream on a forest trail, surrounded by ferns and mossy ground. Raindrops create ripples on the water’s surface, and the dog appears to be sniffing or drinking. Photograph read: The image is taken from a slightly elevated angle, capturing the dog and the water surface. Lighting is diffuse and even, suggesting an overcast day. The water’s surface reflects the sky and ripples, with no visible lens flare or motion blur. The dog is in focus, though not sharply detailed. Photo type: Natural
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/Dgvp6vAkyj2))
