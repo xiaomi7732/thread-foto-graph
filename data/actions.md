@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **32groove**: Light and shadow in Upper Antelope Canyon, Arizona. ([link](https://www.threads.com/@32groove/post/DgyT-n6iGmf))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the interior of a narrow, winding sandstone canyon with smooth, undulating walls and a sandy floor, illuminated by light entering from above. Photograph read: The image features strong directional lighting casting highlights and deep shadows across the canyon walls, emphasizing their layered, flowing textures. The composition is tight and vertical, with the canyon walls curving inward and upward. Rendering is detailed, with visible striations and contours in the rock. Photo type: Natural landscape
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
   - Photo: Description: The photograph shows the ornate Gothic facade of a large cathedral, featuring intricate stone carvings, pointed arches, and a massive central doorway. A few pedestrians are visible at the base, providing scale. Photograph read: The image is taken from a low angle, emphasizing the verticality of the facade. Lighting is even and diffused, likely overcast, with no harsh shadows. The stone surfaces show natural color variation and texture, and the carvings are visible but not sharply defined. The composition is symmetrical around the central portal. Photo type: Architectural
 - **mcintosh8187**:  ([link](https://www.threads.com/@mcintosh8187/post/DgyRTqUkVtE))
