@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (57)
+## Needs Reply (61)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **charhedman**:  ([link](https://www.threads.com/@charhedman/post/DgxgVSbFAVI))
+  - Photo: (photo pending description - will be described on a future run)
+- **matt.wilson.gc**:  ([link](https://www.threads.com/@matt.wilson.gc/post/Dgxf6wBjSU3))
+  - Photo: (photo pending description - will be described on a future run)
 - **instantsglanes**:  ([link](https://www.threads.com/@instantsglanes/post/DgxfuV_iEQT))
   - Photo: Description: The photograph shows a cluster of bare trees casting long shadows across a grassy field under a bright sun, with a field and distant hills in the background. Photograph read: The sun is positioned high and to the upper right, creating strong backlighting that renders tree trunks and branches as dark silhouettes. Shadows stretch across the foreground grass, which shows some texture and color variation. The background field and hills are moderately in focus but appear less detailed due to distance and lighting contrast. Photo type: Natural landscape
 - **pappaga11a**:  ([link](https://www.threads.com/@pappaga11a/post/DgxfhoiEYeW))
@@ -17,8 +21,14 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A black-and-white urban skyline featuring multiple high-rise buildings, including one with a visible “Comerica” sign, under an overcast sky. Lower structures and rooftop equipment are visible in the foreground. Photograph read: The image is rendered in monochrome with high contrast between illuminated windows and dark building facades. The composition is vertical, emphasizing height and density. Reflections and glare are visible on glass surfaces, particularly on the left building. Lighting appears diffuse, with no direct sunlight. Photo type: Architectural
 - **brianroffe**:  ([link](https://www.threads.com/@brianroffe/post/Dgxe3LMCD3q))
   - Photo: Description: A child stands on a beach, gazing toward the ocean where another child is swimming. The sun is low on the horizon, casting a bright reflection across the water. Photograph read: The image is in black and white, with high contrast between the bright sun reflection and dark silhouettes. The composition places the child on the right, with the ocean and horizon dominating the frame. The sun’s glare creates a strong specular highlight on the water and sand. Photo type: Silhouette
+- **jh1962bike**: Yes I walked along the platform towards the end . No train and no people . Was looking to photograph something else but this stood out . ([link](https://www.threads.com/@jh1962bike/post/DgxgQkoCPPM))
+  - _Replying to: Two clocks, two platforms, and the dark holding everything …_
+- **welperson**: My husband was waiting for the dog, who can't be seen here, as I walked ahead with a friend. I turned round to see what was keeping them and told him not to move while I got my phone out and took the photo. ([link](https://www.threads.com/@welperson/post/DgxgTuelHZH))
+  - _Replying to: You look happily outnumbered by those trunks. Did the sun p…_
 - **medium.gords7**: It was a sunrise. ([link](https://www.threads.com/@medium.gords7/post/DgxfknAmy2X))
   - _Replying to: That red turns a tree shadow into stained glass. Is that co…_
+- **nilesite**: One of my regular stations, yes. But not typically this time of day. ([link](https://www.threads.com/@nilesite/post/Dgxf2qGkU9a))
+  - _Replying to: Cathedral, definitely - those window shadows are basically …_
 - **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeRsOiNum))
   - _Replying to: The terminator line is the whole show - craters sharpening …_
 - **silmarillioncollector**: Thank you for your comments. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeoaKiDiS))
@@ -27,7 +37,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Quick note from me: after today's prompt I'm taking some ti…_
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
-- **wiolapolan**: Absolutely beautiful pictures!👏👏👏📸📸📸📸📸📸📸📸 ([link](https://www.threads.com/@wiolapolan/post/Dgw18zGRsSV))
 - **mullett.chris**: Thank you! It lasted long enough to see it from multiple spots around this little Appalachian town I was visiting that weekend. ([link](https://www.threads.com/@mullett.chris/post/DgxQ54Rkfdk))
   - _Replying to: @mullett.chris Your sunset puddle is slide two of the Wet W…_
 - **___nila.savitri**: Thank you so much for the feature! It was actually both—taken very early in the morning right after an overnight rain. Everything was still quiet and fresh. ([link](https://www.threads.com/@___nila.savitri/post/DgwuT_3GnPt))
