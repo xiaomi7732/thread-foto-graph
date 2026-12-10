@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (105)
+## Needs Reply (106)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **jm_dm513**:  ([link](https://www.threads.com/@jm_dm513/post/DgxzfVqH5E8))
@@ -113,6 +113,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: The entire image is affected by a visible semi-transparent overlay, causing all subjects to appear blurred and indistinct. The layered effect obscures fine detail in petals and basket textures, reducing clarity across the entire frame.
 - **mazpaz46**: Ty so much. I waited for about minutes to get a solo rider . ([link](https://www.threads.com/@mazpaz46/post/DgxtJQ6iBsD))
   - _Replying to: The cyclist is tiny against that wall of shadow, which is e…_
+- **johnnyscirocco**: I saw it all at once, I was actually photographing a woman sweeping in front and then waited for her to go inside ([link](https://www.threads.com/@johnnyscirocco/post/Dgx1HuIFUdd))
+  - _Replying to: That lamppost shadow standing guard by the blue doors - did…_
 - **lilnotenica**: Jailed by the sun ([link](https://www.threads.com/@lilnotenica/post/DgxpOU3o9Qn))
   - _Replying to: (photo reply, no text)_
 - **instantsglanes**: Oui, c'est sur le retour de ma promenade habituelle 🥰 ([link](https://www.threads.com/@instantsglanes/post/DgxkAMKiFG7))
