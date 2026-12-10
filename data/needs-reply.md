@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (83)
+## Needs Reply (85)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **davidwlarsenphotos**:  ([link](https://www.threads.com/@davidwlarsenphotos/post/DgyMJ-Wo9E9))
@@ -26,10 +26,15 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Window light painting soft shapes over the armchair. Is tha…_
 - **mtqiwoman**: Sort of a brave walk, i was wearing ice cleats and poles. This trail gets pretty icy ([link](https://www.threads.com/@mtqiwoman/post/DgyKca5sor8))
   - _Replying to: Your shadow leading the way down the snow path. Skiing, sno…_
+- **glendagh25**: Spring is best - cherry tree with a weeping cherry in front ([link](https://www.threads.com/@glendagh25/post/DgyM2sajwCS))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Bare branches drawing all over the sky. Do you prefer them …_
 - **jenwgrieve**: Honestly, I'm rarely up that early, so I have no idea. I just happened to catch this and loved the light. ([link](https://www.threads.com/@jenwgrieve/post/DgyJoCBpXZA))
   - _Replying to: Blind stripes on red blankets - the sun redecorated for you…_
 - **marinacasalribeiro**: It was during a Harley Davidson motorcycle meet one weekend in Cascais, Portugal. ([link](https://www.threads.com/@marinacasalribeiro/post/DgyKjPGCNGQ))
   - _Replying to: A castle wall as a billboard, with a guitarist shadow for s…_
+- **broup11**: Yes, it’s a less well known park in Louisville KY. There’s a pond that floods with heavy rain, but can totally dry up in the summer. ([link](https://www.threads.com/@broup11/post/DgyM23rmcrZ))
+  - _Replying to: Trees and their reflections, and the water quietly doubles …_
 - **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
   - Photo: Description: A two-story white house with dark trim and two chimneys stands in a field of tall grass, silhouetted against a sunset sky with orange and pale blue gradients. Photograph read: The house is centered in the frame, with the horizon line low. Warm ambient light from the sunset illuminates the sky and casts a golden hue on the foreground grass. Windows on the house are lit from within, creating visible glows. The house and surrounding vegetation are in silhouette against the bright sky. Photo type: Landscape
   - _Replying to: (photo reply, no text)_
