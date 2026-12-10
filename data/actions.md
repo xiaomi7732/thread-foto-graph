@@ -6,11 +6,25 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (67)
+## Needs Reply (75)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **suzysilver_**:  ([link](https://www.threads.com/@suzysilver_/post/DgxntZfiGJZ))
+  - Photo: (photo pending description - will be described on a future run)
+- **tuenmongluk**:  ([link](https://www.threads.com/@tuenmongluk/post/DgxnpY6jV0q))
+  - Photo: (photo pending description - will be described on a future run)
+- **nicolasmacpherson**:  ([link](https://www.threads.com/@nicolasmacpherson/post/DgxngrkFiAf))
+  - Photo: (photo pending description - will be described on a future run)
+- **smilingjeannie**: A room with a view. ([link](https://www.threads.com/@smilingjeannie/post/DgxneWGEU72))
+  - Photo: (photo pending description - will be described on a future run)
+- **mannydr**:  ([link](https://www.threads.com/@mannydr/post/DgxnXglk1ba))
+  - Photo: (photo pending description - will be described on a future run)
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DgxmX4yCNfA))
   - Photo: Description: A snow-covered path winds uphill through a winter forest of bare trees, with the sun visible behind branches on the left. A lone figure walks away from the camera, and distant buildings are visible on the hilltop. Photograph read: The sun is positioned behind tree branches, creating a bright glare and long, distinct shadows across the snow. The image has a clear depth of field, with foreground snow and midground trees in focus. The sky is a uniform blue with no visible clouds or atmospheric distortion. Photo type: Natural landscape
+- **scassetta51**: It was shining that whole day ! ☀️ Sunny but chilly. ([link](https://www.threads.com/@scassetta51/post/DgxnyFekZJs))
+  - _Replying to: The chairs are drawing their own shadows across the deck, v…_
+- **phiggins210963**: Oh...can't remember now, it was 31 years ago 😅 ([link](https://www.threads.com/@phiggins210963/post/DgxnsOuDfZq))
+  - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
 - **island1bob**:  ([link](https://www.threads.com/@island1bob/post/DgxlZvElOFb))
   - Photo: Description: Two children stand on a wet beach with ocean waves receding behind them; distant sea stacks are visible under a cloudy sky. Photograph read: The image has a warm, slightly desaturated color cast with visible grain. Reflections of the children are visible on the wet sand. The sea stacks are silhouetted against the sky. The foreground is relatively in focus, while the midground and background show some softness. Photo type: Natural
 - **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DgxlM_RG9A3))
@@ -24,6 +38,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The blue door at the end pulls you right past the scooter. …_
 - **mommatex**: This was in Old Town Rhodes, Greece ([link](https://www.threads.com/@mommatex/post/Dgxm-VOmGXb))
   - _Replying to: The tree shadow climbs the castle wall like it is trying to…_
+- **mikapulk**: Snowballs, balls, stones—she fetched everything that was thrown.😊 ([link](https://www.threads.com/@mikapulk/post/DgxnjIshEZm))
+  - _Replying to: Henny mid-leap, with just that small shadow underneath - wh…_
 - **rajeshwar8380**: It's was around sunset... The cafe was quite empty... ([link](https://www.threads.com/@rajeshwar8380/post/Dgxm3jViEaY))
   - _Replying to: That late sun turns the wooden chairs orange while the far …_
 - **subliminullzero**: I love black and white better. My brain process colors as a distraction. The first 2 image were from recent vacation while subsequent images were from recent morning soli photowalk after coffee ([link](https://www.threads.com/@subliminullzero/post/DgxnNAcmZlE))
