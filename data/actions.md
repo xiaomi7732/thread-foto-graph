@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (123)
+## Needs Reply (124)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **onehat62**:  ([link](https://www.threads.com/@onehat62/post/DgyDh9BCGlE))
+  - Photo: (photo pending description - will be described on a future run)
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DgyCEwfk_T9))
   - Photo: Description: A black-and-white image shows a cyclist approaching the end of a dark, brick-lined tunnel, with bright sunlight and trees visible beyond the exit. Photograph read: The image features high contrast between deep shadows inside the tunnel and bright, sunlit areas outside. The composition leads the eye toward the cyclist and the open path. A window on the right wall is visible, and the tunnel’s ceiling and walls show texture. Photo type: High-contrast urban landscape
 - **bedford__lisa**:  ([link](https://www.threads.com/@bedford__lisa/post/DgyA7ejk92U))
