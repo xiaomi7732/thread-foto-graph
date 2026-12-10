@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (66)
+## Needs Reply (68)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **giarti52**:  ([link](https://www.threads.com/@giarti52/post/Dgv6Y-_kVAL))
+  - Photo: (photo pending description - will be described on a future run)
 - **scorchthelost**: Alright. Bet. ([link](https://www.threads.com/@scorchthelost/post/Dgv4vZim5IJ))
   - Photo: Description: A close-up shows a white flower with dew droplets on its petals and a yellow center, set against a blurred green background with a visible leaf. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center and petals. Lighting is even and diffused, illuminating the dew droplets clearly. The background is uniformly out of focus, creating a soft green bokeh. Photo type: Macro
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
@@ -40,6 +42,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Mist over the whole beach, and that sea stack just standing…_
 - **neilgrantham57**: I was working in that room most of the day and the rain was incessant ([link](https://www.threads.com/@neilgrantham57/post/DgvtKaWEdCa))
   - _Replying to: Drops all over the glass and the whole street gone soft beh…_
+- **eclectriccuriosities**: It had. This is malabar spinach, it's such a beautiful vine! ([link](https://www.threads.com/@eclectriccuriosities/post/Dgv7da8jpGK))
+  - _Replying to: Those leaves are holding every drop - and the little pink b…_
 - **semolacarla**: No, it had stopped shortly before. I took this while walking on the Riverwalk in San Antonio. ([link](https://www.threads.com/@semolacarla/post/DgvnRAqI58N))
   - _Replying to: Black and white suits it - the wet metal turns into a whole…_
 - **johnnycerveza64**: Definitely the quiet ([link](https://www.threads.com/@johnnycerveza64/post/DgvnVi8mL9r))
