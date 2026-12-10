@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **jm_dm513**:  ([link](https://www.threads.com/@jm_dm513/post/DgxzfVqH5E8))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single red rose in full bloom is the central subject, with another partially visible rose below, set against a textured, light-colored wall. Photograph read: The rose is illuminated from the side, casting shadows on its petals and the wall. The background wall shows visible texture and subtle vertical light patterns. Leaves are dark and in shadow, with some showing serrated edges. The image has a shallow depth of field, with the main rose in focus and the lower rose and background slightly softer. Photo type: Still life
 - **garnome**:  ([link](https://www.threads.com/@garnome/post/DgxyzqhFAxw))
   - Photo: Description: A black-and-white image shows the silhouette of a pointed roof against a cloudy sky, with birds in flight and tree branches visible at the edges. Photograph read: The image is composed with a strong central vertical element (the roof) against a high-contrast sky. Lighting is high-contrast, with the subject in deep shadow and the sky bright. Rendering is grainy and has visible texture, with soft edges and no sharp focus on any element. Photo type: Silhouette
 - **needlemade_designs**: With the right light, this nearly dead cholla becomes a rabbit! 😂😂 ([link](https://www.threads.com/@needlemade_designs/post/Dgxyy8alOLl))
