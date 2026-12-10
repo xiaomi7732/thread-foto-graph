@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **johnnyscirocco**:  ([link](https://www.threads.com/@johnnyscirocco/post/DgxhfeTFceN))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A sunlit colonial-style building with pale yellow walls and blue wooden doors and windows, viewed from a cobblestone street. A large arched doorway is open, revealing a dim interior with framed pictures. Photograph read: The image is taken in bright daylight with strong directional shadows cast by foliage and a lamppost. The foreground cobblestones are in sharp focus, while the building’s facade shows moderate contrast and texture. The blue doors and window grilles are painted with visible wear and nailhead details. The interior is dark, creating a contrast with the exterior. Photo type: Architectural
 - **orancejat**:  ([link](https://www.threads.com/@orancejat/post/DgxgzQQGNBi))
   - Photo: Description: A gray and white cat peeks out from behind the leg of a reddish-orange upholstered piece of furniture, with strong diagonal shadows cast across the floor and rug. Photograph read: The image features high-contrast lighting with sharp, parallel shadows from a window or similar source. The cat’s face is partially illuminated, while the area behind it is dark. The rug has a geometric blue pattern, and the floor is wood-grain laminate. The furniture’s fabric texture is visible, and the cat’s eyes are clear. Photo type: Still life
 - **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/DgxgeCoFpzo))
