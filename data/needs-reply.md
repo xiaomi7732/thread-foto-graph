@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (77)
+## Needs Reply (81)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **tiv34**:  ([link](https://www.threads.com/@tiv34/post/DgxvpGriMK_))
+  - Photo: (photo pending description - will be described on a future run)
+- **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgxvhjrmLp4))
+  - Photo: (photo pending description - will be described on a future run)
 - **c_m_cee**:  ([link](https://www.threads.com/@c_m_cee/post/DgxvCQJkSTQ))
   - Photo: Description: A black-and-white photograph shows bare trees silhouetted against a bright sun, casting long, intricate shadows across a snow-covered ground. A line of trees forms a dark backdrop behind the foreground trees. Photograph read: The sun is positioned behind the central tree, creating a starburst effect and strong backlighting. Shadows of the tree branches are sharply defined on the snow. The sky is mostly clear with minimal cloud detail. The image has high contrast and appears to be captured with a wide aperture, resulting in a shallow depth of field that blurs the background trees. Photo type: High-contrast landscape
 - **mleew2052**:  ([link](https://www.threads.com/@mleew2052/post/Dgxue_vjaR4))
@@ -26,6 +30,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **powder_love_eat**: The bollard shadows caught my eye first. ([link](https://www.threads.com/@powder_love_eat/post/DgxugQWmikp))
   - Photo: Description: A high-contrast black-and-white image shows a paved sidewalk with a large, dark shadow cast diagonally across it, accompanied by smaller, teardrop-shaped shadows. A circular manhole cover is prominent in the foreground, and white pedestrian crossing lines are visible at the top edge. Photograph read: The image is rendered in monochrome with strong contrast between light and dark areas. The shadow is sharply defined, casting distinct shapes on the tiled surface. The texture of the pavement is visible, and the manhole cover appears as a solid black disc. Lighting is directional, creating deep shadows and bright highlights. Photo type: Abstract
   - _Replying to: The bollard shadows look like exclamation marks scattered o…_
+- **hannele.heikkinen**: Not so cold, -15 degrees ([link](https://www.threads.com/@hannele.heikkinen/post/DgxvwHLAJ7z))
+  - _Replying to: The sun is pouring straight across the snow. How cold was i…_
+- **suzysilver_**: As I saw it and I loved how the sun cut the view in half and changed the perspective completely ([link](https://www.threads.com/@suzysilver_/post/DgxvrdoCAdq))
+  - _Replying to: (photo reply, no text)_
 - **tuenmongluk**: Musée d'Orsay, Paris ([link](https://www.threads.com/@tuenmongluk/post/DgxtwSyDePt))
   - _Replying to: Everyone turned into silhouettes by that clock - the buildi…_
 - **nicolasmacpherson**: What drew me to them is that the entire bank of the creek was covered in them but these stuck out because they were absolutely covered in webs, and the shimmer from them was visible as they swayed in the breeze. ([link](https://www.threads.com/@nicolasmacpherson/post/Dgxt6T_lqCa))
