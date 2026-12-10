@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (122)
+## Needs Reply (123)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DgyCEwfk_T9))
+  - Photo: (photo pending description - will be described on a future run)
 - **bedford__lisa**:  ([link](https://www.threads.com/@bedford__lisa/post/DgyA7ejk92U))
   - Photo: Description: A house with illuminated windows is nestled among trees on a hillside, with a bright sun disc partially obscuring the view. The foreground is dark and indistinct, with a power line pole visible on the right. Photograph read: The image features a low-contrast, sunlit scene with a strong backlight from the sun, creating a glare that partially obscures the house. Trees and foreground elements are dark and lack detail. A power line pole and wires occupy the right edge. Photo type: Landscape
     - Watch-outs: - The sun disc is bright and partially obscures the house, reducing visibility of its features. - Foreground and midground are dark and indistinct, limiting detail and readability of the terrain and vegetation.
