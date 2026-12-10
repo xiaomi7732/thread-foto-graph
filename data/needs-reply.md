@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (106)
+## Needs Reply (108)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **glendagh25**: My trees after leaves have mostly dropped. ([link](https://www.threads.com/@glendagh25/post/Dgx1_8PjysL))
+  - Photo: (photo pending description - will be described on a future run)
+- **scottcmatheny**: Flatiron Building in NYC ([link](https://www.threads.com/@scottcmatheny/post/Dgx1_wsGwtP))
+  - Photo: (photo pending description - will be described on a future run)
 - **jm_dm513**:  ([link](https://www.threads.com/@jm_dm513/post/DgxzfVqH5E8))
   - Photo: Description: A single red rose in full bloom is the central subject, with another partially visible rose below, set against a textured, light-colored wall. Photograph read: The rose is illuminated from the side, casting shadows on its petals and the wall. The background wall shows visible texture and subtle vertical light patterns. Leaves are dark and in shadow, with some showing serrated edges. The image has a shallow depth of field, with the main rose in focus and the lower rose and background slightly softer. Photo type: Still life
 - **garnome**:  ([link](https://www.threads.com/@garnome/post/DgxyzqhFAxw))
