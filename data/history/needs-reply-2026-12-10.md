@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (101)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
@@ -76,6 +76,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two cats, two sun patches, zero negotiation needed. Do they…_
 - **bojonvelvet2.0**: I took the photo, so I guess that would be me. This was at the end of a pier in Durban watching a surfing competition. ([link](https://www.threads.com/@bojonvelvet2.0/post/DgyKyw3GHVe))
   - _Replying to: A whole group portrait, and nobody had to smile for it. Who…_
+- **jeffkurvink**: It’s a tourist item from New Orleans on our microwave. The sun, though the window, hit it just right creating a cool shadow. I shot it on my phone and edited it to b&w. ([link](https://www.threads.com/@jeffkurvink/post/DgyTMD6iRbX))
+  - _Replying to: That hat shadow steals the scene from the lamp. Did you spo…_
 - **pamelahudson1012**: Lucky catch. Only happens with the winter ☀️ ([link](https://www.threads.com/@pamelahudson1012/post/DgxyCWrhBVW))
   - _Replying to: (photo reply, no text)_
 - **lluvia3487**: Nature was kind to me that day. 😊 ([link](https://www.threads.com/@lluvia3487/post/DgyK3RcGA0s))
