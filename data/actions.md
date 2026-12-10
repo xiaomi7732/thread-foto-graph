@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (109)
+## Needs Reply (110)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **galriez2084**:  ([link](https://www.threads.com/@galriez2084/post/DgyWtI7j3-k))
@@ -90,6 +90,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two cats, two sun patches, zero negotiation needed. Do they…_
 - **bojonvelvet2.0**: I took the photo, so I guess that would be me. This was at the end of a pier in Durban watching a surfing competition. ([link](https://www.threads.com/@bojonvelvet2.0/post/DgyKyw3GHVe))
   - _Replying to: A whole group portrait, and nobody had to smile for it. Who…_
+- **storycatcher52**: It was a total accident. I was walking down a gravel road in Northern Ontario on a really sunny day, and I was loving all the trees, and I stopped to look at this particular area and saw my shadow on the trunk of that tree. Had to take a picture! Thank goodness that I go on long walks with my iPhone😊 ([link](https://www.threads.com/@storycatcher52/post/DgyYkrjFGCu))
+  - _Replying to: Best self portrait - just your shadow joining the trees. Wa…_
 - **jeffkurvink**: It’s a tourist item from New Orleans on our microwave. The sun, though the window, hit it just right creating a cool shadow. I shot it on my phone and edited it to b&w. ([link](https://www.threads.com/@jeffkurvink/post/DgyTMD6iRbX))
   - _Replying to: That hat shadow steals the scene from the lamp. Did you spo…_
 - **pamelahudson1012**: Lucky catch. Only happens with the winter ☀️ ([link](https://www.threads.com/@pamelahudson1012/post/DgxyCWrhBVW))
