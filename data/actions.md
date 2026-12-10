@@ -6,13 +6,18 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (46)
+## Needs Reply (44)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **tamara.p.smith**:  ([link](https://www.threads.com/@tamara.p.smith/post/DgwALP9CIN9))
   - Photo: Description: A close-up shows a dew-covered poppy seed pod atop a slender stem, with a blurred background of green foliage and distant flowers. Photograph read: The image has a shallow depth of field, with the seed pod in focus and the background softly blurred. Lighting is even and diffused, likely from an overcast sky. The rendering preserves surface texture and water droplets on the pod. Photo type: Macro
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
   - _Replying to: (photo reply, no text)_
+- **scorchthelost**: The crop. But its because the dew is what caught my eye. I like refraction and reflection. Have a few more. ([link](https://www.threads.com/@scorchthelost/post/DgwAqNZG8DF))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: The close crop makes the dew the whole story, and the wide …_
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
   - Photo: Description: A small white flower with a yellow center is centered in the frame, surrounded by green grass blades and some dry stems. The background is softly blurred, indicating a shallow depth of field. Photograph read: The image has a shallow depth of field, with the flower in focus and the surrounding grass blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering is natural, with no visible digital artifacts or color distortion. Photo type: Nature macro
   - _Replying to: Alright. Bet._
@@ -28,10 +33,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Thank you! Can hardly wait to get back. Just finished readi…_
 - **bonfires_and_birdsong**: Lorain, OH ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk))
   - Photo: Description: A brick archway with “EAST BEACH” lettering and decorative elements frames a view of a body of water and a distant lighthouse. Bare trees and a paved walkway are visible in the foreground. Photograph read: The image is taken under bright, clear daylight with a blue sky. The archway is in focus, and the background elements are discernible, though slightly softened. The lighting is even, with no visible shadows or overexposed areas. Photo type: Documentary
-- **atabor66**: Thank you! 😊 It was a street light. ([link](https://www.threads.com/@atabor66/post/DgvlyhhpR49))
-  - _Replying to: Just light and ripples on black water - nothing else needed…_
-- **demidova_nadezda**: It was a warming day, and it's already been three weeks of winter. ([link](https://www.threads.com/@demidova_nadezda/post/Dgvl7S_COTL))
-  - _Replying to: Those white berries look frosted already - and the wet leaf…_
 - **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/DgvKxVenbOm))
   - Photo: Description: A close-up shows a wine glass with red liquid, etched with “Olimpia,” beside a cluster of bright red flowers. The glass reflects a blurred urban scene with buildings and people. Photograph read: The foreground glass and flowers are in focus, while the background is softly blurred. Lighting appears warm and diffused, with reflections visible on the glass surface. The image has a shallow depth of field, emphasizing the glass and flowers. Photo type: Portrait
   - _Replying to: I was there in the mid to late afternoon…walking around loo…_
@@ -51,8 +52,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A quarter of my pictures are from the car…I totally underst…_
 - **charhedman**: Yes! Except yesterday it was a blue umbrella and it worked pretty good too 😉 ([link](https://www.threads.com/@charhedman/post/Dgu9C-bGTm9))
   - _Replying to: Red umbrella is always perfect 😌😉_
-- **creative_spark_by_victoria**: Definitely branches turned to glass. Not only was it a gorgeous pic opportunity I also captured the moon and its reflection in the distance using my i phone 🤗 ([link](https://www.threads.com/@creative_spark_by_victoria/post/Dgvyk0cG60R))
-  - _Replying to: A flooded field, a storm-lit coast, and branches turned to …_
 - **dianelynnturnbull**: P.S. I love your comments on the photos we post. ([link](https://www.threads.com/@dianelynnturnbull/post/DgvEvw0EaZi))
   - _Replying to: Oregon rain or Oregon dew drops. Choose one! Or both! Prett…_
 

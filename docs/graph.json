@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18190455463419962",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -13,7 +13,7 @@
       "watch_outs": [
         "The background is completely blurred, obscuring any contextual or environmental detail. The droplets on the berries are slightly overexposed, reducing contrast and detail in their surface texture."
       ],
-      "reply_count": 287,
+      "reply_count": 291,
       "replies": [
         {
           "username": "tamara.p.smith",
@@ -83,7 +83,22 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "scorchthelost",
+                  "text": "The crop. But its because the dew is what caught my eye. I like refraction and reflection. Have a few more.",
+                  "permalink": "https://www.threads.com/@scorchthelost/post/DgwAqNZG8DF",
+                  "photos": [
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)"
+                  ],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "scorchthelost",
@@ -1564,10 +1579,21 @@
                   "text": "Thank you! \ud83d\ude0a It was a street light.",
                   "permalink": "https://www.threads.com/@atabor66/post/DgvlyhhpR49",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "That glow across the black water is lovely - a patient shot.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwAbdXo9JN",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1598,10 +1624,21 @@
                   "text": "It was a warming day, and it's already been three weeks of winter.",
                   "permalink": "https://www.threads.com/@demidova_nadezda/post/Dgvl7S_COTL",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "The white berries hold their frost beautifully - a warming day well spent.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwAc4Lkfpc",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -3001,10 +3038,21 @@
                   "text": "Definitely branches turned to glass. Not only was it a gorgeous pic opportunity I also captured the moon and its reflection in the distance using my i phone \ud83e\udd17",
                   "permalink": "https://www.threads.com/@creative_spark_by_victoria/post/Dgvyk0cG60R",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Branches turned to glass, and the moon in the distance too - a generous night.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DgwAd9ZEZSb",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -3331,7 +3379,7 @@
     },
     {
       "id": "18110458286640849",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: Jane Norman @janeannnorman - rainbow-striped corridor Leonie Mcdonald @mcdonald6162 - steel-wool light spiral Anne Eileen @nilesite - rail shadows on the street Michael Pry @mikepry - concentric atrium rings Jeff Wells @jeffrwells - hexagonal wall in silhouette Beautiful work, all of you. Reel: https://www.instagram.com/reel/DguECCJumfn/",
@@ -3463,7 +3511,7 @@
     },
     {
       "id": "17935566762425654",
-      "label": "photograph, photo, read, type",
+      "label": "photograph, photo, type, read",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats \u2026",
       "text": "Pattern Tuesday \ud83d\udd37 Today's prompt is patterns - the repeats hiding in plain sight, in metal, fabric, brick and leaf. Mine is a set of playground chimes, bright tubes stepping down in a row, each a different color. Show me ONE photo of a pattern: window grids, tile repeats, fence lines, anything that repeats. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
