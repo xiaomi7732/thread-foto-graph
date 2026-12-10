@@ -4,14 +4,18 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (53)
+## Needs Reply (55)
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - **wiolapolan**: Absolutely beautiful pictures!👏👏👏📸📸📸📸📸📸📸📸 ([link](https://www.threads.com/@wiolapolan/post/Dgw18zGRsSV))
+- **mullett.chris**: Thank you! It lasted long enough to see it from multiple spots around this little Appalachian town I was visiting that weekend. ([link](https://www.threads.com/@mullett.chris/post/DgxQ54Rkfdk))
+  - _Replying to: @mullett.chris Your sunset puddle is slide two of the Wet W…_
 - **___nila.savitri**: Thank you so much for the feature! It was actually both—taken very early in the morning right after an overnight rain. Everything was still quiet and fresh. ([link](https://www.threads.com/@___nila.savitri/post/DgwuT_3GnPt))
   - _Replying to: @___nila.savitri Your beaded grass stem is the middle slide…_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **katnealey**:  ([link](https://www.threads.com/@katnealey/post/DgxRAyOpY_N))
+  - Photo: (photo pending description - will be described on a future run)
 - **aperol1**:  ([link](https://www.threads.com/@aperol1/post/DgwzDAPDreD))
   - Photo: Description: The photograph shows close-up, overlapping dried grass blades with numerous water droplets clinging to their surfaces. The blades are dark brown and textured, with some showing faint greenish or grayish streaks. Photograph read: The composition is dense with intersecting blades, creating a layered, tangled pattern. Lighting is subdued, with highlights reflecting off the droplets, suggesting a directional or diffused light source. The rendering is detailed, with visible surface texture and droplet shapes, though contrast is moderate. Photo type: Macro
   - Photo: Description: A close-up of a green leaf with water droplets resting on its surface, showing visible veins and minor blemishes. The background is dark and out of focus. Photograph read: The image is a macro shot with shallow depth of field, focusing on the leaf’s surface. Lighting is subdued, creating soft reflections on the droplets. The leaf’s texture and vein patterns are discernible, but some areas are darker and less defined. Photo type: Macro
