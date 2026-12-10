@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (115)
+## Needs Reply (118)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **bumpy120**:  ([link](https://www.threads.com/@bumpy120/post/Dgx9Wu5Fc0N))
+  - Photo: (photo pending description - will be described on a future run)
+- **mtqiwoman**:  ([link](https://www.threads.com/@mtqiwoman/post/Dgx9R8nkXZS))
+  - Photo: (photo pending description - will be described on a future run)
 - **jeaniebarnett**:  ([link](https://www.threads.com/@jeaniebarnett/post/Dgx6aOqGAkK))
   - Photo: Description: A house with illuminated windows is nestled among tall trees at night, with a bright moon visible through the canopy above. Photograph read: The image features a low-angle view through tree trunks, with the house’s warm interior lights contrasting against a dark blue sky. The moon is prominent and slightly overexposed, with visible lens flare or atmospheric haze. The foreground is dark and indistinct, with foliage and rocks barely discernible. Photo type: Night landscape
     - Watch-outs: - Foreground foliage and rocks are indistinct due to darkness and low contrast, limiting detail visibility. - Moon is overexposed, causing loss of texture and detail in the sky area directly beneath it.
@@ -97,6 +101,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **tuenmongluk**: Musée d'Orsay, Paris ([link](https://www.threads.com/@tuenmongluk/post/DgxtwSyDePt))
   - _Replying to: Everyone turned into silhouettes by that clock - the buildi…_
+- **flannelsandphotos**: I adore this! ([link](https://www.threads.com/@flannelsandphotos/post/Dgx9nlbEQv-))
+  - _Replying to: (photo reply, no text)_
 - **nicolasmacpherson**: What drew me to them is that the entire bank of the creek was covered in them but these stuck out because they were absolutely covered in webs, and the shimmer from them was visible as they swayed in the breeze. ([link](https://www.threads.com/@nicolasmacpherson/post/Dgxt6T_lqCa))
   - _Replying to: (photo reply, no text)_
 - **smilingjeannie**: Oh! How I wish this were my view! It was actually taken in Mary, Queen of Scots’ bedroom at Falkland, a royal hunting lodge in Scotland. Quite the view… ([link](https://www.threads.com/@smilingjeannie/post/DgxuCAEEXg5))

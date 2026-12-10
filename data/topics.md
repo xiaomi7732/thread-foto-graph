@@ -2,10 +2,14 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, type
+## Topic: photograph, photo, type, read
 
 - **Thread** [18050045357835934](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf): Light and Shadow Thursday 🌓 Today's prompt is light and shadow - where the sun does half the composing for you. Mine is a front door in low sun, light cut clean across the wood, a plant's shadow on the siding. Show me ONE photo where light and shadow do the work: long shadows, window light, silhouettes. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A wooden front door with six panels and a transom window above is centered on a porch with gray siding; to the right, a potted plant sits on a small wooden stool, with another stool nearby. Photograph read: The image is lit by strong, directional sunlight casting sharp shadows; the door and adjacent wall are brightly illuminated, while the right side of the frame is in shadow. The rendering is clear, with visible wood grain, hardware, and texture on the siding and plant. Photo type: Photorealistic
+  - **[NEEDS REPLY]** Reply by bumpy120:  ([link](https://www.threads.com/@bumpy120/post/Dgx9Wu5Fc0N))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by mtqiwoman:  ([link](https://www.threads.com/@mtqiwoman/post/Dgx9R8nkXZS))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by jeaniebarnett:  ([link](https://www.threads.com/@jeaniebarnett/post/Dgx6aOqGAkK))
     - Photo: Description: A house with illuminated windows is nestled among tall trees at night, with a bright moon visible through the canopy above. Photograph read: The image features a low-angle view through tree trunks, with the house’s warm interior lights contrasting against a dark blue sky. The moon is prominent and slightly overexposed, with visible lens flare or atmospheric haze. The foreground is dark and indistinct, with foliage and rocks barely discernible. Photo type: Night landscape
   - **[NEEDS REPLY]** Reply by brodpetearrow:  ([link](https://www.threads.com/@brodpetearrow/post/Dgx2z0UG7VA))
@@ -130,6 +134,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
   - Reply by nicolasmacpherson:  ([link](https://www.threads.com/@nicolasmacpherson/post/DgxngrkFiAf))
     - Photo: Description: Three dried teasel heads with attached spiderwebs are silhouetted against a dark, out-of-focus background. The stems and spiky heads are visible in high-contrast monochrome, with some leaves and web strands in the foreground. Photograph read: The image is a black-and-white close-up with strong backlighting creating silhouettes. The background is uniformly blurred and dark, with no discernible features. The main subjects are in relatively sharp focus, but fine details on the teasel heads and web are not clearly resolved. Photo type: Abstract
     _(+1 more reply already answered under this, see archive)_
+    - **[NEEDS REPLY]** Reply by flannelsandphotos: I adore this! ([link](https://www.threads.com/@flannelsandphotos/post/Dgx9nlbEQv-))
     - **[NEEDS REPLY]** Reply by nicolasmacpherson: What drew me to them is that the entire bank of the creek was covered in them but these stuck out because they were absolutely covered in webs, and the shimmer from them was visible as they swayed in the breeze. ([link](https://www.threads.com/@nicolasmacpherson/post/Dgxt6T_lqCa))
   - Reply by smilingjeannie: A room with a view. ([link](https://www.threads.com/@smilingjeannie/post/DgxneWGEU72))
     - Photo: Description: An open, wooden-framed window with a grid of panes reveals a bright blue sky and distant green landscape. The interior is dimly lit, with sunlight casting a beam across the left wall. Photograph read: The window is centered in the frame, with strong contrast between the bright exterior and dark interior. Light enters from the left, illuminating the wood grain and casting a diagonal shadow. The glass panes show some surface imperfections and reflections, slightly reducing clarity of the view. Photo type: Architectural
