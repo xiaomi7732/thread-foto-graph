@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **philwelch1961**: This robin seemed to crave the limelight. ([link](https://www.threads.com/@philwelch1961/post/DgxwFjII9J9))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A small bird with a bright orange breast and dark head and wings perches on a thin, thorny branch. The background consists of out-of-focus green foliage. Photograph read: The bird is in focus relative to the background, which is softly blurred. Lighting appears diffused, casting even illumination on the bird without harsh shadows. The image has a shallow depth of field, with the bird sharply rendered against a smooth, green bokeh. Photo type: Natural
 - **tiv34**:  ([link](https://www.threads.com/@tiv34/post/DgxvpGriMK_))
   - Photo: Description: Two tabby cats are lying on a light-colored wooden floor, bathed in sunlight from a window, casting distinct shadows. One cat is positioned diagonally, the other more horizontally, both in relaxed postures. Photograph read: The image is split into two vertical panels. Bright sunlight creates strong directional shadows across the floor, with high contrast between illuminated and shaded areas. The cats are in focus, but the image lacks fine detail in the fur texture due to lighting and resolution. No visible lens distortion or chromatic aberration. Photo type: Documentary
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DgxvhjrmLp4))
