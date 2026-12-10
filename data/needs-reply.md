@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (45)
+## Needs Reply (47)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **tamara.p.smith**:  ([link](https://www.threads.com/@tamara.p.smith/post/DgwALP9CIN9))
@@ -35,6 +35,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Thank you! Can hardly wait to get back. Just finished readi…_
 - **bonfires_and_birdsong**: Lorain, OH ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk))
   - Photo: Description: A brick archway with “EAST BEACH” lettering and decorative elements frames a view of a body of water and a distant lighthouse. Bare trees and a paved walkway are visible in the foreground. Photograph read: The image is taken under bright, clear daylight with a blue sky. The archway is in focus, and the background elements are discernible, though slightly softened. The lighting is even, with no visible shadows or overexposed areas. Photo type: Documentary
+- **shirley.anthony.165**: It was worth the stop 😃 ([link](https://www.threads.com/@shirley.anthony.165/post/DgwCsjzEaic))
+  - _Replying to: Point, push, and the daisy did the rest - a lovely honest s…_
 - **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/DgvKxVenbOm))
   - Photo: Description: A close-up shows a wine glass with red liquid, etched with “Olimpia,” beside a cluster of bright red flowers. The glass reflects a blurred urban scene with buildings and people. Photograph read: The foreground glass and flowers are in focus, while the background is softly blurred. Lighting appears warm and diffused, with reflections visible on the glass surface. The image has a shallow depth of field, emphasizing the glass and flowers. Photo type: Portrait
   - _Replying to: I was there in the mid to late afternoon…walking around loo…_
@@ -75,6 +77,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Hundreds of staples, and not a single bill left standing - …_
 - **special_ed04**: I cooked it and ate it. It was very good. ([link](https://www.threads.com/@special_ed04/post/Dgu0T_dmxoh))
   - _Replying to: Every spiral tucked inside a bigger one - geometry you can …_
+- **woolcarder22**: Lovely wool yarn. ([link](https://www.threads.com/@woolcarder22/post/DgwCLVBFSuE))
+  - _Replying to: A basket of clouds, and the carpet underneath is doing its …_
 - **hereyesonphotojewels**: I was in a kinda raggedy neighborhood in Philly and tried to find beauty in the grunge. I like the juxtoposition of the regular pattern being disrupted by very irregular weathering. ([link](https://www.threads.com/@hereyesonphotojewels/post/Dgu2thqJbD0))
   - _Replying to: That one ragged hole steals the whole show from the diamond…_
 - **mannistoniina**: The white colour of the normally grey or brown tree, lots of white spots also in many trees ([link](https://www.threads.com/@mannistoniina/post/Dgu26ruDf-C))
