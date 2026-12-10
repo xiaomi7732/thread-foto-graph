@@ -4,10 +4,11 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (43)
+## Needs Like (44)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - loramere: Oahu, Hawaii ([link](https://www.threads.com/@loramere/post/DgyJVI_Exrt))
+- onehat62: Very definitely ([link](https://www.threads.com/@onehat62/post/DgyN5N6iHUJ))
 - bumpy120: Salerno Italy. ([link](https://www.threads.com/@bumpy120/post/DgyL9WPFSzK))
 - coccosphotos: Before ([link](https://www.threads.com/@coccosphotos/post/DgyJcS8E6ty))
 - george.s.photo: Thank you very much 🙏 ([link](https://www.threads.com/@george.s.photo/post/DgyLAf2GLlf))
