@@ -6,9 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (50)
+## Needs Reply (54)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/DgxbuKEG_m9))
+  - Photo: (photo pending description - will be described on a future run)
+- **mix4tv**:  ([link](https://www.threads.com/@mix4tv/post/DgxbrLmm2Kl))
+  - Photo: (photo pending description - will be described on a future run)
+- **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/DgxbqGcGFGz))
+  - Photo: (photo pending description - will be described on a future run)
+- **nilesite**: A subway station or a cathedral. ([link](https://www.threads.com/@nilesite/post/DgxbjwQEcoP))
+  - Photo: (photo pending description - will be described on a future run)
 - **silmarillioncollector**:  ([link](https://www.threads.com/@silmarillioncollector/post/DgxbI6ECAqQ))
   - Photo: Description: A partially illuminated moon is visible against a uniform black background, showing surface features such as craters and maria. Photograph read: The moon occupies the right side of the frame, with a clear terminator line separating light and shadow. Surface textures are visible but not sharply defined. The image lacks visible noise or distortion. Photo type: Astrophotography
 

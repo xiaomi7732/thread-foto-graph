@@ -6,6 +6,14 @@ _Compact, actionable-first view: only replies still awaiting a response are show
 
 - **Thread** [18050045357835934](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf): Light and Shadow Thursday 🌓 Today's prompt is light and shadow - where the sun does half the composing for you. Mine is a front door in low sun, light cut clean across the wood, a plant's shadow on the siding. Show me ONE photo where light and shadow do the work: long shadows, window light, silhouettes. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A wooden front door with six panels and a transom window above is centered on a porch with gray siding; to the right, a potted plant sits on a small wooden stool, with another stool nearby. Photograph read: The image is lit by strong, directional sunlight casting sharp shadows; the door and adjacent wall are brightly illuminated, while the right side of the frame is in shadow. The rendering is clear, with visible wood grain, hardware, and texture on the siding and plant. Photo type: Photorealistic
+  - **[NEEDS REPLY]** Reply by medium.gords7:  ([link](https://www.threads.com/@medium.gords7/post/DgxbuKEG_m9))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by mix4tv:  ([link](https://www.threads.com/@mix4tv/post/DgxbrLmm2Kl))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by corwyn671:  ([link](https://www.threads.com/@corwyn671/post/DgxbqGcGFGz))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by nilesite: A subway station or a cathedral. ([link](https://www.threads.com/@nilesite/post/DgxbjwQEcoP))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by silmarillioncollector:  ([link](https://www.threads.com/@silmarillioncollector/post/DgxbI6ECAqQ))
     - Photo: Description: A partially illuminated moon is visible against a uniform black background, showing surface features such as craters and maria. Photograph read: The moon occupies the right side of the frame, with a clear terminator line separating light and shadow. Surface textures are visible but not sharply defined. The image lacks visible noise or distortion. Photo type: Astrophotography
   _(+2 more replies elsewhere in this thread already answered, see [full thread](threads/18050045357835934.md))_
