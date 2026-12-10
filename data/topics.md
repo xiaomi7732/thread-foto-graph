@@ -2,12 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, visible, read
+## Topic: photograph, photo, read, type
 
 - **Thread** [18190455463419962](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything the rain left shining. Mine is two red berries on a bare branch, each holding its own droplet. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, leaves after a shower. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: Two small, bright red berries hang from thin, greenish-brown stems, each with a large, clear water droplet resting on its surface. The background is out of focus with soft, indistinct shapes and muted tones. Photograph read: The image is a close-up with shallow depth of field, focusing sharply on the berries and droplets. Lighting appears natural and diffused, illuminating the red color and the reflective surface of the water droplets. The background is uniformly blurred, lacking discernible features. Photo type: Macro
   - **[NEEDS REPLY]** Reply by giarti52:  ([link](https://www.threads.com/@giarti52/post/Dgv6Y-_kVAL))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: A grasshopper perches on a wet plant stem, with dew droplets clinging to leaves and stems. The background is uniformly dark and out of focus. Photograph read: The image has a shallow depth of field, with the grasshopper and adjacent foliage in relative focus. Lighting is subdued, with no strong directional source, and the overall tonal range is low-contrast. The background is uniformly blurred, lacking discernible detail. Photo type: Macro
   - **[NEEDS REPLY]** Reply by scorchthelost: Alright. Bet. ([link](https://www.threads.com/@scorchthelost/post/Dgv4vZim5IJ))
     - Photo: Description: A close-up shows a white flower with dew droplets on its petals and a yellow center, set against a blurred green background with a visible leaf. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center and petals. Lighting is even and diffused, illuminating the dew droplets clearly. The background is uniformly out of focus, creating a soft green bokeh. Photo type: Macro
     - **[NEEDS REPLY]** Reply by scorchthelost: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))

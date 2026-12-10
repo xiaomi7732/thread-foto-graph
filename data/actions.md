@@ -10,7 +10,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **giarti52**:  ([link](https://www.threads.com/@giarti52/post/Dgv6Y-_kVAL))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A grasshopper perches on a wet plant stem, with dew droplets clinging to leaves and stems. The background is uniformly dark and out of focus. Photograph read: The image has a shallow depth of field, with the grasshopper and adjacent foliage in relative focus. Lighting is subdued, with no strong directional source, and the overall tonal range is low-contrast. The background is uniformly blurred, lacking discernible detail. Photo type: Macro
+    - Watch-outs: The grasshopper’s body and legs are partially obscured by shadow and low contrast, reducing visible texture. Dew droplets on leaves are visible but lack sharp definition due to overall softness and limited contrast.
 - **scorchthelost**: Alright. Bet. ([link](https://www.threads.com/@scorchthelost/post/Dgv4vZim5IJ))
   - Photo: Description: A close-up shows a white flower with dew droplets on its petals and a yellow center, set against a blurred green background with a visible leaf. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center and petals. Lighting is even and diffused, illuminating the dew droplets clearly. The background is uniformly out of focus, creating a soft green bokeh. Photo type: Macro
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
