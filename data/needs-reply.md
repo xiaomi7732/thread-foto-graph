@@ -4,30 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (59)
+## Needs Reply (53)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
-- **newblueday**:  ([link](https://www.threads.com/@newblueday/post/DgxdseVEYll))
-  - Photo: Description: A bright yellow painted object, resembling a repurposed chair or planter, holds purple flowering plants in front of a house with a matching yellow door and dark shingled siding. The scene is illuminated by strong sunlight casting tree shadows across the wall. Photograph read: The image is taken in bright daylight with high contrast between sunlit areas and deep shadows. The yellow door and planter are in direct sunlight, while the shingled wall and grass are partially in shadow. The composition is static, with the planter as the foreground subject and the door as a background element. Photo type: Still life
-- **2killamockingbird**:  ([link](https://www.threads.com/@2killamockingbird/post/DgxdsT7AM60))
-  - Photo: Description: A fern frond is covered in frost, with visible leaf structure and white crystalline deposits. The background is out of focus and dark, with indistinct green and gray tones. Photograph read: The image has a shallow depth of field, with the fern in relatively sharp focus. Lighting is diffuse, casting soft shadows and highlighting the frost texture. Color tones are muted, with a cool, desaturated palette. The image has a soft, slightly grainy appearance. Photo type: Abstract
-    - Watch-outs: Whole image is blurred, reducing clarity of fine details on the fern frond. Background blur obscures context and depth, limiting visual interest.
-- **craigkeepingbusy**: This doe was trying her hardest to figure out what I was. ([link](https://www.threads.com/@craigkeepingbusy/post/Dgxdn_9mwIU))
-  - Photo: Description: A deer is partially obscured by tree trunks and undergrowth in a dense forest setting, with sunlight filtering through the canopy. Photograph read: The image shows a deer in profile, with visible ears and head, partially hidden behind a large tree trunk. Lighting is dappled, with bright patches and deep shadows. The deer’s body is mostly in shadow, with some highlights on its face and neck. The foreground and background are filled with foliage and branches, creating a layered composition. Photo type: Natural
-- **donna_e_mcarthur**:  ([link](https://www.threads.com/@donna_e_mcarthur/post/DgxdDX2ESV_))
-  - Photo: Description: A sandy beach with palm trees, boats moored near the shore, and distant high-rise buildings under a clear sky. People are scattered across the beach and water. Photograph read: The image is taken from a low angle, with a prominent palm tree trunk in the foreground. Lighting is bright and even, casting clear shadows. The image appears reasonably sharp, with visible texture in sand and tree bark. No signs of motion blur or focus issues. Photo type: Documentary
-- **artiekay2**: In the spotlight. ([link](https://www.threads.com/@artiekay2/post/Dgxc9gMkTFk))
-  - Photo: Description: A forest floor with moss, fallen leaves, and a mossy tree stump is illuminated by a bright patch of light, with a small chipmunk visible near the stump. A tree trunk stands in the background, partially in shadow. Photograph read: The image exhibits high contrast between brightly lit areas and deep shadows. The foreground is detailed with texture, while the background is dark and indistinct. The chipmunk is visible but small within the frame. The rendering appears to be a digital capture with visible color saturation and contrast enhancement. Photo type: Natural
-- **bugs_eye_view_of_you**: Not long, that's what caught my eye the half sun and shade. ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgxdanjEWxQ))
-  - _Replying to: Half in sun, half in shade, and still the stripes win. How …_
-- **consie18**:  ([link](https://www.threads.com/@consie18/post/DgxcuUDJUfE))
-  - Photo: Description: A black-and-white photograph captures a modern architectural complex with curved concrete structures and glass facades, featuring a lone figure standing in the shadowed courtyard. Photograph read: The image exhibits high contrast with sharp delineation of architectural forms and strong shadows. The composition uses leading lines and curves to guide the eye. Rendering is clean and well-defined, with no visible motion blur or chromatic aberration. Photo type: Architectural
-- **taracee_2017**: Yes a regular walk 😃 ([link](https://www.threads.com/@taracee_2017/post/DgxeCmyAK84))
-  - _Replying to: Palms, sails, and the sun all reduced to silhouettes - very…_
-- **mix4tv**: Not too long... Pretty spectacular eh? ([link](https://www.threads.com/@mix4tv/post/DgxdeCOmyr_))
-  - _Replying to: A whole shadowed landscape, and not a bit of land in it. We…_
-- **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/Dgxd1JlCHZT))
+- **road_sidedaisy**:  ([link](https://www.threads.com/@road_sidedaisy/post/Dgxel9zHGs5))
+  - Photo: (photo pending description - will be described on a future run)
+- **lilik_chen**:  ([link](https://www.threads.com/@lilik_chen/post/DgxeO8JE3I0))
+  - Photo: (photo pending description - will be described on a future run)
+- **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeRsOiNum))
   - _Replying to: The terminator line is the whole show - craters sharpening …_
+- **silmarillioncollector**: Thank you for your comments. ([link](https://www.threads.com/@silmarillioncollector/post/DgxeoaKiDiS))
+  - _Replying to: That setup earned its keep on this one. Thanks for sharing …_
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - **wiolapolan**: Absolutely beautiful pictures!👏👏👏📸📸📸📸📸📸📸📸 ([link](https://www.threads.com/@wiolapolan/post/Dgw18zGRsSV))
