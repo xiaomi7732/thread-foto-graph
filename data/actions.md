@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (102)
+## Needs Reply (104)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **kjx3d**:  ([link](https://www.threads.com/@kjx3d/post/DgyURStiIRk))
+  - Photo: (photo pending description - will be described on a future run)
 - **32groove**: Light and shadow in Upper Antelope Canyon, Arizona. ([link](https://www.threads.com/@32groove/post/DgyT-n6iGmf))
   - Photo: Description: The photograph shows the interior of a narrow, winding sandstone canyon with smooth, undulating walls and a sandy floor, illuminated by light entering from above. Photograph read: The image features strong directional lighting casting highlights and deep shadows across the canyon walls, emphasizing their layered, flowing textures. The composition is tight and vertical, with the canyon walls curving inward and upward. Rendering is detailed, with visible striations and contours in the rock. Photo type: Natural landscape
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
@@ -76,6 +78,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **wj.fox**: No it isn’t me and my wife were just exploring and looking for interesting things to shoot. We walked about four miles that day searching. ([link](https://www.threads.com/@wj.fox/post/DgyLrKYHMCr))
   - _Replying to: Railing shadows marching up those steps in step. Is that a …_
+- **syldelteglia**: I caught a glimpse of it, but no pics. I knew it would be that way but I wanted to remember this day. ([link](https://www.threads.com/@syldelteglia/post/DgyUjrjgEYK))
+  - _Replying to: The tiny green reflection is a lovely consolation prize. Di…_
 - **tiv34**: Yes but they don’t always realise the sun has moved. ([link](https://www.threads.com/@tiv34/post/DgyJPmtii_j))
   - _Replying to: Two cats, two sun patches, zero negotiation needed. Do they…_
 - **bojonvelvet2.0**: I took the photo, so I guess that would be me. This was at the end of a pier in Durban watching a surfing competition. ([link](https://www.threads.com/@bojonvelvet2.0/post/DgyKyw3GHVe))
