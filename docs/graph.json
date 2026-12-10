@@ -10,8 +10,20 @@
       "photos": [
         "Description: A wooden front door with six panels and a transom window above is centered on a porch with gray siding; to the right, a potted plant sits on a small wooden stool, with another stool nearby. Photograph read: The image is lit by strong, directional sunlight casting sharp shadows; the door and adjacent wall are brightly illuminated, while the right side of the frame is in shadow. The rendering is clear, with visible wood grain, hardware, and texture on the siding and plant. Photo type: Photorealistic"
       ],
-      "reply_count": 203,
+      "reply_count": 221,
       "replies": [
+        {
+          "username": "jeffkurvink",
+          "text": "",
+          "permalink": "https://www.threads.com/@jeffkurvink/post/DgxtSbCj2yO",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "lesliezylstra",
           "text": "",
@@ -87,10 +99,21 @@
             "Description: A silhouette of a person walks along a paved path beside a canal, with outdoor dining areas and buildings lining the waterway under a bridge arch. Trees and urban structures are visible in the background. Photograph read: The image is in black and white, framed by a dark bridge arch. Lighting contrasts sharply between the shadowed foreground and brighter background. The canal surface reflects light, and the scene includes architectural details and foliage. Photo type: Urban landscape",
             "Description: A black-and-white photograph shows a multi-level metal fire escape attached to a brick building, with strong shadows cast by its structure onto the wall. Photograph read: The image is composed vertically, emphasizing the staircase\u2019s geometric structure. Lighting is high-contrast, with bright areas on the wall and deep shadows in the escape\u2019s recesses. Rendering is monochromatic, with clear delineation between structural elements and shadows. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Three very different shadows in one set - I think the fire escape drawing itself on the brick wall is my favorite. Which of the three stopped you first?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxthhrmJBB",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "abertsyview",
@@ -99,10 +122,21 @@
           "photos": [
             "Description: The photograph shows a view from inside a dark cave looking out onto a shallow, icy stream with people and a dog standing on rocks and ice. Beyond the stream, bare trees and hills are visible under an overcast sky. Photograph read: The image is taken from within a dark cave, with the cave\u2019s rocky ceiling and walls framing the scene. Light enters from the opening, creating a high-contrast scene with silhouettes of people and reflections on the water. The water surface is partially frozen, with scattered ice and rocks. The composition is framed by the cave\u2019s arch, with the landscape beyond appearing muted and diffuse. Photo type: Natural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The cave mouth frames everyone like a stage set. How icy was that stream underfoot?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtgbYnXPa",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "lluvia3487",
@@ -111,10 +145,21 @@
           "photos": [
             "Description: A close-up, low-angle view of a tree stump with visible growth rings and cracks, surrounded by large leaves in a natural setting. The surface is textured and illuminated by strong directional light casting distinct shadows. Photograph read: The image is in black and white, with high contrast between bright sunlit areas and deep shadows. Shadows from overhead foliage create linear patterns across the stump\u2019s surface. The texture of the wood grain is emphasized by the lighting, and the composition is tightly framed on the stump. Photo type: Abstract"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Leaf shadows scribbled right across the growth rings. Did the pattern hold still long enough, or was the breeze moving it?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dgxtfdmmq5m",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "abertsyview",
@@ -123,10 +168,21 @@
           "photos": [
             "Description: A red-framed, multi-paned window with black mullions is set into a pale wall, offering a view of a green garden with trees, shrubs, and a lawn. Photograph read: The window is centered in the frame, with sunlight casting shadows on the left side of the frame. The glass panes are clear, and the garden outside is visible with moderate detail. The image is in focus and well-lit, with no apparent distortion or color aberration. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That red frame turns the garden into a picture already hung on the wall. Is this a view you pass every day?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxteJrmleP",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "michelpbeaudry",
@@ -135,10 +191,21 @@
           "photos": [
             "Description: A decorated Christmas tree with colorful lights and ornaments stands near a large window in a dimly lit living room, with a sofa, rugs, and a dog visible indoors. Outside, foggy weather and distant lights are visible through the glass. Photograph read: The image is taken indoors with ambient light from the tree and interior sources, casting colored reflections on the floor. The composition centers the tree and sofa, with the window framing the outdoor scene. Lighting is uneven, with bright spots from the tree contrasting with darker areas. The image appears to be a standard digital capture without visible lens distortion or cropping. Photo type: Interior lifestyle"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Tree lights against the pale window light, the room is running two seasons at once. Does it look this cosy every evening, or was this a special setup?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtdQNGm9r",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "need_mojo",
@@ -147,10 +214,21 @@
           "photos": [
             "Description: The photograph shows a vast, sunlit desert landscape with layered, undulating red and orange rock formations casting long, dark shadows across the terrain. A distant, flat horizon and sparse vegetation are visible under a pale sky. Photograph read: The image is taken from an elevated perspective, with strong directional lighting creating high contrast between illuminated slopes and deep shadows. The composition emphasizes the rhythmic, wave-like contours of the terrain. The rendering is clear, with visible texture and color variation in the rock strata. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Every ridge gets its own dark twin. What time of day gives you shadows that clean out there?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtcVXHWHD",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "arrowood",
@@ -159,10 +237,21 @@
           "photos": [
             "Description: An empty, dimly lit interior room with wooden walls and floor, featuring a single window at the far end that casts a grid of light onto the floor. Photograph read: The composition is centered on the window, with strong contrast between the bright light from the window and the darkened room. The light creates a distinct pattern on the floor. The rendering preserves texture of the wood surfaces, though some areas are underexposed. Photo type: Still Life"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The window has laid a second window on the floorboards. How long does that patch of light stay there?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtbNWGgUl",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "verdantrn",
@@ -171,10 +260,21 @@
           "photos": [
             "Description: A waterfall cascades down a rocky cliff into a calm, dark pool below, with sparse vegetation clinging to the rock surfaces. Photograph read: The image is taken in bright daylight, with strong contrast between sunlit rock faces and shadowed areas. Reflections of the waterfall and rock are visible on the water\u2019s surface. The composition is framed from an elevated perspective, looking down into the pool. The waterfall is centrally located, with surrounding rock textures and vegetation clearly visible. Photo type: Natural landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Half the pool sits in deep shade while the falls catch the sun. Is the water as cold as that dark corner looks?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtaLhmEzM",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "powder_love_eat",
@@ -183,10 +283,21 @@
           "photos": [
             "Description: A low-angle black-and-white shot captures a pedestrian\u2019s silhouette standing on a paved sidewalk near a crosswalk, with long, sharp shadows cast across the tiles and manhole covers. Photograph read: The image is high-contrast, with deep blacks and bright whites. Strong diagonal shadows dominate the frame, intersecting with geometric patterns of paving stones and manhole covers. The composition is angular and directional, emphasizing lines and shapes over form. Photo type: Abstract"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The bollard shadows look like exclamation marks scattered on the pavement. Did you spot those first, or the long leg shadows?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtZRUmF8d",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "hannele.heikkinen",
@@ -195,10 +306,21 @@
           "photos": [
             "Description: A snow-covered landscape at sunset, with the sun low on the horizon casting prominent rays through a forested background. Snow blankets the ground and branches, with distant hills and a body of water visible. Photograph read: The sun is centrally positioned, emitting distinct rays that illuminate the snow. Foreground snow shows texture and undulations, with silhouetted trees and shrubs. Background trees are dark and partially obscured by the sun\u2019s glare. The sky is a gradient of yellow to orange. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The sun is pouring straight across the snow. How cold was it standing there for this?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtVE7moib",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "suzysilver_",
@@ -207,10 +329,21 @@
           "photos": [
             "Description: The image captures a wide-angle view of the Plaza de Espa\u00f1a in Seville, Spain, featuring its iconic semi-circular architecture, a central fountain, and a canal. A few pedestrians are visible on the paved walkways under a clear blue sky. Photograph read: The photograph is taken from an elevated, covered walkway, with the foreground dominated by a colonnade and tiled floor. The scene is brightly lit by direct sunlight, casting long shadows. The composition is panoramic, capturing the full arc of the plaza and its buildings. The image appears to be a wide-angle shot, with some distortion at the edges. Photo type: Panoramic"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That hard diagonal of shade cuts the plaza in two. Did you wait for the walkway to clear, or grab it as it was?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtUJOmD3k",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "tuenmongluk",
@@ -219,10 +352,21 @@
           "photos": [
             "Description: A group of people stands in a dimly lit interior space, silhouetted against a large, brightly illuminated clock face visible through an arched opening. One person sits on the floor to the left, away from the group. Photograph read: The image features high contrast between the dark foreground and the bright clock face. The clock\u2019s details are visible but appear as a strong backlight. The floor reflects some light, creating a glare patch. People are mostly in silhouette, with minimal visible texture or detail on their clothing or features. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Everyone turned into silhouettes by that clock - the building is doing the portrait work for you. Where is this?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtTKsGNZe",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "nicolasmacpherson",
@@ -231,10 +375,21 @@
           "photos": [
             "Description: Three dried teasel heads with attached spiderwebs are silhouetted against a dark, out-of-focus background. The stems and spiky heads are visible in high-contrast monochrome, with some leaves and web strands in the foreground. Photograph read: The image is a black-and-white close-up with strong backlighting creating silhouettes. The background is uniformly blurred and dark, with no discernible features. The main subjects are in relatively sharp focus, but fine details on the teasel heads and web are not clearly resolved. Photo type: Abstract"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Three teasels standing like they are waiting for a bus that is very late. Did the webs show up only once the light hit them?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtSDRGAnq",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "smilingjeannie",
@@ -243,10 +398,21 @@
           "photos": [
             "Description: An open, wooden-framed window with a grid of panes reveals a bright blue sky and distant green landscape. The interior is dimly lit, with sunlight casting a beam across the left wall. Photograph read: The window is centered in the frame, with strong contrast between the bright exterior and dark interior. Light enters from the left, illuminating the wood grain and casting a diagonal shadow. The glass panes show some surface imperfections and reflections, slightly reducing clarity of the view. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A room with a view, and the window grid drawing its own picture inside it. Is that mountain the first thing you check in the morning?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtRDSmmYK",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "mannydr",
@@ -255,10 +421,21 @@
           "photos": [
             "Description: The photograph shows a spiral staircase with ornate black iron railings and warm-toned walls, viewed from below looking upward toward a bright, circular skylight. Photograph read: The composition is a low-angle, circular perspective emphasizing the spiral\u2019s curvature. Lighting is directional, with strong contrast between the bright skylight and deep shadows in the stairwell. The rendering shows visible texture in the railings and wall trim, with some areas appearing slightly soft or out of focus. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The curve keeps pulling my eye up to that bright ring. How many turns did you try before this framing clicked?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtQIMmiBD",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "demidova_nadezda",
@@ -267,10 +444,21 @@
           "photos": [
             "Description: A snow-covered path winds uphill through a winter forest of bare trees, with the sun visible behind branches on the left. A lone figure walks away from the camera, and distant buildings are visible on the hilltop. Photograph read: The sun is positioned behind tree branches, creating a bright glare and long, distinct shadows across the snow. The image has a clear depth of field, with foreground snow and midground trees in focus. The sky is a uniform blue with no visible clouds or atmospheric distortion. Photo type: Natural landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Those tree shadows stripe the whole snowy path. Was the figure ahead of you part of the plan, or a lucky extra?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DgxtPF-mu0s",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "kes_ward",
@@ -1030,7 +1218,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "mazpaz46",
+                  "text": "Ty so much. I waited for about minutes to get a solo rider .",
+                  "permalink": "https://www.threads.com/@mazpaz46/post/DgxtJQ6iBsD",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
