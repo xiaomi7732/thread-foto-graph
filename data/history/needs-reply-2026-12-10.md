@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (121)
+## Needs Reply (122)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **bedford__lisa**:  ([link](https://www.threads.com/@bedford__lisa/post/DgyA7ejk92U))
+  - Photo: (photo pending description - will be described on a future run)
 - **julie.cameranz**: Light and shadow ([link](https://www.threads.com/@julie.cameranz/post/Dgx_zwQEg1K))
   - Photo: Description: The photograph shows a close-up of a concrete staircase and metal railing, with strong diagonal shadows cast across the surfaces. Some text is visible on the staircase, partially obscured by shadows. Photograph read: The image features high-contrast lighting with sharp, angular shadows from vertical bars. The surfaces are textured, and the composition is dominated by geometric lines and planes. Rendering is crisp in the illuminated areas, with deep shadows defining form. Photo type: Abstract
 - **thedaveatkins**:  ([link](https://www.threads.com/@thedaveatkins/post/Dgx_FFWGLgq))
