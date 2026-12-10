@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (54)
+## Needs Reply (55)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **welperson**:  ([link](https://www.threads.com/@welperson/post/Dgxb2Vtm-mN))
+  - Photo: (photo pending description - will be described on a future run)
 - **medium.gords7**:  ([link](https://www.threads.com/@medium.gords7/post/DgxbuKEG_m9))
   - Photo: Description: The image shows a corner where a rough stone wall meets a vertically paneled wooden surface, both illuminated by intense red light, casting tree-like shadows across the wood. Photograph read: The composition is divided diagonally, with the stone wall on the left and the shadowed wood on the right. Lighting is saturated red, with high contrast between illuminated areas and deep shadows. The wood’s grain and the stone’s irregular texture are visible, though not sharply defined. Photo type: Abstract
 - **mix4tv**:  ([link](https://www.threads.com/@mix4tv/post/DgxbrLmm2Kl))
