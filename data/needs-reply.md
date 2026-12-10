@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (103)
+## Needs Reply (105)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **jm_dm513**:  ([link](https://www.threads.com/@jm_dm513/post/DgxzfVqH5E8))
+  - Photo: (photo pending description - will be described on a future run)
 - **garnome**:  ([link](https://www.threads.com/@garnome/post/DgxyzqhFAxw))
   - Photo: Description: A black-and-white image shows the silhouette of a pointed roof against a cloudy sky, with birds in flight and tree branches visible at the edges. Photograph read: The image is composed with a strong central vertical element (the roof) against a high-contrast sky. Lighting is high-contrast, with the subject in deep shadow and the sky bright. Rendering is grainy and has visible texture, with soft edges and no sharp focus on any element. Photo type: Silhouette
 - **needlemade_designs**: With the right light, this nearly dead cholla becomes a rabbit! 😂😂 ([link](https://www.threads.com/@needlemade_designs/post/Dgxyy8alOLl))
@@ -71,6 +73,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Leaf shadows scribbled right across the growth rings. Did t…_
 - **abertsyview**: Sadly not, its in a National Trust property I visited ([link](https://www.threads.com/@abertsyview/post/DgxwTe-AKcP))
   - _Replying to: That red frame turns the garden into a picture already hung…_
+- **michelpbeaudry**: That’s the way I set it up for Christmas. Gotta be cosy for the Holidays ;) ([link](https://www.threads.com/@michelpbeaudry/post/Dgxzb3MGEzl))
+  - _Replying to: Tree lights against the pale window light, the room is runn…_
 - **verdantrn**: No! People were swimming, there were too many people for this old gal to skinny dip but it was quite warm out in October after a 4 km hike to get there. I wanted to swim ([link](https://www.threads.com/@verdantrn/post/DgxtxkZmLNW))
   - _Replying to: Half the pool sits in deep shade while the falls catch the …_
 - **powder_love_eat**: The bollard shadows caught my eye first. ([link](https://www.threads.com/@powder_love_eat/post/DgxugQWmikp))
