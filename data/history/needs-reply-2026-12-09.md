@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **tamara.p.smith**:  ([link](https://www.threads.com/@tamara.p.smith/post/DgwALP9CIN9))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows a dew-covered poppy seed pod atop a slender stem, with a blurred background of green foliage and distant flowers. Photograph read: The image has a shallow depth of field, with the seed pod in focus and the background softly blurred. Lighting is even and diffused, likely from an overcast sky. The rendering preserves surface texture and water droplets on the pod. Photo type: Macro
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
   - _Replying to: (photo reply, no text)_
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
