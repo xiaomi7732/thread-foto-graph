@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (54)
+## Needs Reply (59)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **newblueday**:  ([link](https://www.threads.com/@newblueday/post/DgxdseVEYll))
+  - Photo: (photo pending description - will be described on a future run)
+- **2killamockingbird**:  ([link](https://www.threads.com/@2killamockingbird/post/DgxdsT7AM60))
+  - Photo: (photo pending description - will be described on a future run)
+- **craigkeepingbusy**: This doe was trying her hardest to figure out what I was. ([link](https://www.threads.com/@craigkeepingbusy/post/Dgxdn_9mwIU))
+  - Photo: (photo pending description - will be described on a future run)
 - **donna_e_mcarthur**:  ([link](https://www.threads.com/@donna_e_mcarthur/post/DgxdDX2ESV_))
   - Photo: Description: A sandy beach with palm trees, boats moored near the shore, and distant high-rise buildings under a clear sky. People are scattered across the beach and water. Photograph read: The image is taken from a low angle, with a prominent palm tree trunk in the foreground. Lighting is bright and even, casting clear shadows. The image appears reasonably sharp, with visible texture in sand and tree bark. No signs of motion blur or focus issues. Photo type: Documentary
 - **artiekay2**: In the spotlight. ([link](https://www.threads.com/@artiekay2/post/Dgxc9gMkTFk))
@@ -17,8 +23,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Half in sun, half in shade, and still the stripes win. How …_
 - **consie18**:  ([link](https://www.threads.com/@consie18/post/DgxcuUDJUfE))
   - Photo: Description: A black-and-white photograph captures a modern architectural complex with curved concrete structures and glass facades, featuring a lone figure standing in the shadowed courtyard. Photograph read: The image exhibits high contrast with sharp delineation of architectural forms and strong shadows. The composition uses leading lines and curves to guide the eye. Rendering is clean and well-defined, with no visible motion blur or chromatic aberration. Photo type: Architectural
+- **taracee_2017**: Yes a regular walk 😃 ([link](https://www.threads.com/@taracee_2017/post/DgxeCmyAK84))
+  - _Replying to: Palms, sails, and the sun all reduced to silhouettes - very…_
 - **mix4tv**: Not too long... Pretty spectacular eh? ([link](https://www.threads.com/@mix4tv/post/DgxdeCOmyr_))
   - _Replying to: A whole shadowed landscape, and not a bit of land in it. We…_
+- **silmarillioncollector**: Canon EOS 80D, 100-400mm lens at 400mm, 1.4x converter. ([link](https://www.threads.com/@silmarillioncollector/post/Dgxd1JlCHZT))
+  - _Replying to: The terminator line is the whole show - craters sharpening …_
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - **wiolapolan**: Absolutely beautiful pictures!👏👏👏📸📸📸📸📸📸📸📸 ([link](https://www.threads.com/@wiolapolan/post/Dgw18zGRsSV))
