@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **c_m_cee**:  ([link](https://www.threads.com/@c_m_cee/post/DgxvCQJkSTQ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black-and-white photograph shows bare trees silhouetted against a bright sun, casting long, intricate shadows across a snow-covered ground. A line of trees forms a dark backdrop behind the foreground trees. Photograph read: The sun is positioned behind the central tree, creating a starburst effect and strong backlighting. Shadows of the tree branches are sharply defined on the snow. The sky is mostly clear with minimal cloud detail. The image has high contrast and appears to be captured with a wide aperture, resulting in a shallow depth of field that blurs the background trees. Photo type: High-contrast landscape
 - **mleew2052**:  ([link](https://www.threads.com/@mleew2052/post/Dgxue_vjaR4))
   - Photo: Description: The photograph shows a sunlit forest scene with trees displaying autumnal yellow and green foliage, viewed from a low angle looking upward. A bright sunburst is visible through the branches on the right. Photograph read: The composition is vertical, with tree trunks framing the center and right. Light is strong and directional, creating lens flare and bright highlights on leaves and bark. Rendering is detailed in the illuminated areas, with visible leaf textures and tree bark patterns. Photo type: Natural landscape
 - **storycatcher52**: Self portrait 😊 ([link](https://www.threads.com/@storycatcher52/post/Dgxt25rFCK2))
