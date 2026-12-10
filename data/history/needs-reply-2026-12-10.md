@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (81)
+## Needs Reply (85)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **arrowood**:  ([link](https://www.threads.com/@arrowood/post/DgxpZhmkf90))
+  - Photo: (photo pending description - will be described on a future run)
+- **verdantrn**: Lagoons of GẽresNational Park, Portugal ([link](https://www.threads.com/@verdantrn/post/DgxpHXsmDTO))
+  - Photo: (photo pending description - will be described on a future run)
 - **powder_love_eat**:  ([link](https://www.threads.com/@powder_love_eat/post/Dgxo5y4Gl5g))
   - Photo: Description: A low-angle black-and-white shot captures a pedestrian’s silhouette standing on a paved sidewalk near a crosswalk, with long, sharp shadows cast across the tiles and manhole covers. Photograph read: The image is high-contrast, with deep blacks and bright whites. Strong diagonal shadows dominate the frame, intersecting with geometric patterns of paving stones and manhole covers. The composition is angular and directional, emphasizing lines and shapes over form. Photo type: Abstract
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/Dgxn9AFALFx))
@@ -47,6 +51,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The tree shadow climbs the castle wall like it is trying to…_
 - **mikapulk**: Snowballs, balls, stones—she fetched everything that was thrown.😊 ([link](https://www.threads.com/@mikapulk/post/DgxnjIshEZm))
   - _Replying to: Henny mid-leap, with just that small shadow underneath - wh…_
+- **cbacinello**: Yes, this was an alley in Scotland. I only had to wait about 10 minutes for someone to come along. ([link](https://www.threads.com/@cbacinello/post/DgxpKAclRDj))
+  - _Replying to: One figure, one bright end to the alley, and the wet ground…_
 - **mike.bowden.garsten**: Before stepping on. ([link](https://www.threads.com/@mike.bowden.garsten/post/DgxogfKEWjS))
   - _Replying to: The railing shadows draw a second bridge right across the d…_
 - **rajeshwar8380**: It's was around sunset... The cafe was quite empty... ([link](https://www.threads.com/@rajeshwar8380/post/Dgxm3jViEaY))
@@ -59,6 +65,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: The entire image is affected by a visible semi-transparent overlay, causing all subjects to appear blurred and indistinct. The layered effect obscures fine detail in petals and basket textures, reducing clarity across the entire frame.
 - **rooa721122**: 那對情侶剛好站在櫃檯點餐 人影反射倒映在窗戶玻璃上 幸福瞬間把他們紀錄了下來 ([link](https://www.threads.com/@rooa721122/post/Dgxm0gskm4m))
   - _Replying to: That arch turns the sunset into a doorway, and the two silh…_
+- **lilnotenica**: Jailed by the sun ([link](https://www.threads.com/@lilnotenica/post/DgxpOU3o9Qn))
+  - _Replying to: (photo reply, no text)_
 - **instantsglanes**: Oui, c'est sur le retour de ma promenade habituelle 🥰 ([link](https://www.threads.com/@instantsglanes/post/DgxkAMKiFG7))
   - _Replying to: (photo reply, no text)_
 - **tuckerstyle**: I tend to “see” in black and white. Especially in a moody shot like this. I shot this out of my 12th floor window. ([link](https://www.threads.com/@tuckerstyle/post/Dgxi0caGNHQ))
