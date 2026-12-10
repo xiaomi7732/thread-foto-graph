@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (49)
+## Needs Reply (53)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **tamara.p.smith**:  ([link](https://www.threads.com/@tamara.p.smith/post/DgwALP9CIN9))
@@ -29,8 +29,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: I think letting the dog wander in was the right call - the …_
 - **posts.by.norman**: Maybe its strength and resilience. It's just one of the few from among the stretch that withstood the heavy downpour overnight. ([link](https://www.threads.com/@posts.by.norman/post/DgwEgwDE_HC))
   - _Replying to: That blue against the green is almost too vivid, and every …_
+- **glendagh25**: It was the meeting point for our group to walk back to the Florence train station. I was standing under an overhang to stay out of the rain. ([link](https://www.threads.com/@glendagh25/post/DgwKx05p-bH))
+  - _Replying to: What made you stop at this corner of the square? The statue…_
 - **gingertom43**: The reflection...the way it caught the light...there is a sadness in the leaves. ([link](https://www.threads.com/@gingertom43/post/Dgv_y_cDdgj))
   - _Replying to: The brick wall doing a better job reflected in the puddle t…_
+- **julie.cameranz**: It was reasonably large. I love going to that area after rain. It's very puddly. ([link](https://www.threads.com/@julie.cameranz/post/DgwLvtIFm2m))
+  - _Replying to: Couldn't resist is right - the whole shop flipped upside do…_
 - **trotta.james**: Wonderful photo and City ([link](https://www.threads.com/@trotta.james/post/DgvZtP2ER7-))
   - _Replying to: The grey building stones made even more so after a rain whi…_
 - **smilingjeannie**: Thank you! Can hardly wait to get back. Just finished reading John of John which takes place in the Outer Hebrides. ([link](https://www.threads.com/@smilingjeannie/post/Dgvcp2_kqBU))
@@ -48,6 +52,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The drops on the glass are doing the framing here - and tha…_
 - **meservelee**: Moisture in the distance. ([link](https://www.threads.com/@meservelee/post/DgvCrf2mGOw))
   - _Replying to: (photo reply, no text)_
+- **artiekay2**: This is actually a purple kick ball with the reflection of our home. The pink glow is the sun shining through from the other side. ([link](https://www.threads.com/@artiekay2/post/DgwKwAegKhj))
+  - _Replying to: What is that pink glow on the other side of the glass? The …_
 - **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
   - Photo: Description: A black-and-white photograph shows a large, gnarled tree with sprawling branches and leaves in the foreground, set against a grassy, slightly sloped background with dense undergrowth. Photograph read: The image is rendered in monochrome, with high contrast between dark tree trunks and bright, sunlit areas in the background. The tree’s structure dominates the frame, with branches extending diagonally and vertically. The foreground grass shows fine texture, while the background is softer and less defined. Photo type: Nature
 - **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
@@ -110,6 +116,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The colored panels bend around the water like a ribbon some…_
 - **debbiedunlap79**: They really did...thank you, I was pretty happy with it! ([link](https://www.threads.com/@debbiedunlap79/post/DgtbzihFV_y))
   - _Replying to: The pine needles did the decorating - a perfect park-tree f…_
+- **julie.cameranz**: Thank you for your kind words. ([link](https://www.threads.com/@julie.cameranz/post/DgwMBAqFqek))
+  - _Replying to: The wharf keeps repainting itself with the light - a reflec…_
 - **derekrichards4229**: Definitely the stairs. It took me ages to figure out how to shoot the car. Keeping the layers separated while still keeping the overall shape. ([link](https://www.threads.com/@derekrichards4229/post/DgtAQZ7BZc0))
   - _Replying to: Two patterns in one post - the stairs marching up between w…_
 - **nimaalaa1**: Absolutely. Thank you 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DgtApQtCJfX))
