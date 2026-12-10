@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (63)
+## Needs Reply (64)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **johnnyscirocco**:  ([link](https://www.threads.com/@johnnyscirocco/post/DgxhfeTFceN))
+  - Photo: (photo pending description - will be described on a future run)
 - **orancejat**:  ([link](https://www.threads.com/@orancejat/post/DgxgzQQGNBi))
   - Photo: Description: A gray and white cat peeks out from behind the leg of a reddish-orange upholstered piece of furniture, with strong diagonal shadows cast across the floor and rug. Photograph read: The image features high-contrast lighting with sharp, parallel shadows from a window or similar source. The cat’s face is partially illuminated, while the area behind it is dark. The rug has a geometric blue pattern, and the floor is wood-grain laminate. The furniture’s fabric texture is visible, and the cat’s eyes are clear. Photo type: Still life
 - **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/DgxgeCoFpzo))
@@ -21,10 +23,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: An abandoned adobe structure with a broken window frame and a dark doorway, set against a clear blue sky with sparse vegetation visible in the background. Photograph read: The image features strong contrast between sunlit and shadowed areas, with the window frame casting a shadow across the wall. The texture of the adobe is visible, and the window reveals a partially collapsed interior. The composition is asymmetrical, with the window as a primary focal point. Photo type: Architectural
 - **tuckerstyle**:  ([link](https://www.threads.com/@tuckerstyle/post/DgxfclSGPNu))
   - Photo: Description: A black-and-white urban skyline featuring multiple high-rise buildings, including one with a visible “Comerica” sign, under an overcast sky. Lower structures and rooftop equipment are visible in the foreground. Photograph read: The image is rendered in monochrome with high contrast between illuminated windows and dark building facades. The composition is vertical, emphasizing height and density. Reflections and glare are visible on glass surfaces, particularly on the left building. Lighting appears diffuse, with no direct sunlight. Photo type: Architectural
-- **brianroffe**:  ([link](https://www.threads.com/@brianroffe/post/Dgxe3LMCD3q))
-  - Photo: Description: A child stands on a beach, gazing toward the ocean where another child is swimming. The sun is low on the horizon, casting a bright reflection across the water. Photograph read: The image is in black and white, with high contrast between the bright sun reflection and dark silhouettes. The composition places the child on the right, with the ocean and horizon dominating the frame. The sun’s glare creates a strong specular highlight on the water and sand. Photo type: Silhouette
 - **jh1962bike**: Yes I walked along the platform towards the end . No train and no people . Was looking to photograph something else but this stood out . ([link](https://www.threads.com/@jh1962bike/post/DgxgQkoCPPM))
   - _Replying to: Two clocks, two platforms, and the dark holding everything …_
+- **artiekay2**: I came upon this as I was hiking. Did you notice what else is in the spotlight? ([link](https://www.threads.com/@artiekay2/post/Dgxg_DgkVyi))
+  - _Replying to: In the spotlight is right - that one patch of sun picked it…_
 - **welperson**: My husband was waiting for the dog, who can't be seen here, as I walked ahead with a friend. I turned round to see what was keeping them and told him not to move while I got my phone out and took the photo. ([link](https://www.threads.com/@welperson/post/DgxgTuelHZH))
   - _Replying to: You look happily outnumbered by those trunks. Did the sun p…_
 - **medium.gords7**: It was a sunrise. ([link](https://www.threads.com/@medium.gords7/post/DgxfknAmy2X))
