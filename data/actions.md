@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (89)
+## Needs Reply (90)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -95,6 +95,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. …_
 - **lilik_chen**: Saya melihat daun yg disinari cahaya matahari pagi , ternyata indah untuk di foto ([link](https://www.threads.com/@lilik_chen/post/DgyQy4LE7w-))
   - _Replying to: That backlight turns the hanging leaves into a little lante…_
+- **mitchelljon_**: Thanks man. It was the light that stopped me for sure 👍🏼👍🏼 ([link](https://www.threads.com/@mitchelljon_/post/DgzV8rjIVVU))
+  - _Replying to: That shadow slicing across the buildings does half the comp…_
 - **craigkeepingbusy**: In a word….. Magical . ([link](https://www.threads.com/@craigkeepingbusy/post/Dgx6ZXim-dd))
   - _Replying to: Twenty minutes of that, and she walked away on her own term…_
 - **amygfoodie**: They looked at me from the grocery shelf and said “photograph us like one of your French pears.” How could I resist? ([link](https://www.threads.com/@amygfoodie/post/DgyK_M0GPEA))
