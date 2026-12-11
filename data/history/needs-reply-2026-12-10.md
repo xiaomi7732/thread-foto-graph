@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (92)
+## Needs Reply (93)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
+  - Photo: (photo pending description - will be described on a future run)
 - **desbphotos**:  ([link](https://www.threads.com/@desbphotos/post/DgylEdSla68))
   - Photo: Description: A silhouetted figure stands under an archway, holding a saxophone and looking down at a phone. In the background, blurred figures and dogs move along a path. Photograph read: The image is black and white with high contrast between the dark silhouette and bright background. The main subject is in shadow, with shallow depth of field blurring the background. A watermark is superimposed across the center. Photo type: Silhouette
     - Watch-outs: - The main subject is a silhouette with no discernible facial or clothing detail due to complete darkness. - Background elements are blurred and indistinct, reducing contextual clarity.
