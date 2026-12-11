@@ -14,7 +14,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/DgzoK4IGD0O))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A large, cylindrical building with a highly reflective glass facade dominates the scene, surrounded by greenery and urban structures under a partly cloudy sky. Photograph read: The image is taken from an elevated perspective, capturing the building’s curved surface which mirrors the surrounding cityscape and sky. Lighting is bright and even, suggesting midday conditions. Reflections are clear and detailed, though the building’s own surface shows some visible seams and paneling. Photo type: Architectural
 - **satoyama.house**:  ([link](https://www.threads.com/@satoyama.house/post/DgzVtyuoM-e))
   - Photo: Description: The photograph shows a wicker chair with a black cushion placed beside a small wooden side table against a textured gray wall. Four framed artworks are vertically aligned on the wall above the table, and a black-framed window with frosted glass is visible to the right. Photograph read: The image is taken from a slightly off-center perspective, with strong directional sunlight casting a bright patch on the floor and creating shadows. The lighting is uneven, with high contrast between illuminated and shaded areas. The composition is static, with the chair and table as central elements, and the window framing the right edge of the scene. Photo type: Interior
 - **picsall**:  ([link](https://www.threads.com/@picsall/post/DgzNO1gGmfF))
