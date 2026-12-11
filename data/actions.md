@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **prettyglen**:  ([link](https://www.threads.com/@prettyglen/post/DgyeO_9kvxg))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A beach scene at sunset with the sun low on the horizon, casting a bright reflection across calm water. Several silhouetted figures are in the water near the shore, with footprints visible in the wet sand. Photograph read: The sun is centered horizontally, creating a strong vertical glare path across the water and sand. The sky is uniformly hazy with soft, diffuse clouds. Silhouettes of people are visible but lack discernible features. The foreground sand shows texture and footprints, while the water surface is relatively smooth. Photo type: Natural
 - **iainriggs**:  ([link](https://www.threads.com/@iainriggs/post/DgyY8rwEr2-))
   - Photo: Description: Two light-colored bowls sit on a dark surface, with a brightly lit orange wall behind them and a dark-framed object partially visible in the upper left corner. Photograph read: The image features strong contrast between a large orange-lit area and surrounding dark zones. The bowls are softly illuminated from the side, casting subtle shadows. The composition is dominated by geometric planes and color blocks, with the orange glow creating a distinct visual separation from the darker foreground and background. Photo type: Abstract
 - **galriez2084**:  ([link](https://www.threads.com/@galriez2084/post/DgyWtI7j3-k))
@@ -170,7 +170,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **hanssensally**:  ([link](https://www.threads.com/@hanssensally/post/DgyelW7mKow))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Frozen branches with icicles hang in the foreground, set against a snowy forest background with bare trees. The scene is illuminated by bright, direct sunlight. Photograph read: The image is composed with a shallow depth of field, emphasizing the icy branches in the foreground. Lighting is bright and direct, creating specular highlights on the ice. Rendering shows clear textures of ice and snow, with some areas of the background softly blurred. Photo type: Natural
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
   - _Replying to: (photo reply, no text)_
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
