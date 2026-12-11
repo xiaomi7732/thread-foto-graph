@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (95)
+## Needs Reply (96)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -87,6 +87,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: The entire image is affected by a visible semi-transparent overlay, causing all subjects to appear blurred and indistinct. The layered effect obscures fine detail in petals and basket textures, reducing clarity across the entire frame.
 - **nitisharma2086**: Love this pic🙂 ([link](https://www.threads.com/@nitisharma2086/post/Dgzbw-4o5e9))
   - _Replying to: (photo reply, no text)_
+- **mazpaz46**: Thanks, I'm really happy with this one ([link](https://www.threads.com/@mazpaz46/post/DgzryWTGRZj))
+  - _Replying to: Love this pic🙂_
 - **mazpaz46**: Ty, much appreciated ([link](https://www.threads.com/@mazpaz46/post/DgyR61zCD6E))
   - _Replying to: Worth every minute of that wait. The solo rider makes the s…_
 - **lilnotenica**: Jailed by the sun ([link](https://www.threads.com/@lilnotenica/post/DgxpOU3o9Qn))
