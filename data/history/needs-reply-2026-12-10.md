@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **mr.lubes**:  ([link](https://www.threads.com/@mr.lubes/post/DgzDMgiABYr))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A tall airport control tower stands against a clear blue sky, with the sun positioned directly behind it, creating a bright backlight. The foreground shows a tarmac with scattered ground vehicles and buildings. Photograph read: The sun is centered behind the tower’s top, producing a strong lens flare and a halo effect. The tower and foreground elements are rendered as silhouettes with minimal visible texture. The sky is uniform blue with a faint contrail. Photo type: Architectural
 - **kristinlraught**: Oh man, I took this in the Chipotle parking lot after picking my mom up from the emergency room. So, I would stop every so often on my way home and shoot from the side of the road or the parking lot. It was a crazy night. ([link](https://www.threads.com/@kristinlraught/post/DgzBBc3GLg2))
   - _Replying to: It absolutely counts - that red moon with the bright rim is…_
 - **philiptuminelli**: My wife and I were at an antique store in Bethlehem, NH a few years back and the owner let us poke around in his barn. I don't really know what I'm doing but when something catches my eye I'll take a picture with my cell's camera. ([link](https://www.threads.com/@philiptuminelli/post/DgzDEPCgW80))
