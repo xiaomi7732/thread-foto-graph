@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (110)
+## Needs Reply (111)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **iainriggs**:  ([link](https://www.threads.com/@iainriggs/post/DgyY8rwEr2-))
+  - Photo: (photo pending description - will be described on a future run)
 - **galriez2084**:  ([link](https://www.threads.com/@galriez2084/post/DgyWtI7j3-k))
   - Photo: Description: A bed with striped bedding occupies the foreground, with sunlight filtering through sheer curtains and a diamond-patterned window behind. The walls are painted a solid teal color. Photograph read: The image is vertically oriented, with strong directional light casting linear shadows across the bedspread. The window and curtains are centered, creating a narrow vertical frame. The bed occupies the lower third, and the walls frame the scene. The image appears to be a single exposure without visible lens distortion or chromatic aberration. Photo type: Still life
 - **akibopppoy**:  ([link](https://www.threads.com/@akibopppoy/post/DgyVEjIkvAZ))
