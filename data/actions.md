@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (96)
+## Needs Reply (97)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **philiptuminelli**:  ([link](https://www.threads.com/@philiptuminelli/post/DgywRAUEeOC))
+  - Photo: (photo pending description - will be described on a future run)
 - **y_marjorie**:  ([link](https://www.threads.com/@y_marjorie/post/DgyuXF0HLbm))
   - Photo: Description: A large, weathered tree stump dominates the foreground, with rough, textured bark and visible root structures. The background consists of dense forest with tall trees, and the ground is covered in pine needles and pinecones. Photograph read: The image features a strong diagonal light streak, likely from a lens flare or sunbeam, crossing the frame. The stump is illuminated unevenly, with high contrast between sunlit and shadowed areas. The rendering appears somewhat soft, with visible texture in the wood but no sharp focus on fine details. Photo type: Natural
   - Photo: Description: A single red maple leaf lies on a rough, textured concrete surface, casting a distinct shadow to its right. Photograph read: The image is taken from a high angle, with direct sunlight illuminating the leaf from the left, creating a sharp shadow. The leaf’s veins and edges are visible, though slightly soft. The concrete background shows granular texture and minor imperfections. Photo type: Still life
