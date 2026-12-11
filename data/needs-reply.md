@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (99)
+## Needs Reply (100)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **kristinlraught**: Does the shadow of the Earth count? ([link](https://www.threads.com/@kristinlraught/post/Dgy1BTjGKPL))
@@ -31,6 +31,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Striped light across a striped bed, teal walls holding it a…_
 - **abrams_ibnu**: From Surabaya to Jakarta 🇮🇩 ([link](https://www.threads.com/@abrams_ibnu/post/Dgyn854n2eq))
   - _Replying to: Dusk on the tarmac and the plane gets a second one in the w…_
+- **32groove**: No, as the day’s cloud cover allowed for a diffused light to enter the upper canyon. This, in my opinion, allowed for somewhat of a better balance between the shadow and light. I admit it’s a fantastic capture when a photog captures that beam of light hitting the floor!!! ([link](https://www.threads.com/@32groove/post/Dgy2yuREd6O))
+  - _Replying to: Antelope Canyon doing its light-through-the-cracks magic. D…_
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
   - Photo: Description: The photograph shows the ornate Gothic facade of a large cathedral, featuring intricate stone carvings, pointed arches, and a massive central doorway. A few pedestrians are visible at the base, providing scale. Photograph read: The image is taken from a low angle, emphasizing the verticality of the facade. Lighting is even and diffused, likely overcast, with no harsh shadows. The stone surfaces show natural color variation and texture, and the carvings are visible but not sharply defined. The composition is symmetrical around the central portal. Photo type: Architectural
 - **bikeskirepeat**: It was great! That’s snow, actually. ([link](https://www.threads.com/@bikeskirepeat/post/Dgypu-ckWFx))
