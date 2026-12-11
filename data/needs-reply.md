@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (113)
+## Needs Reply (115)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **jaycarden**:  ([link](https://www.threads.com/@jaycarden/post/DgyjLzMmho_))
+  - Photo: (photo pending description - will be described on a future run)
+- **kennethstevenson9**:  ([link](https://www.threads.com/@kennethstevenson9/post/DgyjEi3G5l3))
+  - Photo: (photo pending description - will be described on a future run)
 - **prettyglen**:  ([link](https://www.threads.com/@prettyglen/post/DgyeO_9kvxg))
   - Photo: Description: A beach scene at sunset with the sun low on the horizon, casting a bright reflection across calm water. Several silhouetted figures are in the water near the shore, with footprints visible in the wet sand. Photograph read: The sun is centered horizontally, creating a strong vertical glare path across the water and sand. The sky is uniformly hazy with soft, diffuse clouds. Silhouettes of people are visible but lack discernible features. The foreground sand shows texture and footprints, while the water surface is relatively smooth. Photo type: Natural
 - **iainriggs**:  ([link](https://www.threads.com/@iainriggs/post/DgyY8rwEr2-))
