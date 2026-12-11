@@ -17,7 +17,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **luvsravens59**:  ([link](https://www.threads.com/@luvsravens59/post/Dg0AF4UJaLQ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a narrow, deep canyon with steep, textured rock walls. A small human figure is visible near the center, walking along a path toward a bright opening at the top. Photograph read: The composition is vertical, with the canyon walls framing the center. Light enters from the top, creating a strong contrast between the brightly lit upper area and the dark lower portions. The rendering shows natural rock textures and shadows, with no visible digital artifacts or distortion. Photo type: Natural
 - **kristinlraught**: She's feeling better, yes. Thank you! ([link](https://www.threads.com/@kristinlraught/post/DgzGBfNGIeI))
   - _Replying to: Hope your mom is doing better. That sounds like a night wor…_
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
