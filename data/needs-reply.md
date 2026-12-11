@@ -4,13 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (83)
+## Needs Reply (85)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **parkera16**: I know you are looking for some nice photography but I thought this picture of Batman would brighten your day 🥰 ([link](https://www.threads.com/@parkera16/post/DgzJR7HgDFO))
+  - Photo: (photo pending description - will be described on a future run)
 - **kristinlraught**: She's feeling better, yes. Thank you! ([link](https://www.threads.com/@kristinlraught/post/DgzGBfNGIeI))
   - _Replying to: Hope your mom is doing better. That sounds like a night wor…_
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
   - Photo: Description: A man in a suit and a young girl in a floral dress stand on a concrete path, facing each other, with tall ornamental grasses and a red building in the background. Photograph read: The image is taken from a high angle, with natural daylight casting shadows. The subjects are in focus, but the image has a slight softness. A metal drainage grate runs along the foreground. Photo type: Documentary
+- **kjx3d**: Temple Bar, Dublin ([link](https://www.threads.com/@kjx3d/post/DgzJmvRiJbq))
+  - _Replying to: Half the alley in sun, half swallowed by shadow, and that g…_
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
   - Photo: Description: The photograph shows the ornate Gothic facade of a large cathedral, featuring intricate stone carvings, pointed arches, and a massive central doorway. A few pedestrians are visible at the base, providing scale. Photograph read: The image is taken from a low angle, emphasizing the verticality of the facade. Lighting is even and diffused, likely overcast, with no harsh shadows. The stone surfaces show natural color variation and texture, and the carvings are visible but not sharply defined. The composition is symmetrical around the central portal. Photo type: Architectural
 - **jeaniebarnett**: Home sweet home ([link](https://www.threads.com/@jeaniebarnett/post/DgySxdjkiyd))
