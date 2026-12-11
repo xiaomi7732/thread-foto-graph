@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A man in a suit and a young girl in a floral dress stand on a concrete path, facing each other, with tall ornamental grasses and a red building in the background. Photograph read: The image is taken from a high angle, with natural daylight casting shadows. The subjects are in focus, but the image has a slight softness. A metal drainage grate runs along the foreground. Photo type: Documentary
 - **desbphotos**:  ([link](https://www.threads.com/@desbphotos/post/DgylEdSla68))
   - Photo: Description: A silhouetted figure stands under an archway, holding a saxophone and looking down at a phone. In the background, blurred figures and dogs move along a path. Photograph read: The image is black and white with high contrast between the dark silhouette and bright background. The main subject is in shadow, with shallow depth of field blurring the background. A watermark is superimposed across the center. Photo type: Silhouette
     - Watch-outs: - The main subject is a silhouette with no discernible facial or clothing detail due to complete darkness. - Background elements are blurred and indistinct, reducing contextual clarity.
