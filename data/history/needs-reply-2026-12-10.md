@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (82)
+## Needs Reply (84)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **desbphotos**:  ([link](https://www.threads.com/@desbphotos/post/DgylEdSla68))
@@ -20,10 +20,14 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **cbcreativedigital**: Actually I grabbed one of those photography flashlights from smallrig! They are a great way to get creative! ([link](https://www.threads.com/@cbcreativedigital/post/Dgylho8ET8E))
   - Photo: Description: The image displays a SmallRig portable spotlight with a cylindrical body and a large circular lens, mounted on a stand. The product is shown against a plain white background with abstract colored arcs behind it. Photograph read: The spotlight is centrally framed with even, bright illumination on its front surface. The product’s branding and control dial are visible. The background features stylized orange and blue arcs, suggesting color options. The image is a product shot with clear focus on the subject. Photo type: Product
   - _Replying to: The window light drew its own frame around her. Was that sh…_
+- **loramere**: No, was there for a wedding. 😊 ([link](https://www.threads.com/@loramere/post/DgymTbljSgo))
+  - _Replying to: Sun rays, leaning palms, and the umbrellas already off duty…_
 - **wakefieldalice**: It is at Quarai, one of three sites of Salinas Pueblo Mission ruins near Mountainair, New Mexico. ([link](https://www.threads.com/@wakefieldalice/post/DgylFu_lPOE))
   - _Replying to: That shadow slicing across the adobe tower is doing all the…_
 - **jeaniebarnett**: Home sweet home ([link](https://www.threads.com/@jeaniebarnett/post/DgySxdjkiyd))
   - _Replying to: (photo reply, no text)_
+- **brodpetearrow**: Garden solar lights stick ([link](https://www.threads.com/@brodpetearrow/post/DgymPElG2FN))
+  - _Replying to: Droplets on that panel catching light like studs. What is t…_
 - **broup11**: Yes, it’s a less well known area of Tom Sawyer State Park in Louisville KY. There’s a pond that floods with heavy rain, but can totally dry up in the summer. I like to go there after a big rain. ([link](https://www.threads.com/@broup11/post/DgyM23rmcrZ))
   - _Replying to: Trees and their reflections, and the water quietly doubles …_
 - **broup11**: Spring ([link](https://www.threads.com/@broup11/post/DgyOt5WGUIF))
