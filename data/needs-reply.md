@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (87)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **desbphotos**:  ([link](https://www.threads.com/@desbphotos/post/DgylEdSla68))
@@ -15,6 +15,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The image shows a city skyline at dusk, with silhouetted buildings and a water tower against a sky streaked with orange, pink, and purple hues. Photograph read: The sky dominates the frame with layered, horizontal cloud bands illuminated by the setting sun. The cityscape is rendered as dark silhouettes, with minimal visible detail on buildings. A watermark is superimposed across the center. Photo type: Urban landscape
   - Photo: Description: A park pathway with a green bench and stone railing runs alongside a paved road, bordered by bare trees and grassy areas, with city buildings visible in the background. Photograph read: The image is taken in bright daylight, with strong shadows cast by trees and the bench. The composition leads the eye down the path, with the bench and railing forming a strong diagonal line. The rendering is clear, with visible texture in the grass, bark, and pavement. Photo type: Urban landscape
   - Photo: Description: The photograph shows the U.S. Capitol Building at sunset, silhouetted against a bright sun positioned behind it, with its reflection visible in a calm body of water in the foreground. Photograph read: The sun is centrally located behind the Capitol, creating a starburst effect. The building and surrounding trees are dark silhouettes. The water surface reflects the sun and the building’s silhouette. A watermark is superimposed across the water. Photo type: Silhouette
+- **galriez2084**: This is evening by the way, the sunligt come in to my bed every evening. ([link](https://www.threads.com/@galriez2084/post/DgyoU51SUMU))
+  - _Replying to: Striped light across a striped bed, teal walls holding it a…_
+- **abrams_ibnu**: From Surabaya to Jakarta 🇮🇩 ([link](https://www.threads.com/@abrams_ibnu/post/Dgyn854n2eq))
+  - _Replying to: Dusk on the tarmac and the plane gets a second one in the w…_
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
   - Photo: Description: The photograph shows the ornate Gothic facade of a large cathedral, featuring intricate stone carvings, pointed arches, and a massive central doorway. A few pedestrians are visible at the base, providing scale. Photograph read: The image is taken from a low angle, emphasizing the verticality of the facade. Lighting is even and diffused, likely overcast, with no harsh shadows. The stone surfaces show natural color variation and texture, and the carvings are visible but not sharply defined. The composition is symmetrical around the central portal. Photo type: Architectural
 - **cbcreativedigital**: Actually I grabbed one of those photography flashlights from smallrig! They are a great way to get creative! ([link](https://www.threads.com/@cbcreativedigital/post/Dgylho8ET8E))
@@ -45,6 +49,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **lluvia3487**: Nature was kind to me that day. 😊 ([link](https://www.threads.com/@lluvia3487/post/DgyK3RcGA0s))
   - _Replying to: Gentle breeze, patient shadows. Glad they held still for yo…_
+- **need_mojo**: Just before sunset ([link](https://www.threads.com/@need_mojo/post/DgyokdEloaO))
+  - _Replying to: Every ridge gets its own dark twin. What time of day gives …_
 - **verdantrn**: It was… remarkable. I’m 70. The oldest one on the tour that took a few of us WAY out of Porto. I’m so fortunate to be living this life the way I want ([link](https://www.threads.com/@verdantrn/post/DgyKK7JmBtx))
   - _Replying to: Four kilometers well spent, then. That lagoon light looks w…_
 - **suzysilver_**: As I saw it and I loved how the sun cut the view in half and changed the perspective completely ([link](https://www.threads.com/@suzysilver_/post/DgxvrdoCAdq))
