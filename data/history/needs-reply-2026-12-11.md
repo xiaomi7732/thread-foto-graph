@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (97)
+## Needs Reply (98)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -29,6 +29,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That orange rectangle of light is basically a painting that…_
 - **kjx3d**: Temple Bar, Dublin ([link](https://www.threads.com/@kjx3d/post/DgzJmvRiJbq))
   - _Replying to: Half the alley in sun, half swallowed by shadow, and that g…_
+- **32groove**: You bet! Thanks for the opportunity to do so!!! ([link](https://www.threads.com/@32groove/post/DgzxU3kCEGT))
+  - _Replying to: Diffused canyon light with that balance sounds like its own…_
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
   - Photo: Description: The photograph shows the ornate Gothic facade of a large cathedral, featuring intricate stone carvings, pointed arches, and a massive central doorway. A few pedestrians are visible at the base, providing scale. Photograph read: The image is taken from a low angle, emphasizing the verticality of the facade. Lighting is even and diffused, likely overcast, with no harsh shadows. The stone surfaces show natural color variation and texture, and the carvings are visible but not sharply defined. The composition is symmetrical around the central portal. Photo type: Architectural
 - **jeaniebarnett**: Home sweet home ([link](https://www.threads.com/@jeaniebarnett/post/DgySxdjkiyd))
