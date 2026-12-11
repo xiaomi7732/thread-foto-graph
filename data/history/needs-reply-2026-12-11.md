@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (101)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -22,6 +22,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Those long shadows stretch the whole court, and the ball ha…_
 - **rajeshwar8380**: Waited it to cross.... ([link](https://www.threads.com/@rajeshwar8380/post/Dg0Na32CMTJ))
   - _Replying to: The egret gets a shadow twin on the water, and honestly the…_
+- **satoyama.house**:  ([link](https://www.threads.com/@satoyama.house/post/Dg0zn8wE-1b))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: I think the bright patch on the floor is doing the decorati…_
 - **mr.lubes**: My job allows me to drive anywhere on the airport. I don’t have to wait! ([link](https://www.threads.com/@mr.lubes/post/Dg0F8F6gC5d))
   - _Replying to: That tower shadow running straight at us does half the work…_
 - **mr.lubes**: I love sunrise ([link](https://www.threads.com/@mr.lubes/post/Dg0eDrTJYW3))
