@@ -15,7 +15,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **mindybphotos**:  ([link](https://www.threads.com/@mindybphotos/post/Dg0fxchGEPA))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a park scene with trees in the foreground, golden sunlight filtering through branches, and a playground visible in the background. The ground is covered with fallen leaves and small puddles. Photograph read: The image features strong backlighting from the sun, creating lens flare and bright rays through tree foliage. The foreground trees are mostly in silhouette, while the background playground and distant houses are partially illuminated. The ground shows scattered leaves and wet patches. Photo type: Natural
 - **luvsravens59**:  ([link](https://www.threads.com/@luvsravens59/post/Dg0AF4UJaLQ))
   - Photo: Description: The image shows a narrow, deep canyon with steep, textured rock walls. A small human figure is visible near the center, walking along a path toward a bright opening at the top. Photograph read: The composition is vertical, with the canyon walls framing the center. Light enters from the top, creating a strong contrast between the brightly lit upper area and the dark lower portions. The rendering shows natural rock textures and shadows, with no visible digital artifacts or distortion. Photo type: Natural
 - **gillyspangler6762**: About 8 AM, in California on the central coast M. I work at a school and I was headed to the bus to get my students off ([link](https://www.threads.com/@gillyspangler6762/post/Dg0HP0BFPLV))
