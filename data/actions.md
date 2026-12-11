@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (89)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -16,26 +16,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @mcintosh8187 Your sunset silhouettes are slide four of the…_
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
-- **gillyspangler6762**:  ([link](https://www.threads.com/@gillyspangler6762/post/Dgz1-EOlAPi))
-  - Photo: Description: Children are playing a ball game on an outdoor court with poles, under a bright sun near the horizon. The setting includes grass, playground equipment, and distant buildings. Photograph read: The sun is high and directly behind the main subject, casting long shadows and creating silhouettes. The foreground and midground are in shadow, with the sun’s glare visible as a bright disc. The court markings are visible but appear faded or worn. Background elements are softly lit and slightly out of focus. Photo type: Outdoor sports scene
-- **rajeshwar8380**:  ([link](https://www.threads.com/@rajeshwar8380/post/DgzrW4dCPWC))
-  - Photo: Description: A white bird, likely an egret, is in flight over shallow, murky water with scattered rocks. The bird’s wings are spread, and its shadow is cast on the water surface. Photograph read: The image has a flat, diffuse lighting quality with muted tones. The water surface shows gentle ripples and reflections, while the rocks are partially submerged. The bird is reasonably in focus, but the overall image lacks sharpness and contrast. Photo type: Natural
-- **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/DgzoK4IGD0O))
-  - Photo: Description: A large, cylindrical building with a highly reflective glass facade dominates the scene, surrounded by greenery and urban structures under a partly cloudy sky. Photograph read: The image is taken from an elevated perspective, capturing the building’s curved surface which mirrors the surrounding cityscape and sky. Lighting is bright and even, suggesting midday conditions. Reflections are clear and detailed, though the building’s own surface shows some visible seams and paneling. Photo type: Architectural
-- **satoyama.house**:  ([link](https://www.threads.com/@satoyama.house/post/DgzVtyuoM-e))
-  - Photo: Description: The photograph shows a wicker chair with a black cushion placed beside a small wooden side table against a textured gray wall. Four framed artworks are vertically aligned on the wall above the table, and a black-framed window with frosted glass is visible to the right. Photograph read: The image is taken from a slightly off-center perspective, with strong directional sunlight casting a bright patch on the floor and creating shadows. The lighting is uneven, with high contrast between illuminated and shaded areas. The composition is static, with the chair and table as central elements, and the window framing the right edge of the scene. Photo type: Interior
-- **picsall**:  ([link](https://www.threads.com/@picsall/post/DgzNO1gGmfF))
-  - Photo: Description: A highway with a guardrail runs along the foreground, leading toward a distant mountain range under a clear sky. A tall communication tower is visible atop one of the peaks. The terrain between the road and mountains is arid and sparsely vegetated. Photograph read: The image is taken during twilight, with a smooth gradient from pale blue to warm orange near the horizon. The mountains are silhouetted with soft, diffused lighting. The foreground road and guardrail are in relatively sharp focus, while the midground vegetation and distant mountains are slightly softer, indicating atmospheric haze or mild depth of field. Photo type: Landscape
 - **kristinlraught**: She's feeling better, yes. Thank you! ([link](https://www.threads.com/@kristinlraught/post/DgzGBfNGIeI))
   - _Replying to: Hope your mom is doing better. That sounds like a night wor…_
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
   - Photo: Description: A man in a suit and a young girl in a floral dress stand on a concrete path, facing each other, with tall ornamental grasses and a red building in the background. Photograph read: The image is taken from a high angle, with natural daylight casting shadows. The subjects are in focus, but the image has a slight softness. A metal drainage grate runs along the foreground. Photo type: Documentary
-- **desbphotos**: Thanks, he was getting ready for his next tune ([link](https://www.threads.com/@desbphotos/post/DgzeMrBG3rb))
-  - _Replying to: A saxophone, a phone, and a silhouette under the arch - the…_
-- **iainriggs**: Yes, the crystal version of the metallic ones. ([link](https://www.threads.com/@iainriggs/post/DgzTFW0kRhw))
-  - _Replying to: That orange rectangle of light is basically a painting that…_
-- **kjx3d**: Temple Bar, Dublin ([link](https://www.threads.com/@kjx3d/post/DgzJmvRiJbq))
-  - _Replying to: Half the alley in sun, half swallowed by shadow, and that g…_
 - **32groove**: You bet! Thanks for the opportunity to do so!!! ([link](https://www.threads.com/@32groove/post/DgzxU3kCEGT))
   - _Replying to: Diffused canyon light with that balance sounds like its own…_
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
@@ -54,13 +38,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A flooded woodland area with tree trunks partially submerged in murky water, surrounded by trees with sparse, yellowing leaves under a clear blue sky. Photograph read: The image shows a natural scene with visible reflections on the water surface. Lighting is bright and even, suggesting daylight. Rendering is clear enough to discern tree trunks, water ripples, and foliage, though some areas are slightly hazy or out of focus. Photo type: Natural landscape
   - Photo: Description: An abandoned, rusted fire hydrant stands in a wooded area, surrounded by trees, undergrowth, and fallen logs. The scene is set in a natural, overgrown environment with diffuse daylight. Photograph read: The image is taken at eye level with even, diffused lighting, likely from an overcast sky. The composition centers the hydrant, with surrounding foliage framing it. Rendering is clear enough to discern rust, texture, and some detail on the hydrant and nearby branches. Photo type: Documentary
   - _Replying to: Yes, it’s a less well known area of Tom Sawyer State Park i…_
-- **southernartgirl**: Thanks! I’d actually zoomed in on him from a distance. ☺️ ([link](https://www.threads.com/@southernartgirl/post/DgzqURKDr7I))
-  - _Replying to: That little shorebird strutting through the light strip is …_
 - **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
   - Photo: Description: A two-story white house with dark trim and two chimneys stands in a field of tall grass, silhouetted against a sunset sky with orange and pale blue gradients. Photograph read: The house is centered in the frame, with the horizon line low. Warm ambient light from the sunset illuminates the sky and casts a golden hue on the foreground grass. Windows on the house are lit from within, creating visible glows. The house and surrounding vegetation are in silhouette against the bright sky. Photo type: Landscape
   - _Replying to: (photo reply, no text)_
-- **philwelch1961**: It was about 3 metres away. ([link](https://www.threads.com/@philwelch1961/post/DgzP8LSAEbd))
-  - _Replying to: That robin really did find its spotlight. How close did it …_
 - **pamelahudson1012**: Lucky catch. Only happens with the winter ☀️ ([link](https://www.threads.com/@pamelahudson1012/post/DgxyCWrhBVW))
   - _Replying to: (photo reply, no text)_
 - **lluvia3487**: Nature was kind to me that day. 😊 ([link](https://www.threads.com/@lluvia3487/post/DgyK3RcGA0s))
@@ -114,8 +94,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Das ist ein Bayerischer und Österreichischer Brauch! Am 5. …_
 - **lilik_chen**: Saya melihat daun yg disinari cahaya matahari pagi , ternyata indah untuk di foto ([link](https://www.threads.com/@lilik_chen/post/DgyQy4LE7w-))
   - _Replying to: That backlight turns the hanging leaves into a little lante…_
-- **mitchelljon_**: Thanks man. It was the light that stopped me for sure 👍🏼👍🏼 ([link](https://www.threads.com/@mitchelljon_/post/DgzV8rjIVVU))
-  - _Replying to: That shadow slicing across the buildings does half the comp…_
 - **craigkeepingbusy**: In a word….. Magical . ([link](https://www.threads.com/@craigkeepingbusy/post/Dgx6ZXim-dd))
   - _Replying to: Twenty minutes of that, and she walked away on her own term…_
 - **amygfoodie**: They looked at me from the grocery shelf and said “photograph us like one of your French pears.” How could I resist? ([link](https://www.threads.com/@amygfoodie/post/DgyK_M0GPEA))
