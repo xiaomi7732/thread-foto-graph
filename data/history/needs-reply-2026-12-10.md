@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (101)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **kristinlraught**: Does the shadow of the Earth count? ([link](https://www.threads.com/@kristinlraught/post/Dgy1BTjGKPL))
@@ -94,6 +94,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Cloud shadows drifting on the sea - the water looks like it…_
 - **island1bob**:  ([link](https://www.threads.com/@island1bob/post/DgxlZvElOFb))
   - Photo: Description: Two children stand on a wet beach with ocean waves receding behind them; distant sea stacks are visible under a cloudy sky. Photograph read: The image has a warm, slightly desaturated color cast with visible grain. Reflections of the children are visible on the wet sand. The sea stacks are silhouetted against the sky. The foreground is relatively in focus, while the midground and background show some softness. Photo type: Natural
+- **tamara.p.smith**: Wandering. All the colors - doors, floor stained glass - caught my eye ([link](https://www.threads.com/@tamara.p.smith/post/Dgy4esCFCK5))
+  - _Replying to: Those orange doors, and then the stained glass glowing at t…_
 - **randal_mcintyre**: This is a good reminder there’s only a stairway to heaven, but a highway to hell. ([link](https://www.threads.com/@randal_mcintyre/post/DgyOhHdkbn7))
   - _Replying to: (photo reply, no text)_
 - **pat.sipatsi**:  ([link](https://www.threads.com/@pat.sipatsi/post/Dgxq0cXGE73))
