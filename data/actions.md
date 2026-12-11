@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (91)
+## Needs Reply (92)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **desbphotos**:  ([link](https://www.threads.com/@desbphotos/post/DgylEdSla68))
@@ -36,6 +36,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Sun rays, leaning palms, and the umbrellas already off duty…_
 - **wakefieldalice**: It is at Quarai, one of three sites of Salinas Pueblo Mission ruins near Mountainair, New Mexico. ([link](https://www.threads.com/@wakefieldalice/post/DgylFu_lPOE))
   - _Replying to: That shadow slicing across the adobe tower is doing all the…_
+- **bedford__lisa**: Saw it, and decided I wanted to capture it. 😊 ([link](https://www.threads.com/@bedford__lisa/post/DgysP0uGod3))
+  - _Replying to: Sun flaring through the windows of a house in the trees. Wa…_
 - **jeaniebarnett**: Home sweet home ([link](https://www.threads.com/@jeaniebarnett/post/DgySxdjkiyd))
   - _Replying to: (photo reply, no text)_
 - **brodpetearrow**: Garden solar lights stick ([link](https://www.threads.com/@brodpetearrow/post/DgymPElG2FN))
