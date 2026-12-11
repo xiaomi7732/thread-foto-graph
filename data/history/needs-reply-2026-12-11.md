@@ -12,7 +12,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **rajeshwar8380**:  ([link](https://www.threads.com/@rajeshwar8380/post/DgzrW4dCPWC))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A white bird, likely an egret, is in flight over shallow, murky water with scattered rocks. The bird’s wings are spread, and its shadow is cast on the water surface. Photograph read: The image has a flat, diffuse lighting quality with muted tones. The water surface shows gentle ripples and reflections, while the rocks are partially submerged. The bird is reasonably in focus, but the overall image lacks sharpness and contrast. Photo type: Natural
 - **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/DgzoK4IGD0O))
   - Photo: Description: A large, cylindrical building with a highly reflective glass facade dominates the scene, surrounded by greenery and urban structures under a partly cloudy sky. Photograph read: The image is taken from an elevated perspective, capturing the building’s curved surface which mirrors the surrounding cityscape and sky. Lighting is bright and even, suggesting midday conditions. Reflections are clear and detailed, though the building’s own surface shows some visible seams and paneling. Photo type: Architectural
 - **satoyama.house**:  ([link](https://www.threads.com/@satoyama.house/post/DgzVtyuoM-e))
