@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **iainriggs**:  ([link](https://www.threads.com/@iainriggs/post/DgyY8rwEr2-))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Two light-colored bowls sit on a dark surface, with a brightly lit orange wall behind them and a dark-framed object partially visible in the upper left corner. Photograph read: The image features strong contrast between a large orange-lit area and surrounding dark zones. The bowls are softly illuminated from the side, casting subtle shadows. The composition is dominated by geometric planes and color blocks, with the orange glow creating a distinct visual separation from the darker foreground and background. Photo type: Abstract
 - **galriez2084**:  ([link](https://www.threads.com/@galriez2084/post/DgyWtI7j3-k))
   - Photo: Description: A bed with striped bedding occupies the foreground, with sunlight filtering through sheer curtains and a diamond-patterned window behind. The walls are painted a solid teal color. Photograph read: The image is vertically oriented, with strong directional light casting linear shadows across the bedspread. The window and curtains are centered, creating a narrow vertical frame. The bed occupies the lower third, and the walls frame the scene. The image appears to be a single exposure without visible lens distortion or chromatic aberration. Photo type: Still life
 - **akibopppoy**:  ([link](https://www.threads.com/@akibopppoy/post/DgyVEjIkvAZ))
