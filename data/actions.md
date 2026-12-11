@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (98)
+## Needs Reply (99)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **kristinlraught**: Does the shadow of the Earth count? ([link](https://www.threads.com/@kristinlraught/post/Dgy1BTjGKPL))
+  - Photo: (photo pending description - will be described on a future run)
 - **philiptuminelli**:  ([link](https://www.threads.com/@philiptuminelli/post/DgywRAUEeOC))
   - Photo: Description: The photograph shows scattered, rolled, and unrolled sheets of vintage sheet music lying on grass, with a dark, indistinct background. Some music rolls are partially unrolled, revealing musical notation and lyrics. Photograph read: The image is characterized by high contrast between brightly lit sheet music and deep shadows in the background. The foreground music sheets are in focus, but the background is heavily underexposed and indistinct. The lighting appears to come from a single direction, casting shadows and highlighting the texture of the paper and grass. Photo type: Documentary
 - **y_marjorie**:  ([link](https://www.threads.com/@y_marjorie/post/DgyuXF0HLbm))
@@ -245,9 +247,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (45)
+## Needs Like (46)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- nancyaroll: Lake Ontario ([link](https://www.threads.com/@nancyaroll/post/Dgy1x3LIJV3))
 - loramere: Oahu, Hawaii ([link](https://www.threads.com/@loramere/post/DgyJVI_Exrt))
 - onehat62: Very definitely ([link](https://www.threads.com/@onehat62/post/DgyN5N6iHUJ))
 - bumpy120: Salerno Italy. ([link](https://www.threads.com/@bumpy120/post/DgyL9WPFSzK))
