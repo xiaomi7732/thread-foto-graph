@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **kristinlraught**: Does the shadow of the Earth count? ([link](https://www.threads.com/@kristinlraught/post/Dgy1BTjGKPL))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A reddish-orange moon is partially illuminated, set against a dark sky with faint, diffuse atmospheric glow and scattered stars. Photograph read: The moon is centrally framed, with a bright crescent on its upper left and a deep red lower hemisphere. The background shows a soft, glowing halo around the moon, with minimal visible cloud structure. Stars are sparse and faint. The image has a smooth, slightly soft rendering with no visible sharp edges or motion blur. Photo type: Astrophotography
 - **philiptuminelli**:  ([link](https://www.threads.com/@philiptuminelli/post/DgywRAUEeOC))
   - Photo: Description: The photograph shows scattered, rolled, and unrolled sheets of vintage sheet music lying on grass, with a dark, indistinct background. Some music rolls are partially unrolled, revealing musical notation and lyrics. Photograph read: The image is characterized by high contrast between brightly lit sheet music and deep shadows in the background. The foreground music sheets are in focus, but the background is heavily underexposed and indistinct. The lighting appears to come from a single direction, casting shadows and highlighting the texture of the paper and grass. Photo type: Documentary
 - **y_marjorie**:  ([link](https://www.threads.com/@y_marjorie/post/DgyuXF0HLbm))
