@@ -23,7 +23,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **rajeshwar8380**: Waited it to cross.... ([link](https://www.threads.com/@rajeshwar8380/post/Dg0Na32CMTJ))
   - _Replying to: The egret gets a shadow twin on the water, and honestly the…_
 - **satoyama.house**:  ([link](https://www.threads.com/@satoyama.house/post/Dg0zn8wE-1b))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a modern interior with a wicker lounge chair in the foreground, a potted plant, and a wooden bench near tall windows. The walls are concrete, and red decorative paper hangs on one wall. Photograph read: The composition is diagonally framed, with strong backlighting from the windows creating bright highlights and deep shadows. The chair and plant are in focus, but the background is slightly underexposed. The rendering is clean, with no visible digital artifacts or motion blur. Photo type: Minimalist interior
   - _Replying to: I think the bright patch on the floor is doing the decorati…_
 - **mr.lubes**: My job allows me to drive anywhere on the airport. I don’t have to wait! ([link](https://www.threads.com/@mr.lubes/post/Dg0F8F6gC5d))
   - _Replying to: That tower shadow running straight at us does half the work…_
