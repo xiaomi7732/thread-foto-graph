@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (82)
+## Needs Reply (83)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **kristinlraught**: She's feeling better, yes. Thank you! ([link](https://www.threads.com/@kristinlraught/post/DgzGBfNGIeI))
@@ -15,6 +15,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows the ornate Gothic facade of a large cathedral, featuring intricate stone carvings, pointed arches, and a massive central doorway. A few pedestrians are visible at the base, providing scale. Photograph read: The image is taken from a low angle, emphasizing the verticality of the facade. Lighting is even and diffused, likely overcast, with no harsh shadows. The stone surfaces show natural color variation and texture, and the carvings are visible but not sharply defined. The composition is symmetrical around the central portal. Photo type: Architectural
 - **jeaniebarnett**: Home sweet home ([link](https://www.threads.com/@jeaniebarnett/post/DgySxdjkiyd))
   - _Replying to: (photo reply, no text)_
+- **jm_dm513**: 是的，那天的陽光特別美，讓我補捉到了 ([link](https://www.threads.com/@jm_dm513/post/DgzHPaOmCtQ))
+  - _Replying to: Side light on that rose makes the petals look carved. Is it…_
 - **broup11**: Yes, it’s a less well known area of Tom Sawyer State Park in Louisville KY. There’s a pond that floods with heavy rain, but can totally dry up in the summer. I like to go there after a big rain. ([link](https://www.threads.com/@broup11/post/DgyM23rmcrZ))
   - _Replying to: Trees and their reflections, and the water quietly doubles …_
 - **broup11**: Spring ([link](https://www.threads.com/@broup11/post/DgyOt5WGUIF))
