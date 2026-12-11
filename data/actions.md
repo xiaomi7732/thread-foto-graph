@@ -25,7 +25,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **mr.lubes**: My job allows me to drive anywhere on the airport. I don’t have to wait! ([link](https://www.threads.com/@mr.lubes/post/Dg0F8F6gC5d))
   - _Replying to: That tower shadow running straight at us does half the work…_
 - **mr.lubes**: I love sunrise ([link](https://www.threads.com/@mr.lubes/post/Dg0eDrTJYW3))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An airplane is parked on an airport tarmac at sunrise or sunset, with a maintenance vehicle and operator on a boom lift clearing ice or snow from the aircraft’s tail. The sun is low, casting a warm glow and creating strong silhouettes. Photograph read: The image is taken with the sun directly behind the aircraft, resulting in backlighting that silhouettes the plane and equipment. The foreground tarmac reflects the sun’s glow. The aircraft’s fuselage and engines are dark and mostly featureless due to backlighting. The boom lift and operator are visible as silhouettes against the sky. The sky shows a smooth gradient from orange to pale yellow. Photo type: Aerial/landscape
   - _Replying to: My job allows me to drive anywhere on the airport. I don’t …_
 - **kristinlraught**: She's feeling better, yes. Thank you! ([link](https://www.threads.com/@kristinlraught/post/DgzGBfNGIeI))
   - _Replying to: Hope your mom is doing better. That sounds like a night wor…_
