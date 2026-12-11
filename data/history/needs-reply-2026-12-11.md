@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (90)
+## Needs Reply (92)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -19,6 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Hope your mom is doing better. That sounds like a night wor…_
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
   - Photo: Description: A man in a suit and a young girl in a floral dress stand on a concrete path, facing each other, with tall ornamental grasses and a red building in the background. Photograph read: The image is taken from a high angle, with natural daylight casting shadows. The subjects are in focus, but the image has a slight softness. A metal drainage grate runs along the foreground. Photo type: Documentary
+- **desbphotos**: Thanks, he was getting ready for his next tune ([link](https://www.threads.com/@desbphotos/post/DgzeMrBG3rb))
+  - _Replying to: A saxophone, a phone, and a silhouette under the arch - the…_
 - **iainriggs**: Yes, the crystal version of the metallic ones. ([link](https://www.threads.com/@iainriggs/post/DgzTFW0kRhw))
   - _Replying to: That orange rectangle of light is basically a painting that…_
 - **kjx3d**: Temple Bar, Dublin ([link](https://www.threads.com/@kjx3d/post/DgzJmvRiJbq))
@@ -77,6 +79,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The image displays a digital screenshot of a webpage article, featuring text about a new platform from MrBeast, overlaid with a faint background image of a man in a suit and the word "TIME" in large letters. Photograph read: The image is a composite screenshot with visible browser UI elements, including a navigation bar and tabs. The text is legible but partially obscured by intersecting colored lines and semi-transparent overlays. The lighting is flat and uniform, typical of a digital screen capture. Photo type: Composite
   - Photo: Description: The image displays multiple large bouquets of roses in various colors—pink, purple, blue—arranged in woven baskets on a textured surface, with a light-colored curtain in the background. Photograph read: The image exhibits a layered, semi-transparent overlay effect, with multiple instances of the same floral arrangement visible in varying degrees of opacity. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is not sharp, showing soft focus and blending between layers. Photo type: Abstract
     - Watch-outs: The entire image is affected by a visible semi-transparent overlay, causing all subjects to appear blurred and indistinct. The layered effect obscures fine detail in petals and basket textures, reducing clarity across the entire frame.
+- **nitisharma2086**: Love this pic🙂 ([link](https://www.threads.com/@nitisharma2086/post/Dgzbw-4o5e9))
+  - _Replying to: (photo reply, no text)_
 - **mazpaz46**: Ty, much appreciated ([link](https://www.threads.com/@mazpaz46/post/DgyR61zCD6E))
   - _Replying to: Worth every minute of that wait. The solo rider makes the s…_
 - **lilnotenica**: Jailed by the sun ([link](https://www.threads.com/@lilnotenica/post/DgxpOU3o9Qn))
