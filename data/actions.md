@@ -6,11 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (81)
+## Needs Reply (83)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **mr.lubes**:  ([link](https://www.threads.com/@mr.lubes/post/DgzDMgiABYr))
+  - Photo: (photo pending description - will be described on a future run)
 - **kristinlraught**: Oh man, I took this in the Chipotle parking lot after picking my mom up from the emergency room. So, I would stop every so often on my way home and shoot from the side of the road or the parking lot. It was a crazy night. ([link](https://www.threads.com/@kristinlraught/post/DgzBBc3GLg2))
   - _Replying to: It absolutely counts - that red moon with the bright rim is…_
+- **philiptuminelli**: My wife and I were at an antique store in Bethlehem, NH a few years back and the owner let us poke around in his barn. I don't really know what I'm doing but when something catches my eye I'll take a picture with my cell's camera. ([link](https://www.threads.com/@philiptuminelli/post/DgzDEPCgW80))
+  - _Replying to: Sheet music spilling out of the dark like it is trying to e…_
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
   - Photo: Description: A man in a suit and a young girl in a floral dress stand on a concrete path, facing each other, with tall ornamental grasses and a red building in the background. Photograph read: The image is taken from a high angle, with natural daylight casting shadows. The subjects are in focus, but the image has a slight softness. A metal drainage grate runs along the foreground. Photo type: Documentary
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
