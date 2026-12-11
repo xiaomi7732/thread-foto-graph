@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (90)
+## Needs Reply (92)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -16,6 +16,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @mcintosh8187 Your sunset silhouettes are slide four of the…_
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **luvsravens59**:  ([link](https://www.threads.com/@luvsravens59/post/Dg0AF4UJaLQ))
+  - Photo: (photo pending description - will be described on a future run)
 - **kristinlraught**: She's feeling better, yes. Thank you! ([link](https://www.threads.com/@kristinlraught/post/DgzGBfNGIeI))
   - _Replying to: Hope your mom is doing better. That sounds like a night wor…_
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
@@ -129,6 +131,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two swans and their doubles - the reflections are almost sh…_
 - **shiawasemainichi5**: Thank you. No matter what religion you practice or where you go in the world, I like to find a "peaceful form." I think that's really a matter of human emotion. ([link](https://www.threads.com/@shiawasemainichi5/post/DgwbP84IydJ))
   - _Replying to: A shrine basin holding the flowers twice over - a lovely th…_
+- **dcallejon**: raindrops on my lens ([link](https://www.threads.com/@dcallejon/post/Dg0AJ58CVWf))
+  - _Replying to: The rain on the glass turns the whole hillside into a paint…_
 - **trotta.james**: Wonderful photo and City ([link](https://www.threads.com/@trotta.james/post/DgvZtP2ER7-))
   - _Replying to: The grey building stones made even more so after a rain whi…_
 - **smilingjeannie**: Thank you! Can hardly wait to get back. Just finished reading John of John which takes place in the Outer Hebrides. ([link](https://www.threads.com/@smilingjeannie/post/Dgvcp2_kqBU))
