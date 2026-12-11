@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (86)
+## Needs Reply (87)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -40,6 +40,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
   - Photo: Description: A two-story white house with dark trim and two chimneys stands in a field of tall grass, silhouetted against a sunset sky with orange and pale blue gradients. Photograph read: The house is centered in the frame, with the horizon line low. Warm ambient light from the sunset illuminates the sky and casts a golden hue on the foreground grass. Windows on the house are lit from within, creating visible glows. The house and surrounding vegetation are in silhouette against the bright sky. Photo type: Landscape
   - _Replying to: (photo reply, no text)_
+- **philwelch1961**: It was about 3 metres away. ([link](https://www.threads.com/@philwelch1961/post/DgzP8LSAEbd))
+  - _Replying to: That robin really did find its spotlight. How close did it …_
 - **pamelahudson1012**: Lucky catch. Only happens with the winter ☀️ ([link](https://www.threads.com/@pamelahudson1012/post/DgxyCWrhBVW))
   - _Replying to: (photo reply, no text)_
 - **lluvia3487**: Nature was kind to me that day. 😊 ([link](https://www.threads.com/@lluvia3487/post/DgyK3RcGA0s))
