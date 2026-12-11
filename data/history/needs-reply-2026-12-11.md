@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (96)
+## Needs Reply (97)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -24,6 +24,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That tower shadow running straight at us does half the work…_
 - **kristinlraught**: She's feeling better, yes. Thank you! ([link](https://www.threads.com/@kristinlraught/post/DgzGBfNGIeI))
   - _Replying to: Hope your mom is doing better. That sounds like a night wor…_
+- **y_marjorie**: The diagonal sun beam was a surprise as I looked at it again yet actually prefer the simplicity of the lone leaf in afternoon sun. ([link](https://www.threads.com/@y_marjorie/post/Dg0XSxTGJ54))
+  - _Replying to: That diagonal beam across the stump is doing all the drama,…_
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
   - Photo: Description: A man in a suit and a young girl in a floral dress stand on a concrete path, facing each other, with tall ornamental grasses and a red building in the background. Photograph read: The image is taken from a high angle, with natural daylight casting shadows. The subjects are in focus, but the image has a slight softness. A metal drainage grate runs along the foreground. Photo type: Documentary
 - **desbphotos**: My pleasure, just one of those shots that you come upon wandering around with camera in hand ([link](https://www.threads.com/@desbphotos/post/Dgz_FESJfbS))
