@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (88)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **desbphotos**:  ([link](https://www.threads.com/@desbphotos/post/DgylEdSla68))
@@ -21,6 +21,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Dusk on the tarmac and the plane gets a second one in the w…_
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
   - Photo: Description: The photograph shows the ornate Gothic facade of a large cathedral, featuring intricate stone carvings, pointed arches, and a massive central doorway. A few pedestrians are visible at the base, providing scale. Photograph read: The image is taken from a low angle, emphasizing the verticality of the facade. Lighting is even and diffused, likely overcast, with no harsh shadows. The stone surfaces show natural color variation and texture, and the carvings are visible but not sharply defined. The composition is symmetrical around the central portal. Photo type: Architectural
+- **bikeskirepeat**: It was great! That’s snow, actually. ([link](https://www.threads.com/@bikeskirepeat/post/Dgypu-ckWFx))
+  - _Replying to: That bike shadow is twice as dramatic as the bike. Fat tire…_
 - **cbcreativedigital**: Actually I grabbed one of those photography flashlights from smallrig! They are a great way to get creative! ([link](https://www.threads.com/@cbcreativedigital/post/Dgylho8ET8E))
   - Photo: Description: The image displays a SmallRig portable spotlight with a cylindrical body and a large circular lens, mounted on a stand. The product is shown against a plain white background with abstract colored arcs behind it. Photograph read: The spotlight is centrally framed with even, bright illumination on its front surface. The product’s branding and control dial are visible. The background features stylized orange and blue arcs, suggesting color options. The image is a product shot with clear focus on the subject. Photo type: Product
   - _Replying to: The window light drew its own frame around her. Was that sh…_
