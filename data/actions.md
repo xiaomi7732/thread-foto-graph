@@ -98,7 +98,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
 - **little_salty_canadian**:  ([link](https://www.threads.com/@little_salty_canadian/post/DgzFyhkkWYC))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows two peony blooms, one fully open and another still closed, with water droplets on their petals. The background consists of blurred green foliage. Photograph read: The image is a close-up with shallow depth of field, focusing on the foreground bloom. Lighting appears natural and diffused, illuminating the petals evenly. The rendering preserves texture and color saturation without visible compression or noise. Photo type: Macro
 - **hanssensally**:  ([link](https://www.threads.com/@hanssensally/post/DgyelW7mKow))
   - Photo: Description: Frozen branches with icicles hang in the foreground, set against a snowy forest background with bare trees. The scene is illuminated by bright, direct sunlight. Photograph read: The image is composed with a shallow depth of field, emphasizing the icy branches in the foreground. Lighting is bright and direct, creating specular highlights on the ice. Rendering shows clear textures of ice and snow, with some areas of the background softly blurred. Photo type: Natural
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
