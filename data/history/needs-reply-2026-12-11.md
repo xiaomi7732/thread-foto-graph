@@ -10,12 +10,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
   - _Replying to: @kristinlraught Your blood moon is slide two of the Light a…_
 - **mcintosh8187**: This is a former Hudson's Bay trading post on the Ottawa River at Fort William Quebec. It is now a live music beach bar and restaurant. We frequently stop here in our boat as we summer at our cottage. The volleyball court is to the right of the building and this is a frequent occurrence. ([link](https://www.threads.com/@mcintosh8187/post/Dgz2DHhEZ_m))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A white building with a long porch and outdoor seating area sits on a sandy surface, backed by a dense forest under a clear blue sky. Photograph read: The image is taken in bright daylight with even illumination. The composition places the building centrally, with the foreground as open sand and the background as trees. Rendering is clear enough to distinguish architectural features and furniture, though some details are not sharply defined. Photo type: Documentary
   - _Replying to: @mcintosh8187 Your sunset silhouettes are slide four of the…_
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **gillyspangler6762**:  ([link](https://www.threads.com/@gillyspangler6762/post/Dgz1-EOlAPi))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Children are playing a ball game on an outdoor court with poles, under a bright sun near the horizon. The setting includes grass, playground equipment, and distant buildings. Photograph read: The sun is high and directly behind the main subject, casting long shadows and creating silhouettes. The foreground and midground are in shadow, with the sun’s glare visible as a bright disc. The court markings are visible but appear faded or worn. Background elements are softly lit and slightly out of focus. Photo type: Outdoor sports scene
 - **rajeshwar8380**:  ([link](https://www.threads.com/@rajeshwar8380/post/DgzrW4dCPWC))
   - Photo: Description: A white bird, likely an egret, is in flight over shallow, murky water with scattered rocks. The bird’s wings are spread, and its shadow is cast on the water surface. Photograph read: The image has a flat, diffuse lighting quality with muted tones. The water surface shows gentle ripples and reflections, while the rocks are partially submerged. The bird is reasonably in focus, but the overall image lacks sharpness and contrast. Photo type: Natural
 - **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/DgzoK4IGD0O))
