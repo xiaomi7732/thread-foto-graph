@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (111)
+## Needs Reply (113)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **prettyglen**:  ([link](https://www.threads.com/@prettyglen/post/DgyeO_9kvxg))
+  - Photo: (photo pending description - will be described on a future run)
 - **iainriggs**:  ([link](https://www.threads.com/@iainriggs/post/DgyY8rwEr2-))
   - Photo: Description: Two light-colored bowls sit on a dark surface, with a brightly lit orange wall behind them and a dark-framed object partially visible in the upper left corner. Photograph read: The image features strong contrast between a large orange-lit area and surrounding dark zones. The bowls are softly illuminated from the side, casting subtle shadows. The composition is dominated by geometric planes and color blocks, with the orange glow creating a distinct visual separation from the darker foreground and background. Photo type: Abstract
 - **galriez2084**:  ([link](https://www.threads.com/@galriez2084/post/DgyWtI7j3-k))
@@ -165,6 +167,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That fountain earned every frame. Thanks for telling us how…_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
+- **hanssensally**:  ([link](https://www.threads.com/@hanssensally/post/DgyelW7mKow))
+  - Photo: (photo pending description - will be described on a future run)
 - **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
   - _Replying to: (photo reply, no text)_
 - **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
