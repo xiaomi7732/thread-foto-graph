@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (96)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **y_marjorie**:  ([link](https://www.threads.com/@y_marjorie/post/DgyuXF0HLbm))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
   - Photo: Description: A man in a suit and a young girl in a floral dress stand on a concrete path, facing each other, with tall ornamental grasses and a red building in the background. Photograph read: The image is taken from a high angle, with natural daylight casting shadows. The subjects are in focus, but the image has a slight softness. A metal drainage grate runs along the foreground. Photo type: Documentary
 - **desbphotos**:  ([link](https://www.threads.com/@desbphotos/post/DgylEdSla68))
@@ -34,12 +38,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The window light drew its own frame around her. Was that sh…_
 - **joetom333**: Under a overpass ([link](https://www.threads.com/@joetom333/post/Dgyqa9HERkO))
   - _Replying to: Concrete, one diagonal shadow, and a patch of cloud for com…_
+- **monaw17**: A hall in Nymphenburg Palace, Germany ([link](https://www.threads.com/@monaw17/post/DgyvLfhmFVa))
+  - _Replying to: Window shadows striping the columns while the chandelier wa…_
 - **loramere**: No, was there for a wedding. 😊 ([link](https://www.threads.com/@loramere/post/DgymTbljSgo))
   - _Replying to: Sun rays, leaning palms, and the umbrellas already off duty…_
 - **wakefieldalice**: It is at Quarai, one of three sites of Salinas Pueblo Mission ruins near Mountainair, New Mexico. ([link](https://www.threads.com/@wakefieldalice/post/DgylFu_lPOE))
   - _Replying to: That shadow slicing across the adobe tower is doing all the…_
 - **bedford__lisa**: Saw it, and decided I wanted to capture it. 😊 ([link](https://www.threads.com/@bedford__lisa/post/DgysP0uGod3))
   - _Replying to: Sun flaring through the windows of a house in the trees. Wa…_
+- **julie.cameranz**: No not often. They're in a city I no longer live in. We visit sometimes. ([link](https://www.threads.com/@julie.cameranz/post/DgyvF_GGxOf))
+  - _Replying to: Railing shadows slicing the steps into stripes. I think the…_
 - **jeaniebarnett**: Home sweet home ([link](https://www.threads.com/@jeaniebarnett/post/DgySxdjkiyd))
   - _Replying to: (photo reply, no text)_
 - **brodpetearrow**: Garden solar lights stick ([link](https://www.threads.com/@brodpetearrow/post/DgymPElG2FN))
