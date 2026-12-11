@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (94)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -43,6 +43,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A flooded woodland area with tree trunks partially submerged in murky water, surrounded by trees with sparse, yellowing leaves under a clear blue sky. Photograph read: The image shows a natural scene with visible reflections on the water surface. Lighting is bright and even, suggesting daylight. Rendering is clear enough to discern tree trunks, water ripples, and foliage, though some areas are slightly hazy or out of focus. Photo type: Natural landscape
   - Photo: Description: An abandoned, rusted fire hydrant stands in a wooded area, surrounded by trees, undergrowth, and fallen logs. The scene is set in a natural, overgrown environment with diffuse daylight. Photograph read: The image is taken at eye level with even, diffused lighting, likely from an overcast sky. The composition centers the hydrant, with surrounding foliage framing it. Rendering is clear enough to discern rust, texture, and some detail on the hydrant and nearby branches. Photo type: Documentary
   - _Replying to: Yes, it’s a less well known area of Tom Sawyer State Park i…_
+- **southernartgirl**: Thanks! I’d actually zoomed in on him from a distance. ☺️ ([link](https://www.threads.com/@southernartgirl/post/DgzqURKDr7I))
+  - _Replying to: That little shorebird strutting through the light strip is …_
 - **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
   - Photo: Description: A two-story white house with dark trim and two chimneys stands in a field of tall grass, silhouetted against a sunset sky with orange and pale blue gradients. Photograph read: The house is centered in the frame, with the horizon line low. Warm ambient light from the sunset illuminates the sky and casts a golden hue on the foreground grass. Windows on the house are lit from within, creating visible glows. The house and surrounding vegetation are in silhouette against the bright sky. Photo type: Landscape
   - _Replying to: (photo reply, no text)_
