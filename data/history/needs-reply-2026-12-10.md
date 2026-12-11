@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (90)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **desbphotos**:  ([link](https://www.threads.com/@desbphotos/post/DgylEdSla68))
@@ -15,6 +15,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The image shows a city skyline at dusk, with silhouetted buildings and a water tower against a sky streaked with orange, pink, and purple hues. Photograph read: The sky dominates the frame with layered, horizontal cloud bands illuminated by the setting sun. The cityscape is rendered as dark silhouettes, with minimal visible detail on buildings. A watermark is superimposed across the center. Photo type: Urban landscape
   - Photo: Description: A park pathway with a green bench and stone railing runs alongside a paved road, bordered by bare trees and grassy areas, with city buildings visible in the background. Photograph read: The image is taken in bright daylight, with strong shadows cast by trees and the bench. The composition leads the eye down the path, with the bench and railing forming a strong diagonal line. The rendering is clear, with visible texture in the grass, bark, and pavement. Photo type: Urban landscape
   - Photo: Description: The photograph shows the U.S. Capitol Building at sunset, silhouetted against a bright sun positioned behind it, with its reflection visible in a calm body of water in the foreground. Photograph read: The sun is centrally located behind the Capitol, creating a starburst effect. The building and surrounding trees are dark silhouettes. The water surface reflects the sun and the building’s silhouette. A watermark is superimposed across the water. Photo type: Silhouette
+- **jaycarden**: That soft light was there and was the very catalyst for this hastily taken photo. We were just leaving our rustic hotel room in The Catskills when I realized I forgot my toothbrush. On retrieval, I noticed the bathroom lit up like a Vermeer. I asked my wife to remove her shoes, socks and pants and get in the tub, to add some whimsy to the scene. (She’s wearing a puffy coat in the tub) The sunlight shifted, and the room went flat a minute after this. Right time right place. ([link](https://www.threads.com/@jaycarden/post/DgyqwaAmqUi))
+  - _Replying to: Just feet over the rim and the whole room goes quiet. Was t…_
 - **galriez2084**: This is evening by the way, the sunligt come in to my bed every evening. ([link](https://www.threads.com/@galriez2084/post/DgyoU51SUMU))
   - _Replying to: Striped light across a striped bed, teal walls holding it a…_
 - **abrams_ibnu**: From Surabaya to Jakarta 🇮🇩 ([link](https://www.threads.com/@abrams_ibnu/post/Dgyn854n2eq))
@@ -26,6 +28,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **cbcreativedigital**: Actually I grabbed one of those photography flashlights from smallrig! They are a great way to get creative! ([link](https://www.threads.com/@cbcreativedigital/post/Dgylho8ET8E))
   - Photo: Description: The image displays a SmallRig portable spotlight with a cylindrical body and a large circular lens, mounted on a stand. The product is shown against a plain white background with abstract colored arcs behind it. Photograph read: The spotlight is centrally framed with even, bright illumination on its front surface. The product’s branding and control dial are visible. The background features stylized orange and blue arcs, suggesting color options. The image is a product shot with clear focus on the subject. Photo type: Product
   - _Replying to: The window light drew its own frame around her. Was that sh…_
+- **joetom333**: Under a overpass ([link](https://www.threads.com/@joetom333/post/Dgyqa9HERkO))
+  - _Replying to: Concrete, one diagonal shadow, and a patch of cloud for com…_
 - **loramere**: No, was there for a wedding. 😊 ([link](https://www.threads.com/@loramere/post/DgymTbljSgo))
   - _Replying to: Sun rays, leaning palms, and the umbrellas already off duty…_
 - **wakefieldalice**: It is at Quarai, one of three sites of Salinas Pueblo Mission ruins near Mountainair, New Mexico. ([link](https://www.threads.com/@wakefieldalice/post/DgylFu_lPOE))
