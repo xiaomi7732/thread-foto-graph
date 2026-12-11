@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (97)
+## Needs Reply (98)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **philiptuminelli**:  ([link](https://www.threads.com/@philiptuminelli/post/DgywRAUEeOC))
@@ -54,6 +54,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **brodpetearrow**: Garden solar lights stick ([link](https://www.threads.com/@brodpetearrow/post/DgymPElG2FN))
   - _Replying to: Droplets on that panel catching light like studs. What is t…_
+- **garnome**: They were just passing through, this was the only shot I got with them ([link](https://www.threads.com/@garnome/post/DgyyLhMFNWG))
+  - _Replying to: That roof peak against a boiling sky feels wonderfully omin…_
 - **broup11**: Yes, it’s a less well known area of Tom Sawyer State Park in Louisville KY. There’s a pond that floods with heavy rain, but can totally dry up in the summer. I like to go there after a big rain. ([link](https://www.threads.com/@broup11/post/DgyM23rmcrZ))
   - _Replying to: Trees and their reflections, and the water quietly doubles …_
 - **broup11**: Spring ([link](https://www.threads.com/@broup11/post/DgyOt5WGUIF))
