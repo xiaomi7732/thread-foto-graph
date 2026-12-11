@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (92)
+## Needs Reply (93)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -18,6 +18,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **luvsravens59**:  ([link](https://www.threads.com/@luvsravens59/post/Dg0AF4UJaLQ))
   - Photo: Description: The image shows a narrow, deep canyon with steep, textured rock walls. A small human figure is visible near the center, walking along a path toward a bright opening at the top. Photograph read: The composition is vertical, with the canyon walls framing the center. Light enters from the top, creating a strong contrast between the brightly lit upper area and the dark lower portions. The rendering shows natural rock textures and shadows, with no visible digital artifacts or distortion. Photo type: Natural
+- **mr.lubes**: My job allows me to drive anywhere on the airport. I don’t have to wait! ([link](https://www.threads.com/@mr.lubes/post/Dg0F8F6gC5d))
+  - _Replying to: That tower shadow running straight at us does half the work…_
 - **kristinlraught**: She's feeling better, yes. Thank you! ([link](https://www.threads.com/@kristinlraught/post/DgzGBfNGIeI))
   - _Replying to: Hope your mom is doing better. That sounds like a night wor…_
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
