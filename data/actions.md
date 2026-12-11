@@ -14,7 +14,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **picsall**:  ([link](https://www.threads.com/@picsall/post/DgzNO1gGmfF))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A highway with a guardrail runs along the foreground, leading toward a distant mountain range under a clear sky. A tall communication tower is visible atop one of the peaks. The terrain between the road and mountains is arid and sparsely vegetated. Photograph read: The image is taken during twilight, with a smooth gradient from pale blue to warm orange near the horizon. The mountains are silhouetted with soft, diffused lighting. The foreground road and guardrail are in relatively sharp focus, while the midground vegetation and distant mountains are slightly softer, indicating atmospheric haze or mild depth of field. Photo type: Landscape
 - **kristinlraught**: She's feeling better, yes. Thank you! ([link](https://www.threads.com/@kristinlraught/post/DgzGBfNGIeI))
   - _Replying to: Hope your mom is doing better. That sounds like a night wor…_
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
