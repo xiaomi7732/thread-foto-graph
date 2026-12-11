@@ -6,11 +6,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (85)
+## Needs Reply (84)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
-- **parkera16**: I know you are looking for some nice photography but I thought this picture of Batman would brighten your day 🥰 ([link](https://www.threads.com/@parkera16/post/DgzJR7HgDFO))
-  - Photo: Description: A dark-furred dog with a patterned collar lies on a light-toned wooden floor, viewed from above. A distinct shadow of the dog’s head and ears is cast on the floor by sunlight entering from the side. Photograph read: The image is taken from a high angle, with strong directional sunlight creating a sharp, well-defined shadow. The dog is mostly in shadow, with only parts of its back and head illuminated. The floor has visible wood grain and seams. The composition is dominated by the contrast between light and shadow. Photo type: Still life
 - **kristinlraught**: She's feeling better, yes. Thank you! ([link](https://www.threads.com/@kristinlraught/post/DgzGBfNGIeI))
   - _Replying to: Hope your mom is doing better. That sounds like a night wor…_
 - **4eveeersummmer64**:  ([link](https://www.threads.com/@4eveeersummmer64/post/DgytCPAmtsv))
