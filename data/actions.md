@@ -6,13 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (94)
+## Needs Reply (95)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
   - _Replying to: @kristinlraught Your blood moon is slide two of the Light a…_
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **rajeshwar8380**:  ([link](https://www.threads.com/@rajeshwar8380/post/DgzrW4dCPWC))
+  - Photo: (photo pending description - will be described on a future run)
 - **lmk3.mama**:  ([link](https://www.threads.com/@lmk3.mama/post/DgzoK4IGD0O))
   - Photo: Description: A large, cylindrical building with a highly reflective glass facade dominates the scene, surrounded by greenery and urban structures under a partly cloudy sky. Photograph read: The image is taken from an elevated perspective, capturing the building’s curved surface which mirrors the surrounding cityscape and sky. Lighting is bright and even, suggesting midday conditions. Reflections are clear and detailed, though the building’s own surface shows some visible seams and paneling. Photo type: Architectural
 - **satoyama.house**:  ([link](https://www.threads.com/@satoyama.house/post/DgzVtyuoM-e))
