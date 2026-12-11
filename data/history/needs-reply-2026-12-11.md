@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (98)
+## Needs Reply (99)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -14,6 +14,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @mcintosh8187 Your sunset silhouettes are slide four of the…_
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
+- **mindybphotos**:  ([link](https://www.threads.com/@mindybphotos/post/Dg0fxchGEPA))
+  - Photo: (photo pending description - will be described on a future run)
 - **luvsravens59**:  ([link](https://www.threads.com/@luvsravens59/post/Dg0AF4UJaLQ))
   - Photo: Description: The image shows a narrow, deep canyon with steep, textured rock walls. A small human figure is visible near the center, walking along a path toward a bright opening at the top. Photograph read: The composition is vertical, with the canyon walls framing the center. Light enters from the top, creating a strong contrast between the brightly lit upper area and the dark lower portions. The rendering shows natural rock textures and shadows, with no visible digital artifacts or distortion. Photo type: Natural
 - **gillyspangler6762**: About 8 AM, in California on the central coast M. I work at a school and I was headed to the bus to get my students off ([link](https://www.threads.com/@gillyspangler6762/post/Dg0HP0BFPLV))
