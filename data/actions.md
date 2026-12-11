@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (82)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - **desbphotos**:  ([link](https://www.threads.com/@desbphotos/post/DgylEdSla68))
@@ -17,39 +17,15 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The image shows a city skyline at dusk, with silhouetted buildings and a water tower against a sky streaked with orange, pink, and purple hues. Photograph read: The sky dominates the frame with layered, horizontal cloud bands illuminated by the setting sun. The cityscape is rendered as dark silhouettes, with minimal visible detail on buildings. A watermark is superimposed across the center. Photo type: Urban landscape
   - Photo: Description: A park pathway with a green bench and stone railing runs alongside a paved road, bordered by bare trees and grassy areas, with city buildings visible in the background. Photograph read: The image is taken in bright daylight, with strong shadows cast by trees and the bench. The composition leads the eye down the path, with the bench and railing forming a strong diagonal line. The rendering is clear, with visible texture in the grass, bark, and pavement. Photo type: Urban landscape
   - Photo: Description: The photograph shows the U.S. Capitol Building at sunset, silhouetted against a bright sun positioned behind it, with its reflection visible in a calm body of water in the foreground. Photograph read: The sun is centrally located behind the Capitol, creating a starburst effect. The building and surrounding trees are dark silhouettes. The water surface reflects the sun and the building’s silhouette. A watermark is superimposed across the water. Photo type: Silhouette
-- **jaycarden**:  ([link](https://www.threads.com/@jaycarden/post/DgyjLzMmho_))
-  - Photo: Description: A person’s legs are visible above the rim of a freestanding bathtub, with the tub resting on four claw feet. The setting includes a dark wall, a tiled floor, and a wooden stool beside the tub. Photograph read: The image is evenly lit with soft shadows, showing a shallow depth of field. The bathtub and legs are in focus, while the background wall and floor are slightly less sharp. The composition is centered, with the tub occupying the lower half of the frame. Photo type: Still life
 - **chandlerwarren**:  ([link](https://www.threads.com/@chandlerwarren/post/DgyRfRiGKSQ))
   - Photo: Description: The photograph shows the ornate Gothic facade of a large cathedral, featuring intricate stone carvings, pointed arches, and a massive central doorway. A few pedestrians are visible at the base, providing scale. Photograph read: The image is taken from a low angle, emphasizing the verticality of the facade. Lighting is even and diffused, likely overcast, with no harsh shadows. The stone surfaces show natural color variation and texture, and the carvings are visible but not sharply defined. The composition is symmetrical around the central portal. Photo type: Architectural
-- **wakefieldalice**: It is one of three sites of Salinas Pueblo Mission ruins near Mountainair, New Mexico. ([link](https://www.threads.com/@wakefieldalice/post/DgylFu_lPOE))
+- **cbcreativedigital**: Actually I grabbed one of those photography flashlights from smallrig! They are a great way to get creative! ([link](https://www.threads.com/@cbcreativedigital/post/Dgylho8ET8E))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: The window light drew its own frame around her. Was that sh…_
+- **wakefieldalice**: It is at Quarai, one of three sites of Salinas Pueblo Mission ruins near Mountainair, New Mexico. ([link](https://www.threads.com/@wakefieldalice/post/DgylFu_lPOE))
   - _Replying to: That shadow slicing across the adobe tower is doing all the…_
-- **aimeeday5883**: No, just a beautiful tree I saw on a walk in a local park. ([link](https://www.threads.com/@aimeeday5883/post/DgyKrFIkoYz))
-  - _Replying to: Branch shadows fanning across the grass like a second tree.…_
-- **shiawasemainichi5**: Thank you. I took this photo in the morning light. Japanese people don't like having their faces in photos, so I tried to take it from as far away as possible. ([link](https://www.threads.com/@shiawasemainichi5/post/DgyL4JQk5In))
-  - _Replying to: Cyclist heading for the bright end of the tunnel. Did you t…_
-- **thedaveatkins**: It's a morning shot, and the angles change as the season progress. The light snuck through that day. ([link](https://www.threads.com/@thedaveatkins/post/DgyLrSBmDMB))
-  - _Replying to: Window light painting soft shapes over the armchair. Is tha…_
-- **r0ssabraham**: It is one of the cell blocks at Eastern State Penitentiary in Philadelphia. Opened in 1829 and closed in 1971. Years later it was turned into a museum. A must stop if you’re ever passing through Philly. It’s a photographers paradise! ([link](https://www.threads.com/@r0ssabraham/post/DgyNYOxkQ_r))
-  - _Replying to: One shaft of light in that peeling room, and everything els…_
-- **mtqiwoman**: Sort of a brave walk, i was wearing ice cleats and poles. This trail gets pretty icy ([link](https://www.threads.com/@mtqiwoman/post/DgyKca5sor8))
-  - _Replying to: Your shadow leading the way down the snow path. Skiing, sno…_
 - **jeaniebarnett**: Home sweet home ([link](https://www.threads.com/@jeaniebarnett/post/DgySxdjkiyd))
   - _Replying to: (photo reply, no text)_
-- **cynthia_radcliff**: There is a no parking sign on the fence which is bent with age. I thought the shadow looked vaguely Batman ish ([link](https://www.threads.com/@cynthia_radcliff/post/DgyOkdeGCNA))
-  - _Replying to: Fence shadows plus one small mystery shadow on the pavement…_
-- **glendagh25**: Spring is best - cherry tree with a weeping cherry in front ([link](https://www.threads.com/@glendagh25/post/DgyM2sajwCS))
-  - Photo: Description: A large tree in full bloom with pink blossoms dominates the frame against a clear blue sky, with the upper portion of a brick building visible on the right. Photograph read: The image is taken from a low angle, with bright, direct sunlight illuminating the blossoms and casting shadows on the building. The tree’s branches and flowers are in focus, with no visible motion blur or distortion. The sky is uniform and clear, and the building’s window and brickwork are sharp and legible. Photo type: Landscape
-  - _Replying to: Bare branches drawing all over the sky. Do you prefer them …_
-- **jenwgrieve**: Honestly, I'm rarely up that early, so I have no idea. I just happened to catch this and loved the light. ([link](https://www.threads.com/@jenwgrieve/post/DgyJoCBpXZA))
-  - _Replying to: Blind stripes on red blankets - the sun redecorated for you…_
-- **marinacasalribeiro**: It was during a Harley Davidson motorcycle meet one weekend in Cascais, Portugal. ([link](https://www.threads.com/@marinacasalribeiro/post/DgyKjPGCNGQ))
-  - _Replying to: A castle wall as a billboard, with a guitarist shadow for s…_
-- **broup11**: Some winter shots from the same place ([link](https://www.threads.com/@broup11/post/DgyNGhvmZPD))
-  - Photo: Description: A snow-covered path winds through a forest of bare trees, with shadows cast across the ground by the branches. A chain-link fence is visible along the left side of the path. Photograph read: The image is in black and white, with high contrast between the bright snow and dark tree silhouettes. Light filters through the branches, creating elongated shadows. The path recedes into the distance, framed by the trees. The image appears sharp, with clear delineation of branches and snow texture. Photo type: Black and white landscape
-  - Photo: Description: A winter scene features bare trees standing in snow-covered ground beside a partially frozen body of water, with sunlight casting shadows across the ice and snow. Photograph read: The image is taken in bright daylight with clear visibility. Trees in the foreground are sharply defined, and the ice surface reflects the sky. Shadows are distinct, and the snow texture is visible. The background trees are less detailed but still discernible. Photo type: Natural landscape
-  - Photo: Description: A frozen river or lake with snow-covered ground and bare trees in the foreground. Ice sheets are partially broken and resting against tree trunks, with shadows cast across the snow. Photograph read: The image is taken in bright daylight with strong directional shadows. The foreground shows textured snow and ice, while the midground features a partially frozen surface. Tree trunks are prominent, with ice clinging to their bases. The background is a mix of ice and snow-covered banks with sparse vegetation. Photo type: Natural landscape
-  - Photo: Description: A winter scene shows snow-covered ground and a partially frozen river, framed by bare trees against a clear blue sky. The foreground features tree trunks and snow piles, with ice fragments visible near the water’s edge. Photograph read: The image has strong contrast between bright snow and dark tree trunks. Shadows cast by trees are sharp and elongated, indicating direct sunlight. The rendering is clear, with visible textures in snow and bark, and the water surface shows ripples and ice patterns. Photo type: Natural landscape
-  - _Replying to: Trees and their reflections, and the water quietly doubles …_
 - **broup11**: Yes, it’s a less well known area of Tom Sawyer State Park in Louisville KY. There’s a pond that floods with heavy rain, but can totally dry up in the summer. I like to go there after a big rain. ([link](https://www.threads.com/@broup11/post/DgyM23rmcrZ))
   - _Replying to: Trees and their reflections, and the water quietly doubles …_
 - **broup11**: Spring ([link](https://www.threads.com/@broup11/post/DgyOt5WGUIF))
@@ -63,20 +39,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **southernartgirl**: Oof, I forgot one of my favorite ones! ([link](https://www.threads.com/@southernartgirl/post/Dgxx3GOjI0u))
   - Photo: Description: A two-story white house with dark trim and two chimneys stands in a field of tall grass, silhouetted against a sunset sky with orange and pale blue gradients. Photograph read: The house is centered in the frame, with the horizon line low. Warm ambient light from the sunset illuminates the sky and casts a golden hue on the foreground grass. Windows on the house are lit from within, creating visible glows. The house and surrounding vegetation are in silhouette against the bright sky. Photo type: Landscape
   - _Replying to: (photo reply, no text)_
-- **wj.fox**: No it isn’t me and my wife were just exploring and looking for interesting things to shoot. We walked about four miles that day searching. ([link](https://www.threads.com/@wj.fox/post/DgyLrKYHMCr))
-  - _Replying to: Railing shadows marching up those steps in step. Is that a …_
-- **syldelteglia**: I caught a glimpse of it, but no pics. I knew it would be that way but I wanted to remember this day. ([link](https://www.threads.com/@syldelteglia/post/DgyUjrjgEYK))
-  - _Replying to: The tiny green reflection is a lovely consolation prize. Di…_
-- **valerie.gill.7777**: I think it was right after a couple if days. But thats why we were there. Christmas ([link](https://www.threads.com/@valerie.gill.7777/post/DgyVL7XgV1l))
-  - _Replying to: The wreaths and those long rows make for a quiet, powerful …_
-- **tiv34**: Yes but they don’t always realise the sun has moved. ([link](https://www.threads.com/@tiv34/post/DgyJPmtii_j))
-  - _Replying to: Two cats, two sun patches, zero negotiation needed. Do they…_
-- **bojonvelvet2.0**: I took the photo, so I guess that would be me. This was at the end of a pier in Durban watching a surfing competition. ([link](https://www.threads.com/@bojonvelvet2.0/post/DgyKyw3GHVe))
-  - _Replying to: A whole group portrait, and nobody had to smile for it. Who…_
-- **storycatcher52**: It was a total accident. I was walking down a gravel road in Northern Ontario on a really sunny day, and I was loving all the trees, and I stopped to look at this particular area and saw my shadow on the trunk of that tree. Had to take a picture! Thank goodness that I go on long walks with my iPhone😊 ([link](https://www.threads.com/@storycatcher52/post/DgyYkrjFGCu))
-  - _Replying to: Best self portrait - just your shadow joining the trees. Wa…_
-- **jeffkurvink**: It’s a tourist item from New Orleans on our microwave. The sun, though the window, hit it just right creating a cool shadow. I shot it on my phone and edited it to b&w. ([link](https://www.threads.com/@jeffkurvink/post/DgyTMD6iRbX))
-  - _Replying to: That hat shadow steals the scene from the lamp. Did you spo…_
 - **pamelahudson1012**: Lucky catch. Only happens with the winter ☀️ ([link](https://www.threads.com/@pamelahudson1012/post/DgxyCWrhBVW))
   - _Replying to: (photo reply, no text)_
 - **lluvia3487**: Nature was kind to me that day. 😊 ([link](https://www.threads.com/@lluvia3487/post/DgyK3RcGA0s))
@@ -128,8 +90,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That backlight turns the hanging leaves into a little lante…_
 - **craigkeepingbusy**: In a word….. Magical . ([link](https://www.threads.com/@craigkeepingbusy/post/Dgx6ZXim-dd))
   - _Replying to: Twenty minutes of that, and she walked away on her own term…_
-- **amygfoodie**: Also, I’m a food photographer who is obsessed with produce. The light is from a window, my favorite light source. ([link](https://www.threads.com/@amygfoodie/post/DgyLFrfGJ0E))
-  - _Replying to: Grandmother's pan, gallery lighting. Did you set the pears …_
 - **amygfoodie**: They looked at me from the grocery shelf and said “photograph us like one of your French pears.” How could I resist? ([link](https://www.threads.com/@amygfoodie/post/DgyK_M0GPEA))
   - _Replying to: Grandmother's pan, gallery lighting. Did you set the pears …_
 - **medium.gords7**: It was a rare moment I was up in time for sunrise. 😂😂 ([link](https://www.threads.com/@medium.gords7/post/Dgxj4jRmxqK))
@@ -251,12 +211,13 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (44)
+## Needs Like (45)
 
 ### Light and Shadow Thursday 🌓 Today's prompt is light and sha… ([thread](https://www.threads.com/@saars.foto/post/Dgxa2twoGkf))
 - loramere: Oahu, Hawaii ([link](https://www.threads.com/@loramere/post/DgyJVI_Exrt))
 - onehat62: Very definitely ([link](https://www.threads.com/@onehat62/post/DgyN5N6iHUJ))
 - bumpy120: Salerno Italy. ([link](https://www.threads.com/@bumpy120/post/DgyL9WPFSzK))
+- wj.fox: 👍 ([link](https://www.threads.com/@wj.fox/post/Dgylj-mnPs7))
 - coccosphotos: Before ([link](https://www.threads.com/@coccosphotos/post/DgyJcS8E6ty))
 - george.s.photo: Thank you very much 🙏 ([link](https://www.threads.com/@george.s.photo/post/DgyLAf2GLlf))
 - hannele.heikkinen: 😀 ([link](https://www.threads.com/@hannele.heikkinen/post/Dgx0nG9gATH))
