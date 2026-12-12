@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (103)
+## Needs Reply (104)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -56,6 +56,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **jm_dm513**: 是的，那天的陽光特別美，讓我補捉到了 ([link](https://www.threads.com/@jm_dm513/post/DgzHPaOmCtQ))
   - _Replying to: Side light on that rose makes the petals look carved. Is it…_
+- **needlemade_designs**: Good question! I’ll have to check on another day. ([link](https://www.threads.com/@needlemade_designs/post/Dg1Z8RkhAOg))
+  - _Replying to: Ha, the cholla rabbit is impossible to unsee now. Did the e…_
 - **broup11**: Yes, it’s a less well known area of Tom Sawyer State Park in Louisville KY. There’s a pond that floods with heavy rain, but can totally dry up in the summer. I like to go there after a big rain. ([link](https://www.threads.com/@broup11/post/DgyM23rmcrZ))
   - _Replying to: Trees and their reflections, and the water quietly doubles …_
 - **broup11**: Spring ([link](https://www.threads.com/@broup11/post/DgyOt5WGUIF))
