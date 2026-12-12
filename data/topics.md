@@ -305,6 +305,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
           - **[NEEDS LIKE]** Reply by bugs_eye_view_of_you: You're welcome 😊 🙏 ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DgxevjEkX2O))
   - Reply by amygfoodie: Red pears on my grandmother’s old tin pan. ([link](https://www.threads.com/@amygfoodie/post/DgxcY5PpSd2))
     - Photo: Description: Two red pears rest on a dark, textured surface against a solid black background. One pear stands upright, the other lies on its side, both displaying natural skin texture and stem details. Photograph read: The image features strong directional lighting from the left, creating bright highlights and deep shadows. The pears are in sharp focus, with the surface showing subtle reflections. The background is uniformly black, isolating the subjects. Photo type: Still life
+    - **[NEEDS REPLY]** Reply by leebud1943: Wow!!! That’s beautiful. ([link](https://www.threads.com/@leebud1943/post/Dg22AEekSkg))
     - Reply by saars.foto: Grandmother's pan, gallery lighting. Did you set the pears up for the photo, or were they already sitting there looking moody? ([link](https://www.threads.com/@saars.foto/post/DgxdHuUmwf6))
       _(+2 more replies already answered under this, see archive)_
       - **[NEEDS REPLY]** Reply by amygfoodie: They looked at me from the grocery shelf and said “photograph us like one of your French pears.” How could I resist? ([link](https://www.threads.com/@amygfoodie/post/DgyK_M0GPEA))

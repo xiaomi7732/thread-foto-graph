@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (78)
+## Needs Reply (79)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -126,6 +126,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That backlight turns the hanging leaves into a little lante…_
 - **craigkeepingbusy**: In a word….. Magical . ([link](https://www.threads.com/@craigkeepingbusy/post/Dgx6ZXim-dd))
   - _Replying to: Twenty minutes of that, and she walked away on her own term…_
+- **leebud1943**: Wow!!! That’s beautiful. ([link](https://www.threads.com/@leebud1943/post/Dg22AEekSkg))
+  - _Replying to: Red pears on my grandmother’s old tin pan._
 - **amygfoodie**: They looked at me from the grocery shelf and said “photograph us like one of your French pears.” How could I resist? ([link](https://www.threads.com/@amygfoodie/post/DgyK_M0GPEA))
   - _Replying to: Grandmother's pan, gallery lighting. Did you set the pears …_
 - **medium.gords7**: It was a rare moment I was up in time for sunrise. 😂😂 ([link](https://www.threads.com/@medium.gords7/post/Dgxj4jRmxqK))
