@@ -4,7 +4,7 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (33)
+## Needs Like (22)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - george.s.photo: Thank you very much 🙏 ([link](https://www.threads.com/@george.s.photo/post/Dg0L5xbnbTd))
@@ -33,17 +33,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - steve.cozort: Thank you! ([link](https://www.threads.com/@steve.cozort/post/DgxoNSqHenO))
-
-### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
-- aperol1: Yes ([link](https://www.threads.com/@aperol1/post/DgxeqG3knxz))
-- light_bluelight_: Thank you! ([link](https://www.threads.com/@light_bluelight_/post/DgxX7C1CBK0))
-- debbiedunlap79: Thank you so much 🤗 ([link](https://www.threads.com/@debbiedunlap79/post/DgwBVM4lQEa))
-- atabor66: Thank you! 😊 ([link](https://www.threads.com/@atabor66/post/DgwLVlDkc8x))
-- mindybphotos: Clear :) ([link](https://www.threads.com/@mindybphotos/post/DgvJO6CmIra))
-- marcia.wills: Rain🙏 ([link](https://www.threads.com/@marcia.wills/post/Dgvpobyk24w))
-- manzoarnie: The leaf ([link](https://www.threads.com/@manzoarnie/post/DgvGo95kV52))
-- floresgeo_t: Exactly!!! 👍🏼 😊 ([link](https://www.threads.com/@floresgeo_t/post/DgvGt2qH85w))
-- creative_spark_by_victoria: Thank You! ([link](https://www.threads.com/@creative_spark_by_victoria/post/DgwYiUjGxzl))
-- ttonthehill: Beautiful ([link](https://www.threads.com/@ttonthehill/post/DgvMkx2lCAE))
-- 2killamockingbird: Thank you so much... ([link](https://www.threads.com/@2killamockingbird/post/DgvuB3pAHLM))
 

@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (80)
+## Needs Reply (58)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -147,60 +147,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **steve.cozort**: Thank you for appreciating my work and art! ([link](https://www.threads.com/@steve.cozort/post/DgyWJL3nWso))
   - _Replying to: That fountain earned every frame. Thanks for telling us how…_
 
-### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
-- **little_salty_canadian**:  ([link](https://www.threads.com/@little_salty_canadian/post/DgzFyhkkWYC))
-  - Photo: Description: The photograph shows two peony blooms, one fully open and another still closed, with water droplets on their petals. The background consists of blurred green foliage. Photograph read: The image is a close-up with shallow depth of field, focusing on the foreground bloom. Lighting appears natural and diffused, illuminating the petals evenly. The rendering preserves texture and color saturation without visible compression or noise. Photo type: Macro
-- **hanssensally**:  ([link](https://www.threads.com/@hanssensally/post/DgyelW7mKow))
-  - Photo: Description: Frozen branches with icicles hang in the foreground, set against a snowy forest background with bare trees. The scene is illuminated by bright, direct sunlight. Photograph read: The image is composed with a shallow depth of field, emphasizing the icy branches in the foreground. Lighting is bright and direct, creating specular highlights on the ice. Rendering shows clear textures of ice and snow, with some areas of the background softly blurred. Photo type: Natural
-- **tamara.p.smith**: A poppy pod meniscus, after the rain ([link](https://www.threads.com/@tamara.p.smith/post/DgwALOqiDX4))
-  - _Replying to: (photo reply, no text)_
-- **scorchthelost**: Heres the full image. I take at 200mp. And then crop to try and invoke the feeling I want. Idk if I'm any good. XD ([link](https://www.threads.com/@scorchthelost/post/Dgv47UTG-hv))
-  - Photo: Description: A small white flower with a yellow center is centered in the frame, surrounded by green grass blades and some dry stems. The background is softly blurred, indicating a shallow depth of field. Photograph read: The image has a shallow depth of field, with the flower in focus and the surrounding grass blurred. Lighting is even and diffused, without harsh shadows or highlights. The rendering is natural, with no visible digital artifacts or color distortion. Photo type: Nature macro
-  - _Replying to: Alright. Bet._
-- **sue_wigs**: All the way past me! ([link](https://www.threads.com/@sue_wigs/post/DgzwOvDiCph))
-  - _Replying to: Two swans and their doubles - the reflections are almost sh…_
-- **shiawasemainichi5**: Thank you. No matter what religion you practice or where you go in the world, I like to find a "peaceful form." I think that's really a matter of human emotion. ([link](https://www.threads.com/@shiawasemainichi5/post/DgwbP84IydJ))
-  - _Replying to: A shrine basin holding the flowers twice over - a lovely th…_
-- **dcallejon**: raindrops on my lens ([link](https://www.threads.com/@dcallejon/post/Dg0AJ58CVWf))
-  - _Replying to: The rain on the glass turns the whole hillside into a paint…_
-- **trotta.james**: Wonderful photo and City ([link](https://www.threads.com/@trotta.james/post/DgvZtP2ER7-))
-  - _Replying to: The grey building stones made even more so after a rain whi…_
-- **smilingjeannie**: Thank you! Can hardly wait to get back. Just finished reading John of John which takes place in the Outer Hebrides. ([link](https://www.threads.com/@smilingjeannie/post/Dgvcp2_kqBU))
-  - _Replying to: Wonderful photo and City_
-- **trotta.james**: Ooh, I need to read. Outlander fan here and 20% Scottish myself. Lowlander. I need to get out there……more on this subject later. ([link](https://www.threads.com/@trotta.james/post/Dgvk9yWEf3U))
-  - _Replying to: Thank you! Can hardly wait to get back. Just finished readi…_
-- **bonfires_and_birdsong**: Lorain, OH ([link](https://www.threads.com/@bonfires_and_birdsong/post/DgvMk-hIDxk))
-  - Photo: Description: A brick archway with “EAST BEACH” lettering and decorative elements frames a view of a body of water and a distant lighthouse. Bare trees and a paved walkway are visible in the foreground. Photograph read: The image is taken under bright, clear daylight with a blue sky. The archway is in focus, and the background elements are discernible, though slightly softened. The lighting is even, with no visible shadows or overexposed areas. Photo type: Documentary
-- **shirley.anthony.165**: It was worth the stop 😃 ([link](https://www.threads.com/@shirley.anthony.165/post/DgwCsjzEaic))
-  - _Replying to: Point, push, and the daisy did the rest - a lovely honest s…_
-- **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/DgvKxVenbOm))
-  - Photo: Description: A close-up shows a wine glass with red liquid, etched with “Olimpia,” beside a cluster of bright red flowers. The glass reflects a blurred urban scene with buildings and people. Photograph read: The foreground glass and flowers are in focus, while the background is softly blurred. Lighting appears warm and diffused, with reflections visible on the glass surface. The image has a shallow depth of field, emphasizing the glass and flowers. Photo type: Portrait
-  - _Replying to: I was there in the mid to late afternoon…walking around loo…_
-- **ulrike6417**: Ich bin von der Arbeit nachhause gefahren und musste kurz stehenbleiben. Also ein Foto vom Auto aus!🤭 ([link](https://www.threads.com/@ulrike6417/post/DgvKAZ2kQhQ))
-  - _Replying to: The drops on the glass are doing the framing here - and tha…_
-- **meservelee**: Moisture in the distance. ([link](https://www.threads.com/@meservelee/post/DgvCrf2mGOw))
-  - _Replying to: (photo reply, no text)_
-- **uncle_fuzzwold**: Lone trees do it for me ([link](https://www.threads.com/@uncle_fuzzwold/post/Dgu_GRnkchh))
-  - Photo: Description: A black-and-white photograph shows a large, gnarled tree with sprawling branches and leaves in the foreground, set against a grassy, slightly sloped background with dense undergrowth. Photograph read: The image is rendered in monochrome, with high contrast between dark tree trunks and bright, sunlit areas in the background. The tree’s structure dominates the frame, with branches extending diagonally and vertically. The foreground grass shows fine texture, while the background is softer and less defined. Photo type: Nature
-- **simona.koenig_09**: Love this one ✨🫶🤩 ([link](https://www.threads.com/@simona.koenig_09/post/Dgu9grCCF2j))
-  - _Replying to: (photo reply, no text)_
-- **charhedman**: Thank you, Simona! From the car 🚗 ([link](https://www.threads.com/@charhedman/post/Dgu-ROIGdm2))
-  - _Replying to: Love this one ✨🫶🤩_
-- **simona.koenig_09**: A quarter of my pictures are from the car…I totally understand this awesomeness 🤩▓ ([link](https://www.threads.com/@simona.koenig_09/post/Dgu_Bb9CLj0))
-  - _Replying to: Thank you, Simona! From the car 🚗_
-- **charhedman**: I know you do 🥰🥰 ([link](https://www.threads.com/@charhedman/post/Dgu_p3QGX9K))
-  - _Replying to: A quarter of my pictures are from the car…I totally underst…_
-- **charhedman**: Yes! Except yesterday it was a blue umbrella and it worked pretty good too 😉 ([link](https://www.threads.com/@charhedman/post/Dgu9C-bGTm9))
-  - _Replying to: Red umbrella is always perfect 😌😉_
-- **dianelynnturnbull**: P.S. I love your comments on the photos we post. ([link](https://www.threads.com/@dianelynnturnbull/post/DgvEvw0EaZi))
-  - _Replying to: Oregon rain or Oregon dew drops. Choose one! Or both! Prett…_
-
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (33)
+## Needs Like (22)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - george.s.photo: Thank you very much 🙏 ([link](https://www.threads.com/@george.s.photo/post/Dg0L5xbnbTd))
@@ -229,17 +181,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dgws-OYnHpq))
 - steve.cozort: Thank you! ([link](https://www.threads.com/@steve.cozort/post/DgxoNSqHenO))
-
-### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/Dgu2L9UFI8k))
-- aperol1: Yes ([link](https://www.threads.com/@aperol1/post/DgxeqG3knxz))
-- light_bluelight_: Thank you! ([link](https://www.threads.com/@light_bluelight_/post/DgxX7C1CBK0))
-- debbiedunlap79: Thank you so much 🤗 ([link](https://www.threads.com/@debbiedunlap79/post/DgwBVM4lQEa))
-- atabor66: Thank you! 😊 ([link](https://www.threads.com/@atabor66/post/DgwLVlDkc8x))
-- mindybphotos: Clear :) ([link](https://www.threads.com/@mindybphotos/post/DgvJO6CmIra))
-- marcia.wills: Rain🙏 ([link](https://www.threads.com/@marcia.wills/post/Dgvpobyk24w))
-- manzoarnie: The leaf ([link](https://www.threads.com/@manzoarnie/post/DgvGo95kV52))
-- floresgeo_t: Exactly!!! 👍🏼 😊 ([link](https://www.threads.com/@floresgeo_t/post/DgvGt2qH85w))
-- creative_spark_by_victoria: Thank You! ([link](https://www.threads.com/@creative_spark_by_victoria/post/DgwYiUjGxzl))
-- ttonthehill: Beautiful ([link](https://www.threads.com/@ttonthehill/post/DgvMkx2lCAE))
-- 2killamockingbird: Thank you so much... ([link](https://www.threads.com/@2killamockingbird/post/DgvuB3pAHLM))
 
