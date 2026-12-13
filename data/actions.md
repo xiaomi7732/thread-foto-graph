@@ -200,7 +200,7 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (34)
+## Needs Like (33)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - george.s.photo: Thank you very much 🙏 ([link](https://www.threads.com/@george.s.photo/post/Dg0L5xbnbTd))
@@ -242,7 +242,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - creative_spark_by_victoria: Thank You! ([link](https://www.threads.com/@creative_spark_by_victoria/post/DgwYiUjGxzl))
 - ttonthehill: Beautiful ([link](https://www.threads.com/@ttonthehill/post/DgvMkx2lCAE))
 - 2killamockingbird: Thank you so much... ([link](https://www.threads.com/@2killamockingbird/post/DgvuB3pAHLM))
-
-### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DguEibclZT2))
-- janeannnorman: Thank you ([link](https://www.threads.com/@janeannnorman/post/DgvYdD7iO7T))
 
