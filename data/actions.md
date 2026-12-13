@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (79)
+## Needs Reply (80)
 
 ### Light and Shadow Thursday favorites 🏆 6 scenes where light … ([thread](https://www.threads.com/@saars.foto/post/DgzLEDkleuv))
 - **kristinlraught**: Yes, it was the most recent and I shot it on my Sony A7R V with a Sigma 60-600mm. ([link](https://www.threads.com/@kristinlraught/post/DgzLsp5GPzo))
@@ -31,6 +31,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **satoyama.house**:  ([link](https://www.threads.com/@satoyama.house/post/Dg0zn8wE-1b))
   - Photo: Description: The image shows a modern interior with a wicker lounge chair in the foreground, a potted plant, and a wooden bench near tall windows. The walls are concrete, and red decorative paper hangs on one wall. Photograph read: The composition is diagonally framed, with strong backlighting from the windows creating bright highlights and deep shadows. The chair and plant are in focus, but the background is slightly underexposed. The rendering is clean, with no visible digital artifacts or motion blur. Photo type: Minimalist interior
   - _Replying to: I think the bright patch on the floor is doing the decorati…_
+- **picsall**: I pulled over for the light because it would change quickly. ([link](https://www.threads.com/@picsall/post/Dg4A24dpUgE))
+  - _Replying to: That guardrail carries you straight to the pink band over t…_
 - **mr.lubes**: My job allows me to drive anywhere on the airport. I don’t have to wait! ([link](https://www.threads.com/@mr.lubes/post/Dg0F8F6gC5d))
   - _Replying to: That tower shadow running straight at us does half the work…_
 - **mr.lubes**: I love sunrise ([link](https://www.threads.com/@mr.lubes/post/Dg0eDrTJYW3))
