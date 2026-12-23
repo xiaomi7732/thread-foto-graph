@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **mopixcle**:  ([link](https://www.threads.com/@mopixcle/post/DhTbVhUkjGk))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up of a purple morning glory flower with water droplets on its petals, set against a blurred background of greenery and a stone surface. Photograph read: The flower is in sharp focus, with visible water droplets and petal texture. Background elements are softly blurred. Lighting is diffused, likely from an overcast sky, casting even illumination without harsh shadows. Photo type: Macro
 - **mark_peel14**:  ([link](https://www.threads.com/@mark_peel14/post/DhTZ2Bxjb59))
   - Photo: Description: A wet, square metal grate with a grid of square openings is set into a paved surface, with water and foam pooling around it. Some openings reflect colorful, iridescent surfaces, while others are dark. Photograph read: The image is a close-up, top-down view with even, diffused lighting. The grate’s grid pattern is clearly visible, and the water’s surface shows reflections and bubbles. The reflections in the openings are varied and colorful, but not uniform. No motion blur or lens distortion is visible. Photo type: Documentary
 - **debra.travels**:  ([link](https://www.threads.com/@debra.travels/post/DhTYxxtJR8Q))
