@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **mark_peel14**:  ([link](https://www.threads.com/@mark_peel14/post/DhTZ2Bxjb59))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A wet, square metal grate with a grid of square openings is set into a paved surface, with water and foam pooling around it. Some openings reflect colorful, iridescent surfaces, while others are dark. Photograph read: The image is a close-up, top-down view with even, diffused lighting. The grate’s grid pattern is clearly visible, and the water’s surface shows reflections and bubbles. The reflections in the openings are varied and colorful, but not uniform. No motion blur or lens distortion is visible. Photo type: Documentary
 - **debra.travels**:  ([link](https://www.threads.com/@debra.travels/post/DhTYxxtJR8Q))
   - Photo: Description: A rainy road with multiple vehicles navigating flooded sections, viewed from inside a car through a wet windshield. A white Honda CR-V and a silver SUV are prominent, splashing through water. Photograph read: The image is taken from a vehicle’s interior, with raindrops visible on the windshield. Lighting is diffuse and overcast, with no strong directional light. The scene is rendered with moderate clarity, though motion and water splash create motion blur and texture. Photo type: Documentary
 - **winestains.ca**:  ([link](https://www.threads.com/@winestains.ca/post/DhTYU4Olr2J))
