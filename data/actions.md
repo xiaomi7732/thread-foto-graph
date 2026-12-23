@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **falconmk88**:  ([link](https://www.threads.com/@falconmk88/post/DhTha_cGZ23))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A glass of beer with a frothy head sits beside its bottle on a wooden table, with a person in the background seated at the same table. Photograph read: The image is taken from a slightly low angle, with even indoor lighting. The beer glass and bottle are in focus, while the background is softly blurred. The table surface shows natural wood grain, and other table items like a water glass and plates are partially visible. Photo type: Candid
 - **mopixcle**:  ([link](https://www.threads.com/@mopixcle/post/DhTbVhUkjGk))
   - Photo: Description: A close-up of a purple morning glory flower with water droplets on its petals, set against a blurred background of greenery and a stone surface. Photograph read: The flower is in sharp focus, with visible water droplets and petal texture. Background elements are softly blurred. Lighting is diffused, likely from an overcast sky, casting even illumination without harsh shadows. Photo type: Macro
 - **mark_peel14**:  ([link](https://www.threads.com/@mark_peel14/post/DhTZ2Bxjb59))
