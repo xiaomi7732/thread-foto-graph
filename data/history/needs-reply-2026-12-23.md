@@ -4,19 +4,23 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (8)
+## Needs Reply (10)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **smilingjeannie**:  ([link](https://www.threads.com/@smilingjeannie/post/DhTnWUwkjBL))
   - Photo: Description: Two pink lotus flowers float on water, one in full bloom and one as a bud, with large yellow-green lily pads surrounding them. Photograph read: The image displays a close-up of aquatic flora with saturated, stylized color rendering. Lighting appears bright and direct, casting strong highlights on petals and water surface. The rendering has a painterly, textured quality, with visible brushstroke-like artifacts across the entire image. Photo type: Stylized
+- **mark_peel14**: Pure chance taken in Whitby saw it took it ([link](https://www.threads.com/@mark_peel14/post/DhTnzk-Dd8Z))
+  - _Replying to: A drain grate wearing confetti colors in every square. How …_
+- **winestains.ca**: It had snowed and it was raining when I shot this from the front door of my house with my phone. ([link](https://www.threads.com/@winestains.ca/post/DhTnwyMFiSu))
+  - _Replying to: Snow on every branch and that streetlight doing its best mo…_
+- **tiv34**: It was pouring when I filmed. ([link](https://www.threads.com/@tiv34/post/DhTn3UwilAc))
+  - _Replying to: That patio is shining like it just got polished by the rain…_
 - **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
   - _Replying to: Obsessed is fair - those droplets are turning dead leaves i…_
 - **julie.cameranz**: I'm really glad they approached me, although I was going to approach the boys myself because I knew I had some great shots of them. ([link](https://www.threads.com/@julie.cameranz/post/DhTiD1eH4VL))
   - _Replying to: That is the best kind of ending for a photo like that. Glad…_
 - **ulrike6417**: Das ist eine Einfahrt! ([link](https://www.threads.com/@ulrike6417/post/DhTGRIfAP91))
   - _Replying to: Red berries in front, one pale puddle behind - the whole pa…_
-- **luvsravens59**: I was heading out. ([link](https://www.threads.com/@luvsravens59/post/DhThgjdpbII))
-  - _Replying to: (photo reply, no text)_
 - **eelizjjjm**: These leaves are congregating at the edge of Ogle Lake- Brown County State Park as we hiked around the perimeter. ([link](https://www.threads.com/@eelizjjjm/post/DhS950XIEka))
   - _Replying to: (photo reply, no text)_
 - **d1xshooter**: Right?!?! lol ([link](https://www.threads.com/@d1xshooter/post/DhTBJDQlvWl))

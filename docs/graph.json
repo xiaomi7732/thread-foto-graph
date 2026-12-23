@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 175,
+      "reply_count": 179,
       "replies": [
         {
           "username": "smilingjeannie",
@@ -115,7 +115,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "mark_peel14",
+                  "text": "Pure chance taken in Whitby saw it took it",
+                  "permalink": "https://www.threads.com/@mark_peel14/post/DhTnzk-Dd8Z",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -164,7 +175,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "winestains.ca",
+                  "text": "It had snowed and it was raining when I shot this from the front door of my house with my phone.",
+                  "permalink": "https://www.threads.com/@winestains.ca/post/DhTnwyMFiSu",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -254,7 +276,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "tiv34",
+                  "text": "It was pouring when I filmed.",
+                  "permalink": "https://www.threads.com/@tiv34/post/DhTn3UwilAc",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -1155,10 +1188,21 @@
               "text": "I was heading out.",
               "permalink": "https://www.threads.com/@luvsravens59/post/DhThgjdpbII",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "Heading out with rain on the glass - hope the trip treated you well. Thanks for joining in.",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DhTntZjmKnz",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "saars.foto",
