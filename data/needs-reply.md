@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (27)
+## Needs Reply (28)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **glendagh25**: The backyard pool at the Harriet Lane House with Christmas lights. ([link](https://www.threads.com/@glendagh25/post/DhTj-oYD3qi))
+  - Photo: (photo pending description - will be described on a future run)
 - **falconmk88**:  ([link](https://www.threads.com/@falconmk88/post/DhTha_cGZ23))
   - Photo: Description: A glass of beer with a frothy head sits beside its bottle on a wooden table, with a person in the background seated at the same table. Photograph read: The image is taken from a slightly low angle, with even indoor lighting. The beer glass and bottle are in focus, while the background is softly blurred. The table surface shows natural wood grain, and other table items like a water glass and plates are partially visible. Photo type: Candid
 - **mopixcle**:  ([link](https://www.threads.com/@mopixcle/post/DhTbVhUkjGk))

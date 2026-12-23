@@ -13,8 +13,20 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 150,
+      "reply_count": 151,
       "replies": [
+        {
+          "username": "glendagh25",
+          "text": "The backyard pool at the Harriet Lane House with Christmas lights.",
+          "permalink": "https://www.threads.com/@glendagh25/post/DhTj-oYD3qi",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "falconmk88",
           "text": "",
