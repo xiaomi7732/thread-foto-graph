@@ -1,0 +1,13 @@
+# Needs Like
+
+_Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
+
+_This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
+
+## Needs Like (3)
+
+### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- tiv34:  ([link](https://www.threads.com/@tiv34/post/DhTP_xVCnDt))
+- auerbach_photos: Thank you! ([link](https://www.threads.com/@auerbach_photos/post/DhTS10RFsoL))
+- qwerasd_0800: 😁😁😁 ([link](https://www.threads.com/@qwerasd_0800/post/DhS9NxZj7UR))
+
