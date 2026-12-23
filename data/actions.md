@@ -6,11 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (11)
+## Needs Reply (13)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhTo_Rsnwkt))
+  - Photo: (photo pending description - will be described on a future run)
 - **smilingjeannie**:  ([link](https://www.threads.com/@smilingjeannie/post/DhTnWUwkjBL))
   - Photo: Description: Two pink lotus flowers float on water, one in full bloom and one as a bud, with large yellow-green lily pads surrounding them. Photograph read: The image displays a close-up of aquatic flora with saturated, stylized color rendering. Lighting appears bright and direct, casting strong highlights on petals and water surface. The rendering has a painterly, textured quality, with visible brushstroke-like artifacts across the entire image. Photo type: Stylized
+- **falconmk88**: Yes it was! ([link](https://www.threads.com/@falconmk88/post/DhTpStomeVZ))
+  - _Replying to: A cold glass, a foamy head, and dinner waiting its turn. Wa…_
 - **mark_peel14**: Pure chance taken in Whitby saw it took it ([link](https://www.threads.com/@mark_peel14/post/DhTnzk-Dd8Z))
   - _Replying to: A drain grate wearing confetti colors in every square. How …_
 - **winestains.ca**: It had snowed and it was raining when I shot this from the front door of my house with my phone. ([link](https://www.threads.com/@winestains.ca/post/DhTnwyMFiSu))

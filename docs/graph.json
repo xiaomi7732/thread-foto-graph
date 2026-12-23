@@ -13,8 +13,20 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 181,
+      "reply_count": 183,
       "replies": [
+        {
+          "username": "kennenkaufmann",
+          "text": "",
+          "permalink": "https://www.threads.com/@kennenkaufmann/post/DhTo_Rsnwkt",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "smilingjeannie",
           "text": "",
@@ -69,7 +81,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "falconmk88",
+                  "text": "Yes it was!",
+                  "permalink": "https://www.threads.com/@falconmk88/post/DhTpStomeVZ",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
