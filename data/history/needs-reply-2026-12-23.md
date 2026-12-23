@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **alonemercury82**:  ([link](https://www.threads.com/@alonemercury82/post/DhTr7KiDVrs))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows slender, bare plant stems with dew droplets against a hazy, sunlit background. The background features a gradient sky with a bright sun on the right, and blurred terrain in the distance. Photograph read: The foreground stems are in focus, with visible droplets catching light. The background is softly blurred, with a warm color gradient from blue to yellow. The sun appears as a bright, overexposed disc on the right, with minimal visible detail. Photo type: Nature macro
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/DhTq1eFH05s))
   - Photo: Description: A close-up photograph shows multiple water droplets resting on a vibrant green leaf surface, with visible leaf veins and minor surface imperfections. Photograph read: The image is brightly lit with even illumination, capturing reflections within the droplets. The droplets are in focus, though the leaf surface shows slight softness. The composition is centered on the droplets, with no discernible camera movement or distortion. Photo type: Macro
 - **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhTo_Rsnwkt))
