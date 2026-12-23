@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (18)
+## Needs Reply (19)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DhTs7JBEoBI))
+  - Photo: (photo pending description - will be described on a future run)
 - **alonemercury82**:  ([link](https://www.threads.com/@alonemercury82/post/DhTr7KiDVrs))
   - Photo: Description: The photograph shows slender, bare plant stems with dew droplets against a hazy, sunlit background. The background features a gradient sky with a bright sun on the right, and blurred terrain in the distance. Photograph read: The foreground stems are in focus, with visible droplets catching light. The background is softly blurred, with a warm color gradient from blue to yellow. The sun appears as a bright, overexposed disc on the right, with minimal visible detail. Photo type: Nature macro
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/DhTq1eFH05s))
