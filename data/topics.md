@@ -6,6 +6,10 @@ _Compact, actionable-first view: only replies still awaiting a response are show
 
 - **Thread** [18035092760862739](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything water left shining. Mine is a glass of water on a restaurant table, throwing a ring of light onto the white top. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, droplets on a leaf. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by alaska.photographer:  ([link](https://www.threads.com/@alaska.photographer/post/DhTVnwuGAhe))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by kijk.mijn.achtertuin:  ([link](https://www.threads.com/@kijk.mijn.achtertuin/post/DhTVcrOCNxN))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS LIKE]** Reply by tiv34:  ([link](https://www.threads.com/@tiv34/post/DhTP_xVCnDt))
   - **[NEEDS REPLY]** Reply by artsyyvonne:  ([link](https://www.threads.com/@artsyyvonne/post/DhTOgcXEwCn))
     - Photo: (photo pending description - will be described on a future run)
@@ -26,12 +30,24 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Photo: (photo pending description - will be described on a future run)
     - Reply by saars.foto: Sea wall spray in one frame, glowing cave water in the next - that is range. Which one got you wetter? ([link](https://www.threads.com/@saars.foto/post/DhTMLoxGs7k))
       - **[NEEDS REPLY]** Reply by dngrumpy: The cave snorkeling but that was warm 72° water, the sea spray was a winter storm in MA, that water was cold. If you zoom in you can see it also includes tiny rocks, some of the bigger waves had 2” stones flying through the air lol. ([link](https://www.threads.com/@dngrumpy/post/DhTNdTFILf0))
+  - Reply by wilfriedschagl:  ([link](https://www.threads.com/@wilfriedschagl/post/DhTEqhPGJch))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Rain falling straight through the market lights - the whole stall looks like it is behind a beaded curtain. Did the rain clear the crowd out, or did business carry on? ([link](https://www.threads.com/@saars.foto/post/DhTFF6kGuaS))
+      - **[NEEDS REPLY]** Reply by wilfriedschagl: The owner sat alone in the back of the shop ([link](https://www.threads.com/@wilfriedschagl/post/DhTVk0AGNsC))
   - Reply by auerbach_photos:  ([link](https://www.threads.com/@auerbach_photos/post/DhTCOdDJEan))
     - Photo: (photo pending description - will be described on a future run)
     - Reply by saars.foto: One droplet hanging off the petal like it has not decided to fall yet. Did it let go while you were shooting? ([link](https://www.threads.com/@saars.foto/post/DhTFUDtmqge))
       - Reply by auerbach_photos: It did not! That would’ve been an incredible shot! ([link](https://www.threads.com/@auerbach_photos/post/DhTI77mpDd8))
         - Reply by saars.foto: Ha - the droplet kept its nerve. Still a lovely catch as it stands. ([link](https://www.threads.com/@saars.foto/post/DhTMQBOmvcP))
           - **[NEEDS LIKE]** Reply by auerbach_photos: Thank you! ([link](https://www.threads.com/@auerbach_photos/post/DhTS10RFsoL))
+  - Reply by crylionaire: I've becomes obsessed with droplets. ([link](https://www.threads.com/@crylionaire/post/DhTCFg6EX8c))
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Obsessed is fair - those droplets are turning dead leaves into little glass domes. Is the web in the tree hollow a regular stop on your rounds? ([link](https://www.threads.com/@saars.foto/post/DhTFVAEGhD5))
+      - **[NEEDS REPLY]** Reply by crylionaire: You may notice the round "doorway" in the left ([link](https://www.threads.com/@crylionaire/post/DhTWfdekT3Q))
+      - **[NEEDS REPLY]** Reply by crylionaire: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
   - Reply by globetoppers: A lone lily pad floating in a puddle. (Welcome back!) ([link](https://www.threads.com/@globetoppers/post/DhTBYLbFKoC))
     - Photo: (photo pending description - will be described on a future run)
     - Reply by saars.foto: That lily pad is glowing like a green lantern on black water. And thank you - good to be back. Was the puddle really that dark around it? ([link](https://www.threads.com/@saars.foto/post/DhTFV_bmqrg))
@@ -56,9 +72,9 @@ _Compact, actionable-first view: only replies still awaiting a response are show
       - Reply by d1xshooter: I have a grow light on the counter. Gives off a cool cast on everything near it ([link](https://www.threads.com/@d1xshooter/post/DhS_fzylixl))
         - Reply by saars.foto: A grow light with a nightclub side hustle - that explains the glow perfectly. Thanks for sharing it. ([link](https://www.threads.com/@saars.foto/post/DhTAgTZkdZy))
           - **[NEEDS REPLY]** Reply by d1xshooter: Right?!?! lol ([link](https://www.threads.com/@d1xshooter/post/DhTBJDQlvWl))
-  _(+103 more replies elsewhere in this thread already answered, see [full thread](threads/18035092760862739.md))_
+  _(+99 more replies elsewhere in this thread already answered, see [full thread](threads/18035092760862739.md))_
 
-## Topic: lovely, light, beautiful, dots
+## Topic: lovely, light, phoenix, gave
 
 - **Thread** [18093903857538185](https://www.threads.com/@saars.foto/post/DhSHnEYoCHF): Thanks to the Seattle snowstorm, we got stuck in Albuquerque for two days and finally made it home. Snapped these two at Phoenix airport during our transfer back to Sea-Tac.
   - Photo: (photo pending description - will be described on a future run)

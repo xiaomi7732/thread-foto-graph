@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (13)
+## Needs Reply (18)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **alaska.photographer**:  ([link](https://www.threads.com/@alaska.photographer/post/DhTVnwuGAhe))
+  - Photo: (photo pending description - will be described on a future run)
+- **kijk.mijn.achtertuin**:  ([link](https://www.threads.com/@kijk.mijn.achtertuin/post/DhTVcrOCNxN))
+  - Photo: (photo pending description - will be described on a future run)
 - **artsyyvonne**:  ([link](https://www.threads.com/@artsyyvonne/post/DhTOgcXEwCn))
   - Photo: (photo pending description - will be described on a future run)
 - **estella.haines**:  ([link](https://www.threads.com/@estella.haines/post/DhTNGannbU0))
@@ -23,6 +27,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: (photo pending description - will be described on a future run)
 - **dngrumpy**: The cave snorkeling but that was warm 72° water, the sea spray was a winter storm in MA, that water was cold. If you zoom in you can see it also includes tiny rocks, some of the bigger waves had 2” stones flying through the air lol. ([link](https://www.threads.com/@dngrumpy/post/DhTNdTFILf0))
   - _Replying to: Sea wall spray in one frame, glowing cave water in the next…_
+- **wilfriedschagl**: The owner sat alone in the back of the shop ([link](https://www.threads.com/@wilfriedschagl/post/DhTVk0AGNsC))
+  - _Replying to: Rain falling straight through the market lights - the whole…_
+- **crylionaire**: You may notice the round "doorway" in the left ([link](https://www.threads.com/@crylionaire/post/DhTWfdekT3Q))
+  - _Replying to: Obsessed is fair - those droplets are turning dead leaves i…_
+- **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
+  - _Replying to: Obsessed is fair - those droplets are turning dead leaves i…_
 - **globetoppers**: Yes! ([link](https://www.threads.com/@globetoppers/post/DhTNjwrlNq9))
   - Photo: (photo pending description - will be described on a future run)
   - Photo: (photo pending description - will be described on a future run)
