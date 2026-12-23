@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/DhTq1eFH05s))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up photograph shows multiple water droplets resting on a vibrant green leaf surface, with visible leaf veins and minor surface imperfections. Photograph read: The image is brightly lit with even illumination, capturing reflections within the droplets. The droplets are in focus, though the leaf surface shows slight softness. The composition is centered on the droplets, with no discernible camera movement or distortion. Photo type: Macro
 - **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhTo_Rsnwkt))
   - Photo: Description: A tall glass of yellow beverage with a frothy top and a golden straw sits on a dark surface, with a beach and ocean in the background under a cloudy sky. Photograph read: The foreground subject is in focus, with even lighting. The background is softly blurred, indicating a shallow depth of field. The sky and sea show natural cloud cover and wave motion, with no visible signs of overexposure, underexposure, or motion blur. Photo type: Portrait/Still Life
 - **smilingjeannie**:  ([link](https://www.threads.com/@smilingjeannie/post/DhTnWUwkjBL))
