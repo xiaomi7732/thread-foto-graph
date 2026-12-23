@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **glendagh25**: The backyard pool at the Harriet Lane House with Christmas lights. ([link](https://www.threads.com/@glendagh25/post/DhTj-oYD3qi))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A nighttime outdoor scene featuring a rectangular pool bordered by blue lights, with string lights overhead and along a two-story building’s porch. A brick wall and trees flank the pool, and a few people are visible near the far end. Photograph read: The image is taken at night with artificial lighting; the pool’s edge and surrounding decorations are brightly lit, while the background and foreground are darker. Reflections of lights are visible on the water’s surface. The composition is centered on the pool, with the building’s porch and trees framing the scene. The image appears to be a single exposure without visible motion blur or focus issues. Photo type: Night photography
 - **falconmk88**:  ([link](https://www.threads.com/@falconmk88/post/DhTha_cGZ23))
   - Photo: Description: A glass of beer with a frothy head sits beside its bottle on a wooden table, with a person in the background seated at the same table. Photograph read: The image is taken from a slightly low angle, with even indoor lighting. The beer glass and bottle are in focus, while the background is softly blurred. The table surface shows natural wood grain, and other table items like a water glass and plates are partially visible. Photo type: Candid
 - **mopixcle**:  ([link](https://www.threads.com/@mopixcle/post/DhTbVhUkjGk))
