@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (18)
+## Needs Reply (21)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **debra.travels**:  ([link](https://www.threads.com/@debra.travels/post/DhTYxxtJR8Q))
+  - Photo: (photo pending description - will be described on a future run)
+- **winestains.ca**:  ([link](https://www.threads.com/@winestains.ca/post/DhTYU4Olr2J))
+  - Photo: (photo pending description - will be described on a future run)
+- **dasimscas**: The water drops look like diamonds. ([link](https://www.threads.com/@dasimscas/post/DhTXsbpkSQ4))
+  - Photo: (photo pending description - will be described on a future run)
 - **alaska.photographer**:  ([link](https://www.threads.com/@alaska.photographer/post/DhTVnwuGAhe))
   - Photo: Description: The image shows numerous water droplets on a transparent surface, with a blurred background that transitions from light gray at the top to dark green at the bottom. Photograph read: The droplets are in sharp focus and reflect light, creating bright highlights. The background exhibits a smooth gradient, with no discernible foreground or background objects. Lighting appears diffuse and even, with no harsh shadows or specular highlights on the droplets. Photo type: Abstract
 - **kijk.mijn.achtertuin**:  ([link](https://www.threads.com/@kijk.mijn.achtertuin/post/DhTVcrOCNxN))
