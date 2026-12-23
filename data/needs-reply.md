@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (16)
+## Needs Reply (18)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **alonemercury82**:  ([link](https://www.threads.com/@alonemercury82/post/DhTr7KiDVrs))
+  - Photo: (photo pending description - will be described on a future run)
 - **posts.by.norman**:  ([link](https://www.threads.com/@posts.by.norman/post/DhTq1eFH05s))
   - Photo: Description: A close-up photograph shows multiple water droplets resting on a vibrant green leaf surface, with visible leaf veins and minor surface imperfections. Photograph read: The image is brightly lit with even illumination, capturing reflections within the droplets. The droplets are in focus, though the leaf surface shows slight softness. The composition is centered on the droplets, with no discernible camera movement or distortion. Photo type: Macro
 - **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhTo_Rsnwkt))
@@ -25,6 +27,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Sunset colors trapped in every single drop. I think filling…_
 - **wakefieldalice**: It was calm. I have little patience to wait. ([link](https://www.threads.com/@wakefieldalice/post/DhTpyjBI5wX))
   - _Replying to: The trees are doing a second shift in that still water. Was…_
+- **dngrumpy**: lol Been there done that? ([link](https://www.threads.com/@dngrumpy/post/DhTr6PxJHsr))
+  - _Replying to: Flying stones and warm cave water in the same set - that is…_
 - **encinitasditka**: Au natural naturally ([link](https://www.threads.com/@encinitasditka/post/DhTokmQk9JU))
   - _Replying to: Red that deep barely needs the droplets, but they do make i…_
 - **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
