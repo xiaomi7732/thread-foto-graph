@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (22)
+## Needs Reply (23)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **mopixcle**:  ([link](https://www.threads.com/@mopixcle/post/DhTbVhUkjGk))
+  - Photo: (photo pending description - will be described on a future run)
 - **mark_peel14**:  ([link](https://www.threads.com/@mark_peel14/post/DhTZ2Bxjb59))
   - Photo: Description: A wet, square metal grate with a grid of square openings is set into a paved surface, with water and foam pooling around it. Some openings reflect colorful, iridescent surfaces, while others are dark. Photograph read: The image is a close-up, top-down view with even, diffused lighting. The grate’s grid pattern is clearly visible, and the water’s surface shows reflections and bubbles. The reflections in the openings are varied and colorful, but not uniform. No motion blur or lens distortion is visible. Photo type: Documentary
 - **debra.travels**:  ([link](https://www.threads.com/@debra.travels/post/DhTYxxtJR8Q))
