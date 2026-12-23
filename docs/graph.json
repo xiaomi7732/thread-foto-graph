@@ -13,8 +13,21 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 190,
+      "reply_count": 191,
       "replies": [
+        {
+          "username": "dngrumpy",
+          "text": "I\u2019ll give you two more, Milky Way over Moosehead Lake in Maine and Northern Lights over a small reservoir in MA",
+          "permalink": "https://www.threads.com/@dngrumpy/post/DhTu_wAJOZi",
+          "photos": [
+            "(photo pending description - will be described on a future run)",
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "ccaldwellrn",
           "text": "",

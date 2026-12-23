@@ -4,9 +4,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (19)
+## Needs Reply (20)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **dngrumpy**: I’ll give you two more, Milky Way over Moosehead Lake in Maine and Northern Lights over a small reservoir in MA ([link](https://www.threads.com/@dngrumpy/post/DhTu_wAJOZi))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/DhTs7JBEoBI))
   - Photo: Description: The image shows a close-up of water droplets on a reflective surface, with a white horizontal band at the bottom and a darker, textured background above. Photograph read: The composition is vertically divided, with a bright, slightly textured lower band and a darker, rippled upper area. Lighting is diffuse, with no strong directional highlights or shadows. Rendering is flat, with minimal contrast between the water droplets and the surface. Photo type: Abstract
 - **alonemercury82**:  ([link](https://www.threads.com/@alonemercury82/post/DhTr7KiDVrs))
