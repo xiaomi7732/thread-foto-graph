@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (13)
+## Needs Reply (14)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhTo_Rsnwkt))
@@ -21,6 +21,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Snow on every branch and that streetlight doing its best mo…_
 - **tiv34**: It was pouring when I filmed. ([link](https://www.threads.com/@tiv34/post/DhTn3UwilAc))
   - _Replying to: That patio is shining like it just got polished by the rain…_
+- **wakefieldalice**: It was calm. I have little patience to wait. ([link](https://www.threads.com/@wakefieldalice/post/DhTpyjBI5wX))
+  - _Replying to: The trees are doing a second shift in that still water. Was…_
 - **encinitasditka**: Au natural naturally ([link](https://www.threads.com/@encinitasditka/post/DhTokmQk9JU))
   - _Replying to: Red that deep barely needs the droplets, but they do make i…_
 - **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
