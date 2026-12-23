@@ -13,8 +13,20 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 184,
+      "reply_count": 186,
       "replies": [
+        {
+          "username": "posts.by.norman",
+          "text": "",
+          "permalink": "https://www.threads.com/@posts.by.norman/post/DhTq1eFH05s",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "kennenkaufmann",
           "text": "",
@@ -367,7 +379,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "estella.haines",
+                  "text": "Believe it or not it was raindrops on the sunroof of a Tesla about 10 years ago.",
+                  "permalink": "https://www.threads.com/@estella.haines/post/DhTqmCnkiri",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
