@@ -8,11 +8,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **debra.travels**:  ([link](https://www.threads.com/@debra.travels/post/DhTYxxtJR8Q))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A rainy road with multiple vehicles navigating flooded sections, viewed from inside a car through a wet windshield. A white Honda CR-V and a silver SUV are prominent, splashing through water. Photograph read: The image is taken from a vehicle’s interior, with raindrops visible on the windshield. Lighting is diffuse and overcast, with no strong directional light. The scene is rendered with moderate clarity, though motion and water splash create motion blur and texture. Photo type: Documentary
 - **winestains.ca**:  ([link](https://www.threads.com/@winestains.ca/post/DhTYU4Olr2J))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A tree with snow-covered branches is illuminated by a streetlight at night, with a wet road and patches of snow in the foreground. A building with lit windows is visible in the background, and a red object, possibly a vehicle, is partially obscured. Photograph read: The image is taken at night with a single bright light source creating specular highlights on snow. The tree’s branches are silhouetted against the light, with some motion blur or soft focus. The foreground road and snow show reflections from the light. Background elements are dim and indistinct. Photo type: Night landscape
+    - Watch-outs: - Foreground snow and road show motion blur or soft focus, reducing texture detail. - Background building and red object are indistinct due to low contrast and lack of sharp focus.
 - **dasimscas**: The water drops look like diamonds. ([link](https://www.threads.com/@dasimscas/post/DhTXsbpkSQ4))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a close-up of green, palmate-leaved plants with fuzzy edges, some bearing small white droplets, set among dry grass and a few rocks. Photograph read: The composition is a vertical close-up with natural, even lighting. The rendering is clear enough to distinguish leaf structure and droplets, though some areas are slightly soft. Photo type: Natural
 - **alaska.photographer**:  ([link](https://www.threads.com/@alaska.photographer/post/DhTVnwuGAhe))
   - Photo: Description: The image shows numerous water droplets on a transparent surface, with a blurred background that transitions from light gray at the top to dark green at the bottom. Photograph read: The droplets are in sharp focus and reflect light, creating bright highlights. The background exhibits a smooth gradient, with no discernible foreground or background objects. Lighting appears diffuse and even, with no harsh shadows or specular highlights on the droplets. Photo type: Abstract
 - **kijk.mijn.achtertuin**:  ([link](https://www.threads.com/@kijk.mijn.achtertuin/post/DhTVcrOCNxN))
