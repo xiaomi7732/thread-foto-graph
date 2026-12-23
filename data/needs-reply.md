@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhTo_Rsnwkt))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A tall glass of yellow beverage with a frothy top and a golden straw sits on a dark surface, with a beach and ocean in the background under a cloudy sky. Photograph read: The foreground subject is in focus, with even lighting. The background is softly blurred, indicating a shallow depth of field. The sky and sea show natural cloud cover and wave motion, with no visible signs of overexposure, underexposure, or motion blur. Photo type: Portrait/Still Life
 - **smilingjeannie**:  ([link](https://www.threads.com/@smilingjeannie/post/DhTnWUwkjBL))
   - Photo: Description: Two pink lotus flowers float on water, one in full bloom and one as a bud, with large yellow-green lily pads surrounding them. Photograph read: The image displays a close-up of aquatic flora with saturated, stylized color rendering. Lighting appears bright and direct, casting strong highlights on petals and water surface. The rendering has a painterly, textured quality, with visible brushstroke-like artifacts across the entire image. Photo type: Stylized
 - **falconmk88**: Yes it was! ([link](https://www.threads.com/@falconmk88/post/DhTpStomeVZ))
