@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **smilingjeannie**:  ([link](https://www.threads.com/@smilingjeannie/post/DhTnWUwkjBL))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Two pink lotus flowers float on water, one in full bloom and one as a bud, with large yellow-green lily pads surrounding them. Photograph read: The image displays a close-up of aquatic flora with saturated, stylized color rendering. Lighting appears bright and direct, casting strong highlights on petals and water surface. The rendering has a painterly, textured quality, with visible brushstroke-like artifacts across the entire image. Photo type: Stylized
 - **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
   - _Replying to: Obsessed is fair - those droplets are turning dead leaves i…_
 - **julie.cameranz**: I'm really glad they approached me, although I was going to approach the boys myself because I knew I had some great shots of them. ([link](https://www.threads.com/@julie.cameranz/post/DhTiD1eH4VL))
