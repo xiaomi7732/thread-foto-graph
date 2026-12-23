@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (27)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **falconmk88**:  ([link](https://www.threads.com/@falconmk88/post/DhTha_cGZ23))
+  - Photo: (photo pending description - will be described on a future run)
 - **mopixcle**:  ([link](https://www.threads.com/@mopixcle/post/DhTbVhUkjGk))
   - Photo: Description: A close-up of a purple morning glory flower with water droplets on its petals, set against a blurred background of greenery and a stone surface. Photograph read: The flower is in sharp focus, with visible water droplets and petal texture. Background elements are softly blurred. Lighting is diffused, likely from an overcast sky, casting even illumination without harsh shadows. Photo type: Macro
 - **mark_peel14**:  ([link](https://www.threads.com/@mark_peel14/post/DhTZ2Bxjb59))
@@ -41,6 +43,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Sea wall spray in one frame, glowing cave water in the next…_
 - **wilfriedschagl**: The owner sat alone in the back of the shop ([link](https://www.threads.com/@wilfriedschagl/post/DhTVk0AGNsC))
   - _Replying to: Rain falling straight through the market lights - the whole…_
+- **coxcarl1**: He works for candy😎 ([link](https://www.threads.com/@coxcarl1/post/DhTiW2ImGJZ))
+  - _Replying to: That umbrella is doing heroic work - all we get is boots an…_
 - **crylionaire**: You may notice the round "doorway" in the left ([link](https://www.threads.com/@crylionaire/post/DhTWfdekT3Q))
   - _Replying to: Obsessed is fair - those droplets are turning dead leaves i…_
 - **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
@@ -49,8 +53,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A close-up shows the edge of a large, textured green leaf floating on dark water, with small imperfections and droplets visible on the leaf surface. Photograph read: The image features a high-contrast boundary between the illuminated leaf and the dark water. Lighting highlights the leaf’s surface texture and edge, while the water reflects subtle shadows. Rendering is flat with no visible depth of field or motion blur. Photo type: Still Life
   - Photo: Description: The image shows lily pads floating on dark water, with a bright sun reflection visible in the center. A weathered wooden deck occupies the bottom edge of the frame. Photograph read: The composition is dominated by the lily pads and their reflection. Lighting is bright, with high contrast between the sun’s glare and the dark water. The rendering shows clear detail on the lily pads and their reflections, with no visible motion blur or chromatic aberration. Photo type: Natural
   - _Replying to: That lily pad is glowing like a green lantern on black wate…_
+- **julie.cameranz**: I'm really glad they approached me, although I was going to approach the boys myself because I knew I had some great shots of them. ([link](https://www.threads.com/@julie.cameranz/post/DhTiD1eH4VL))
+  - _Replying to: That is the best kind of ending for a photo like that. Glad…_
 - **ulrike6417**: Das ist eine Einfahrt! ([link](https://www.threads.com/@ulrike6417/post/DhTGRIfAP91))
   - _Replying to: Red berries in front, one pale puddle behind - the whole pa…_
+- **luvsravens59**: I was heading out. ([link](https://www.threads.com/@luvsravens59/post/DhThgjdpbII))
+  - _Replying to: (photo reply, no text)_
 - **eelizjjjm**: These leaves are congregating at the edge of Ogle Lake- Brown County State Park as we hiked around the perimeter. ([link](https://www.threads.com/@eelizjjjm/post/DhS950XIEka))
   - _Replying to: (photo reply, no text)_
 - **d1xshooter**: Right?!?! lol ([link](https://www.threads.com/@d1xshooter/post/DhTBJDQlvWl))

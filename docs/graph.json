@@ -13,8 +13,20 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 146,
+      "reply_count": 150,
       "replies": [
+        {
+          "username": "falconmk88",
+          "text": "",
+          "permalink": "https://www.threads.com/@falconmk88/post/DhTha_cGZ23",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "mopixcle",
           "text": "",
@@ -405,7 +417,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "coxcarl1",
+                  "text": "He works for candy\ud83d\ude0e",
+                  "permalink": "https://www.threads.com/@coxcarl1/post/DhTiW2ImGJZ",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -774,7 +797,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "julie.cameranz",
+                          "text": "I'm really glad they approached me, although I was going to approach the boys myself because I knew I had some great shots of them.",
+                          "permalink": "https://www.threads.com/@julie.cameranz/post/DhTiD1eH4VL",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -850,6 +884,16 @@
           "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "luvsravens59",
+              "text": "I was heading out.",
+              "permalink": "https://www.threads.com/@luvsravens59/post/DhThgjdpbII",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "saars.foto",
               "text": "Airport rain on the glass, plane blurred behind it - travel days in one frame. Were you coming home or heading out?",
