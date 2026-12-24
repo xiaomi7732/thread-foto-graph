@@ -15,7 +15,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **mamawokka**: Powerful water! ([link](https://www.threads.com/@mamawokka/post/DhVRQcIpYdF))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A woman in a black swimsuit stands in shallow ocean waves with arms outstretched, while another person is partially submerged, upside down, holding a gray inflatable tube amid breaking waves. Photograph read: The image is taken in bright daylight with a clear sky and visible ocean waves. The scene is captured with a standard perspective, showing the subjects in mid-action. The water appears moderately textured with whitecaps, and the horizon is distinct. Photo type: Casual beach snapshot
 - **gwilsing**:  ([link](https://www.threads.com/@gwilsing/post/DhVIg3UkSjP))
   - Photo: Description: A wet, modern bench with orange metal frames and dark wooden slats is positioned on a paved sidewalk, with a person’s lower body and shoes visible to the left. A dark fence runs along the right side of the bench. Photograph read: The image is taken from a low angle, looking down the length of the bench. Lighting appears diffused, likely from an overcast sky, with reflections visible on water droplets. The bench’s surface is saturated with water, and the orange frames are prominent against the darker wood and pavement. Photo type: Urban detail
 - **sunitha.madhavan.1**:  ([link](https://www.threads.com/@sunitha.madhavan.1/post/DhU-_3ZEl0z))
