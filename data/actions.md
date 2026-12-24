@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (19)
+## Needs Reply (21)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
+- **marcinewiese**: A peeping Tom ([link](https://www.threads.com/@marcinewiese/post/DhVfd0bGAZo))
+  - Photo: (photo pending description - will be described on a future run)
+- **jglass8**: Between the cactus 🐰 ([link](https://www.threads.com/@jglass8/post/DhVfbyjFE6s))
+  - Photo: (photo pending description - will be described on a future run)
 - **nilesite**: At Grey’s Papaya. ([link](https://www.threads.com/@nilesite/post/DhVetCRkQly))
   - Photo: Description: The photograph shows the interior of a food stand or diner, with a yellow counter, stainless steel drink dispensers, and a tiled wall covered in colorful, vintage-style signs advertising tropical drinks and hot dogs. A glass partition separates the viewer from the counter area. Photograph read: The image is taken from behind a glass barrier, with reflections of the street and buildings visible on the glass. Lighting is even and functional, likely from overhead fluorescent fixtures. The image is in focus, with clear visibility of text on signs and objects on the counter. No motion blur or chromatic aberration is evident. Photo type: Commercial interior
 
