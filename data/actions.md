@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **kes_ward**: Gloucester Cathedral. ([link](https://www.threads.com/@kes_ward/post/DhVkJnxEUo4))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph captures the interior of a Gothic cathedral, featuring a symmetrical composition with a large pipe organ centered under a vaulted ceiling. A reflective surface in the foreground mirrors the architecture, creating a symmetrical visual effect. Photograph read: The image is composed with strong vertical and horizontal symmetry, emphasizing the cathedral’s architectural grandeur. Lighting is even and diffused, illuminating the stone columns and wooden galleries. Rendering is sharp, with clear detail visible in the organ pipes, stained glass, and ornate railings. Photo type: Architectural
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **julie.cameranz**: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
