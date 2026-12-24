@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **redgnome2020**:  ([link](https://www.threads.com/@redgnome2020/post/DhUUt6MExTL))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A beach at twilight with a lit pier extending into calm water, featuring a “Port Hilton” sign. The sky is layered with dark and muted blue clouds, and distant boats are visible on the horizon. Photograph read: The image is taken at dusk, with artificial lighting illuminating the pier and its sign. The foreground beach is dark and textured, while the water reflects the pier’s lights. The sky shows a gradient from deep blue to faint pink near the horizon. The composition centers the pier as a leading line toward the water. Photo type: Night photography
 - **lidai9952**:  ([link](https://www.threads.com/@lidai9952/post/DhUTslfH4hm))
   - Photo: Description: A single dried leaf rests on a translucent, textured surface that appears to be ice or frozen water, with small bubbles and debris scattered around. Photograph read: The image is a close-up with diffuse, even lighting. The surface has a granular, crystalline texture, and the leaf is partially embedded in the ice, showing its veins and edges. The composition is centered on the leaf, with a thin, dark line running diagonally across the frame. Photo type: Macro
 - **rileycoop_t**:  ([link](https://www.threads.com/@rileycoop_t/post/DhUQHZGFed0))
