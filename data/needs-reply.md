@@ -4,19 +4,27 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (11)
+## Needs Reply (16)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **george.s.photo**: Wet Wednesday 💧 A puddle. 📸 ([link](https://www.threads.com/@george.s.photo/post/DhUJpbcpbyk))
+  - Photo: (photo pending description - will be described on a future run)
+- **___nila.savitri**: I captured this early yesterday morning when the ambient light was still very low and the background was naturally in deep shadow. Exposing directly for the highlights on the dew drops dropped the background into darkness, and I just deepened the blacks slightly in post to keep all the focus on those three pearls. ([link](https://www.threads.com/@___nila.savitri/post/DhUJbLkGst6))
+  - _Replying to: Three pearls is exactly right - they are lined up like they…_
 - **bobdee_photo**: Splash, Makoko, Lagos, Nigeria ([link](https://www.threads.com/@bobdee_photo/post/DhT1el1ln6L))
   - Photo: Description: A young child in a small wooden boat is splashing water, with droplets frozen mid-air, while smiling broadly. The background shows blurred water and indistinct structures, suggesting a river or canal setting. Photograph read: The image has a shallow depth of field, with the child and splashes in focus and the background blurred. Lighting is bright and even, likely natural daylight, with no visible shadows or overexposure. The water droplets are rendered with high clarity, indicating a fast shutter speed. Photo type: Action
 - **alonemercury82**: Just stopped off near a field getting off work from a night shift. Sunrise was just hitting right that day ([link](https://www.threads.com/@alonemercury82/post/DhUFHUwDdhi))
   - _Replying to: The sun is doing the rim-lighting for free on every stem. W…_
+- **posts.by.norman**: Epic fail. Couldn't time it right with my mobile phone. ([link](https://www.threads.com/@posts.by.norman/post/DhUJRMln8eY))
+  - _Replying to: Those edge drops are hanging on like clear beads on a neckl…_
 - **smilingjeannie**: A lucky find! ([link](https://www.threads.com/@smilingjeannie/post/DhUHIzynfdw))
   - _Replying to: One open, one still deciding - and that reflection doubles …_
 - **glendagh25**: The decorations in the house were much more impressive. They were modeled after how the Buchanan family would have decorated in the middle 1800s. ([link](https://www.threads.com/@glendagh25/post/DhUDVPCDz96))
   - _Replying to: That blue rim turns the whole pool into a ribbon of light. …_
 - **dngrumpy**: lol Been there done that? ([link](https://www.threads.com/@dngrumpy/post/DhTr6PxJHsr))
   - _Replying to: Flying stones and warm cave water in the same set - that is…_
+- **mommatex**: I will have to go after a rain to find out. ([link](https://www.threads.com/@mommatex/post/DhUJ33rkX2l))
+  - _Replying to: A thin waterfall, and then that still pool holding the whol…_
 - **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
   - _Replying to: Obsessed is fair - those droplets are turning dead leaves i…_
 - **julie.cameranz**: I'm really glad they approached me, although I was going to approach the boys myself because I knew I had some great shots of them. ([link](https://www.threads.com/@julie.cameranz/post/DhTiD1eH4VL))
@@ -27,6 +35,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **d1xshooter**: Right?!?! lol ([link](https://www.threads.com/@d1xshooter/post/DhTBJDQlvWl))
   - _Replying to: A grow light with a nightclub side hustle - that explains t…_
+- **george.s.photo**: Thanks for featuring my photo 🙋‍♂️🙏🙏 ([link](https://www.threads.com/@george.s.photo/post/DhUJig1pQra))
+  - _Replying to: Light and Shadow Thursday favorites are up - six frames, fe…_
 
 ### Thanks to the Seattle snowstorm, we got stuck in Albuquerqu… ([thread](https://www.threads.com/@saars.foto/post/DhSHnEYoCHF))
 - **infamous_harsh1t**: Lovely light. The black dots kind of gave the illusion of water falling on the plane😅 ([link](https://www.threads.com/@infamous_harsh1t/post/DhTGUjJFayV))

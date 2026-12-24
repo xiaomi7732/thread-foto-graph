@@ -13,8 +13,20 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 220,
+      "reply_count": 226,
       "replies": [
+        {
+          "username": "george.s.photo",
+          "text": "Wet Wednesday \ud83d\udca7 A puddle. \ud83d\udcf8",
+          "permalink": "https://www.threads.com/@george.s.photo/post/DhUJpbcpbyk",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "___nila.savitri",
           "text": "Where darkness lingers, morning leaves behind three tiny pearls of light.",
@@ -34,7 +46,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "___nila.savitri",
+                  "text": "I captured this early yesterday morning when the ambient light was still very low and the background was naturally in deep shadow. Exposing directly for the highlights on the dew drops dropped the background into darkness, and I just deepened the blacks slightly in post to keep all the focus on those three pearls.",
+                  "permalink": "https://www.threads.com/@___nila.savitri/post/DhUJbLkGst6",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -173,7 +196,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "posts.by.norman",
+                  "text": "Epic fail. Couldn't time it right with my mobile phone.",
+                  "permalink": "https://www.threads.com/@posts.by.norman/post/DhUJRMln8eY",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -497,6 +531,16 @@
           "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "alaska.photographer",
+              "text": "Home.",
+              "permalink": "https://www.threads.com/@alaska.photographer/post/DhUIoHUmO2n",
+              "photos": [],
+              "needs_response": true,
+              "action": "like",
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "saars.foto",
               "text": "Every drop is sliding a slightly different way, like they cannot agree on the route. Window at home, or out somewhere?",
@@ -950,7 +994,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "mommatex",
+                  "text": "I will have to go after a rain to find out.",
+                  "permalink": "https://www.threads.com/@mommatex/post/DhUJ33rkX2l",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -2538,7 +2593,18 @@
           "needs_response": false,
           "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "george.s.photo",
+              "text": "Thanks for featuring my photo \ud83d\ude4b\u200d\u2642\ufe0f\ud83d\ude4f\ud83d\ude4f",
+              "permalink": "https://www.threads.com/@george.s.photo/post/DhUJig1pQra",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
         }
       ]
     },
