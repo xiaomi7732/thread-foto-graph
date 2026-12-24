@@ -10,7 +10,7 @@
       "photos": [
         "Description: Three people, including a man, a woman, and a child, are walking along a path bordered by large rocks and dense green foliage, with a wooden shelter visible in the background. Photograph read: The composition is framed by tree branches and rocks in the foreground, leading the eye toward the subjects. Lighting is diffused, casting soft shadows and muted tones across the scene. The rendering is naturalistic with no visible signs of digital artifacts or overexposure. Photo type: Naturalistic"
       ],
-      "reply_count": 26,
+      "reply_count": 28,
       "replies": [
         {
           "username": "hannele.heikkinen",
@@ -19,10 +19,21 @@
           "photos": [
             "Description: A snow-covered forest at dawn or dusk, with the sun low on the horizon, viewed through the silhouettes of frosted tree branches. Photograph read: The sun is centrally positioned, glowing bright orange-yellow, framed by intricate, snow-laden branches. The foreground and midground are dominated by white, textured snow and frozen branches, with muted, cool-toned shadows. The sky transitions from warm near the sun to pale gray-blue at the edges. The image has a soft, hazy quality, with no visible sharp focus or motion blur. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "What time of day caught this light? The orange sun behind all that blue-white snow makes the branches look lit from inside.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhVwYJcGOA8",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "auerbach_photos",
@@ -49,10 +60,21 @@
                   "text": "Yes! The tide was out. This place is magical! It\u2019s on the Bay of Fundy in Canada and it has the world\u2019s highest recorded tide of over 47 feet in 6 hours. I took this standing on the ocean floor!",
                   "permalink": "https://www.threads.com/@auerbach_photos/post/DhVqZgAJAfj",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Burntcoat Head just went on my list. Thanks for bringing this one in.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhVwZSZmA1S",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
