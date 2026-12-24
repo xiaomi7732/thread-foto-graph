@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **joanmduffy**: Mother Nature ([link](https://www.threads.com/@joanmduffy/post/DhVhzaSluZb))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single autumn leaf, likely maple, hangs from a thin stem against a blurred background of green and soft bokeh circles. Photograph read: The leaf is in focus and centrally positioned, with a shallow depth of field rendering the background as out-of-focus circular highlights. Lighting appears diffuse, illuminating the leaf from the front, with no harsh shadows or overexposed areas. Photo type: Portrait
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **dianelynnturnbull**: Seafoam heart. I know it's Thursday, but I missed the Wednresday post and I have missed being a part of your photo challenges! Merry Christmas! ([link](https://www.threads.com/@dianelynnturnbull/post/DhVd58yETlc))
