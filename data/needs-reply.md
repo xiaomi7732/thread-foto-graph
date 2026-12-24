@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **lidai9952**:  ([link](https://www.threads.com/@lidai9952/post/DhUTslfH4hm))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single dried leaf rests on a translucent, textured surface that appears to be ice or frozen water, with small bubbles and debris scattered around. Photograph read: The image is a close-up with diffuse, even lighting. The surface has a granular, crystalline texture, and the leaf is partially embedded in the ice, showing its veins and edges. The composition is centered on the leaf, with a thin, dark line running diagonally across the frame. Photo type: Macro
 - **rileycoop_t**:  ([link](https://www.threads.com/@rileycoop_t/post/DhUQHZGFed0))
   - Photo: Description: A close-up shows a dry, brown leaf resting on dark, textured ground, covered with numerous water droplets that reflect light. The background is out of focus, suggesting shallow depth of field. Photograph read: The main subject is in focus, with visible leaf veins and droplet surfaces. Lighting highlights the droplets, creating bright specular reflections. The background is blurred, with no discernible features. The image has a shallow depth of field, with the leaf and droplets sharply rendered. Photo type: Macro
 - **steve.cozort**: Sunrise Jax Beach Florida ([link](https://www.threads.com/@steve.cozort/post/DhUPQWJnaTt))
