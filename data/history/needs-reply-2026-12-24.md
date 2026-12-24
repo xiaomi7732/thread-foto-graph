@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (26)
+## Needs Reply (27)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **shiawasemainichi5**: Thank you very much. I was already getting ready to go home at that time, so I was just idly gazing at the lotus field. As usual, I was taking pictures of other people, so the blur in this photo might have been purely by chance. ([link](https://www.threads.com/@shiawasemainichi5/post/DhWOzB6IxRv))
@@ -30,6 +30,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A clear glass containing water sits on a dark, reflective surface, with a second glass partially visible behind it. The background includes blurred wooden slats and a metallic object. Photograph read: The image is taken at a low angle, capturing reflections on the surface. Lighting is ambient and diffused, with a warm spot reflecting off the surface. The glass is in focus, but the background is out of focus. The surface shows specular highlights and minor imperfections. Photo type: Still life
 - **uglytothebone_uttb21**: Thanks for listening, I had never taken a serious picture in my life before & sent years ago on Instagram. I met a guy from Max photography in the Philippines. He used to live here in the US. I should have meant photograph and he says you don't know how rare that could be with a Kodak 110 camera & said my timing was impeccable. That's how I kind of got started ([link](https://www.threads.com/@uglytothebone_uttb21/post/DhVofislERr))
   - _Replying to: What a story! Thanks for sharing!_
+- **maryregan4402**: Travelling at a snail’s pace. Beauty is in all. ([link](https://www.threads.com/@maryregan4402/post/DhWV4PsH_V8))
+  - _Replying to: The raindrops turned the streetlights into a second set of …_
 - **arandale0202**:  ([link](https://www.threads.com/@arandale0202/post/DhUgFTsFEvZ))
   - Photo: Description: A rain-splattered car windshield shows a single autumn leaf resting on the glass, with blurred reflections of red vehicle lights and wet surroundings. Photograph read: The image is captured from inside a vehicle, with water droplets and streaks across the windshield. Reflections of red lights are visible through the wet surface. The leaf is in focus relative to the background, but the background is indistinct due to motion blur and wetness. Photo type: Abstract
   - _Replying to: Wet Wednesday 💧 A puddle. 📸_
