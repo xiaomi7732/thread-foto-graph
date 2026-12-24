@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **pattijphoto**: Screech Owl ([link](https://www.threads.com/@pattijphoto/post/DhV1ZteEc_k))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An owl with mottled gray and white plumage is nestled within a hollow of a large, textured tree trunk. The owl’s eyes are closed, and its body is partially obscured by the tree’s interior. Photograph read: The image is a close-up with shallow depth of field, focusing on the owl. Lighting is directional, illuminating the owl’s right side and the tree’s outer bark, while the interior of the hollow is in shadow. The owl’s feathers show fine texture, and the tree’s bark has visible grain and cracks. Photo type: Naturalistic
 - **smilingjeannie**: The Best Boy, Boomer Rescued 4.25.2015. - 2.21.2026 ([link](https://www.threads.com/@smilingjeannie/post/DhVz36UHXdx))
   - Photo: Description: A close-up portrait of a black and white dog, likely a Border Collie or similar breed, looking upward with expressive brown eyes. The background is out of focus, showing indistinct earthy and gray tones. Photograph read: The image is a shallow depth-of-field portrait with natural lighting. The dog’s face is in focus, but the background is blurred. The dog’s fur texture and eye reflections are visible, with no apparent lens distortion or color casts. Photo type: Portrait
 - **kennethstevenson9**: Grey day reflections. ([link](https://www.threads.com/@kennethstevenson9/post/DhVyAJLknMk))
