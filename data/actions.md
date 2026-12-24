@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (24)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
+- **pattijphoto**: Screech Owl ([link](https://www.threads.com/@pattijphoto/post/DhV1ZteEc_k))
+  - Photo: (photo pending description - will be described on a future run)
 - **smilingjeannie**: The Best Boy, Boomer Rescued 4.25.2015. - 2.21.2026 ([link](https://www.threads.com/@smilingjeannie/post/DhVz36UHXdx))
   - Photo: Description: A close-up portrait of a black and white dog, likely a Border Collie or similar breed, looking upward with expressive brown eyes. The background is out of focus, showing indistinct earthy and gray tones. Photograph read: The image is a shallow depth-of-field portrait with natural lighting. The dog’s face is in focus, but the background is blurred. The dog’s fur texture and eye reflections are visible, with no apparent lens distortion or color casts. Photo type: Portrait
 - **kennethstevenson9**: Grey day reflections. ([link](https://www.threads.com/@kennethstevenson9/post/DhVyAJLknMk))
