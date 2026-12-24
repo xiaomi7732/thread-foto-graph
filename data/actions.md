@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (22)
+## Needs Reply (23)
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **julie.cameranz**: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
@@ -14,6 +14,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @george.s.photo closes the Wet Wednesday favorites with tha…_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **mamawokka**: Powerful water! ([link](https://www.threads.com/@mamawokka/post/DhVRQcIpYdF))
+  - Photo: (photo pending description - will be described on a future run)
 - **gwilsing**:  ([link](https://www.threads.com/@gwilsing/post/DhVIg3UkSjP))
   - Photo: Description: A wet, modern bench with orange metal frames and dark wooden slats is positioned on a paved sidewalk, with a person’s lower body and shoes visible to the left. A dark fence runs along the right side of the bench. Photograph read: The image is taken from a low angle, looking down the length of the bench. Lighting appears diffused, likely from an overcast sky, with reflections visible on water droplets. The bench’s surface is saturated with water, and the orange frames are prominent against the darker wood and pavement. Photo type: Urban detail
 - **sunitha.madhavan.1**:  ([link](https://www.threads.com/@sunitha.madhavan.1/post/DhU-_3ZEl0z))
