@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (19)
+## Needs Reply (21)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
+- **auerbach_photos**: Burntcoat Head Park ([link](https://www.threads.com/@auerbach_photos/post/DhVmOK1JJ0p))
+  - Photo: (photo pending description - will be described on a future run)
+- **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DhVmEQ9JeY0))
+  - Photo: (photo pending description - will be described on a future run)
 - **d1xshooter**: 30 seconds, F8 ([link](https://www.threads.com/@d1xshooter/post/DhVlf0AkVr4))
   - _Replying to: The market sign stays sharp while the street turns to ribbo…_
 
