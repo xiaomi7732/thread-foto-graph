@@ -4,12 +4,13 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (10)
+## Needs Like (11)
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - bobdee_photo: Thank you ([link](https://www.threads.com/@bobdee_photo/post/DhU0NHCFiaf))
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- gwilsing: The latter. ([link](https://www.threads.com/@gwilsing/post/DhVb2S8EQ2M))
 - benk2_adieee: Matur nuwun😄 ([link](https://www.threads.com/@benk2_adieee/post/DhUQBzrn78W))
 - kennenkaufmann: Lemon. 🍋 ([link](https://www.threads.com/@kennenkaufmann/post/DhUQfm4H1sD))
 - debra.travels: Yes ([link](https://www.threads.com/@debra.travels/post/DhULAqaJMoy))

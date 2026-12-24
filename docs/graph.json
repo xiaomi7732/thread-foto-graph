@@ -119,7 +119,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 274,
+      "reply_count": 277,
       "replies": [
         {
           "username": "mamawokka",
@@ -163,7 +163,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "gwilsing",
+                  "text": "The latter.",
+                  "permalink": "https://www.threads.com/@gwilsing/post/DhVb2S8EQ2M",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -242,10 +253,21 @@
           "watch_outs": [
             "Raindrops on the lens obscure parts of the sky and upper vehicle surfaces, reducing clarity. The rock face is partially shadowed, limiting texture detail in darker areas."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The raindrops turned the streetlights into a second set of stars over that line of cars. Was traffic crawling along, or had everyone just paused for the weather?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhVbh3Cm022",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "anouc90",
@@ -1392,10 +1414,21 @@
                   "text": "I was safe and parked on my way to my Mum's.",
                   "permalink": "https://www.threads.com/@visage159/post/DhUyq-ziFFN",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Parked and safe is exactly what I wanted to hear. Hope the rest of the drive to your mum's stayed uneventful.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhVbirzGwU4",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
