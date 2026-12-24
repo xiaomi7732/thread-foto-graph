@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **maryregan4402**:  ([link](https://www.threads.com/@maryregan4402/post/DhUpG1boL2g))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black-and-white nighttime photograph shows a line of cars on a wet road, with a steep, illuminated rock face to the right and a traffic sign indicating a curve and speed limit. Raindrops are visible on the lens, creating bokeh effects. Photograph read: The image is in monochrome, with artificial lighting from street lamps casting highlights on the rock face and vehicle taillights. The composition is from a low angle, looking up the road. Raindrops on the lens cause circular bokeh artifacts across the upper portion of the frame. Photo type: Urban night photography
+    - Watch-outs: Raindrops on the lens obscure parts of the sky and upper vehicle surfaces, reducing clarity. The rock face is partially shadowed, limiting texture detail in darker areas.
 - **arandale0202**:  ([link](https://www.threads.com/@arandale0202/post/DhUgFTsFEvZ))
   - Photo: Description: A rain-splattered car windshield shows a single autumn leaf resting on the glass, with blurred reflections of red vehicle lights and wet surroundings. Photograph read: The image is captured from inside a vehicle, with water droplets and streaks across the windshield. Reflections of red lights are visible through the wet surface. The leaf is in focus relative to the background, but the background is indistinct due to motion blur and wetness. Photo type: Abstract
   - _Replying to: Wet Wednesday 💧 A puddle. 📸_
