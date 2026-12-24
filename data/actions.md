@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (28)
+## Needs Reply (29)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **shiawasemainichi5**: 「In The Flower Field」 ([link](https://www.threads.com/@shiawasemainichi5/post/DhWFdTmo1eM))
@@ -33,6 +33,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @george.s.photo closes the Wet Wednesday favorites with tha…_
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **detc.ig**:  ([link](https://www.threads.com/@detc.ig/post/DhWH-ozncpd))
+  - Photo: (photo pending description - will be described on a future run)
 - **sunitha.madhavan.1**:  ([link](https://www.threads.com/@sunitha.madhavan.1/post/DhU-_3ZEl0z))
   - Photo: Description: A clear glass containing water sits on a dark, reflective surface, with a second glass partially visible behind it. The background includes blurred wooden slats and a metallic object. Photograph read: The image is taken at a low angle, capturing reflections on the surface. Lighting is ambient and diffused, with a warm spot reflecting off the surface. The glass is in focus, but the background is out of focus. The surface shows specular highlights and minor imperfections. Photo type: Still life
 - **uglytothebone_uttb21**: Thanks for listening, I had never taken a serious picture in my life before & sent years ago on Instagram. I met a guy from Max photography in the Philippines. He used to live here in the US. I should have meant photograph and he says you don't know how rare that could be with a Kodak 110 camera & said my timing was impeccable. That's how I kind of got started ([link](https://www.threads.com/@uglytothebone_uttb21/post/DhVofislERr))
