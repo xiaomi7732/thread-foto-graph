@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 263,
+      "reply_count": 264,
       "replies": [
         {
           "username": "maryregan4402",
@@ -540,7 +540,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "posts.by.norman",
+                          "text": "Thanks for the appreciation!",
+                          "permalink": "https://www.threads.com/@posts.by.norman/post/DhUqAKGnzKX",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
