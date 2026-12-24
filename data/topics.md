@@ -2,7 +2,13 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: water, photo, droplets, photograph
+## Topic: year, featured, reel, frame
+
+- **Thread** [17874169608658751](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW): One Frame, One Year 📷 Before 2026 wraps up: the one photo from this year you keep coming back to. Mine is from Miner's Corner - the family crossing the path, framed by the trees. Show me ONE frame - no context needed, or give it a three-word title. Replying is consent: • Top 5 featured after Christmas, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
+  - Photo: (photo pending description - will be described on a future run)
+  - All 1 reply already answered. ✅ ([full thread](threads/17874169608658751.md))
+
+## Topic: water, droplets, photograph, light
 
 - **Thread** [17939350020146520](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk): Wet Wednesday favorites 🏆 5 wet scenes that stopped my scroll: @bobdee_photo - splash in the boat @julie.cameranz - golden-hour surfer @rileycoop_t - droplets on a leaf @pattijphoto - stork in the rain @george.s.photo - puddle stride Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhUzgAJM7Jd/
   - Photo: Description: A young child with short dark hair is in a small wooden boat, splashing water with an outstretched hand, while smiling broadly at the camera. The background shows blurred water and indistinct structures, suggesting a river or canal setting. Photograph read: The image has a shallow depth of field, with the child in focus and the background significantly blurred. Lighting appears natural and diffused, illuminating the child’s face and the water droplets. The water splash is rendered with visible droplets, indicating a fast shutter speed. The image has a slight softness in the skin tones and boat edges, but no obvious digital artifacts or color banding. Photo type: Portrait
@@ -10,6 +16,8 @@ _Compact, actionable-first view: only replies still awaiting a response are show
   - Photo: Description: A close-up shows a dry, brown leaf resting on dark, textured ground, with multiple water droplets clinging to its surface. The background is out of focus and indistinct. Photograph read: The leaf is in focus with visible surface texture and droplet reflections, while the surrounding ground is blurred. Lighting appears directional, casting highlights on the droplets and leaf veins. The image has a shallow depth of field and natural color rendering. Photo type: Macro
   - Photo: Description: A large wading bird with a long, curved beak and wet, matted plumage stands in shallow water, with a dark, reflective surface behind it and visible raindrops falling. Photograph read: The subject is in focus but appears slightly soft; lighting is diffuse and even, with no harsh shadows or highlights. The background is blurred, and the water surface shows scattered reflections and droplets. Photo type: Nature portrait
   - Photo: Description: A low-angle black-and-white shot captures the lower body of a person walking past a puddle, with reflections of a traffic light and a directional sign visible in the water. Photograph read: The image is composed with the person’s legs and feet in the foreground, while the puddle’s reflection occupies the center. Lighting is flat and even, suggesting overcast conditions. Rendering is monochrome with moderate contrast, and the reflection is relatively clear despite the shallow depth of field. Photo type: Urban street photography
+  - **[NEEDS REPLY]** Reply by dianelynnturnbull: Seafoam heart. I know it's Thursday, but I missed the Wednresday post and I have missed being a part of your photo challenges! Merry Christmas! ([link](https://www.threads.com/@dianelynnturnbull/post/DhVd58yETlc))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by julie.cameranz: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
   - **[NEEDS LIKE]** Reply by bobdee_photo: Thank you ([link](https://www.threads.com/@bobdee_photo/post/DhU0NHCFiaf))
   - Reply by saars.foto: @george.s.photo closes the Wet Wednesday favorites with that puddle stride - the reflection does half the walking. Did you wait for the stride, or catch it passing? ([link](https://www.threads.com/@saars.foto/post/DhU0G2IFiL3))
