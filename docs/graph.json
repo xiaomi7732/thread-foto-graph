@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 255,
+      "reply_count": 257,
       "replies": [
         {
           "username": "anouc90",
@@ -170,6 +170,18 @@
           "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "arandale0202",
+              "text": "",
+              "permalink": "https://www.threads.com/@arandale0202/post/DhUgFTsFEvZ",
+              "photos": [
+                "(photo pending description - will be described on a future run)"
+              ],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "saars.foto",
               "text": "The puddle gets the reflection, the stride gets the drama - I think splitting it that way is the whole trick. Did you wait for a passerby, or is that your own step?",
@@ -1039,7 +1051,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "kennethstevenson9",
+                  "text": "The raindrops lingered while awaiting the arrival of surprise visitors.",
+                  "permalink": "https://www.threads.com/@kennethstevenson9/post/DhUgAaVm0JI",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

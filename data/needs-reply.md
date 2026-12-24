@@ -4,13 +4,16 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (14)
+## Needs Reply (16)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **anouc90**:  ([link](https://www.threads.com/@anouc90/post/DhUVPqOIHzg))
   - Photo: Description: The photograph shows a close-up of a bush with numerous small, red berries and bare branches, some bearing water droplets. In the background, a house with light siding and a parked red vehicle are partially visible through the foliage. Photograph read: The image is taken from a low angle, with the foreground berries in focus and the background softly blurred. Lighting is diffuse, suggesting an overcast day. The rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Naturalistic
 - **redgnome2020**: Every night I think. ([link](https://www.threads.com/@redgnome2020/post/DhUe3XoE7LS))
   - _Replying to: Is that pier lit like that every evening, or did you catch …_
+- **arandale0202**:  ([link](https://www.threads.com/@arandale0202/post/DhUgFTsFEvZ))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Wet Wednesday 💧 A puddle. 📸_
 - **benk2_adieee**:  ([link](https://www.threads.com/@benk2_adieee/post/DhUK0LKn03D))
   - Photo: Description: A close-up shows several water droplets resting on a green plant stem against a dark background, with blurred pinkish-red elements in the distance. Photograph read: The image features a shallow depth of field, with the stem and droplets in focus while the background is heavily blurred. Lighting appears to be directional, illuminating the droplets and stem with high contrast against the dark surroundings. The rendering shows visible texture on the stem and slight reflections within the droplets. Photo type: Macro
   - _Replying to: Where darkness lingers, morning leaves behind three tiny pe…_
@@ -18,6 +21,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **bobdee_photo**: Splash, Makoko, Lagos, Nigeria ([link](https://www.threads.com/@bobdee_photo/post/DhT1el1ln6L))
   - Photo: Description: A young child in a small wooden boat is splashing water, with droplets frozen mid-air, while smiling broadly. The background shows blurred water and indistinct structures, suggesting a river or canal setting. Photograph read: The image has a shallow depth of field, with the child and splashes in focus and the background blurred. Lighting is bright and even, likely natural daylight, with no visible shadows or overexposure. The water droplets are rendered with high clarity, indicating a fast shutter speed. Photo type: Action
+- **kennethstevenson9**: The raindrops lingered while awaiting the arrival of surprise visitors. ([link](https://www.threads.com/@kennethstevenson9/post/DhUgAaVm0JI))
+  - _Replying to: That purple against all the sparkly bokeh is showing off a …_
 - **dngrumpy**: lol Been there done that? ([link](https://www.threads.com/@dngrumpy/post/DhTr6PxJHsr))
   - _Replying to: Flying stones and warm cave water in the same set - that is…_
 - **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
