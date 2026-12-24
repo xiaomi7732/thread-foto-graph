@@ -6,17 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (22)
+## Needs Reply (19)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
-- **auerbach_photos**: Burntcoat Head Park ([link](https://www.threads.com/@auerbach_photos/post/DhVmOK1JJ0p))
-  - Photo: Description: The image shows a coastal or cliffside scene with reddish-brown rock formations overhead and moss-covered rocks in the foreground, under a partly cloudy sky. Photograph read: The composition is low-angle, emphasizing the rock overhang. Lighting is diffuse daylight, casting soft shadows. Colors are saturated, with strong contrast between the red rock and green moss. No visible signs of motion blur, focus issues, or exposure problems. Photo type: Natural landscape
-- **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DhVmEQ9JeY0))
-  - Photo: Description: A large church with a prominent tower stands in an open plaza, flanked by modern and traditional buildings. People are visible walking across the paved square, with some bicycles parked nearby. Photograph read: The image is taken during golden hour, with warm light illuminating the church’s facade and casting long shadows. The composition is wide-angle, capturing the church as the central subject with surrounding architecture. The sky is clear with soft clouds. Rendering is clear enough to distinguish architectural features and human figures. Photo type: Urban landscape
-- **d1xshooter**: 30 seconds, F8 ([link](https://www.threads.com/@d1xshooter/post/DhVlf0AkVr4))
-  - _Replying to: The market sign stays sharp while the street turns to ribbo…_
-- **nilesite**: I’m definitely a piña colada guy. ([link](https://www.threads.com/@nilesite/post/DhVnTRjkYWw))
-  - _Replying to: Banana daiquiri or piña colada - which one were you actuall…_
+- **d1xshooter**: Thank you for supporting my image ([link](https://www.threads.com/@d1xshooter/post/DhVpt_EEZ5M))
+  - _Replying to: Thirty seconds well spent. Thanks for sharing the story beh…_
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **julie.cameranz**: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
