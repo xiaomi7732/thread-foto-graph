@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **smilingjeannie**: The Best Boy, Boomer Rescued 4.25.2015. - 2.21.2026 ([link](https://www.threads.com/@smilingjeannie/post/DhVz36UHXdx))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up portrait of a black and white dog, likely a Border Collie or similar breed, looking upward with expressive brown eyes. The background is out of focus, showing indistinct earthy and gray tones. Photograph read: The image is a shallow depth-of-field portrait with natural lighting. The dog’s face is in focus, but the background is blurred. The dog’s fur texture and eye reflections are visible, with no apparent lens distortion or color casts. Photo type: Portrait
 - **kennethstevenson9**: Grey day reflections. ([link](https://www.threads.com/@kennethstevenson9/post/DhVyAJLknMk))
   - Photo: Description: A large cargo ship floats on a wide, calm body of water under an overcast sky, with forested hills in the background and industrial structures on the right shoreline. Photograph read: The image has a muted, cool color palette dominated by blues and grays. The water reflects the sky and clouds with soft ripples. Lighting is diffuse and even, with no strong directional light source. The ship is visible but not sharply detailed, and the distant hills and industrial area are subdued. Photo type: Landscape
 - **hannele.heikkinen**: It was 2 pm 9.1.2026, -32 degrees celcius, the sun was going down. ([link](https://www.threads.com/@hannele.heikkinen/post/DhVxd1wgFV5))
