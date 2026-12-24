@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (21)
+## Needs Reply (23)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **rileycoop_t**:  ([link](https://www.threads.com/@rileycoop_t/post/DhUQHZGFed0))
+  - Photo: (photo pending description - will be described on a future run)
+- **steve.cozort**: Sunrise Jax Beach Florida ([link](https://www.threads.com/@steve.cozort/post/DhUPQWJnaTt))
+  - Photo: (photo pending description - will be described on a future run)
 - **pbowser**: Here you go! ([link](https://www.threads.com/@pbowser/post/DhUNLmXI92i))
   - Photo: Description: The image shows a textured, granular surface with a dark, vertical shadow or smudge on the right side and a faint, irregularly shaped dark mark near the center. A metal grid structure is partially visible on the right edge. Photograph read: The image has a uniform, grainy texture across the entire frame, with no discernible focal plane. Lighting appears diffuse and even, with no strong directional highlights or shadows. The right edge contains a metallic grid with intersecting bars. Photo type: Unclear
     - Watch-outs: - Whole-image blur: The entire frame lacks sharpness, making fine detail indistinguishable. - High grain density: The surface exhibits a uniform, coarse grain that obscures texture and form.
@@ -61,9 +65,11 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (7)
+## Needs Like (9)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- benk2_adieee: Matur nuwun😄 ([link](https://www.threads.com/@benk2_adieee/post/DhUQBzrn78W))
+- kennenkaufmann: Lemon. 🍋 ([link](https://www.threads.com/@kennenkaufmann/post/DhUQfm4H1sD))
 - debra.travels: Yes ([link](https://www.threads.com/@debra.travels/post/DhULAqaJMoy))
 - dasimscas: Dew. ([link](https://www.threads.com/@dasimscas/post/DhTo1HXETyn))
 - alaska.photographer: Home. ([link](https://www.threads.com/@alaska.photographer/post/DhUIoHUmO2n))

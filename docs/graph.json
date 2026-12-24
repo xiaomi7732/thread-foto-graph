@@ -13,8 +13,32 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 232,
+      "reply_count": 236,
       "replies": [
+        {
+          "username": "rileycoop_t",
+          "text": "",
+          "permalink": "https://www.threads.com/@rileycoop_t/post/DhUQHZGFed0",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "steve.cozort",
+          "text": "Sunrise Jax Beach Florida",
+          "permalink": "https://www.threads.com/@steve.cozort/post/DhUPQWJnaTt",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "pbowser",
           "text": "Here you go!",
@@ -75,7 +99,18 @@
                   "needs_response": true,
                   "action": "reply",
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "benk2_adieee",
+                      "text": "Matur nuwun\ud83d\ude04",
+                      "permalink": "https://www.threads.com/@benk2_adieee/post/DhUQBzrn78W",
+                      "photos": [],
+                      "needs_response": true,
+                      "action": "like",
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             },
@@ -293,7 +328,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "kennenkaufmann",
+                  "text": "Lemon. \ud83c\udf4b",
+                  "permalink": "https://www.threads.com/@kennenkaufmann/post/DhUQfm4H1sD",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
