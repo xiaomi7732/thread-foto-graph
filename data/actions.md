@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (26)
+## Needs Reply (27)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **___nila.savitri**: Where darkness lingers, morning leaves behind three tiny pearls of light. ([link](https://www.threads.com/@___nila.savitri/post/DhUCDm6GklI))
+  - Photo: (photo pending description - will be described on a future run)
 - **kusnirah1985**:  ([link](https://www.threads.com/@kusnirah1985/post/DhT63SQAMPS))
   - Photo: Description: The photograph shows several green, unripe guava fruits hanging from a branch, surrounded by broad green leaves, with visible water droplets on the fruit and leaves. The background consists of blurred foliage and a pale sky. Photograph read: The image has a shallow depth of field, with the central guavas and adjacent leaves in focus, while the background is softly blurred. Lighting appears diffused, likely from an overcast sky, casting even illumination without harsh shadows. The rendering preserves surface texture and water droplet detail on the fruit and leaves. Photo type: Natural
 - **bobdee_photo**: Splash, Makoko, Lagos, Nigeria ([link](https://www.threads.com/@bobdee_photo/post/DhT1el1ln6L))
