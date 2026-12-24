@@ -373,7 +373,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 278,
+      "reply_count": 279,
       "replies": [
         {
           "username": "mamawokka",
@@ -487,10 +487,21 @@
                   "text": "That was my high school graduation. I graduated in '86 and my girlfriend I didn't graduate till '89 So my mom, dad took us on a princess Cruise through seven cities. Not the day was just the same and fishing trip on the 25-ft Searay in 300 ft of water fishing 90 ft down. The captain was blowing up Herring with a syringe and the eagles were like seagulls. They were everywhere. I have a little disposable camera. I took six pictures. This was the sixth one reel that turned out. No diving",
                   "permalink": "https://www.threads.com/@uglytothebone_uttb21/post/DhVkALklBsd",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "What a story! Thanks for sharing!",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhVny7Xn3hK",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
