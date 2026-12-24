@@ -1,12 +1,59 @@
 # Needs Outward
 
-Generated 2026-12-23T10:41:51.286881-08:00 for @saars.foto. 38 of 38 registered replies checked (last 14 days; limit 120).
+Generated 2026-12-24T06:27:48.244114-08:00 for @saars.foto. 25 of 25 registered replies checked (last 14 days; limit 120).
 
 _API-only pilot. Full answer text; no photo descriptions or Threads writes. Target authors and styles come from the registry. New means first observed since the previous published snapshot, not unread._
 
-Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 26 discovery IDs not registered.
+Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 38 discovery IDs not registered.
 
-## New Answers (5)
+## New Answers (8)
+
+- **@\_photography\_\_fb**: I was there the first time but its a known spot in. germany :) ([answer](<https://www.threads.com/@_photography__fb/post/DhUVJ-CGNqC>))
+  - Our comment: That little boathouse tucked under the cliff, with the lake barely moving. Is this a spot you return to, or a one-time find? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWn_nD1PC>)); answered after 9.1h.
+
+- **@nancystefanik**: I have no clue. I am waiting for a full moon and first snow for my next adventure there... ([answer](<https://www.threads.com/@nancystefanik/post/DhT92PdEWz_>))
+  - Our comment: I think letting the dry brush and that tree trunk crowd the frame is a good call - the old shed feels properly hidden in its own field. Do you know what it was used for? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWjj2D_uu>)); answered after 5.7h.
+
+- **@oliverzcohen**: I shot a sequence as it passed behind the deck, but that particular alignment only lasted a few seconds! ([answer](<https://www.threads.com/@oliverzcohen/post/DhT06gTJEwf>))
+  - Our comment: The moon balanced right on the tip of the deck - that alignment cannot have lasted long. How many frames did you get before it drifted off? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWqJxj2Nc>)); answered after 4.4h.
+
+- **@deputysec**: I was thinking the same . What sorcery is this? 😆🙌🏽 ([answer](<https://www.threads.com/@deputysec/post/DhTqQrrknNP>))
+  - Our comment: A figure at the tip, a crow in the foreground, and that stone triangle pointing straight into the calm. How long did you wait for both of them to line up? ([our reply](<https://www.threads.com/@saars.foto/post/DhS3deBG0ka>)); answered after 7.4h.
+
+- **@jayfori\_flora**: Thank you so much I'm glad you like that one, all natural light just myself and the camera, plus editing. ([answer](<https://www.threads.com/@jayfori_flora/post/DhTZUt_mHzl>))
+  - Our comment: The backlit orange bud near the end is my favorite - it glows like a lantern while everything around it stays dark. Was that light straight from the garden, or did you help it along? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWftymNgi>)); answered after 0.4h.
+
+- **@kimcapturedxb**: The Nudi you mentioned was 4-5cm , some smallest can be found 2mm ([answer](<https://www.threads.com/@kimcapturedxb/post/DhTY0MBl3bF>))
+  - Our comment: Those orange spots and dark striped horns in the first frame stopped me cold. How small are these in real life? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWksRD-El>)); answered after 0.3h.
+
+- **@g.naturephotography**: Thank you. ([answer](<https://www.threads.com/@g.naturephotography/post/DhTXQV0NwHs>))
+  - Our comment: Daisies against the sun, then autumn leaves holding the light - a whole year in six frames. Lovely set. ([our reply](<https://www.threads.com/@saars.foto/post/DhTWpHlDzRk>)); answered after 0.1h.
+
+- **@jessica.lynn.travels**: Probably one millisecond lol ([answer](<https://www.threads.com/@jessica.lynn.travels/post/DhTW8aMEkmy>))
+  - Our comment: The fly sitting right between those enormous ears, and the dog giving it full attention. How long did that standoff last? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWl0XD49E>)); answered after 0.1h.
+
+## Needs Reply (12)
+
+- **@\_photography\_\_fb**: I was there the first time but its a known spot in. germany :) ([answer](<https://www.threads.com/@_photography__fb/post/DhUVJ-CGNqC>))
+  - Our comment: That little boathouse tucked under the cliff, with the lake barely moving. Is this a spot you return to, or a one-time find? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWn_nD1PC>)); answered after 9.1h.
+
+- **@nancystefanik**: I have no clue. I am waiting for a full moon and first snow for my next adventure there... ([answer](<https://www.threads.com/@nancystefanik/post/DhT92PdEWz_>))
+  - Our comment: I think letting the dry brush and that tree trunk crowd the frame is a good call - the old shed feels properly hidden in its own field. Do you know what it was used for? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWjj2D_uu>)); answered after 5.7h.
+
+- **@oliverzcohen**: I shot a sequence as it passed behind the deck, but that particular alignment only lasted a few seconds! ([answer](<https://www.threads.com/@oliverzcohen/post/DhT06gTJEwf>))
+  - Our comment: The moon balanced right on the tip of the deck - that alignment cannot have lasted long. How many frames did you get before it drifted off? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWqJxj2Nc>)); answered after 4.4h.
+
+- **@deputysec**: I was thinking the same . What sorcery is this? 😆🙌🏽 ([answer](<https://www.threads.com/@deputysec/post/DhTqQrrknNP>))
+  - Our comment: A figure at the tip, a crow in the foreground, and that stone triangle pointing straight into the calm. How long did you wait for both of them to line up? ([our reply](<https://www.threads.com/@saars.foto/post/DhS3deBG0ka>)); answered after 7.4h.
+
+- **@jayfori\_flora**: Thank you so much I'm glad you like that one, all natural light just myself and the camera, plus editing. ([answer](<https://www.threads.com/@jayfori_flora/post/DhTZUt_mHzl>))
+  - Our comment: The backlit orange bud near the end is my favorite - it glows like a lantern while everything around it stays dark. Was that light straight from the garden, or did you help it along? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWftymNgi>)); answered after 0.4h.
+
+- **@kimcapturedxb**: The Nudi you mentioned was 4-5cm , some smallest can be found 2mm ([answer](<https://www.threads.com/@kimcapturedxb/post/DhTY0MBl3bF>))
+  - Our comment: Those orange spots and dark striped horns in the first frame stopped me cold. How small are these in real life? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWksRD-El>)); answered after 0.3h.
+
+- **@jessica.lynn.travels**: Probably one millisecond lol ([answer](<https://www.threads.com/@jessica.lynn.travels/post/DhTW8aMEkmy>))
+  - Our comment: The fly sitting right between those enormous ears, and the dog giving it full attention. How long did that standoff last? ([our reply](<https://www.threads.com/@saars.foto/post/DhTWl0XD49E>)); answered after 0.1h.
 
 - **@artandlovephotography**: Thank you — that contrast is exactly what made me wait for this frame. 😊🙌 ([answer](<https://www.threads.com/@artandlovephotography/post/DhTC3kSDviT>))
   - Our comment: That warm window against the cool side of the train is the whole story. Beautifully patient frame. ([our reply](<https://www.threads.com/@saars.foto/post/DhS_Hz-FA2D>)); answered after 0.5h.
@@ -23,54 +70,10 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - **@andytpfung**: Not the same one ([answer](<https://www.threads.com/@andytpfung/post/DhS3qMTGNwS>))
   - Our comment: That small white shape on the beam, with the water glittering behind and the green creeping up the concrete. Was the bird in the third frame the same one, or a second visitor? ([our reply](<https://www.threads.com/@saars.foto/post/DhS3YBYGx0e>)); answered after 0.0h.
 
-## Needs Reply (14)
+## Needs Like (1)
 
-- **@artandlovephotography**: Thank you — that contrast is exactly what made me wait for this frame. 😊🙌 ([answer](<https://www.threads.com/@artandlovephotography/post/DhTC3kSDviT>))
-  - Our comment: That warm window against the cool side of the train is the whole story. Beautifully patient frame. ([our reply](<https://www.threads.com/@saars.foto/post/DhS_Hz-FA2D>)); answered after 0.5h.
-
-- **@mazpaz46**: It's in Macclesfield Forest in Cheshire, England ([answer](<https://www.threads.com/@mazpaz46/post/DhS5CNZiCqj>))
-  - Our comment: That pond holding a perfect copy of the trees while everything around it stays dark. Where did you find this spot? ([our reply](<https://www.threads.com/@saars.foto/post/DhS3fhVmw01>)); answered after 0.2h.
-
-- **@a\_lone\_crow\_**: The crow was a last-minute bonus ([answer](<https://www.threads.com/@a_lone_crow_/post/DhS4HKrCMao>))
-  - Our comment: A figure at the tip, a crow in the foreground, and that stone triangle pointing straight into the calm. How long did you wait for both of them to line up? ([our reply](<https://www.threads.com/@saars.foto/post/DhS3deBG0ka>)); answered after 0.1h.
-
-- **@leighw.photos**: It was glowing in the harsh winter light, almost calling me to it for the shot. The mood almost wrote itself. ([answer](<https://www.threads.com/@leighw.photos/post/DhS3qZkDIfD>))
-  - Our comment: That web stretched between the railings, every strand catching the light while everything behind goes soft. What made you stop for this one? ([our reply](<https://www.threads.com/@saars.foto/post/DhS3Wxam5m8>)); answered after 0.0h.
-
-- **@andytpfung**: Not the same one ([answer](<https://www.threads.com/@andytpfung/post/DhS3qMTGNwS>))
-  - Our comment: That small white shape on the beam, with the water glittering behind and the green creeping up the concrete. Was the bird in the third frame the same one, or a second visitor? ([our reply](<https://www.threads.com/@saars.foto/post/DhS3YBYGx0e>)); answered after 0.0h.
-
-- **@geert\_verstrepen**: I can’t remember ([answer](<https://www.threads.com/@geert_verstrepen/post/Dg-2C9JJYZx>))
-  - Our comment: Three frames of curves and stairs, and that tiny figure at the top of the second one gives the whole building its scale. Which of the three did you shoot first? ([our reply](<https://www.threads.com/@saars.foto/post/DgxY4Hvm8AB>)); answered after 125.4h.
-
-- **@andytpfung**: I think the pink. ([answer](<https://www.threads.com/@andytpfung/post/DgyPLqlk74i>))
-  - Our comment: Green and pink in the first, blue and green by the third - the water keeps changing its mind. Which colour set stopped you first? ([our reply](<https://www.threads.com/@saars.foto/post/Dgx10DpG-kq>)); answered after 3.7h.
-
-- **@every\_last\_station**: First time I’ve seen it this still. Was a treat to see ([answer](<https://www.threads.com/@every_last_station/post/Dgx9ruPmrgY>))
-  - Our comment: The arches doubled in the river make a whole second viaduct underneath. How often does the Nidd sit that still for you? ([our reply](<https://www.threads.com/@saars.foto/post/Dgx12SEmAcv>)); answered after 1.1h.
-
-- **@gabor79\_photo**: Yes! The moment she spotted me, she locked her eyes on me like this for about three seconds—that’s when I took the shot—and right after that, she dashed straight to the glass. 😄🐅 ([answer](<https://www.threads.com/@gabor79_photo/post/Dgx4asSiOnl>))
-  - Our comment: Three seconds after months of waiting, and you get that direct stare with a paw tucked in front. Did Soraya look straight at you the whole time? ([our reply](<https://www.threads.com/@saars.foto/post/Dgx15ZHm5UB>)); answered after 0.4h.
-
-- **@leighw.photos**: Good flash and diffuser is your friend 😁 ([answer](<https://www.threads.com/@leighw.photos/post/Dgx2TktjaCV>))
-  - Our comment: Four of them reaching, and the tallest one leaning like it is trying to see over the others. How did you light them without flattening that black behind? ([our reply](<https://www.threads.com/@saars.foto/post/Dgx1y0fCUNA>)); answered after 0.1h.
-
-- **@johnb\_amsterdam**: Juat after a heavy shower ([answer](<https://www.threads.com/@johnb_amsterdam/post/Dgxq_dqACH1>))
-  - Our comment: Was the rain still falling when you shot this, or had it just cleared? The wet stone is mirroring everyone while that blue sky is already back. ([our reply](<https://www.threads.com/@saars.foto/post/Dgxg5eGmkQ8>)); answered after 1.5h.
-
-- **@1of1images**: Pretty close!! ([answer](<https://www.threads.com/@1of1images/post/Dgxa8K7pYde>))
-  - Our comment: That white beard and those eyes filling the frame - he looks like he is about to tell a story. How close did he let you get before he turned to face you? ([our reply](<https://www.threads.com/@saars.foto/post/DgxYwuhII38>)); answered after 0.3h.
-  - Photo present; open the answer to view it.
-
-- **@muna\_to\_mumei**: Thank you. I didn’t bring anyone along with me; I simply waited for someone to walk by. ([answer](<https://www.threads.com/@muna_to_mumei/post/DgxZpveiWsN>))
-  - Our comment: The tree shadow on that tiled wall, with people walking through it like extras - the empty third frame might be my favourite. Did you wait for the walkers, or take whoever passed? ([our reply](<https://www.threads.com/@saars.foto/post/DgxY1a0G34e>)); answered after 0.1h.
-
-- **@foutsphotos**: it was pretty calm ([answer](<https://www.threads.com/@foutsphotos/post/DgxY_J2mBfs>))
-  - Our comment: How still was the river for a 30 second exposure to come out that glassy? The bridge lights doubled in the water, rainbow and all, under that deep blue. ([our reply](<https://www.threads.com/@saars.foto/post/DgxYvrRm3Zg>)); answered after 0.0h.
-
-## Needs Like (0)
-
-_Nothing outstanding._
+- **@g.naturephotography**: Thank you. ([answer](<https://www.threads.com/@g.naturephotography/post/DhTXQV0NwHs>))
+  - Our comment: Daisies against the sun, then autumn leaves holding the light - a whole year in six frames. Lovely set. ([our reply](<https://www.threads.com/@saars.foto/post/DhTWpHlDzRk>)); answered after 0.1h.
 
 ## All Tracked Replies
 
@@ -92,7 +95,7 @@ _Nothing outstanding._
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhS3cVpG-eu>) (2026-12-23T14:41:34+0000): **no_answer**; likes: 0; answers: 0.
   - The mossy root pulls you in through all those orange leaves before the branches take over. Do you know roughly how old that tree is?
   - Target: @juliethta13; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhS3deBG0ka>) (2026-12-23T14:41:42+0000): **answered_by_author**; likes: 0; answers: 1.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhS3deBG0ka>) (2026-12-23T14:41:42+0000): **answered_by_author**; likes: 0; answers: 2.
   - A figure at the tip, a crow in the foreground, and that stone triangle pointing straight into the calm. How long did you wait for both of them to line up?
   - Target: @a\_lone\_crow\_; style: question; source: outward-batch-early.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhS3ee8G2Yl>) (2026-12-23T14:41:51+0000): **no_answer**; likes: 0; answers: 0.
@@ -116,75 +119,36 @@ _Nothing outstanding._
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhS_Hz-FA2D>) (2026-12-23T15:48:39+0000): **answered_by_author**; likes: 0; answers: 1.
   - That warm window against the cool side of the train is the whole story. Beautifully patient frame.
   - Target: @artandlovephotography; style: closer; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxYuoakai8>) (2026-12-10T14:38:14+0000): **no_answer**; likes: 0; answers: 0.
-  - Four frames of that sky getting louder while the snowfield stays quiet underneath - the fence posts are the only thing holding the horizon down. Was that one evening, or did the colour keep changing on you?
-  - Target: @nicoleadair1286; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxYvrRm3Zg>) (2026-12-10T14:38:23+0000): **answered_by_author**; likes: 0; answers: 1.
-  - How still was the river for a 30 second exposure to come out that glassy? The bridge lights doubled in the water, rainbow and all, under that deep blue.
-  - Target: @foutsphotos; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxYwuhII38>) (2026-12-10T14:38:32+0000): **answered_by_author**; likes: 1; answers: 1.
-  - That white beard and those eyes filling the frame - he looks like he is about to tell a story. How close did he let you get before he turned to face you?
-  - Target: @1of1images; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxYx2Gm_HG>) (2026-12-10T14:38:40+0000): **no_answer**; likes: 0; answers: 0.
-  - Red, blue, yellow, and one crooked tree doing the drawing on top. Did you find the colours first, or the tree?
-  - Target: @arnonor; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxYy5zGwVe>) (2026-12-10T14:38:48+0000): **no_answer**; likes: 1; answers: 0.
-  - Green aurora over an orange horizon is showing off a bit. How long were you out in the Finnish cold before it went that bright?
-  - Target: @markoll88; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxYz-SnLSA>) (2026-12-10T14:39:00+0000): **no_answer**; likes: 0; answers: 0.
-  - A Christmas tree sailing a boat through the marsh grass - I think leaving all that pale grass in front is a good call, it makes the tree feel properly stranded. Who puts the tree in the boat each year?
-  - Target: @ericstormphoto; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxY1a0G34e>) (2026-12-10T14:39:09+0000): **answered_by_author**; likes: 1; answers: 1.
-  - The tree shadow on that tiled wall, with people walking through it like extras - the empty third frame might be my favourite. Did you wait for the walkers, or take whoever passed?
-  - Target: @muna\_to\_mumei; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxY2UUG122>) (2026-12-10T14:39:18+0000): **no_answer**; likes: 0; answers: 0.
-  - Black and white suits that desert - the boulders holding both sides and one Joshua tree standing in the middle of it all.
-  - Target: @lisservel; style: closer; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxY4Hvm8AB>) (2026-12-10T14:39:31+0000): **answered_by_author**; likes: 1; answers: 1.
-  - Three frames of curves and stairs, and that tiny figure at the top of the second one gives the whole building its scale. Which of the three did you shoot first?
-  - Target: @geert\_verstrepen; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxY5BDmxmD>) (2026-12-10T14:39:38+0000): **no_answer**; likes: 0; answers: 0.
-  - Sea parrot on his rock, sun dropping right behind him - he looks very pleased with the seating. How long did he sit there posing before he moved on?
-  - Target: @ben\_armstrong\_wildlife; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DgxgvkJGttW>) (2026-12-10T15:48:16+0000): **no_answer**; likes: 0; answers: 0.
-  - He picked the one seat with the whole sun behind it. Did he sit there long, or did you catch him in the few seconds before he moved on?
-  - Target: @smpngtuynuy; style: question; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgxgz0oGtwH>) (2026-12-10T15:48:51+0000): **no_answer**; likes: 0; answers: 0.
-  - I think lining the spiral up so the red and green building lands inside the curl is the whole trick here. Was that alignment there from where you first stopped, or did you shuffle around for it?
-  - Target: @magesticsky; style: question; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgxg4VWmys3>) (2026-12-10T15:49:28+0000): **no_answer**; likes: 1; answers: 0.
-  - The grid does the quiet work and one dark figure breaks it in each frame. Beautifully restrained pair.
-  - Target: @seantuck; style: closer; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgxg5eGmkQ8>) (2026-12-10T15:49:37+0000): **answered_by_author**; likes: 1; answers: 1.
-  - Was the rain still falling when you shot this, or had it just cleared? The wet stone is mirroring everyone while that blue sky is already back.
-  - Target: @johnb\_amsterdam; style: question; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgx1xdeG34u>) (2026-12-10T18:52:03+0000): **no_answer**; likes: 0; answers: 0.
-  - A stone turret standing straight out of the lake, trees crowding in behind it - it looks half hidden even while it is the whole subject. Was the water that still the whole walk, or did you catch a quiet minute?
-  - Target: @pocketireland; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgx1y0fCUNA>) (2026-12-10T18:52:12+0000): **answered_by_author**; likes: 1; answers: 1.
-  - Four of them reaching, and the tallest one leaning like it is trying to see over the others. How did you light them without flattening that black behind?
-  - Target: @leighw.photos; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgx10DpG-kq>) (2026-12-10T18:52:22+0000): **answered_by_author**; likes: 1; answers: 1.
-  - Green and pink in the first, blue and green by the third - the water keeps changing its mind. Which colour set stopped you first?
-  - Target: @andytpfung; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgx11QMiU34>) (2026-12-10T18:52:33+0000): **no_answer**; likes: 0; answers: 0.
-  - That pale blue on stairs and railings alike - even the practical bits get the colour treatment. Is that a station, a school, or somewhere else entirely?
-  - Target: @madddie.bk; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgx12SEmAcv>) (2026-12-10T18:52:40+0000): **answered_by_author**; likes: 1; answers: 1.
-  - The arches doubled in the river make a whole second viaduct underneath. How often does the Nidd sit that still for you?
-  - Target: @every\_last\_station; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgx13VDGBqc>) (2026-12-10T18:52:49+0000): **no_answer**; likes: 0; answers: 0.
-  - Five suns, five moods - the one half hidden behind cloud in the last frame might be my favourite. Were these all one stretch of evenings, or collected over a while?
-  - Target: @vvdymchy; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgx14Wym6Pr>) (2026-12-10T18:52:58+0000): **no_answer**; likes: 0; answers: 0.
-  - Fish in beak, moss underfoot, and that blue-green back against all that soft green. How long after the catch did it sit there with lunch still hanging?
-  - Target: @nojafoto; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgx15ZHm5UB>) (2026-12-10T18:53:07+0000): **answered_by_author**; likes: 1; answers: 1.
-  - Three seconds after months of waiting, and you get that direct stare with a paw tucked in front. Did Soraya look straight at you the whole time?
-  - Target: @gabor79\_photo; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgx16pslsSm>) (2026-12-10T18:53:17+0000): **no_answer**; likes: 0; answers: 0.
-  - I think keeping the red leaves at the top and the white water below is a good call - the stream pulls you right through the frame. How long was the exposure for that silk?
-  - Target: @pedro\_quintela\_images; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dgx17ypGeOK>) (2026-12-10T18:53:26+0000): **no_answer**; likes: 1; answers: 0.
-  - Flame doing all the lighting, the vendor calm at the edge of it. A whole night shift in one frame.
-  - Target: @matthewraifman; style: closer; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWeqHj1h->) (2026-12-23T19:12:45+0000): **no_answer**; likes: 1; answers: 0.
+  - Slide after slide of snowflakes and no two even pretending to match - the solid hexagonal plates sitting next to the feathery ones are my favorites. How many winters of shooting went into these collages?
+  - Target: @1of1images; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWftymNgi>) (2026-12-23T19:12:54+0000): **answered_by_author**; likes: 0; answers: 1.
+  - The backlit orange bud near the end is my favorite - it glows like a lantern while everything around it stays dark. Was that light straight from the garden, or did you help it along?
+  - Target: @jayfori\_flora; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWhEsDz-I>) (2026-12-23T19:13:05+0000): **no_answer**; likes: 0; answers: 0.
+  - Happy holidays to you too. Those icicles dissolving into bokeh are a lovely way to sign off. Enjoy the days off - see you in the new year?
+  - Target: @charhedman; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWiSuD8Nf>) (2026-12-23T19:13:16+0000): **no_answer**; likes: 0; answers: 0.
+  - That single-file line in the pole shadow says everything about a Sydney summer. Beautifully spotted.
+  - Target: @igenkin; style: closer; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWjj2D_uu>) (2026-12-23T19:13:25+0000): **answered_by_author**; likes: 0; answers: 1.
+  - I think letting the dry brush and that tree trunk crowd the frame is a good call - the old shed feels properly hidden in its own field. Do you know what it was used for?
+  - Target: @nancystefanik; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWksRD-El>) (2026-12-23T19:13:35+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Those orange spots and dark striped horns in the first frame stopped me cold. How small are these in real life?
+  - Target: @kimcapturedxb; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWl0XD49E>) (2026-12-23T19:13:44+0000): **answered_by_author**; likes: 0; answers: 1.
+  - The fly sitting right between those enormous ears, and the dog giving it full attention. How long did that standoff last?
+  - Target: @jessica.lynn.travels; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWm51GI4C>) (2026-12-23T19:13:52+0000): **no_answer**; likes: 0; answers: 0.
+  - Alone is right - one figure, wet cobbles, and all that light waiting at the end of the alley. Did you wait for someone to walk into it, or were they already there?
+  - Target: @enrictrabal73; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWn_nD1PC>) (2026-12-23T19:14:02+0000): **answered_by_author**; likes: 0; answers: 1.
+  - That little boathouse tucked under the cliff, with the lake barely moving. Is this a spot you return to, or a one-time find?
+  - Target: @\_photography\_\_fb; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWpHlDzRk>) (2026-12-23T19:14:10+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Daisies against the sun, then autumn leaves holding the light - a whole year in six frames. Lovely set.
+  - Target: @g.naturephotography; style: closer; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhTWqJxj2Nc>) (2026-12-23T19:14:19+0000): **answered_by_author**; likes: 0; answers: 1.
+  - The moon balanced right on the tip of the deck - that alignment cannot have lasted long. How many frames did you get before it drifted off?
+  - Target: @oliverzcohen; style: question; source: outward-batch.
