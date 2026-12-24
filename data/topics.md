@@ -2,12 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: water, photo, photograph, type
+## Topic: water, photo, photograph, read
 
 - **Thread** [17874169608658751](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW): One Frame, One Year 📷 Before 2026 wraps up: the one photo from this year you keep coming back to. Mine is from Miner's Corner - the family crossing the path, framed by the trees. Show me ONE frame - no context needed, or give it a three-word title. Replying is consent: • Top 5 featured after Christmas, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: Three people, including a man, a woman, and a child, are walking along a path bordered by large rocks and dense green foliage, with a wooden shelter visible in the background. Photograph read: The composition is framed by tree branches and rocks in the foreground, leading the eye toward the subjects. Lighting is diffused, casting soft shadows and muted tones across the scene. The rendering is naturalistic with no visible signs of digital artifacts or overexposure. Photo type: Naturalistic
   - **[NEEDS REPLY]** Reply by shiawasemainichi5: 「In The Flower Field」 ([link](https://www.threads.com/@shiawasemainichi5/post/DhWFdTmo1eM))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: A person in a bright shirt and cap walks through a dense field of green lotus leaves and pink lotus flowers, viewed from the side. Photograph read: The image exhibits motion blur across the entire frame, with the subject and background both streaked horizontally. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is uniform, with no visible noise or color banding. Photo type: Motion blur
   - **[NEEDS REPLY]** Reply by suzannecheavens:  ([link](https://www.threads.com/@suzannecheavens/post/DhWEArAjz4o))
     - Photo: Description: The photograph shows four wind turbines silhouetted against a sunset sky with horizontal cloud layers, the sun low on the horizon near the center. Photograph read: The sky displays a gradient from orange near the sun to blue-gray above, with visible cloud strata. The turbines are dark and sharply defined against the bright background. The foreground is uniformly dark, obscuring ground detail. No visible motion blur or chromatic aberration. Photo type: Silhouette
   - **[NEEDS REPLY]** Reply by pattijphoto: Screech Owl ([link](https://www.threads.com/@pattijphoto/post/DhV1ZteEc_k))

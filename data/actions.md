@@ -10,7 +10,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **shiawasemainichi5**: 「In The Flower Field」 ([link](https://www.threads.com/@shiawasemainichi5/post/DhWFdTmo1eM))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A person in a bright shirt and cap walks through a dense field of green lotus leaves and pink lotus flowers, viewed from the side. Photograph read: The image exhibits motion blur across the entire frame, with the subject and background both streaked horizontally. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is uniform, with no visible noise or color banding. Photo type: Motion blur
+    - Watch-outs: Whole-image blur obscures fine detail on the subject and background. The subject’s facial features and clothing texture are indistinct due to motion blur.
 - **suzannecheavens**:  ([link](https://www.threads.com/@suzannecheavens/post/DhWEArAjz4o))
   - Photo: Description: The photograph shows four wind turbines silhouetted against a sunset sky with horizontal cloud layers, the sun low on the horizon near the center. Photograph read: The sky displays a gradient from orange near the sun to blue-gray above, with visible cloud strata. The turbines are dark and sharply defined against the bright background. The foreground is uniformly dark, obscuring ground detail. No visible motion blur or chromatic aberration. Photo type: Silhouette
 - **pattijphoto**: Screech Owl ([link](https://www.threads.com/@pattijphoto/post/DhV1ZteEc_k))
