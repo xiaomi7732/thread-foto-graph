@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **glendagh25**: Hubbard Glacier Alaska ([link](https://www.threads.com/@glendagh25/post/DhVgm9eoHTW))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A massive glacier face dominates the frame, with a visible calving event producing a plume of spray at its base. The scene is set against a clear blue sky and calm water, with a single ice floe floating nearby. Photograph read: The image presents a wide shot with strong contrast between the bright ice and deep blue water. Lighting is direct and even, casting clear shadows on the glacier’s textured surface. The rendering preserves fine surface detail on the ice, with visible crevasses and striations. The water surface shows gentle ripples and reflections. Photo type: Landscape
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **dianelynnturnbull**: Seafoam heart. I know it's Thursday, but I missed the Wednresday post and I have missed being a part of your photo challenges! Merry Christmas! ([link](https://www.threads.com/@dianelynnturnbull/post/DhVd58yETlc))
