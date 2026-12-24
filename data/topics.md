@@ -2,10 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: water, photo, photograph, description
+## Topic: water, photo, photograph, read
 
 - **Thread** [17874169608658751](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW): One Frame, One Year 📷 Before 2026 wraps up: the one photo from this year you keep coming back to. Mine is from Miner's Corner - the family crossing the path, framed by the trees. Show me ONE frame - no context needed, or give it a three-word title. Replying is consent: • Top 5 featured after Christmas, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: Three people, including a man, a woman, and a child, are walking along a path bordered by large rocks and dense green foliage, with a wooden shelter visible in the background. Photograph read: The composition is framed by tree branches and rocks in the foreground, leading the eye toward the subjects. Lighting is diffused, casting soft shadows and muted tones across the scene. The rendering is naturalistic with no visible signs of digital artifacts or overexposure. Photo type: Naturalistic
+  - **[NEEDS REPLY]** Reply by kennethstevenson9: Grey day reflections. ([link](https://www.threads.com/@kennethstevenson9/post/DhVyAJLknMk))
+    - Photo: (photo pending description - will be described on a future run)
   - Reply by hannele.heikkinen:  ([link](https://www.threads.com/@hannele.heikkinen/post/DhVp7GCAKhv))
     - Photo: Description: A snow-covered forest at dawn or dusk, with the sun low on the horizon, viewed through the silhouettes of frosted tree branches. Photograph read: The sun is centrally positioned, glowing bright orange-yellow, framed by intricate, snow-laden branches. The foreground and midground are dominated by white, textured snow and frozen branches, with muted, cool-toned shadows. The sky transitions from warm near the sun to pale gray-blue at the edges. The image has a soft, hazy quality, with no visible sharp focus or motion blur. Photo type: Landscape
     - Reply by saars.foto: What time of day caught this light? The orange sun behind all that blue-white snow makes the branches look lit from inside. ([link](https://www.threads.com/@saars.foto/post/DhVwYJcGOA8))
