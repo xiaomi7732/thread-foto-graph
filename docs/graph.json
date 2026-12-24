@@ -20,7 +20,10 @@
           "text": "Wet Wednesday \ud83d\udca7 A puddle. \ud83d\udcf8",
           "permalink": "https://www.threads.com/@george.s.photo/post/DhUJpbcpbyk",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A low-angle, black-and-white photograph shows a person\u2019s legs and feet in motion, partially obscuring a traffic signal and a circular road sign with a downward arrow. The background includes a building facade and blurred foliage. Photograph read: The image is captured from a low angle, with the foreground subject blurred and out of focus. Lighting appears to be bright daylight, casting strong shadows. The rendering is monochrome, with high contrast between light and dark areas, and the traffic signal is partially visible but not sharply defined. Photo type: Abstract"
+          ],
+          "watch_outs": [
+            "Foreground subject (legs and feet) are blurred, obscuring fine detail. Background elements, including the traffic signal and building, are partially obscured by the blur and low depth of field."
           ],
           "needs_response": true,
           "action": "reply",
