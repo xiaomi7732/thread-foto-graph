@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 226,
+      "reply_count": 228,
       "replies": [
         {
           "username": "george.s.photo",
@@ -41,6 +41,18 @@
           "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "benk2_adieee",
+              "text": "",
+              "permalink": "https://www.threads.com/@benk2_adieee/post/DhUK0LKn03D",
+              "photos": [
+                "(photo pending description - will be described on a future run)"
+              ],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "saars.foto",
               "text": "Three pearls is exactly right - they are lined up like they are waiting their turn. Was the black background already there, or did you coax it dark in the edit?",
@@ -437,7 +449,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "debra.travels",
+                  "text": "Yes",
+                  "permalink": "https://www.threads.com/@debra.travels/post/DhULAqaJMoy",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

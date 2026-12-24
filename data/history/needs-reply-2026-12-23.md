@@ -4,12 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (16)
+## Needs Reply (17)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **george.s.photo**: Wet Wednesday 💧 A puddle. 📸 ([link](https://www.threads.com/@george.s.photo/post/DhUJpbcpbyk))
   - Photo: Description: A low-angle, black-and-white photograph shows a person’s legs and feet in motion, partially obscuring a traffic signal and a circular road sign with a downward arrow. The background includes a building facade and blurred foliage. Photograph read: The image is captured from a low angle, with the foreground subject blurred and out of focus. Lighting appears to be bright daylight, casting strong shadows. The rendering is monochrome, with high contrast between light and dark areas, and the traffic signal is partially visible but not sharply defined. Photo type: Abstract
     - Watch-outs: Foreground subject (legs and feet) are blurred, obscuring fine detail. Background elements, including the traffic signal and building, are partially obscured by the blur and low depth of field.
+- **benk2_adieee**:  ([link](https://www.threads.com/@benk2_adieee/post/DhUK0LKn03D))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Where darkness lingers, morning leaves behind three tiny pe…_
 - **___nila.savitri**: I captured this early yesterday morning when the ambient light was still very low and the background was naturally in deep shadow. Exposing directly for the highlights on the dew drops dropped the background into darkness, and I just deepened the blacks slightly in post to keep all the focus on those three pearls. ([link](https://www.threads.com/@___nila.savitri/post/DhUJbLkGst6))
   - _Replying to: Three pearls is exactly right - they are lined up like they…_
 - **bobdee_photo**: Splash, Makoko, Lagos, Nigeria ([link](https://www.threads.com/@bobdee_photo/post/DhT1el1ln6L))
