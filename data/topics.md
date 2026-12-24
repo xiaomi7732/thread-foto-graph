@@ -2,7 +2,7 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: water, photo, photograph, type
+## Topic: water, photo, photograph, description
 
 - **Thread** [17874169608658751](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW): One Frame, One Year 📷 Before 2026 wraps up: the one photo from this year you keep coming back to. Mine is from Miner's Corner - the family crossing the path, framed by the trees. Show me ONE frame - no context needed, or give it a three-word title. Replying is consent: • Top 5 featured after Christmas, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: Three people, including a man, a woman, and a child, are walking along a path bordered by large rocks and dense green foliage, with a wooden shelter visible in the background. Photograph read: The composition is framed by tree branches and rocks in the foreground, leading the eye toward the subjects. Lighting is diffused, casting soft shadows and muted tones across the scene. The rendering is naturalistic with no visible signs of digital artifacts or overexposure. Photo type: Naturalistic
@@ -49,6 +49,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     _(+1 more reply already answered under this, see archive)_
     - **[NEEDS REPLY]** Reply by arandale0202:  ([link](https://www.threads.com/@arandale0202/post/DhUgFTsFEvZ))
       - Photo: Description: A rain-splattered car windshield shows a single autumn leaf resting on the glass, with blurred reflections of red vehicle lights and wet surroundings. Photograph read: The image is captured from inside a vehicle, with water droplets and streaks across the windshield. Reflections of red lights are visible through the wet surface. The leaf is in focus relative to the background, but the background is indistinct due to motion blur and wetness. Photo type: Abstract
+  - **[NEEDS REPLY]** Reply by george.s.photo: Thanks for featuring my photo 🙋‍♂️🙏🙏 ([link](https://www.threads.com/@george.s.photo/post/DhUJig1pQra))
   - Reply by ___nila.savitri: Where darkness lingers, morning leaves behind three tiny pearls of light. ([link](https://www.threads.com/@___nila.savitri/post/DhUCDm6GklI))
     - Photo: Description: A close-up shows three spherical water droplets clinging to slender green plant stems against a solid black background. The droplets reflect the surrounding plant structures and light. Photograph read: The composition is centered on the droplets and stems, with strong contrast between the illuminated greenery and the black background. Lighting appears to be directional, highlighting the droplets’ surfaces and the plant’s texture. Rendering is sharp on the droplets and stems, with no visible motion blur or chromatic aberration. Photo type: Macro
     _(+3 more replies already answered under this, see archive)_
@@ -138,8 +139,6 @@ _Compact, actionable-first view: only replies still awaiting a response are show
       - Reply by d1xshooter: I have a grow light on the counter. Gives off a cool cast on everything near it ([link](https://www.threads.com/@d1xshooter/post/DhS_fzylixl))
         - Reply by saars.foto: A grow light with a nightclub side hustle - that explains the glow perfectly. Thanks for sharing it. ([link](https://www.threads.com/@saars.foto/post/DhTAgTZkdZy))
           - **[NEEDS REPLY]** Reply by d1xshooter: Right?!?! lol ([link](https://www.threads.com/@d1xshooter/post/DhTBJDQlvWl))
-  - Reply by saars.foto: Light and Shadow Thursday favorites are up - six frames, featured here: https://www.threads.com/@saars.foto/post/DgzLEDkleuv ([link](https://www.threads.com/@saars.foto/post/DhS5OuSFRuR))
-    - **[NEEDS REPLY]** Reply by george.s.photo: Thanks for featuring my photo 🙋‍♂️🙏🙏 ([link](https://www.threads.com/@george.s.photo/post/DhUJig1pQra))
   _(+196 more replies elsewhere in this thread already answered, see [full thread](threads/18035092760862739.md))_
 - **Thread** [18093903857538185](https://www.threads.com/@saars.foto/post/DhSHnEYoCHF): Thanks to the Seattle snowstorm, we got stuck in Albuquerque for two days and finally made it home. Snapped these two at Phoenix airport during our transfer back to Sea-Tac.
   - Photo: Description: A person in a light-colored hoodie walks away down a long, modern hallway with reflective flooring and curved walls, where warm light casts elongated shadows and reflections. Photograph read: The hallway features a glossy floor mirroring light and shadows, with vertical light bands on the right wall and circular wall-mounted displays. The ceiling has linear panels, and the lighting creates strong contrast between illuminated areas and darker zones. Photo type: Interior architectural
