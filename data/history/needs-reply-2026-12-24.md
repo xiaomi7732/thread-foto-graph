@@ -4,15 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (21)
+## Needs Reply (19)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
-- **marcinewiese**: A peeping Tom ([link](https://www.threads.com/@marcinewiese/post/DhVfd0bGAZo))
-  - Photo: Description: A red cardinal perches on a metal bird feeder frame, viewed through a window, with a garden shed and flowering plants in the background. Photograph read: The image is taken from indoors, with a window ledge holding decorative items. Natural daylight illuminates the scene, with the cardinal and feeder in focus. Background elements are slightly softer but still discernible. Photo type: Documentary
-- **jglass8**: Between the cactus 🐰 ([link](https://www.threads.com/@jglass8/post/DhVfbyjFE6s))
-  - Photo: Description: A small rabbit with gray-brown fur and upright ears sits on dry, gravelly ground among spiny green cactus branches. The background includes larger, leafy plants and scattered debris. Photograph read: The image is taken in bright, direct sunlight with strong contrast between sunlit areas and shadows. The rabbit is in focus, but foreground cactus branches partially obscure the view. The ground shows texture and detail, while background elements are less distinct. Photo type: Natural
-- **nilesite**: At Grey’s Papaya. ([link](https://www.threads.com/@nilesite/post/DhVetCRkQly))
-  - Photo: Description: The photograph shows the interior of a food stand or diner, with a yellow counter, stainless steel drink dispensers, and a tiled wall covered in colorful, vintage-style signs advertising tropical drinks and hot dogs. A glass partition separates the viewer from the counter area. Photograph read: The image is taken from behind a glass barrier, with reflections of the street and buildings visible on the glass. Lighting is even and functional, likely from overhead fluorescent fixtures. The image is in focus, with clear visibility of text on signs and objects on the counter. No motion blur or chromatic aberration is evident. Photo type: Commercial interior
+- **glendagh25**: Hubbard Glacier Alaska ([link](https://www.threads.com/@glendagh25/post/DhVgm9eoHTW))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **dianelynnturnbull**: Seafoam heart. I know it's Thursday, but I missed the Wednresday post and I have missed being a part of your photo challenges! Merry Christmas! ([link](https://www.threads.com/@dianelynnturnbull/post/DhVd58yETlc))
