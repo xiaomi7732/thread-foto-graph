@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 228,
+      "reply_count": 229,
       "replies": [
         {
           "username": "george.s.photo",
@@ -131,7 +131,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "dngrumpy",
+                  "text": "Milky Way in Maine was in Father\u2019s Day weekend so not too bad, the Aurora night was around 30\u00b0f a windy, it was awful.",
+                  "permalink": "https://www.threads.com/@dngrumpy/post/DhULezwJHlF",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
