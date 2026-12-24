@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (24)
+## Needs Reply (25)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
+- **shiawasemainichi5**: Thank you very much. I was already getting ready to go home at that time, so I was just idly gazing at the lotus field. As usual, I was taking pictures of other people, so the blur in this photo might have been purely by chance. ([link](https://www.threads.com/@shiawasemainichi5/post/DhWOzB6IxRv))
+  - _Replying to: That streak of neon yellow cutting through all the green - …_
 - **suzannecheavens**: It was quite accidental. I was up early in West Texas on a road trip and took a wrong turn. I realized my error and turned off the highway to retrace my steps. This was my view to the east. ([link](https://www.threads.com/@suzannecheavens/post/DhWMeq0BDTW))
   - _Replying to: Four turbines, perfectly spaced, and the sun just touching …_
 - **kennethstevenson9**: This is the Columbia River in S.W. Washington , the photo was taken at the north end of the marina in Kalama. ([link](https://www.threads.com/@kennethstevenson9/post/DhWNF1dkhIV))
