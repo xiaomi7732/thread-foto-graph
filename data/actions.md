@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (24)
+## Needs Reply (25)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **pattijphoto**: Screech Owl ([link](https://www.threads.com/@pattijphoto/post/DhV1ZteEc_k))
@@ -17,6 +17,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A large cargo ship floats on a wide, calm body of water under an overcast sky, with forested hills in the background and industrial structures on the right shoreline. Photograph read: The image has a muted, cool color palette dominated by blues and grays. The water reflects the sky and clouds with soft ripples. Lighting is diffuse and even, with no strong directional light source. The ship is visible but not sharply detailed, and the distant hills and industrial area are subdued. Photo type: Landscape
 - **hannele.heikkinen**: It was 2 pm 9.1.2026, -32 degrees celcius, the sun was going down. ([link](https://www.threads.com/@hannele.heikkinen/post/DhVxd1wgFV5))
   - _Replying to: What time of day caught this light? The orange sun behind a…_
+- **kidsdrs**: Cologne market plaza -- Germany. ([link](https://www.threads.com/@kidsdrs/post/DhV-n88GHDM))
+  - _Replying to: That last light catching the tower while the plaza has alre…_
 - **d1xshooter**: Thank you for supporting my image ([link](https://www.threads.com/@d1xshooter/post/DhVpt_EEZ5M))
   - _Replying to: Thirty seconds well spent. Thanks for sharing the story beh…_
 
