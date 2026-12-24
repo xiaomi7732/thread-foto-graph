@@ -105,9 +105,14 @@
           "text": "That first one is the first picture I took in Alaska with a 110 disposable camera in 1989 and you know when I was salmon fishing. The other two are at Boardman Park in Taylor, Michigan here",
           "permalink": "https://www.threads.com/@uglytothebone_uttb21/post/DhU4QYXHmz8",
           "photos": [
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)"
+            "Description: A bird, likely an eagle, is captured mid-air above a large body of water, with distant mountains under a cloudy sky. The water surface shows ripples and reflections, and a fishing rod is partially visible in the foreground. Photograph read: The image has a muted color palette with soft, diffuse lighting. The composition centers the bird against a vast water expanse, with mountains forming a horizontal horizon. The rendering appears slightly textured or grainy, with visible surface detail on the water and a soft focus on the bird. Photo type: Naturalism",
+            "Description: A dark, rounded object partially submerged in murky water, surrounded by reeds and floating debris, with some green leaves in the foreground. Photograph read: The image is viewed through vertical reeds, with a shallow depth of field blurring the foreground leaves. Lighting is diffuse and flat, casting minimal contrast. Water surface shows gentle ripples and scattered debris. Photo type: Natural",
+            "Description: A frog with mottled green and brown skin and a prominent blue eye is partially submerged in shallow water, surrounded by dry, cracked leaves and a rocky or muddy substrate. Photograph read: The image is taken from a high angle, with the frog centered. Lighting appears diffuse and even, casting minimal shadows. The water surface reflects the frog and surrounding debris, creating a slightly distorted view. The image has a somewhat grainy or textured appearance, possibly due to low resolution or compression. Photo type: Naturalistic"
+          ],
+          "watch_outs": [
+            "",
+            "",
+            "- The frog\u2019s eye appears slightly overexposed and lacks fine detail, with a bright blue reflection dominating the iris. - The water surface and surrounding leaves show visible texture and distortion, reducing clarity of the frog\u2019s skin pattern and limbs."
           ],
           "needs_response": true,
           "action": "reply",
