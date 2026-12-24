@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (26)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **shiawasemainichi5**: Thank you very much. I was already getting ready to go home at that time, so I was just idly gazing at the lotus field. As usual, I was taking pictures of other people, so the blur in this photo might have been purely by chance. ([link](https://www.threads.com/@shiawasemainichi5/post/DhWOzB6IxRv))
@@ -17,6 +17,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: All that calm water doing the reflecting, and the ship sitt…_
 - **d1xshooter**: Thank you for supporting my image ([link](https://www.threads.com/@d1xshooter/post/DhVpt_EEZ5M))
   - _Replying to: Thirty seconds well spent. Thanks for sharing the story beh…_
+- **kes_ward**: There is a mirrored table set in what luckily just happens to be the perfect position for this shot. Took a few minutes to set the camera up in just the right position and luckily it wasn’t very busy so nobody around. ([link](https://www.threads.com/@kes_ward/post/DhWTX_mjiqZ))
+  - _Replying to: What is giving you that perfect reflection in the foregroun…_
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **julie.cameranz**: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
