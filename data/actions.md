@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (24)
+## Needs Reply (25)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **redgnome2020**:  ([link](https://www.threads.com/@redgnome2020/post/DhUUt6MExTL))
+  - Photo: (photo pending description - will be described on a future run)
 - **lidai9952**:  ([link](https://www.threads.com/@lidai9952/post/DhUTslfH4hm))
   - Photo: Description: A single dried leaf rests on a translucent, textured surface that appears to be ice or frozen water, with small bubbles and debris scattered around. Photograph read: The image is a close-up with diffuse, even lighting. The surface has a granular, crystalline texture, and the leaf is partially embedded in the ice, showing its veins and edges. The composition is centered on the leaf, with a thin, dark line running diagonally across the frame. Photo type: Macro
 - **rileycoop_t**:  ([link](https://www.threads.com/@rileycoop_t/post/DhUQHZGFed0))
