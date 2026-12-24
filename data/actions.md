@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **kennethstevenson9**: Grey day reflections. ([link](https://www.threads.com/@kennethstevenson9/post/DhVyAJLknMk))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A large cargo ship floats on a wide, calm body of water under an overcast sky, with forested hills in the background and industrial structures on the right shoreline. Photograph read: The image has a muted, cool color palette dominated by blues and grays. The water reflects the sky and clouds with soft ripples. Lighting is diffuse and even, with no strong directional light source. The ship is visible but not sharply detailed, and the distant hills and industrial area are subdued. Photo type: Landscape
 - **hannele.heikkinen**: It was 2 pm 9.1.2026, -32 degrees celcius, the sun was going down. ([link](https://www.threads.com/@hannele.heikkinen/post/DhVxd1wgFV5))
   - _Replying to: What time of day caught this light? The orange sun behind a…_
 - **d1xshooter**: Thank you for supporting my image ([link](https://www.threads.com/@d1xshooter/post/DhVpt_EEZ5M))
