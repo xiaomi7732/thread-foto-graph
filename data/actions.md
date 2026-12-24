@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (26)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **pattijphoto**: Screech Owl ([link](https://www.threads.com/@pattijphoto/post/DhV1ZteEc_k))
@@ -45,6 +45,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A young child in a small wooden boat is splashing water, with droplets frozen mid-air, while smiling broadly. The background shows blurred water and indistinct structures, suggesting a river or canal setting. Photograph read: The image has a shallow depth of field, with the child and splashes in focus and the background blurred. Lighting is bright and even, likely natural daylight, with no visible shadows or overexposure. The water droplets are rendered with high clarity, indicating a fast shutter speed. Photo type: Action
 - **posts.by.norman**: Thanks for the appreciation! ([link](https://www.threads.com/@posts.by.norman/post/DhUqAKGnzKX))
   - _Replying to: Mobile timing is its own sport. The drops still showed up b…_
+- **mopixcle**: Early morning in all it's glory. ([link](https://www.threads.com/@mopixcle/post/DhWCnSxEiUL))
+  - _Replying to: Purple, rain-beaded, and glowing from the middle out. Did y…_
 - **kennethstevenson9**: Upon arrival they all sparkled. ([link](https://www.threads.com/@kennethstevenson9/post/DhVyg2hkq6e))
   - _Replying to: Raindrops with patience and a plan. I hope the surprise vis…_
 - **dngrumpy**: lol Been there done that? ([link](https://www.threads.com/@dngrumpy/post/DhTr6PxJHsr))
