@@ -14,7 +14,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **redgnome2020**: Every night I think. ([link](https://www.threads.com/@redgnome2020/post/DhUe3XoE7LS))
   - _Replying to: Is that pier lit like that every evening, or did you catch …_
 - **arandale0202**:  ([link](https://www.threads.com/@arandale0202/post/DhUgFTsFEvZ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A rain-splattered car windshield shows a single autumn leaf resting on the glass, with blurred reflections of red vehicle lights and wet surroundings. Photograph read: The image is captured from inside a vehicle, with water droplets and streaks across the windshield. Reflections of red lights are visible through the wet surface. The leaf is in focus relative to the background, but the background is indistinct due to motion blur and wetness. Photo type: Abstract
   - _Replying to: Wet Wednesday 💧 A puddle. 📸_
 - **benk2_adieee**:  ([link](https://www.threads.com/@benk2_adieee/post/DhUK0LKn03D))
   - Photo: Description: A close-up shows several water droplets resting on a green plant stem against a dark background, with blurred pinkish-red elements in the distance. Photograph read: The image features a shallow depth of field, with the stem and droplets in focus while the background is heavily blurred. Lighting appears to be directional, illuminating the droplets and stem with high contrast against the dark surroundings. The rendering shows visible texture on the stem and slight reflections within the droplets. Photo type: Macro
