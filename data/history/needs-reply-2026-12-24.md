@@ -1,0 +1,44 @@
+# Needs Reply
+
+_Flat list of photos, questions, and substantive text replies still awaiting a written reply -- no topic grouping, no already-answered branches, no reply tree to walk, and each thread's link shown only once. See data/topics.md for fuller structural/thread context, or data/threads/<id>.md for the full conversation. See data/needs-like.md for the (much smaller) short acknowledgements and common thanks/praise that just need a like._
+
+_This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
+
+## Needs Reply (15)
+
+### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **maryregan4402**:  ([link](https://www.threads.com/@maryregan4402/post/DhUpG1boL2g))
+  - Photo: Description: A black-and-white nighttime photograph shows a line of cars on a wet road, with a steep, illuminated rock face to the right and a traffic sign indicating a curve and speed limit. Raindrops are visible on the lens, creating bokeh effects. Photograph read: The image is in monochrome, with artificial lighting from street lamps casting highlights on the rock face and vehicle taillights. The composition is from a low angle, looking up the road. Raindrops on the lens cause circular bokeh artifacts across the upper portion of the frame. Photo type: Urban night photography
+    - Watch-outs: Raindrops on the lens obscure parts of the sky and upper vehicle surfaces, reducing clarity. The rock face is partially shadowed, limiting texture detail in darker areas.
+- **arandale0202**:  ([link](https://www.threads.com/@arandale0202/post/DhUgFTsFEvZ))
+  - Photo: Description: A rain-splattered car windshield shows a single autumn leaf resting on the glass, with blurred reflections of red vehicle lights and wet surroundings. Photograph read: The image is captured from inside a vehicle, with water droplets and streaks across the windshield. Reflections of red lights are visible through the wet surface. The leaf is in focus relative to the background, but the background is indistinct due to motion blur and wetness. Photo type: Abstract
+  - _Replying to: Wet Wednesday 💧 A puddle. 📸_
+- **benk2_adieee**:  ([link](https://www.threads.com/@benk2_adieee/post/DhUK0LKn03D))
+  - Photo: Description: A close-up shows several water droplets resting on a green plant stem against a dark background, with blurred pinkish-red elements in the distance. Photograph read: The image features a shallow depth of field, with the stem and droplets in focus while the background is heavily blurred. Lighting appears to be directional, illuminating the droplets and stem with high contrast against the dark surroundings. The rendering shows visible texture on the stem and slight reflections within the droplets. Photo type: Macro
+  - _Replying to: Where darkness lingers, morning leaves behind three tiny pe…_
+- **___nila.savitri**: Nice one! Looks like we were both out catching morning droplets☺️ ([link](https://www.threads.com/@___nila.savitri/post/DhUNgpYGr2w))
+  - _Replying to: (photo reply, no text)_
+- **bobdee_photo**: Splash, Makoko, Lagos, Nigeria ([link](https://www.threads.com/@bobdee_photo/post/DhT1el1ln6L))
+  - Photo: Description: A young child in a small wooden boat is splashing water, with droplets frozen mid-air, while smiling broadly. The background shows blurred water and indistinct structures, suggesting a river or canal setting. Photograph read: The image has a shallow depth of field, with the child and splashes in focus and the background blurred. Lighting is bright and even, likely natural daylight, with no visible shadows or overexposure. The water droplets are rendered with high clarity, indicating a fast shutter speed. Photo type: Action
+- **posts.by.norman**: Thanks for the appreciation! ([link](https://www.threads.com/@posts.by.norman/post/DhUqAKGnzKX))
+  - _Replying to: Mobile timing is its own sport. The drops still showed up b…_
+- **dngrumpy**: lol Been there done that? ([link](https://www.threads.com/@dngrumpy/post/DhTr6PxJHsr))
+  - _Replying to: Flying stones and warm cave water in the same set - that is…_
+- **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
+  - _Replying to: Obsessed is fair - those droplets are turning dead leaves i…_
+- **julie.cameranz**: I'm really glad they approached me, although I was going to approach the boys myself because I knew I had some great shots of them. ([link](https://www.threads.com/@julie.cameranz/post/DhTiD1eH4VL))
+  - _Replying to: That is the best kind of ending for a photo like that. Glad…_
+- **ulrike6417**: Das ist eine Einfahrt! ([link](https://www.threads.com/@ulrike6417/post/DhTGRIfAP91))
+  - _Replying to: Red berries in front, one pale puddle behind - the whole pa…_
+- **y_marjorie**: Thank you. The pup kept tearing the lawn up chasing golf carts back & forth. And once the drains were properly reinstalled it seemed stone was the answer. ([link](https://www.threads.com/@y_marjorie/post/DhUY35nIw1a))
+  - _Replying to: That stonework earned its keep - it looks great finished. T…_
+- **eelizjjjm**: These leaves are congregating at the edge of Ogle Lake- Brown County State Park as we hiked around the perimeter. ([link](https://www.threads.com/@eelizjjjm/post/DhS950XIEka))
+  - _Replying to: (photo reply, no text)_
+- **d1xshooter**: Right?!?! lol ([link](https://www.threads.com/@d1xshooter/post/DhTBJDQlvWl))
+  - _Replying to: A grow light with a nightclub side hustle - that explains t…_
+- **george.s.photo**: Thanks for featuring my photo 🙋‍♂️🙏🙏 ([link](https://www.threads.com/@george.s.photo/post/DhUJig1pQra))
+  - _Replying to: Light and Shadow Thursday favorites are up - six frames, fe…_
+
+### Thanks to the Seattle snowstorm, we got stuck in Albuquerqu… ([thread](https://www.threads.com/@saars.foto/post/DhSHnEYoCHF))
+- **infamous_harsh1t**: Lovely light. The black dots kind of gave the illusion of water falling on the plane😅 ([link](https://www.threads.com/@infamous_harsh1t/post/DhTGUjJFayV))
+
