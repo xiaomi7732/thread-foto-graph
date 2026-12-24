@@ -2,17 +2,24 @@
   "nodes": [
     {
       "id": "17939350020146520",
-      "label": "wet, wednesday, favorites, did",
+      "label": "water, photo, droplets, photograph",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scro\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scroll: @bobdee_photo - splash in the boat @julie.cameranz - golden-hour surfer @rileycoop_t - droplets on a leaf @pattijphoto - stork in the rain @george.s.photo - puddle stride Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhUzgAJM7Jd/",
       "permalink": "https://www.threads.com/@saars.foto/post/DhU0FTMlTUk",
       "photos": [
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)",
-        "(photo pending description - will be described on a future run)"
+        "Description: A young child with short dark hair is in a small wooden boat, splashing water with an outstretched hand, while smiling broadly at the camera. The background shows blurred water and indistinct structures, suggesting a river or canal setting. Photograph read: The image has a shallow depth of field, with the child in focus and the background significantly blurred. Lighting appears natural and diffused, illuminating the child\u2019s face and the water droplets. The water splash is rendered with visible droplets, indicating a fast shutter speed. The image has a slight softness in the skin tones and boat edges, but no obvious digital artifacts or color banding. Photo type: Portrait",
+        "Description: A surfer in a wetsuit is captured mid-air above a breaking wave, with water spray visible around them, against a golden-hued sky with scattered clouds. Photograph read: The composition centers the surfer against a wave crest, with the sky occupying the upper third. Lighting is warm and diffuse, casting a golden glow across the water and sky. The wave\u2019s surface shows texture and motion, with the surfer rendered as a silhouette with minimal visible detail on their form or board. Photo type: Action sports",
+        "Description: A close-up shows a dry, brown leaf resting on dark, textured ground, with multiple water droplets clinging to its surface. The background is out of focus and indistinct. Photograph read: The leaf is in focus with visible surface texture and droplet reflections, while the surrounding ground is blurred. Lighting appears directional, casting highlights on the droplets and leaf veins. The image has a shallow depth of field and natural color rendering. Photo type: Macro",
+        "Description: A large wading bird with a long, curved beak and wet, matted plumage stands in shallow water, with a dark, reflective surface behind it and visible raindrops falling. Photograph read: The subject is in focus but appears slightly soft; lighting is diffuse and even, with no harsh shadows or highlights. The background is blurred, and the water surface shows scattered reflections and droplets. Photo type: Nature portrait",
+        "Description: A low-angle black-and-white shot captures the lower body of a person walking past a puddle, with reflections of a traffic light and a directional sign visible in the water. Photograph read: The image is composed with the person\u2019s legs and feet in the foreground, while the puddle\u2019s reflection occupies the center. Lighting is flat and even, suggesting overcast conditions. Rendering is monochrome with moderate contrast, and the reflection is relatively clear despite the shallow depth of field. Photo type: Urban street photography"
+      ],
+      "watch_outs": [
+        "",
+        "The surfer\u2019s silhouette is underexposed relative to the background, obscuring fine details of their wetsuit or board. The spray of water around the surfer is visible as discrete droplets, but lacks sharpness or defined structure.",
+        "The background is heavily blurred, obscuring context and depth. The leaf\u2019s edges and veins are partially obscured by overlapping droplets and low contrast.",
+        "- The bird\u2019s head and beak show some texture loss due to wetness and shallow depth of field, reducing fine detail. - Background blur obscures any context or environmental detail beyond the water surface.",
+        "- Reflections in the puddle are partially obscured by ripples and debris, reducing clarity of the traffic light and sign. - The person\u2019s right foot and lower leg are slightly out of focus, with motion blur visible in the shoe and ankle area."
       ],
       "reply_count": 6,
       "replies": [
@@ -80,8 +87,8 @@
     },
     {
       "id": "18035092760862739",
-      "label": "water, light, photograph, type",
-      "group": 1,
+      "label": "water, photo, droplets, photograph",
+      "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything water left shining. Mine is a glass of water on a restaurant table, throwing a ring of light onto the white top. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, droplets on a leaf. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
       "permalink": "https://www.threads.com/@saars.foto/post/DhS5L4vHBeh",
@@ -3135,8 +3142,8 @@
     },
     {
       "id": "18093903857538185",
-      "label": "water, light, photograph, type",
-      "group": 1,
+      "label": "water, photo, droplets, photograph",
+      "group": 0,
       "snippet": "Thanks to the Seattle snowstorm, we got stuck in Albuquerqu\u2026",
       "text": "Thanks to the Seattle snowstorm, we got stuck in Albuquerque for two days and finally made it home. Snapped these two at Phoenix airport during our transfer back to Sea-Tac.",
       "permalink": "https://www.threads.com/@saars.foto/post/DhSHnEYoCHF",
@@ -3186,7 +3193,11 @@
   ],
   "edges": [
     {
-      "from": "18035092760862739",
+      "from": "17939350020146520",
+      "to": "18035092760862739"
+    },
+    {
+      "from": "17939350020146520",
       "to": "18093903857538185"
     }
   ]
