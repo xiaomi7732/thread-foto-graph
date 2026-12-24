@@ -2,7 +2,18 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: water, light, photograph, photo
+## Topic: wet, wednesday, favorites, did
+
+- **Thread** [17939350020146520](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk): Wet Wednesday favorites 🏆 5 wet scenes that stopped my scroll: @bobdee_photo - splash in the boat @julie.cameranz - golden-hour surfer @rileycoop_t - droplets on a leaf @pattijphoto - stork in the rain @george.s.photo - puddle stride Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhUzgAJM7Jd/
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS LIKE]** Reply by bobdee_photo: Thank you ([link](https://www.threads.com/@bobdee_photo/post/DhU0NHCFiaf))
+  _(+5 more replies elsewhere in this thread already answered, see [full thread](threads/17939350020146520.md))_
+
+## Topic: water, light, photograph, type
 
 - **Thread** [18035092760862739](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh): Wet Wednesday 💧 Today's prompt is wet - rain, droplets, puddles, anything water left shining. Mine is a glass of water on a restaurant table, throwing a ring of light onto the white top. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, droplets on a leaf. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A glass of water sits on a white table surface, accompanied by two orange bowls and a pair of chopsticks, with a blurred orange chair and dark background behind. Photograph read: The image is taken from a low angle, with shallow depth of field; the foreground objects are in focus while the background is heavily blurred. Lighting is subdued, casting soft shadows, and the image has a warm color cast. Photo type: Candid dining
@@ -44,6 +55,10 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Photo: Description: The image shows numerous water droplets on a transparent surface, with a blurred background that transitions from light gray at the top to dark green at the bottom. Photograph read: The droplets are in sharp focus and reflect light, creating bright highlights. The background exhibits a smooth gradient, with no discernible foreground or background objects. Lighting appears diffuse and even, with no harsh shadows or specular highlights on the droplets. Photo type: Abstract
     _(+1 more reply already answered under this, see archive)_
     - **[NEEDS LIKE]** Reply by alaska.photographer: Home. ([link](https://www.threads.com/@alaska.photographer/post/DhUIoHUmO2n))
+  - Reply by visage159:  ([link](https://www.threads.com/@visage159/post/DhTLluCiLyQ))
+    - Photo: Description: The image shows a view from inside a vehicle on a rainy day, looking down a residential street lined with houses and hedges. A white van is visible on the left, and raindrops cover the windshield. Photograph read: The scene is captured through a wet windshield, with raindrops obscuring parts of the view. Lighting is diffuse and flat, typical of overcast weather. The image has a shallow depth of field, with the dashboard in focus and the road and houses blurred due to distance and atmospheric conditions. Photo type: Documentary
+    - Reply by saars.foto: Rain on the windshield and the whole street gone quiet and gray. Were you headed out into it, or safely parked? ([link](https://www.threads.com/@saars.foto/post/DhTni_CG4Aq))
+      - **[NEEDS REPLY]** Reply by visage159: I was safe and parked on my way to my Mum's. ([link](https://www.threads.com/@visage159/post/DhUyq-ziFFN))
   - Reply by dngrumpy: Waves hitting the sea wall at Brant Rock and Devils Den underwater river in FL ([link](https://www.threads.com/@dngrumpy/post/DhTGOsnoIg2))
     - Photo: Description: The image captures a dynamic splash of water droplets and foam against a bright blue sky with scattered clouds, viewed from a low angle. Photograph read: The composition is dominated by the chaotic motion of water droplets and bubbles, with the sky visible through the spray. Lighting is bright and even, suggesting daylight. Rendering is detailed, showing individual droplets and their translucency, with some minor motion blur and scattered debris. Photo type: Action
     - Photo: Description: A person in diving gear stands on a metal staircase leading to a platform over turquoise water inside a cave, with hanging vegetation illuminated above. Photograph read: The image is taken from a high angle looking down, with strong directional lighting illuminating the water and ceiling vegetation. The staircase and platform are metallic and show clear structure. A red life preserver hangs on the railing. The water has a vibrant blue-green gradient. The cave ceiling has a textured, rocky appearance with hanging plant-like formations. Photo type: Cave exploration
@@ -104,7 +119,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
           - **[NEEDS REPLY]** Reply by d1xshooter: Right?!?! lol ([link](https://www.threads.com/@d1xshooter/post/DhTBJDQlvWl))
   - Reply by saars.foto: Light and Shadow Thursday favorites are up - six frames, featured here: https://www.threads.com/@saars.foto/post/DgzLEDkleuv ([link](https://www.threads.com/@saars.foto/post/DhS5OuSFRuR))
     - **[NEEDS REPLY]** Reply by george.s.photo: Thanks for featuring my photo 🙋‍♂️🙏🙏 ([link](https://www.threads.com/@george.s.photo/post/DhUJig1pQra))
-  _(+190 more replies elsewhere in this thread already answered, see [full thread](threads/18035092760862739.md))_
+  _(+188 more replies elsewhere in this thread already answered, see [full thread](threads/18035092760862739.md))_
 - **Thread** [18093903857538185](https://www.threads.com/@saars.foto/post/DhSHnEYoCHF): Thanks to the Seattle snowstorm, we got stuck in Albuquerque for two days and finally made it home. Snapped these two at Phoenix airport during our transfer back to Sea-Tac.
   - Photo: Description: A person in a light-colored hoodie walks away down a long, modern hallway with reflective flooring and curved walls, where warm light casts elongated shadows and reflections. Photograph read: The hallway features a glossy floor mirroring light and shadows, with vertical light bands on the right wall and circular wall-mounted displays. The ceiling has linear panels, and the lighting creates strong contrast between illuminated areas and darker zones. Photo type: Interior architectural
   - Photo: Description: A Southwest Airlines aircraft is parked at an airport gate with a jet bridge connected, viewed through a window with visible water droplets. The scene is set during twilight, with distant hills and airport infrastructure in the background. Photograph read: The image captures a wide view of the tarmac with the aircraft as the central subject. Lighting suggests late afternoon or early evening, casting soft shadows and warm tones across the scene. The window’s water droplets are prominent and scatter across the upper portion of the frame, partially obscuring the view. Photo type: Documentary
