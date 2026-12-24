@@ -6,9 +6,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ## Needs Reply (19)
 
+### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
+- **kes_ward**: Gloucester Cathedral. ([link](https://www.threads.com/@kes_ward/post/DhVkJnxEUo4))
+  - Photo: (photo pending description - will be described on a future run)
+
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
-- **dianelynnturnbull**: Seafoam heart. I know it's Thursday, but I missed the Wednresday post and I have missed being a part of your photo challenges! Merry Christmas! ([link](https://www.threads.com/@dianelynnturnbull/post/DhVd58yETlc))
-  - Photo: Description: The image shows a close-up of a wet, textured surface with a central, irregularly shaped patch of colorful, granular material, surrounded by a dense network of translucent, iridescent bubbles. Photograph read: The composition is dominated by the central patch, with bubbles forming a web-like pattern around it. Lighting appears diffuse, causing reflections and refractions within the bubbles, creating rainbow-like color shifts. The rendering is detailed in the central patch, showing granular texture and color gradients, while the surrounding bubbles are semi-transparent with visible internal structure. Photo type: Abstract
 - **julie.cameranz**: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
 - **george.s.photo**: Thank you very much 🙏☺️ I had a few minutes to kill, I saw the puddle and waited for a bit. I took a few frames, and this one turned out the best. ([link](https://www.threads.com/@george.s.photo/post/DhVLpW6pQZQ))
   - _Replying to: @george.s.photo closes the Wet Wednesday favorites with tha…_
