@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **suzannecheavens**:  ([link](https://www.threads.com/@suzannecheavens/post/DhWEArAjz4o))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows four wind turbines silhouetted against a sunset sky with horizontal cloud layers, the sun low on the horizon near the center. Photograph read: The sky displays a gradient from orange near the sun to blue-gray above, with visible cloud strata. The turbines are dark and sharply defined against the bright background. The foreground is uniformly dark, obscuring ground detail. No visible motion blur or chromatic aberration. Photo type: Silhouette
 - **pattijphoto**: Screech Owl ([link](https://www.threads.com/@pattijphoto/post/DhV1ZteEc_k))
   - Photo: Description: An owl with mottled gray and white plumage is nestled within a hollow of a large, textured tree trunk. The owl’s eyes are closed, and its body is partially obscured by the tree’s interior. Photograph read: The image is a close-up with shallow depth of field, focusing on the owl. Lighting is directional, illuminating the owl’s right side and the tree’s outer bark, while the interior of the hollow is in shadow. The owl’s feathers show fine texture, and the tree’s bark has visible grain and cracks. Photo type: Naturalistic
 - **smilingjeannie**: Thank you. He truly was the best. Without a doubt my most frequently viewed photo in 2026. ❤️ Merry Christmas to you and yours. ([link](https://www.threads.com/@smilingjeannie/post/DhV3ouPna9b))
