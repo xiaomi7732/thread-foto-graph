@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (18)
+## Needs Reply (19)
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **dianelynnturnbull**: Seafoam heart. I know it's Thursday, but I missed the Wednresday post and I have missed being a part of your photo challenges! Merry Christmas! ([link](https://www.threads.com/@dianelynnturnbull/post/DhVd58yETlc))
@@ -18,6 +18,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **sunitha.madhavan.1**:  ([link](https://www.threads.com/@sunitha.madhavan.1/post/DhU-_3ZEl0z))
   - Photo: Description: A clear glass containing water sits on a dark, reflective surface, with a second glass partially visible behind it. The background includes blurred wooden slats and a metallic object. Photograph read: The image is taken at a low angle, capturing reflections on the surface. Lighting is ambient and diffused, with a warm spot reflecting off the surface. The glass is in focus, but the background is out of focus. The surface shows specular highlights and minor imperfections. Photo type: Still life
+- **uglytothebone_uttb21**: That was my high school graduation. I graduated in '86 and my girlfriend I didn't graduate till '89 So my mom, dad took us on a princess Cruise through seven cities. Not the day was just the same and fishing trip on the 25-ft Searay in 300 ft of water fishing 90 ft down. The captain was blowing up Herring with a syringe and the eagles were like seagulls. They were everywhere. I have a little disposable camera. I took six pictures. This was the sixth one reel that turned out. No diving ([link](https://www.threads.com/@uglytothebone_uttb21/post/DhVkALklBsd))
+  - _Replying to: A 1989 disposable camera and an eagle over Alaska water - t…_
 - **arandale0202**:  ([link](https://www.threads.com/@arandale0202/post/DhUgFTsFEvZ))
   - Photo: Description: A rain-splattered car windshield shows a single autumn leaf resting on the glass, with blurred reflections of red vehicle lights and wet surroundings. Photograph read: The image is captured from inside a vehicle, with water droplets and streaks across the windshield. Reflections of red lights are visible through the wet surface. The leaf is in focus relative to the background, but the background is indistinct due to motion blur and wetness. Photo type: Abstract
   - _Replying to: Wet Wednesday 💧 A puddle. 📸_
