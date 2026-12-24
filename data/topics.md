@@ -2,7 +2,7 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: water, photo, photograph, type
+## Topic: water, photo, photograph, read
 
 - **Thread** [17874169608658751](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW): One Frame, One Year 📷 Before 2026 wraps up: the one photo from this year you keep coming back to. Mine is from Miner's Corner - the family crossing the path, framed by the trees. Show me ONE frame - no context needed, or give it a three-word title. Replying is consent: • Top 5 featured after Christmas, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: Three people, including a man, a woman, and a child, are walking along a path bordered by large rocks and dense green foliage, with a wooden shelter visible in the background. Photograph read: The composition is framed by tree branches and rocks in the foreground, leading the eye toward the subjects. Lighting is diffused, casting soft shadows and muted tones across the scene. The rendering is naturalistic with no visible signs of digital artifacts or overexposure. Photo type: Naturalistic
