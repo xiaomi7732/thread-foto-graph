@@ -4,11 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (20)
+## Needs Reply (21)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DhVp7GCAKhv))
   - Photo: Description: A snow-covered forest at dawn or dusk, with the sun low on the horizon, viewed through the silhouettes of frosted tree branches. Photograph read: The sun is centrally positioned, glowing bright orange-yellow, framed by intricate, snow-laden branches. The foreground and midground are dominated by white, textured snow and frozen branches, with muted, cool-toned shadows. The sky transitions from warm near the sun to pale gray-blue at the edges. The image has a soft, hazy quality, with no visible sharp focus or motion blur. Photo type: Landscape
+- **auerbach_photos**: Yes! The tide was out. This place is magical! It’s on the Bay of Fundy in Canada and it has the world’s highest recorded tide of over 47 feet in 6 hours. I took this standing on the ocean floor! ([link](https://www.threads.com/@auerbach_photos/post/DhVqZgAJAfj))
+  - _Replying to: That red wall against all that green - the colors are doing…_
 - **d1xshooter**: Thank you for supporting my image ([link](https://www.threads.com/@d1xshooter/post/DhVpt_EEZ5M))
   - _Replying to: Thirty seconds well spent. Thanks for sharing the story beh…_
 
