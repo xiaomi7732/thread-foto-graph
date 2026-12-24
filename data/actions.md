@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (26)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **anouc90**:  ([link](https://www.threads.com/@anouc90/post/DhUVPqOIHzg))
+  - Photo: (photo pending description - will be described on a future run)
 - **redgnome2020**:  ([link](https://www.threads.com/@redgnome2020/post/DhUUt6MExTL))
   - Photo: Description: A beach at twilight with a lit pier extending into calm water, featuring a “Port Hilton” sign. The sky is layered with dark and muted blue clouds, and distant boats are visible on the horizon. Photograph read: The image is taken at dusk, with artificial lighting illuminating the pier and its sign. The foreground beach is dark and textured, while the water reflects the pier’s lights. The sky shows a gradient from deep blue to faint pink near the horizon. The composition centers the pier as a leading line toward the water. Photo type: Night photography
 - **lidai9952**:  ([link](https://www.threads.com/@lidai9952/post/DhUTslfH4hm))
