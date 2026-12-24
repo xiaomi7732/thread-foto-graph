@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (17)
+## Needs Reply (18)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **uglytothebone_uttb21**: That first one is the first picture I took in Alaska with a 110 disposable camera in 1989 and you know when I was salmon fishing. The other two are at Boardman Park in Taylor, Michigan here ([link](https://www.threads.com/@uglytothebone_uttb21/post/DhU4QYXHmz8))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **wildlife_curios**:  ([link](https://www.threads.com/@wildlife_curios/post/DhU2YMWEYoB))
   - Photo: Description: A close-up shows a dry, brown leaf with visible veins and surface texture, dotted with water droplets that reflect the leaf’s surface and surrounding environment. The leaf rests against a dark, textured blue background. Photograph read: The image is a macro shot with high contrast between the warm-toned leaf and the cool blue background. Lighting is directional, creating bright highlights on droplets and casting shadows in the leaf’s veins. The focus is sharp on the leaf’s surface and droplets, with no visible motion blur or chromatic aberration. Photo type: Macro
 - **maryregan4402**:  ([link](https://www.threads.com/@maryregan4402/post/DhUpG1boL2g))

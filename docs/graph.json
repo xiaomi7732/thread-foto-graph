@@ -98,8 +98,22 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 266,
+      "reply_count": 267,
       "replies": [
+        {
+          "username": "uglytothebone_uttb21",
+          "text": "That first one is the first picture I took in Alaska with a 110 disposable camera in 1989 and you know when I was salmon fishing. The other two are at Boardman Park in Taylor, Michigan here",
+          "permalink": "https://www.threads.com/@uglytothebone_uttb21/post/DhU4QYXHmz8",
+          "photos": [
+            "(photo pending description - will be described on a future run)",
+            "(photo pending description - will be described on a future run)",
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "wildlife_curios",
           "text": "",
