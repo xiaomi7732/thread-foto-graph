@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 257,
+      "reply_count": 262,
       "replies": [
         {
           "username": "anouc90",
@@ -22,10 +22,21 @@
           "photos": [
             "Description: The photograph shows a close-up of a bush with numerous small, red berries and bare branches, some bearing water droplets. In the background, a house with light siding and a parked red vehicle are partially visible through the foliage. Photograph read: The image is taken from a low angle, with the foreground berries in focus and the background softly blurred. Lighting is diffuse, suggesting an overcast day. The rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Naturalistic"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That one droplet hanging under the berries is doing all the sparkle work. Was this your own yard after rain, or a find on a walk?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhUkIfRnNzf",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "redgnome2020",
@@ -52,10 +63,21 @@
                   "text": "Every night I think.",
                   "permalink": "https://www.threads.com/@redgnome2020/post/DhUe3XoE7LS",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Every night, then - a standing appointment with the water. Lucky pier, lucky us.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUkJd5limL",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -80,7 +102,29 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "lidai9952",
+                  "text": "Actually it's a piece of glass with dew drops.",
+                  "permalink": "https://www.threads.com/@lidai9952/post/DhUjgNLn6nW",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Glass and dew - thank you for setting me straight. It fooled me completely, in the best way.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUkNyRkYBq",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1057,10 +1101,21 @@
                   "text": "The raindrops lingered while awaiting the arrival of surprise visitors.",
                   "permalink": "https://www.threads.com/@kennethstevenson9/post/DhUgAaVm0JI",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Raindrops with patience and a plan. I hope the surprise visitors found them still sparkling.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUkMynjmwI",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
