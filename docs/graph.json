@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 239,
+      "reply_count": 240,
       "replies": [
         {
           "username": "anouc90",
@@ -2310,7 +2310,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "y_marjorie",
+                          "text": "Thank you. The pup kept tearing the lawn up chasing golf carts back & forth. And once the drains were properly reinstalled it seemed stone was the answer.",
+                          "permalink": "https://www.threads.com/@y_marjorie/post/DhUY35nIw1a",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
