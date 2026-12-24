@@ -4,24 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (29)
+## Needs Reply (23)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
-- **shiawasemainichi5**: 「In The Flower Field」 ([link](https://www.threads.com/@shiawasemainichi5/post/DhWFdTmo1eM))
-  - Photo: Description: A person in a bright shirt and cap walks through a dense field of green lotus leaves and pink lotus flowers, viewed from the side. Photograph read: The image exhibits motion blur across the entire frame, with the subject and background both streaked horizontally. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is uniform, with no visible noise or color banding. Photo type: Motion blur
-    - Watch-outs: Whole-image blur obscures fine detail on the subject and background. The subject’s facial features and clothing texture are indistinct due to motion blur.
-- **suzannecheavens**:  ([link](https://www.threads.com/@suzannecheavens/post/DhWEArAjz4o))
-  - Photo: Description: The photograph shows four wind turbines silhouetted against a sunset sky with horizontal cloud layers, the sun low on the horizon near the center. Photograph read: The sky displays a gradient from orange near the sun to blue-gray above, with visible cloud strata. The turbines are dark and sharply defined against the bright background. The foreground is uniformly dark, obscuring ground detail. No visible motion blur or chromatic aberration. Photo type: Silhouette
-- **pattijphoto**: Screech Owl ([link](https://www.threads.com/@pattijphoto/post/DhV1ZteEc_k))
-  - Photo: Description: An owl with mottled gray and white plumage is nestled within a hollow of a large, textured tree trunk. The owl’s eyes are closed, and its body is partially obscured by the tree’s interior. Photograph read: The image is a close-up with shallow depth of field, focusing on the owl. Lighting is directional, illuminating the owl’s right side and the tree’s outer bark, while the interior of the hollow is in shadow. The owl’s feathers show fine texture, and the tree’s bark has visible grain and cracks. Photo type: Naturalistic
-- **smilingjeannie**: Thank you. He truly was the best. Without a doubt my most frequently viewed photo in 2026. ❤️ Merry Christmas to you and yours. ([link](https://www.threads.com/@smilingjeannie/post/DhV3ouPna9b))
-  - _Replying to: Oh~ so sweet. I am sorry for the loss._
-- **kennethstevenson9**: Grey day reflections. ([link](https://www.threads.com/@kennethstevenson9/post/DhVyAJLknMk))
-  - Photo: Description: A large cargo ship floats on a wide, calm body of water under an overcast sky, with forested hills in the background and industrial structures on the right shoreline. Photograph read: The image has a muted, cool color palette dominated by blues and grays. The water reflects the sky and clouds with soft ripples. Lighting is diffuse and even, with no strong directional light source. The ship is visible but not sharply detailed, and the distant hills and industrial area are subdued. Photo type: Landscape
-- **hannele.heikkinen**: It was 2 pm 9.1.2026, -32 degrees celcius, the sun was going down. ([link](https://www.threads.com/@hannele.heikkinen/post/DhVxd1wgFV5))
-  - _Replying to: What time of day caught this light? The orange sun behind a…_
-- **kidsdrs**: Cologne market plaza -- Germany. ([link](https://www.threads.com/@kidsdrs/post/DhV-n88GHDM))
-  - _Replying to: That last light catching the tower while the plaza has alre…_
+- **suzannecheavens**: It was quite accidental. I was up early in West Texas on a road trip and took a wrong turn. I realized my error and turned off the highway to retrace my steps. This was my view to the east. ([link](https://www.threads.com/@suzannecheavens/post/DhWMeq0BDTW))
+  - _Replying to: Four turbines, perfectly spaced, and the sun just touching …_
 - **d1xshooter**: Thank you for supporting my image ([link](https://www.threads.com/@d1xshooter/post/DhVpt_EEZ5M))
   - _Replying to: Thirty seconds well spent. Thanks for sharing the story beh…_
 
