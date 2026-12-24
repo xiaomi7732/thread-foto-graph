@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **nilesite**: At Grey’s Papaya. ([link](https://www.threads.com/@nilesite/post/DhVetCRkQly))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the interior of a food stand or diner, with a yellow counter, stainless steel drink dispensers, and a tiled wall covered in colorful, vintage-style signs advertising tropical drinks and hot dogs. A glass partition separates the viewer from the counter area. Photograph read: The image is taken from behind a glass barrier, with reflections of the street and buildings visible on the glass. Lighting is even and functional, likely from overhead fluorescent fixtures. The image is in focus, with clear visibility of text on signs and objects on the counter. No motion blur or chromatic aberration is evident. Photo type: Commercial interior
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **dianelynnturnbull**: Seafoam heart. I know it's Thursday, but I missed the Wednresday post and I have missed being a part of your photo challenges! Merry Christmas! ([link](https://www.threads.com/@dianelynnturnbull/post/DhVd58yETlc))
