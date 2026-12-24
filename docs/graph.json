@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 217,
+      "reply_count": 218,
       "replies": [
         {
           "username": "___nila.savitri",
@@ -231,7 +231,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "glendagh25",
+                  "text": "The decorations in the house were much more impressive. They were modeled after how the Buchanan family would have decorated in the middle 1800s.",
+                  "permalink": "https://www.threads.com/@glendagh25/post/DhUDVPCDz96",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

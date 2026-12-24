@@ -4,11 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (8)
+## Needs Reply (9)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **bobdee_photo**: Splash, Makoko, Lagos, Nigeria ([link](https://www.threads.com/@bobdee_photo/post/DhT1el1ln6L))
   - Photo: Description: A young child in a small wooden boat is splashing water, with droplets frozen mid-air, while smiling broadly. The background shows blurred water and indistinct structures, suggesting a river or canal setting. Photograph read: The image has a shallow depth of field, with the child and splashes in focus and the background blurred. Lighting is bright and even, likely natural daylight, with no visible shadows or overexposure. The water droplets are rendered with high clarity, indicating a fast shutter speed. Photo type: Action
+- **glendagh25**: The decorations in the house were much more impressive. They were modeled after how the Buchanan family would have decorated in the middle 1800s. ([link](https://www.threads.com/@glendagh25/post/DhUDVPCDz96))
+  - _Replying to: That blue rim turns the whole pool into a ribbon of light. …_
 - **dngrumpy**: lol Been there done that? ([link](https://www.threads.com/@dngrumpy/post/DhTr6PxJHsr))
   - _Replying to: Flying stones and warm cave water in the same set - that is…_
 - **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
