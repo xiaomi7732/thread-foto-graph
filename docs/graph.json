@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 240,
+      "reply_count": 244,
       "replies": [
         {
           "username": "anouc90",
@@ -34,10 +34,21 @@
           "photos": [
             "Description: A beach at twilight with a lit pier extending into calm water, featuring a \u201cPort Hilton\u201d sign. The sky is layered with dark and muted blue clouds, and distant boats are visible on the horizon. Photograph read: The image is taken at dusk, with artificial lighting illuminating the pier and its sign. The foreground beach is dark and textured, while the water reflects the pier\u2019s lights. The sky shows a gradient from deep blue to faint pink near the horizon. The composition centers the pier as a leading line toward the water. Photo type: Night photography"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Is that pier lit like that every evening, or did you catch a special night? I think the glow sitting on calm water is what makes the whole frame.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhUejKPFGLp",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "lidai9952",
@@ -46,10 +57,21 @@
           "photos": [
             "Description: A single dried leaf rests on a translucent, textured surface that appears to be ice or frozen water, with small bubbles and debris scattered around. Photograph read: The image is a close-up with diffuse, even lighting. The surface has a granular, crystalline texture, and the leaf is partially embedded in the ice, showing its veins and edges. The composition is centered on the leaf, with a thin, dark line running diagonally across the frame. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A leaf sealed in ice with all those tiny bubbles around it - winter keeping a souvenir. Did you find it frozen like that, or watch it form?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhUekGvG6Mi",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "rileycoop_t",
@@ -58,10 +80,21 @@
           "photos": [
             "Description: A close-up shows a dry, brown leaf resting on dark, textured ground, covered with numerous water droplets that reflect light. The background is out of focus, suggesting shallow depth of field. Photograph read: The main subject is in focus, with visible leaf veins and droplet surfaces. Lighting highlights the droplets, creating bright specular reflections. The background is blurred, with no discernible features. The image has a shallow depth of field, with the leaf and droplets sharply rendered. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Those droplets are sitting on that leaf like they are in no hurry at all. Morning dew, or after rain?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhUelLvG0bv",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "steve.cozort",
@@ -70,10 +103,21 @@
           "photos": [
             "Description: A twilight beach scene with a calm ocean horizon, a dark foreground shoreline, and a narrow tidal pool reflecting the sky\u2019s gradient. The sky transitions from deep blue to orange near the horizon. Photograph read: The composition is horizontal, with the horizon dividing the frame. The sky shows a smooth gradient from dark blue to orange, reflected in the water and the tidal pool. The foreground is dark, with minimal visible texture or detail. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That narrow pool is holding a second sunrise on the sand. Jax Beach putting on a show - do you get out there often for this?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhUemVvm2yD",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "pbowser",
