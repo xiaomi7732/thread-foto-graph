@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (13)
+## Needs Reply (14)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **maryregan4402**:  ([link](https://www.threads.com/@maryregan4402/post/DhUpG1boL2g))
+  - Photo: (photo pending description - will be described on a future run)
 - **arandale0202**:  ([link](https://www.threads.com/@arandale0202/post/DhUgFTsFEvZ))
   - Photo: Description: A rain-splattered car windshield shows a single autumn leaf resting on the glass, with blurred reflections of red vehicle lights and wet surroundings. Photograph read: The image is captured from inside a vehicle, with water droplets and streaks across the windshield. Reflections of red lights are visible through the wet surface. The leaf is in focus relative to the background, but the background is indistinct due to motion blur and wetness. Photo type: Abstract
   - _Replying to: Wet Wednesday 💧 A puddle. 📸_
