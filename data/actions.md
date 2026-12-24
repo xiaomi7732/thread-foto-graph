@@ -6,42 +6,22 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (14)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **anouc90**:  ([link](https://www.threads.com/@anouc90/post/DhUVPqOIHzg))
   - Photo: Description: The photograph shows a close-up of a bush with numerous small, red berries and bare branches, some bearing water droplets. In the background, a house with light siding and a parked red vehicle are partially visible through the foliage. Photograph read: The image is taken from a low angle, with the foreground berries in focus and the background softly blurred. Lighting is diffuse, suggesting an overcast day. The rendering is naturalistic, with no visible digital artifacts or color distortion. Photo type: Naturalistic
-- **pbowser**: Here you go! ([link](https://www.threads.com/@pbowser/post/DhUNLmXI92i))
-  - Photo: Description: The image shows a textured, granular surface with a dark, vertical shadow or smudge on the right side and a faint, irregularly shaped dark mark near the center. A metal grid structure is partially visible on the right edge. Photograph read: The image has a uniform, grainy texture across the entire frame, with no discernible focal plane. Lighting appears diffuse and even, with no strong directional highlights or shadows. The right edge contains a metallic grid with intersecting bars. Photo type: Unclear
-    - Watch-outs: - Whole-image blur: The entire frame lacks sharpness, making fine detail indistinguishable. - High grain density: The surface exhibits a uniform, coarse grain that obscures texture and form.
-- **george.s.photo**: Wet Wednesday 💧 A puddle. 📸 ([link](https://www.threads.com/@george.s.photo/post/DhUJpbcpbyk))
-  - Photo: Description: A low-angle, black-and-white photograph shows a person’s legs and feet in motion, partially obscuring a traffic signal and a circular road sign with a downward arrow. The background includes a building facade and blurred foliage. Photograph read: The image is captured from a low angle, with the foreground subject blurred and out of focus. Lighting appears to be bright daylight, casting strong shadows. The rendering is monochrome, with high contrast between light and dark areas, and the traffic signal is partially visible but not sharply defined. Photo type: Abstract
-    - Watch-outs: Foreground subject (legs and feet) are blurred, obscuring fine detail. Background elements, including the traffic signal and building, are partially obscured by the blur and low depth of field.
+- **redgnome2020**: Every night I think. ([link](https://www.threads.com/@redgnome2020/post/DhUe3XoE7LS))
+  - _Replying to: Is that pier lit like that every evening, or did you catch …_
 - **benk2_adieee**:  ([link](https://www.threads.com/@benk2_adieee/post/DhUK0LKn03D))
   - Photo: Description: A close-up shows several water droplets resting on a green plant stem against a dark background, with blurred pinkish-red elements in the distance. Photograph read: The image features a shallow depth of field, with the stem and droplets in focus while the background is heavily blurred. Lighting appears to be directional, illuminating the droplets and stem with high contrast against the dark surroundings. The rendering shows visible texture on the stem and slight reflections within the droplets. Photo type: Macro
   - _Replying to: Where darkness lingers, morning leaves behind three tiny pe…_
 - **___nila.savitri**: Nice one! Looks like we were both out catching morning droplets☺️ ([link](https://www.threads.com/@___nila.savitri/post/DhUNgpYGr2w))
   - _Replying to: (photo reply, no text)_
-- **___nila.savitri**: I captured this early yesterday morning when the ambient light was still very low and the background was naturally in deep shadow. Exposing directly for the highlights on the dew drops dropped the background into darkness, and I just deepened the blacks slightly in post to keep all the focus on those three pearls. ([link](https://www.threads.com/@___nila.savitri/post/DhUJbLkGst6))
-  - _Replying to: Three pearls is exactly right - they are lined up like they…_
-- **kusnirah1985**: Another a week then we can enjoy it ([link](https://www.threads.com/@kusnirah1985/post/DhUM177ADpZ))
-  - _Replying to: Those guavas are still wearing the rain. Do they get picked…_
 - **bobdee_photo**: Splash, Makoko, Lagos, Nigeria ([link](https://www.threads.com/@bobdee_photo/post/DhT1el1ln6L))
   - Photo: Description: A young child in a small wooden boat is splashing water, with droplets frozen mid-air, while smiling broadly. The background shows blurred water and indistinct structures, suggesting a river or canal setting. Photograph read: The image has a shallow depth of field, with the child and splashes in focus and the background blurred. Lighting is bright and even, likely natural daylight, with no visible shadows or overexposure. The water droplets are rendered with high clarity, indicating a fast shutter speed. Photo type: Action
-- **dngrumpy**: Milky Way in Maine was in Father’s Day weekend so not too bad, the Aurora night was around 30°f a windy, it was awful. ([link](https://www.threads.com/@dngrumpy/post/DhULezwJHlF))
-  - _Replying to: Milky Way over Maine and aurora over Massachusetts in one d…_
-- **alonemercury82**: Just stopped off near a field getting off work from a night shift. Sunrise was just hitting right that day ([link](https://www.threads.com/@alonemercury82/post/DhUFHUwDdhi))
-  - _Replying to: The sun is doing the rim-lighting for free on every stem. W…_
-- **posts.by.norman**: Epic fail. Couldn't time it right with my mobile phone. ([link](https://www.threads.com/@posts.by.norman/post/DhUJRMln8eY))
-  - _Replying to: Those edge drops are hanging on like clear beads on a neckl…_
-- **smilingjeannie**: A lucky find! ([link](https://www.threads.com/@smilingjeannie/post/DhUHIzynfdw))
-  - _Replying to: One open, one still deciding - and that reflection doubles …_
-- **glendagh25**: The decorations in the house were much more impressive. They were modeled after how the Buchanan family would have decorated in the middle 1800s. ([link](https://www.threads.com/@glendagh25/post/DhUDVPCDz96))
-  - _Replying to: That blue rim turns the whole pool into a ribbon of light. …_
 - **dngrumpy**: lol Been there done that? ([link](https://www.threads.com/@dngrumpy/post/DhTr6PxJHsr))
   - _Replying to: Flying stones and warm cave water in the same set - that is…_
-- **mommatex**: I will have to go after a rain to find out. ([link](https://www.threads.com/@mommatex/post/DhUJ33rkX2l))
-  - _Replying to: A thin waterfall, and then that still pool holding the whol…_
 - **crylionaire**: The web is actually from back home in Michigan. The tree has since been removed but a funnel web spider lived there for a few years. ([link](https://www.threads.com/@crylionaire/post/DhTWZ2nkSS9))
   - _Replying to: Obsessed is fair - those droplets are turning dead leaves i…_
 - **julie.cameranz**: I'm really glad they approached me, although I was going to approach the boys myself because I knew I had some great shots of them. ([link](https://www.threads.com/@julie.cameranz/post/DhTiD1eH4VL))

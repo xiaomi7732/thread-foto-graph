@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 244,
+      "reply_count": 255,
       "replies": [
         {
           "username": "anouc90",
@@ -46,7 +46,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "redgnome2020",
+                  "text": "Every night I think.",
+                  "permalink": "https://www.threads.com/@redgnome2020/post/DhUe3XoE7LS",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -129,10 +140,21 @@
           "watch_outs": [
             "- Whole-image blur: The entire frame lacks sharpness, making fine detail indistinguishable. - High grain density: The surface exhibits a uniform, coarse grain that obscures texture and form."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Here I am squinting into the spray trying to place it - waterfall, wave, or something else entirely? Whatever it is, the backlight turned it into static and glitter.",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhUeqvoFlme",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "george.s.photo",
@@ -144,10 +166,21 @@
           "watch_outs": [
             "Foreground subject (legs and feet) are blurred, obscuring fine detail. Background elements, including the traffic signal and building, are partially obscured by the blur and low depth of field."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The puddle gets the reflection, the stride gets the drama - I think splitting it that way is the whole trick. Did you wait for a passerby, or is that your own step?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhUesIpnO5s",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "___nila.savitri",
@@ -208,10 +241,21 @@
                   "text": "I captured this early yesterday morning when the ambient light was still very low and the background was naturally in deep shadow. Exposing directly for the highlights on the dew drops dropped the background into darkness, and I just deepened the blacks slightly in post to keep all the focus on those three pearls.",
                   "permalink": "https://www.threads.com/@___nila.savitri/post/DhUJbLkGst6",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Exposing for the highlights was the right instinct - those pearls earned the darkness around them. Thanks for sharing how you made it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUewsMDvfr",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -242,10 +286,21 @@
                   "text": "Another a week then we can enjoy it",
                   "permalink": "https://www.threads.com/@kusnirah1985/post/DhUM177ADpZ",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Another week of patience, then. Hope they are sweet when the day comes.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUetoGkccm",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -289,10 +344,21 @@
                   "text": "Milky Way in Maine was in Father\u2019s Day weekend so not too bad, the Aurora night was around 30\u00b0f a windy, it was awful.",
                   "permalink": "https://www.threads.com/@dngrumpy/post/DhULezwJHlF",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Worth it, by the sound of it. Thanks for standing out in that cold for us.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUeuoJloi3",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -346,10 +412,21 @@
                   "text": "Just stopped off near a field getting off work from a night shift. Sunrise was just hitting right that day",
                   "permalink": "https://www.threads.com/@alonemercury82/post/DhUFHUwDdhi",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Night shift ends, sunrise pays you back. That is a fair trade.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUezuxFP8m",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -380,10 +457,21 @@
                   "text": "Epic fail. Couldn't time it right with my mobile phone.",
                   "permalink": "https://www.threads.com/@posts.by.norman/post/DhUJRMln8eY",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Mobile timing is its own sport. The drops still showed up beautifully for you.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUexx3Gwo1",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -448,10 +536,21 @@
                   "text": "A lucky find!",
                   "permalink": "https://www.threads.com/@smilingjeannie/post/DhUHIzynfdw",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Lucky finds count double. Glad this one found you.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUeytLmwIC",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -482,10 +581,21 @@
                   "text": "The decorations in the house were much more impressive. They were modeled after how the Buchanan family would have decorated in the middle 1800s.",
                   "permalink": "https://www.threads.com/@glendagh25/post/DhUDVPCDz96",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A Buchanan-era Christmas sounds like a whole other world. Thanks for the peek inside.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUe0ubG_yw",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1200,10 +1310,21 @@
                   "text": "I will have to go after a rain to find out.",
                   "permalink": "https://www.threads.com/@mommatex/post/DhUJ33rkX2l",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Rain first, then answers. I hope the next shower sends you back out there.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhUevrpleG0",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
