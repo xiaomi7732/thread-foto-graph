@@ -4,7 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (18)
+## Needs Reply (19)
+
+### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
+- **nilesite**: At Grey’s Papaya. ([link](https://www.threads.com/@nilesite/post/DhVetCRkQly))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **dianelynnturnbull**: Seafoam heart. I know it's Thursday, but I missed the Wednresday post and I have missed being a part of your photo challenges! Merry Christmas! ([link](https://www.threads.com/@dianelynnturnbull/post/DhVd58yETlc))
