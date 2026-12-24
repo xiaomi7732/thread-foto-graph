@@ -49,8 +49,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **ulrike6417**: Das ist eine Einfahrt! ([link](https://www.threads.com/@ulrike6417/post/DhTGRIfAP91))
   - _Replying to: Red berries in front, one pale puddle behind - the whole pa…_
 - **y_marjorie**: It wasn’t forgiving! lol See final result below! ([link](https://www.threads.com/@y_marjorie/post/DhT38tAI0ux))
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A stone pathway composed of irregular, flat slabs in earthy tones runs alongside a concrete patio, bordered by a chain-link fence and dark shrubbery. Photograph read: The image is taken from a low angle, capturing strong directional sunlight casting sharp shadows across the stones. The stones show varied textures and colors, with some areas in shadow and others brightly lit. The composition leads the eye along the path toward the background, where a house and outdoor furniture are partially visible. Photo type: Documentary
+  - Photo: Description: The photograph shows a backyard patio with a stone pathway and a concrete slab, bordered by a wooden pergola and garden elements. A black metal table is partially visible in the foreground. Photograph read: The image is taken in bright daylight with strong directional shadows cast across the patio. The stone pathway exhibits varied tones and textures, and the composition leads the eye into the background. The foreground table casts a distinct shadow, and the image has a shallow depth of field, with the background slightly out of focus. Photo type: Landscape
   - _Replying to: Your patio has turned into a little marsh. Is the grass goi…_
 - **shel_bee_g**: Blink of an eye, long enough to see and snap ([link](https://www.threads.com/@shel_bee_g/post/DhTvMryEr4R))
   - _Replying to: That face popping up mid-swim - those eyes are doing all th…_
