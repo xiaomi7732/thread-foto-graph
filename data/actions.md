@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (19)
+## Needs Reply (20)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **pbowser**: Here you go! ([link](https://www.threads.com/@pbowser/post/DhUNLmXI92i))
+  - Photo: (photo pending description - will be described on a future run)
 - **george.s.photo**: Wet Wednesday 💧 A puddle. 📸 ([link](https://www.threads.com/@george.s.photo/post/DhUJpbcpbyk))
   - Photo: Description: A low-angle, black-and-white photograph shows a person’s legs and feet in motion, partially obscuring a traffic signal and a circular road sign with a downward arrow. The background includes a building facade and blurred foliage. Photograph read: The image is captured from a low angle, with the foreground subject blurred and out of focus. Lighting appears to be bright daylight, casting strong shadows. The rendering is monochrome, with high contrast between light and dark areas, and the traffic signal is partially visible but not sharply defined. Photo type: Abstract
     - Watch-outs: Foreground subject (legs and feet) are blurred, obscuring fine detail. Background elements, including the traffic signal and building, are partially obscured by the blur and low depth of field.
