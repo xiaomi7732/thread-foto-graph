@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (24)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **lidai9952**:  ([link](https://www.threads.com/@lidai9952/post/DhUTslfH4hm))
+  - Photo: (photo pending description - will be described on a future run)
 - **rileycoop_t**:  ([link](https://www.threads.com/@rileycoop_t/post/DhUQHZGFed0))
   - Photo: Description: A close-up shows a dry, brown leaf resting on dark, textured ground, covered with numerous water droplets that reflect light. The background is out of focus, suggesting shallow depth of field. Photograph read: The main subject is in focus, with visible leaf veins and droplet surfaces. Lighting highlights the droplets, creating bright specular reflections. The background is blurred, with no discernible features. The image has a shallow depth of field, with the leaf and droplets sharply rendered. Photo type: Macro
 - **steve.cozort**: Sunrise Jax Beach Florida ([link](https://www.threads.com/@steve.cozort/post/DhUPQWJnaTt))
