@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (26)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **kusnirah1985**:  ([link](https://www.threads.com/@kusnirah1985/post/DhT63SQAMPS))
@@ -54,6 +54,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Your patio has turned into a little marsh. Is the grass goi…_
 - **shel_bee_g**: Blink of an eye, long enough to see and snap ([link](https://www.threads.com/@shel_bee_g/post/DhTvMryEr4R))
   - _Replying to: That face popping up mid-swim - those eyes are doing all th…_
+- **picsall**: It hung around as long as we did, a good 15 mins. ([link](https://www.threads.com/@picsall/post/DhT9bSwGTSy))
+  - _Replying to: Wet and shiny indeed, with a rainbow thrown in over the par…_
 - **eelizjjjm**: These leaves are congregating at the edge of Ogle Lake- Brown County State Park as we hiked around the perimeter. ([link](https://www.threads.com/@eelizjjjm/post/DhS950XIEka))
   - _Replying to: (photo reply, no text)_
 - **d1xshooter**: Right?!?! lol ([link](https://www.threads.com/@d1xshooter/post/DhTBJDQlvWl))
