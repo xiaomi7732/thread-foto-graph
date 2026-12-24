@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (16)
+## Needs Reply (17)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **wildlife_curios**:  ([link](https://www.threads.com/@wildlife_curios/post/DhU2YMWEYoB))
+  - Photo: (photo pending description - will be described on a future run)
 - **maryregan4402**:  ([link](https://www.threads.com/@maryregan4402/post/DhUpG1boL2g))
   - Photo: Description: A black-and-white nighttime photograph shows a line of cars on a wet road, with a steep, illuminated rock face to the right and a traffic sign indicating a curve and speed limit. Raindrops are visible on the lens, creating bokeh effects. Photograph read: The image is in monochrome, with artificial lighting from street lamps casting highlights on the rock face and vehicle taillights. The composition is from a low angle, looking up the road. Raindrops on the lens cause circular bokeh artifacts across the upper portion of the frame. Photo type: Urban night photography
     - Watch-outs: Raindrops on the lens obscure parts of the sky and upper vehicle surfaces, reducing clarity. The rock face is partially shadowed, limiting texture detail in darker areas.
