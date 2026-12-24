@@ -10,7 +10,7 @@
       "photos": [
         "Description: Three people, including a man, a woman, and a child, are walking along a path bordered by large rocks and dense green foliage, with a wooden shelter visible in the background. Photograph read: The composition is framed by tree branches and rocks in the foreground, leading the eye toward the subjects. Lighting is diffused, casting soft shadows and muted tones across the scene. The rendering is naturalistic with no visible signs of digital artifacts or overexposure. Photo type: Naturalistic"
       ],
-      "reply_count": 33,
+      "reply_count": 34,
       "replies": [
         {
           "username": "pattijphoto",
@@ -43,7 +43,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "smilingjeannie",
+                  "text": "Thank you. He truly was the best. Without a doubt my most frequently viewed photo in 2026. \u2764\ufe0f Merry Christmas to you and yours.",
+                  "permalink": "https://www.threads.com/@smilingjeannie/post/DhV3ouPna9b",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

@@ -6,11 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (24)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **pattijphoto**: Screech Owl ([link](https://www.threads.com/@pattijphoto/post/DhV1ZteEc_k))
   - Photo: Description: An owl with mottled gray and white plumage is nestled within a hollow of a large, textured tree trunk. The owl’s eyes are closed, and its body is partially obscured by the tree’s interior. Photograph read: The image is a close-up with shallow depth of field, focusing on the owl. Lighting is directional, illuminating the owl’s right side and the tree’s outer bark, while the interior of the hollow is in shadow. The owl’s feathers show fine texture, and the tree’s bark has visible grain and cracks. Photo type: Naturalistic
+- **smilingjeannie**: Thank you. He truly was the best. Without a doubt my most frequently viewed photo in 2026. ❤️ Merry Christmas to you and yours. ([link](https://www.threads.com/@smilingjeannie/post/DhV3ouPna9b))
+  - _Replying to: Oh~ so sweet. I am sorry for the loss._
 - **kennethstevenson9**: Grey day reflections. ([link](https://www.threads.com/@kennethstevenson9/post/DhVyAJLknMk))
   - Photo: Description: A large cargo ship floats on a wide, calm body of water under an overcast sky, with forested hills in the background and industrial structures on the right shoreline. Photograph read: The image has a muted, cool color palette dominated by blues and grays. The water reflects the sky and clouds with soft ripples. Lighting is diffuse and even, with no strong directional light source. The ship is visible but not sharply detailed, and the distant hills and industrial area are subdued. Photo type: Landscape
 - **hannele.heikkinen**: It was 2 pm 9.1.2026, -32 degrees celcius, the sun was going down. ([link](https://www.threads.com/@hannele.heikkinen/post/DhVxd1wgFV5))
