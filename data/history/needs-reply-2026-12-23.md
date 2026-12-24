@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (20)
+## Needs Reply (21)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **pbowser**: Here you go! ([link](https://www.threads.com/@pbowser/post/DhUNLmXI92i))
@@ -16,6 +16,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **benk2_adieee**:  ([link](https://www.threads.com/@benk2_adieee/post/DhUK0LKn03D))
   - Photo: Description: A close-up shows several water droplets resting on a green plant stem against a dark background, with blurred pinkish-red elements in the distance. Photograph read: The image features a shallow depth of field, with the stem and droplets in focus while the background is heavily blurred. Lighting appears to be directional, illuminating the droplets and stem with high contrast against the dark surroundings. The rendering shows visible texture on the stem and slight reflections within the droplets. Photo type: Macro
   - _Replying to: Where darkness lingers, morning leaves behind three tiny pe…_
+- **___nila.savitri**: Nice one! Looks like we were both out catching morning droplets☺️ ([link](https://www.threads.com/@___nila.savitri/post/DhUNgpYGr2w))
+  - _Replying to: (photo reply, no text)_
 - **___nila.savitri**: I captured this early yesterday morning when the ambient light was still very low and the background was naturally in deep shadow. Exposing directly for the highlights on the dew drops dropped the background into darkness, and I just deepened the blacks slightly in post to keep all the focus on those three pearls. ([link](https://www.threads.com/@___nila.savitri/post/DhUJbLkGst6))
   - _Replying to: Three pearls is exactly right - they are lined up like they…_
 - **kusnirah1985**: Another a week then we can enjoy it ([link](https://www.threads.com/@kusnirah1985/post/DhUM177ADpZ))

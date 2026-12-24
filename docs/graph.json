@@ -13,7 +13,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 231,
+      "reply_count": 232,
       "replies": [
         {
           "username": "pbowser",
@@ -66,7 +66,18 @@
               "needs_response": true,
               "action": "reply",
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "___nila.savitri",
+                  "text": "Nice one! Looks like we were both out catching morning droplets\u263a\ufe0f",
+                  "permalink": "https://www.threads.com/@___nila.savitri/post/DhUNgpYGr2w",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "saars.foto",
