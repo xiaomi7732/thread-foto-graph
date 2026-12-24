@@ -119,7 +119,7 @@
       "watch_outs": [
         "- Background blur obscures the wall and chair details, reducing context. - Reflections on the glass surface and bowl rims are visible but not sharp, indicating limited surface detail clarity."
       ],
-      "reply_count": 270,
+      "reply_count": 274,
       "replies": [
         {
           "username": "mamawokka",
@@ -128,10 +128,21 @@
           "photos": [
             "Description: A woman in a black swimsuit stands in shallow ocean waves with arms outstretched, while another person is partially submerged, upside down, holding a gray inflatable tube amid breaking waves. Photograph read: The image is taken in bright daylight with a clear sky and visible ocean waves. The scene is captured with a standard perspective, showing the subjects in mid-action. The water appears moderately textured with whitecaps, and the horizon is distinct. Photo type: Casual beach snapshot"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That wave clearly had a favorite - one swimmer standing her ground, the other already upside down in the tube. Did the tube rider come up laughing?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhVbW3tmxIf",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "gwilsing",
@@ -140,10 +151,21 @@
           "photos": [
             "Description: A wet, modern bench with orange metal frames and dark wooden slats is positioned on a paved sidewalk, with a person\u2019s lower body and shoes visible to the left. A dark fence runs along the right side of the bench. Photograph read: The image is taken from a low angle, looking down the length of the bench. Lighting appears diffused, likely from an overcast sky, with reflections visible on water droplets. The bench\u2019s surface is saturated with water, and the orange frames are prominent against the darker wood and pavement. Photo type: Urban detail"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That orange frame is doing a lot of cheerful work for a bench nobody can sit on yet. Fresh rain, or still drying from earlier?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhVbXxmm0Jf",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "sunitha.madhavan.1",
@@ -171,10 +193,21 @@
             "",
             "- The frog\u2019s eye appears slightly overexposed and lacks fine detail, with a bright blue reflection dominating the iris. - The water surface and surrounding leaves show visible texture and distortion, reducing clarity of the frog\u2019s skin pattern and limbs."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A 1989 disposable camera and an eagle over Alaska water - that first frame has held up beautifully. Did it dive for anything while you were salmon fishing?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhVbcyhm0uQ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "wildlife_curios",
@@ -183,10 +216,21 @@
           "photos": [
             "Description: A close-up shows a dry, brown leaf with visible veins and surface texture, dotted with water droplets that reflect the leaf\u2019s surface and surrounding environment. The leaf rests against a dark, textured blue background. Photograph read: The image is a macro shot with high contrast between the warm-toned leaf and the cool blue background. Lighting is directional, creating bright highlights on droplets and casting shadows in the leaf\u2019s veins. The focus is sharp on the leaf\u2019s surface and droplets, with no visible motion blur or chromatic aberration. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Those droplets are sitting on the leaf like little glass domes. Was the blue at the edges part of the setup, or something the leaf was resting on?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhVbdzGm_6I",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "maryregan4402",
