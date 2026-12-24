@@ -21,7 +21,7 @@
         "- The bird\u2019s head and beak show some texture loss due to wetness and shallow depth of field, reducing fine detail. - Background blur obscures any context or environmental detail beyond the water surface.",
         "- Reflections in the puddle are partially obscured by ripples and debris, reducing clarity of the traffic light and sign. - The person\u2019s right foot and lower leg are slightly out of focus, with motion blur visible in the shoe and ankle area."
       ],
-      "reply_count": 7,
+      "reply_count": 8,
       "replies": [
         {
           "username": "julie.cameranz",
@@ -91,7 +91,18 @@
           "needs_response": false,
           "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "george.s.photo",
+              "text": "Thank you very much \ud83d\ude4f\u263a\ufe0f I had a few minutes to kill, I saw the puddle and waited for a bit. I took a few frames, and this one turned out the best.",
+              "permalink": "https://www.threads.com/@george.s.photo/post/DhVLpW6pQZQ",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
         }
       ]
     },
