@@ -4,7 +4,10 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (18)
+## Needs Reply (19)
+
+### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
+- **julie.cameranz**: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
 - **uglytothebone_uttb21**: That first one is the first picture I took in Alaska with a 110 disposable camera in 1989 and you know when I was salmon fishing. The other two are at Boardman Park in Taylor, Michigan here ([link](https://www.threads.com/@uglytothebone_uttb21/post/DhU4QYXHmz8))
