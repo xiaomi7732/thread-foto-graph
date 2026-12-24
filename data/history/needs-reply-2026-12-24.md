@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/DhVp7GCAKhv))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A snow-covered forest at dawn or dusk, with the sun low on the horizon, viewed through the silhouettes of frosted tree branches. Photograph read: The sun is centrally positioned, glowing bright orange-yellow, framed by intricate, snow-laden branches. The foreground and midground are dominated by white, textured snow and frozen branches, with muted, cool-toned shadows. The sky transitions from warm near the sun to pale gray-blue at the edges. The image has a soft, hazy quality, with no visible sharp focus or motion blur. Photo type: Landscape
 - **d1xshooter**: Thank you for supporting my image ([link](https://www.threads.com/@d1xshooter/post/DhVpt_EEZ5M))
   - _Replying to: Thirty seconds well spent. Thanks for sharing the story beh…_
 
