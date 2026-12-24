@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (21)
+## Needs Reply (23)
 
 ### Wet Wednesday 💧 Today's prompt is wet - rain, droplets, pud… ([thread](https://www.threads.com/@saars.foto/post/DhS5L4vHBeh))
+- **bobdee_photo**: Splash, Makoko, Lagos, Nigeria ([link](https://www.threads.com/@bobdee_photo/post/DhT1el1ln6L))
+  - Photo: (photo pending description - will be described on a future run)
 - **dngrumpy**: I’ll give you two more, Milky Way over Moosehead Lake in Maine and Northern Lights over a small reservoir in MA ([link](https://www.threads.com/@dngrumpy/post/DhTu_wAJOZi))
   - Photo: Description: A starry night sky dominates the upper portion, featuring the Milky Way and scattered stars, above a dark water surface reflecting a red light. A tree silhouette is visible on the left, and a distant shoreline with faint lights appears at the horizon. Photograph read: The sky is rich with stars and nebulous cloud structures, with a prominent vertical red light reflection on the water. The water surface is relatively calm, showing minimal ripples. The shoreline is dark and indistinct, with only a few scattered lights visible. The image has a high-contrast, low-light rendering with no visible signs of motion blur or chromatic aberration. Photo type: Night landscape
   - Photo: Description: A vibrant aurora displays across a dark sky above a river, with silhouetted tree lines on both banks and distant lights along the far shore. Photograph read: The aurora exhibits strong color gradients from magenta to red to green, with visible star points. The river surface reflects the auroral glow, and the shoreline is rendered as dark silhouettes. Lighting is dominated by the aurora’s emission, with minimal ambient illumination from the distant lights. Photo type: Aurora photography
@@ -32,6 +34,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Sunset colors trapped in every single drop. I think filling…_
 - **wakefieldalice**: It was calm. I have little patience to wait. ([link](https://www.threads.com/@wakefieldalice/post/DhTpyjBI5wX))
   - _Replying to: The trees are doing a second shift in that still water. Was…_
+- **hollymm63**: Just the suddenness of a summer downpour on the lake! ([link](https://www.threads.com/@hollymm63/post/DhT225xTQ7J))
+  - _Replying to: Two hats at the railing, deck still shining wet under their…_
 - **dngrumpy**: lol Been there done that? ([link](https://www.threads.com/@dngrumpy/post/DhTr6PxJHsr))
   - _Replying to: Flying stones and warm cave water in the same set - that is…_
 - **encinitasditka**: Au natural naturally ([link](https://www.threads.com/@encinitasditka/post/DhTokmQk9JU))
