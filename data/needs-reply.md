@@ -24,7 +24,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **jessgperry**: A chilly sunrise ([link](https://www.threads.com/@jessgperry/post/DhYKJCTmQah))
   - _Replying to: Pink water, snow on the mountains, and one person at the en…_
 - **abnerabel125**: This guy was bedded down next to the gazebo the other day. He kinda surprised me. ([link](https://www.threads.com/@abnerabel125/post/DhYM_nwI6GW))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A deer with antlers is captured mid-stride in a backyard setting, with a weathered wooden fence in the background and potted plants nearby. The foreground includes blurred branches and a curtain. Photograph read: The image has moderate resolution with visible grain and soft focus, particularly on the deer’s body. Lighting is diffuse, with no harsh shadows or highlights. The background fence is in focus, while foreground elements are out of focus. The deer’s head and antlers are relatively clear. Photo type: Natural
   - _Replying to: Thirty yards and a whole front-yard routine - what a neighb…_
 - **ulrike6417**: In meiner Ferienwohnung an der Ostsee!😍 ([link](https://www.threads.com/@ulrike6417/post/DhYFppHgDF2))
   - _Replying to: I think keeping the glass sharp and the waterfront soft was…_
