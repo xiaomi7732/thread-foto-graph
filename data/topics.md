@@ -2,12 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photo, photograph, water, description
+## Topic: photo, photograph, water, read
 
 - **Thread** [17886501489630798](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV): Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, whatever it looks like where you are: show me a quiet moment - coffee by a window, an empty street, light doing nothing in a hurry. Mine is a dead end on a quiet street - nowhere to rush to. Show me ONE quiet frame from your camera roll. Replying is consent: • Top 5 featured Sunday on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A yellow diamond-shaped traffic sign with black text reading "NO OUTLET" is mounted on a metal pole, set against a clear blue sky with urban buildings and autumn trees in the background. Photograph read: The sign is in sharp focus and well-lit, with a shallow depth of field causing the background elements—buildings, trees, and a distant crane—to be blurred. Lighting is bright and even, suggesting daylight with no visible shadows or overexposure. Photo type: Street photography
   - **[NEEDS REPLY]** Reply by juliahh:  ([link](https://www.threads.com/@juliahh/post/DhYMj8FEZ0R))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: The image shows an outdoor scene with tall evergreen trees in the foreground and a background of autumnal deciduous trees with yellow and orange foliage, partially obscured by mist or haze. Photograph read: The composition is dominated by vertical evergreens on the right, with a foreground of bright yellow bushes. Lighting is diffuse and flat, with a bright, overexposed sky. The image exhibits a soft, hazy quality, with reduced contrast and indistinct edges in the background. Photo type: Aesthetic
   - **[NEEDS REPLY]** Reply by johnpetriella:  ([link](https://www.threads.com/@johnpetriella/post/DhYMQeWFvIZ))
     - Photo: Description: A black-and-white photograph shows a coffee cup and sunglasses on a round table, with a blurred A-frame sign in the background advertising “Lunch and Dinner Served.” Photograph read: The image is rendered in monochrome with soft focus, particularly on the background sign. Lighting appears even and diffused, with no harsh shadows or highlights. The foreground objects are in focus, but the background is significantly out of focus, creating depth without sharp detail. Photo type: Aesthetic
   - **[NEEDS REPLY]** Reply by miwinegirl:  ([link](https://www.threads.com/@miwinegirl/post/DhYLXd0kXtZ))

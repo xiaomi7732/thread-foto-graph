@@ -10,7 +10,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **juliahh**:  ([link](https://www.threads.com/@juliahh/post/DhYMj8FEZ0R))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows an outdoor scene with tall evergreen trees in the foreground and a background of autumnal deciduous trees with yellow and orange foliage, partially obscured by mist or haze. Photograph read: The composition is dominated by vertical evergreens on the right, with a foreground of bright yellow bushes. Lighting is diffuse and flat, with a bright, overexposed sky. The image exhibits a soft, hazy quality, with reduced contrast and indistinct edges in the background. Photo type: Aesthetic
+    - Watch-outs: The sky is overexposed, causing loss of detail in the upper portion of the image. Background foliage and vehicles are indistinct due to atmospheric haze, reducing clarity and detail in those areas.
 - **johnpetriella**:  ([link](https://www.threads.com/@johnpetriella/post/DhYMQeWFvIZ))
   - Photo: Description: A black-and-white photograph shows a coffee cup and sunglasses on a round table, with a blurred A-frame sign in the background advertising “Lunch and Dinner Served.” Photograph read: The image is rendered in monochrome with soft focus, particularly on the background sign. Lighting appears even and diffused, with no harsh shadows or highlights. The foreground objects are in focus, but the background is significantly out of focus, creating depth without sharp detail. Photo type: Aesthetic
     - Watch-outs: The background sign is blurred, making the text illegible and reducing its informational value. The foreground objects are in focus, but the shallow depth of field renders the background indistinct, limiting context clarity.
