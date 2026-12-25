@@ -4,32 +4,16 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (36)
+## Needs Reply (29)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
-- **juliahh**:  ([link](https://www.threads.com/@juliahh/post/DhYMj8FEZ0R))
-  - Photo: Description: The image shows an outdoor scene with tall evergreen trees in the foreground and a background of autumnal deciduous trees with yellow and orange foliage, partially obscured by mist or haze. Photograph read: The composition is dominated by vertical evergreens on the right, with a foreground of bright yellow bushes. Lighting is diffuse and flat, with a bright, overexposed sky. The image exhibits a soft, hazy quality, with reduced contrast and indistinct edges in the background. Photo type: Aesthetic
-    - Watch-outs: The sky is overexposed, causing loss of detail in the upper portion of the image. Background foliage and vehicles are indistinct due to atmospheric haze, reducing clarity and detail in those areas.
-- **johnpetriella**:  ([link](https://www.threads.com/@johnpetriella/post/DhYMQeWFvIZ))
-  - Photo: Description: A black-and-white photograph shows a coffee cup and sunglasses on a round table, with a blurred A-frame sign in the background advertising “Lunch and Dinner Served.” Photograph read: The image is rendered in monochrome with soft focus, particularly on the background sign. Lighting appears even and diffused, with no harsh shadows or highlights. The foreground objects are in focus, but the background is significantly out of focus, creating depth without sharp detail. Photo type: Aesthetic
-    - Watch-outs: The background sign is blurred, making the text illegible and reducing its informational value. The foreground objects are in focus, but the shallow depth of field renders the background indistinct, limiting context clarity.
-- **miwinegirl**:  ([link](https://www.threads.com/@miwinegirl/post/DhYLXd0kXtZ))
-  - Photo: Description: A yellow diamond-shaped road sign depicting a deer silhouette with a rider, mounted on a metal post, is set against a backdrop of dense green trees. Photograph read: The image is taken in bright daylight with strong contrast between the sign and the foliage. The sign’s surface shows vertical ridges and two visible fasteners. The trees are in sharp focus, with sunlight filtering through branches, creating dappled patterns. The sign is centrally framed, with no visible motion blur or distortion. Photo type: Documentary
-- **ms.sarahking.sf**:  ([link](https://www.threads.com/@ms.sarahking.sf/post/DhYLQ-eGLMw))
-  - Photo: Description: A decorated Christmas tree stands indoors near a window, adorned with numerous ornaments and lights, with a patchwork quilt draped over its base. Curtains frame the window, and bright outdoor light illuminates the scene. Photograph read: The image is taken from a slightly low angle, with strong backlighting from the window creating a bright rim around the tree. The tree’s decorations and lights are visible but appear somewhat soft and out of focus. The foreground quilt and scattered papers are in sharper focus than the tree’s upper branches. Photo type: Portrait
-- **jh1962bike**: Completely silent . It’s the old police central station in Frankfurt . It’s been empty for years . But obviously a lot happened there . ([link](https://www.threads.com/@jh1962bike/post/DhYLmB-iF6L))
-  - _Replying to: Those arches keep leading the eye back to that one bright w…_
-- **jeffreywellsart**: This photo was made in Jenner, CA. Inland fog slowly rolled in during the afternoon and evening with the moon rising ([link](https://www.threads.com/@jeffreywellsart/post/DhYLomIpe5s))
-  - _Replying to: That fog rolling in low over the water - did it arrive whil…_
-- **jessgperry**: A chilly sunrise ([link](https://www.threads.com/@jessgperry/post/DhYKJCTmQah))
-  - _Replying to: Pink water, snow on the mountains, and one person at the en…_
+- **miwinegirl**: Car. I drive by there a couple dozen times a year. Traverse City is a trip. ([link](https://www.threads.com/@miwinegirl/post/DhYOhR3kUgC))
+  - _Replying to: Someone gave that deer a rider and a little heart - best up…_
 - **abnerabel125**: This guy was bedded down next to the gazebo the other day. He kinda surprised me. ([link](https://www.threads.com/@abnerabel125/post/DhYM_nwI6GW))
   - Photo: Description: A deer with antlers is captured mid-stride in a backyard setting, with a weathered wooden fence in the background and potted plants nearby. The foreground includes blurred branches and a curtain. Photograph read: The image has moderate resolution with visible grain and soft focus, particularly on the deer’s body. Lighting is diffuse, with no harsh shadows or highlights. The background fence is in focus, while foreground elements are out of focus. The deer’s head and antlers are relatively clear. Photo type: Natural
   - _Replying to: Thirty yards and a whole front-yard routine - what a neighb…_
 - **ulrike6417**: In meiner Ferienwohnung an der Ostsee!😍 ([link](https://www.threads.com/@ulrike6417/post/DhYFppHgDF2))
   - _Replying to: I think keeping the glass sharp and the waterfront soft was…_
-- **craigkeepingbusy**: It started to melt as the day progressed and was totally gone by the next day . ([link](https://www.threads.com/@craigkeepingbusy/post/DhYKdnQGwfb))
-  - _Replying to: Fresh snow and nobody has messed it up yet - that is the be…_
 - **dan.farkas**: My pleasure. Thank you again. ([link](https://www.threads.com/@dan.farkas/post/DhYNZhWoNI9))
   - _Replying to: A ferry wake toward Victoria sounds like a fine kind of slo…_
 

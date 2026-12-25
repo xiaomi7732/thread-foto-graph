@@ -10,7 +10,7 @@
       "photos": [
         "Description: A yellow diamond-shaped traffic sign with black text reading \"NO OUTLET\" is mounted on a metal pole, set against a clear blue sky with urban buildings and autumn trees in the background. Photograph read: The sign is in sharp focus and well-lit, with a shallow depth of field causing the background elements\u2014buildings, trees, and a distant crane\u2014to be blurred. Lighting is bright and even, suggesting daylight with no visible shadows or overexposure. Photo type: Street photography"
       ],
-      "reply_count": 59,
+      "reply_count": 68,
       "replies": [
         {
           "username": "juliahh",
@@ -22,10 +22,21 @@
           "watch_outs": [
             "The sky is overexposed, causing loss of detail in the upper portion of the image. Background foliage and vehicles are indistinct due to atmospheric haze, reducing clarity and detail in those areas."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That yellow in front and the mist softening everything behind it - the whole scene feels paused mid-breath. Is this a view you get to sit with often?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhYOMqXFRap",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "johnpetriella",
@@ -37,10 +48,21 @@
           "watch_outs": [
             "The background sign is blurred, making the text illegible and reducing its informational value. The foreground objects are in focus, but the shallow depth of field renders the background indistinct, limiting context clarity."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Coffee, sunglasses off, nowhere to be for a minute. Was the lunch sign part of the plan, or did it wander into the frame?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhYONxAFIl7",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "miwinegirl",
@@ -49,10 +71,32 @@
           "photos": [
             "Description: A yellow diamond-shaped road sign depicting a deer silhouette with a rider, mounted on a metal post, is set against a backdrop of dense green trees. Photograph read: The image is taken in bright daylight with strong contrast between the sign and the foliage. The sign\u2019s surface shows vertical ridges and two visible fasteners. The trees are in sharp focus, with sunlight filtering through branches, creating dappled patterns. The sign is centrally framed, with no visible motion blur or distortion. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Someone gave that deer a rider and a little heart - best upgrade a road sign could get. Did you spot it from the car or on foot?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhYOOwVkT1K",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": [
+                {
+                  "username": "miwinegirl",
+                  "text": "Car. I drive by there a couple dozen times a year. Traverse City is a trip.",
+                  "permalink": "https://www.threads.com/@miwinegirl/post/DhYOhR3kUgC",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
+            }
+          ]
         },
         {
           "username": "ms.sarahking.sf",
@@ -61,10 +105,21 @@
           "photos": [
             "Description: A decorated Christmas tree stands indoors near a window, adorned with numerous ornaments and lights, with a patchwork quilt draped over its base. Curtains frame the window, and bright outdoor light illuminates the scene. Photograph read: The image is taken from a slightly low angle, with strong backlighting from the window creating a bright rim around the tree. The tree\u2019s decorations and lights are visible but appear somewhat soft and out of focus. The foreground quilt and scattered papers are in sharper focus than the tree\u2019s upper branches. Photo type: Portrait"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Merry Christmas - that angel on top and the light coming through the window make the whole corner glow. Is there a favorite ornament hiding in there?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhYOPtfm5hc",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "dulfinluvmeli",
@@ -101,10 +156,21 @@
                   "text": "Completely silent . It\u2019s the old police central station in Frankfurt . It\u2019s been empty for years . But obviously a lot happened there .",
                   "permalink": "https://www.threads.com/@jh1962bike/post/DhYLmB-iF6L",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Thank you for that - some buildings hold their stories quietly. Glad you brought this one here.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhYOQ1glcnz",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -181,10 +247,21 @@
                   "text": "This photo was made in Jenner, CA. Inland fog slowly rolled in during the afternoon and evening with the moon rising",
                   "permalink": "https://www.threads.com/@jeffreywellsart/post/DhYLomIpe5s",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Jenner fog and a rising moon sound like a fine evening to be out in. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhYOSA0CRgp",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -215,10 +292,21 @@
                   "text": "A chilly sunrise",
                   "permalink": "https://www.threads.com/@jessgperry/post/DhYKJCTmQah",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Chilly and beautiful is a good trade at sunrise. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhYOTDlFYmg",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -610,10 +698,21 @@
                   "text": "It started to melt as the day progressed and was totally gone by the next day .",
                   "permalink": "https://www.threads.com/@craigkeepingbusy/post/DhYKdnQGwfb",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "One perfect day of it, then gone - that makes the photo even better. Thanks for sharing.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhYOT_Xm7lq",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
