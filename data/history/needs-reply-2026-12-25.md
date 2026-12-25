@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (43)
+## Needs Reply (44)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **_ransomnotes_**: Empty roads… ([link](https://www.threads.com/@_ransomnotes_/post/DhYbIaUpaY3))
@@ -40,6 +40,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That yellow in front and the mist softening everything behi…_
 - **johnpetriella**: It seemed to conveniently fit the minute. ([link](https://www.threads.com/@johnpetriella/post/DhYWcyxFugB))
   - _Replying to: Coffee, sunglasses off, nowhere to be for a minute. Was the…_
+- **demidova_nadezda**: It’s likely that a car hit this pole, and it ended up lying on the pedestrian path, while the snowfall decided to cover up the traces of this unfortunate incident. ([link](https://www.threads.com/@demidova_nadezda/post/DhYeO9gGDPc))
+  - _Replying to: Snow has wiped all three signs almost blank - the pedestria…_
 - **abnerabel125**: This guy was bedded down next to the gazebo the other day. He kinda surprised me. ([link](https://www.threads.com/@abnerabel125/post/DhYM_nwI6GW))
   - Photo: Description: A deer with antlers is captured mid-stride in a backyard setting, with a weathered wooden fence in the background and potted plants nearby. The foreground includes blurred branches and a curtain. Photograph read: The image has moderate resolution with visible grain and soft focus, particularly on the deer’s body. Lighting is diffuse, with no harsh shadows or highlights. The background fence is in focus, while foreground elements are out of focus. The deer’s head and antlers are relatively clear. Photo type: Natural
   - _Replying to: Thirty yards and a whole front-yard routine - what a neighb…_
