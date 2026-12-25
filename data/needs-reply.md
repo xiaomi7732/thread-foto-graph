@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (50)
+## Needs Reply (51)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **difishing**:  ([link](https://www.threads.com/@difishing/post/DhYtGpVmMVV))
+  - Photo: (photo pending description - will be described on a future run)
 - **gloriamayerlyblanco**:  ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhYq-XUG7F8))
   - Photo: Description: A single flower with yellow petals and a red center is surrounded by dense green foliage. The flower is centrally positioned but partially obscured by leaves. Photograph read: The image is in focus with even lighting, capturing fine surface textures on leaves and petals. Colors are saturated and distinct. No visible motion blur or overexposure. Photo type: Natural
 - **tiv34**: Sheringham, Norfolk ([link](https://www.threads.com/@tiv34/post/DhYqK0mCt5z))
