@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **gloriamayerlyblanco**:  ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhYq-XUG7F8))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single flower with yellow petals and a red center is surrounded by dense green foliage. The flower is centrally positioned but partially obscured by leaves. Photograph read: The image is in focus with even lighting, capturing fine surface textures on leaves and petals. Colors are saturated and distinct. No visible motion blur or overexposure. Photo type: Natural
 - **tiv34**: Sheringham, Norfolk ([link](https://www.threads.com/@tiv34/post/DhYqK0mCt5z))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A coastal promenade with a paved walkway and railing runs alongside a pebble beach and sea, under a partly cloudy sky. A few people are visible walking or standing near the shore, with a seawall and breakwaters extending into the water. Photograph read: The image is taken from an elevated perspective, looking down the promenade toward the sea. Lighting is diffuse, suggesting overcast or late afternoon conditions. The foreground walkway is darker than the midground, with the sea and sky showing more detail. The image lacks sharpness, with soft edges and low contrast. Photo type: Urban landscape
 - **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DhYhRIyGHam))
   - Photo: Description: The photograph shows the facade of a large, ornate Gothic-style church with twin spires, prominent rose windows, and a central clock face. The building is constructed from reddish-brown stone, and the sky is clear and light blue. Photograph read: The image is taken from a low angle, emphasizing the verticality of the structure. Lighting is even and bright, suggesting daytime. Details such as the clock face, carved statues, and window tracery are visible, though not sharply defined. The composition is symmetrical, with the clock centered between the two rose windows. Photo type: Architectural
 - **_ransomnotes_**: Empty roads… ([link](https://www.threads.com/@_ransomnotes_/post/DhYbIaUpaY3))
