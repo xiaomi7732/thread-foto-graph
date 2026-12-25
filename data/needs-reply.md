@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **tim22974**:  ([link](https://www.threads.com/@tim22974/post/DhYFa7nmwoD))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A yellow diamond-shaped warning sign with a black turtle silhouette and the text "TURTLE X-ING" is mounted on a metal post beside a road. The background shows a forested area with pine trees and dry undergrowth. Photograph read: The image is taken in natural daylight with clear visibility of the sign’s surface texture and lettering. The sign is in focus, and the background is slightly out of focus, creating a shallow depth of field. Lighting is even, with no harsh shadows or overexposed areas. Photo type: Documentary
 
 ### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
 - **hannele.heikkinen**: It was cold because of the -32 degrees, but it was worth it for that brief early January light and frosty haze. ([link](https://www.threads.com/@hannele.heikkinen/post/DhXP7iJgEdB))
