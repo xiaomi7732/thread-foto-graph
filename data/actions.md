@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (41)
+## Needs Reply (43)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **_ransomnotes_**: Empty roads… ([link](https://www.threads.com/@_ransomnotes_/post/DhYbIaUpaY3))
@@ -22,6 +22,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: The figurine’s face is partially obscured by the texture of the beard and uneven lighting, reducing facial detail. The background is heavily shadowed, limiting context and visual contrast.
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DhYXFc5lkoT))
   - Photo: Description: A snow-covered coniferous tree is centered against a uniformly white, overcast sky, with visible snowfall particles in the air. Photograph read: The image has low contrast and muted tones, with the tree’s dark green needles partially obscured by snow. The background is featureless and uniformly bright, suggesting diffuse lighting. No discernible depth of field or focus plane is evident. Photo type: Natural
+- **giedregasiunas**: For a while…but harsh wind finally got to me…the mountains are mesmerizing… ([link](https://www.threads.com/@giedregasiunas/post/DhYdSM7BxiZ))
+  - _Replying to: Merry Christmas - nowhere to go looks pretty good up there.…_
+- **whoissilver**: It was a small Christmas tree. I blurred it on purpose with manual focus and a low f*. ([link](https://www.threads.com/@whoissilver/post/DhYc6qjER-I))
+  - _Replying to: The dormer went soft and the lights turned into a tiny tree…_
 - **hannele.heikkinen**: No, it didn't. I was right between two misty bridges, stopping for a while to look at the unusual sight. ([link](https://www.threads.com/@hannele.heikkinen/post/DhYZJY5AGSN))
   - _Replying to: Pink light, half a bridge, and the rest left to imagination…_
 - **bojonvelvet2.0**: It’s not really baseball season ([link](https://www.threads.com/@bojonvelvet2.0/post/DhYY3ipCblz))
