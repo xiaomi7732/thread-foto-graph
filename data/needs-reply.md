@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **miwinegirl**:  ([link](https://www.threads.com/@miwinegirl/post/DhYLXd0kXtZ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A yellow diamond-shaped road sign depicting a deer silhouette with a rider, mounted on a metal post, is set against a backdrop of dense green trees. Photograph read: The image is taken in bright daylight with strong contrast between the sign and the foliage. The sign’s surface shows vertical ridges and two visible fasteners. The trees are in sharp focus, with sunlight filtering through branches, creating dappled patterns. The sign is centrally framed, with no visible motion blur or distortion. Photo type: Documentary
 - **ms.sarahking.sf**:  ([link](https://www.threads.com/@ms.sarahking.sf/post/DhYLQ-eGLMw))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A decorated Christmas tree stands indoors near a window, adorned with numerous ornaments and lights, with a patchwork quilt draped over its base. Curtains frame the window, and bright outdoor light illuminates the scene. Photograph read: The image is taken from a slightly low angle, with strong backlighting from the window creating a bright rim around the tree. The tree’s decorations and lights are visible but appear somewhat soft and out of focus. The foreground quilt and scattered papers are in sharper focus than the tree’s upper branches. Photo type: Portrait
 - **jh1962bike**: Completely silent . It’s the old police central station in Frankfurt . It’s been empty for years . But obviously a lot happened there . ([link](https://www.threads.com/@jh1962bike/post/DhYLmB-iF6L))
   - _Replying to: Those arches keep leading the eye back to that one bright w…_
 - **jeffreywellsart**: This photo was made in Jenner, CA. Inland fog slowly rolled in during the afternoon and evening with the moon rising ([link](https://www.threads.com/@jeffreywellsart/post/DhYLomIpe5s))
