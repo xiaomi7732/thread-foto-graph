@@ -10,7 +10,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **johnpetriella**:  ([link](https://www.threads.com/@johnpetriella/post/DhYMQeWFvIZ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black-and-white photograph shows a coffee cup and sunglasses on a round table, with a blurred A-frame sign in the background advertising “Lunch and Dinner Served.” Photograph read: The image is rendered in monochrome with soft focus, particularly on the background sign. Lighting appears even and diffused, with no harsh shadows or highlights. The foreground objects are in focus, but the background is significantly out of focus, creating depth without sharp detail. Photo type: Aesthetic
+    - Watch-outs: The background sign is blurred, making the text illegible and reducing its informational value. The foreground objects are in focus, but the shallow depth of field renders the background indistinct, limiting context clarity.
 - **miwinegirl**:  ([link](https://www.threads.com/@miwinegirl/post/DhYLXd0kXtZ))
   - Photo: Description: A yellow diamond-shaped road sign depicting a deer silhouette with a rider, mounted on a metal post, is set against a backdrop of dense green trees. Photograph read: The image is taken in bright daylight with strong contrast between the sign and the foliage. The sign’s surface shows vertical ridges and two visible fasteners. The trees are in sharp focus, with sunlight filtering through branches, creating dappled patterns. The sign is centrally framed, with no visible motion blur or distortion. Photo type: Documentary
 - **ms.sarahking.sf**:  ([link](https://www.threads.com/@ms.sarahking.sf/post/DhYLQ-eGLMw))
