@@ -6,15 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (30)
+## Needs Reply (28)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
-- **jglass8**: Open space quiet 🤫 ([link](https://www.threads.com/@jglass8/post/DhYFuUGFAnx))
-  - Photo: Description: A solitary tree with dense, leafy branches stands in a dry, open landscape under a clear sky, with distant mountains and a band of clouds visible on the horizon. Photograph read: The tree is centrally framed, with strong backlighting creating contrast against the sky. The sky is a gradient of blue, and the clouds are illuminated from below. The mountains are rendered in muted tones, with visible texture and shadow. The foreground terrain is textured and sunlit. Photo type: Landscape
-- **paul.moorman91**:  ([link](https://www.threads.com/@paul.moorman91/post/DhYFiFMFv6Z))
-  - Photo: Description: A fire pit with flames burning among dark stones is centered on a circular table, with a wine glass and a short glass containing a beverage placed on the table’s surface. Behind the fire pit, a low seating area with cushions and a tiled backrest is visible in dim ambient light. Photograph read: The image is taken at night with the fire as the primary light source, casting warm illumination on the foreground objects and creating deep shadows in the background. The fire’s glow reflects on the glass surfaces and table, while the background remains dark and indistinct. The composition is centered, with the fire pit as the focal point. Photo type: Night photography
-- **tim22974**:  ([link](https://www.threads.com/@tim22974/post/DhYFa7nmwoD))
-  - Photo: Description: A yellow diamond-shaped warning sign with a black turtle silhouette and the text "TURTLE X-ING" is mounted on a metal post beside a road. The background shows a forested area with pine trees and dry undergrowth. Photograph read: The image is taken in natural daylight with clear visibility of the sign’s surface texture and lettering. The sign is in focus, and the background is slightly out of focus, creating a shallow depth of field. Lighting is even, with no harsh shadows or overexposed areas. Photo type: Documentary
+- **darkroastpublishing**:  ([link](https://www.threads.com/@darkroastpublishing/post/DhYGX2zpSpi))
+  - Photo: (photo pending description - will be described on a future run)
 - **remondiazart**: It was a day without wind, I saw it and I used the zoom to frame it ([link](https://www.threads.com/@remondiazart/post/DhYFkGJlkfY))
   - _Replying to: No passing, no rushing - the clouds seem to be obeying the …_
 - **ulrike6417**: In meiner Ferienwohnung an der Ostsee!😍 ([link](https://www.threads.com/@ulrike6417/post/DhYFppHgDF2))
