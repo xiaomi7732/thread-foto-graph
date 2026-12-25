@@ -4,20 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (31)
+## Needs Reply (26)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
-- **mix4tv**: This sign was on my therapist s office. Hmm ([link](https://www.threads.com/@mix4tv/post/DhYEz-1mz1n))
-- **abnerabel125**: Quiet before the storm . ([link](https://www.threads.com/@abnerabel125/post/DhYEbbRoPhz))
-  - Photo: Description: A young deer lies resting on a green grassy field, facing slightly away from the camera with its ears alert and head turned toward the left. Photograph read: The image is taken at natural daylight with even illumination across the subject. The deer is in focus, with clear definition of its fur, ears, and facial features. The background grass is in focus as well, with no visible motion blur or depth-of-field blur. The rendering is sharp and detailed. Photo type: Natural
-- **remondiazart**:  ([link](https://www.threads.com/@remondiazart/post/DhYEZeWlhY-))
-  - Photo: Description: A yellow triangular road sign reading "NO PASSING ZONE" is mounted on a pole against a sky with scattered white clouds and a teal-blue gradient. Photograph read: The sign is centrally framed, with the sky filling the background. Lighting is even and diffuse, suggesting an overcast or hazy day. The image has a slightly desaturated, vintage color tone with visible vignetting at the edges. Photo type: Aesthetic
-- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhYERKGANJu))
-  - Photo: Description: A hand holds a wine glass filled with white wine, positioned near a window overlooking a waterfront scene with blurred outdoor seating and distant water under an overcast sky. Photograph read: The image is taken from a slightly elevated perspective, with the hand and glass in focus and the background softly blurred. Lighting is diffuse and even, with no harsh shadows or highlights. The glass surface shows condensation droplets, and the background includes indistinct shapes of outdoor furniture and vegetation. Photo type: Portrait
-- **craigkeepingbusy**:  ([link](https://www.threads.com/@craigkeepingbusy/post/DhYEClYm-za))
-  - Photo: Description: A snow-covered residential street features a large, snow-laden tree on the left and a house with snow-dusted bushes on the right. A snow-covered driveway and a parked car are visible, with a low fence and distant houses in the background under a pale, cloudy sky. Photograph read: The image is taken at a low angle, with the sun visible near the horizon, casting a soft, diffused light. The foreground snow is textured and slightly uneven, while the tree branches and house siding show clear detail. The sky is bright but not overexposed, with visible cloud layers and a weak sun disc. Photo type: Natural
-- **dan.farkas**:  ([link](https://www.threads.com/@dan.farkas/post/DhYDbScoH67))
-  - Photo: Description: A wide expanse of blue water dominates the foreground, with a wake trail visible on the right. In the distance, a forested, rolling hillside stretches across the horizon under a pale sky. Photograph read: The image exhibits a cool, blue color cast across the entire frame. The water surface shows gentle ripples, and the distant landmass is rendered with soft, slightly hazy edges. Lighting is even and diffused, with no harsh shadows or bright highlights. Photo type: Landscape
+- **tim22974**:  ([link](https://www.threads.com/@tim22974/post/DhYFa7nmwoD))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
 - **hannele.heikkinen**: It was cold because of the -32 degrees, but it was worth it for that brief early January light and frosty haze. ([link](https://www.threads.com/@hannele.heikkinen/post/DhXP7iJgEdB))
