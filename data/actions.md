@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (29)
+## Needs Reply (31)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **maureenozerimages**:  ([link](https://www.threads.com/@maureenozerimages/post/DhYPHN6pGoK))
+  - Photo: (photo pending description - will be described on a future run)
+- **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/DhYPDjWlkid))
+  - Photo: (photo pending description - will be described on a future run)
 - **miwinegirl**: Car. I drive by there a couple dozen times a year. Traverse City is a trip. ([link](https://www.threads.com/@miwinegirl/post/DhYOhR3kUgC))
   - _Replying to: Someone gave that deer a rider and a little heart - best up…_
 - **abnerabel125**: This guy was bedded down next to the gazebo the other day. He kinda surprised me. ([link](https://www.threads.com/@abnerabel125/post/DhYM_nwI6GW))
