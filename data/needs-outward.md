@@ -1,35 +1,38 @@
 # Needs Outward
 
-Generated 2026-12-25T06:26:55.418857-08:00 for @saars.foto. 48 of 48 registered replies checked (last 14 days; limit 120).
+Generated 2026-12-25T10:42:12.811313-08:00 for @saars.foto. 61 of 61 registered replies checked (last 14 days; limit 120).
 
 _API-only pilot. Full answer text; no photo descriptions or Threads writes. Target authors and styles come from the registry. New means first observed since the previous published snapshot, not unread._
 
-Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 6 discovery IDs not registered.
+Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 36 discovery IDs not registered.
 
-## New Answers (7)
+## New Answers (4)
 
-- **@wonjong.seo**: This is a sheep ranch located in Korea. The fence is meant to confine the sheep, but because of the snow, only a small part is visible, creating a beautiful line in the photo. ([answer](<https://www.threads.com/@wonjong.seo/post/DhXL8bLEkei>))
-  - Our comment: I think keeping it almost all white is a good call - that fence line does all the drawing, and the tiny figures give it scale. Where is this? ([our reply](<https://www.threads.com/@saars.foto/post/DhS3aIQGyFd>)); answered after 40.3h.
+- **@george.s.photo**: Thank you. 🙏☺️ Yes, I framed the shot and waited for someone to walk in at the right moment (mid stride), it took a few attempts. ([answer](<https://www.threads.com/@george.s.photo/post/DhYDcaepdrN>))
+  - Our comment: Spotlight is right. The walker crossing that lit patch by the brick pillar, with those soft orbs floating in the dark in front. Did you wait for someone to step into it? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBrNLGzQ7>)); answered after 0.3h.
 
-- **@chlo\_oman**: I caught this unexpectedly while in the car (my husband was driving) ❤️ ([answer](<https://www.threads.com/@chlo_oman/post/DhWlcAEkSXV>))
-  - Our comment: The moon perched right on the ridge, pink snow underneath it. Did you plan that spot, or catch it on the way somewhere? ([our reply](<https://www.threads.com/@saars.foto/post/DhV6dtBGcWJ>)); answered after 6.3h.
+- **@stevef2951**: It appeared numerous times over a 2 hour period but on this occasion it landed around 25 feet right in front of me ([answer](<https://www.threads.com/@stevef2951/post/DhYCtBKDW-X>))
+  - Our comment: A Christmas Day kingfisher, and it posed both ways for you. How long was the wait on that branch? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBywDmxSe>)); answered after 0.1h.
 
-- **@kirsten.wanders**: I shook the camera slightly on a quarter second shutter speed 🙂 ([answer](<https://www.threads.com/@kirsten.wanders/post/DhWPQAdJTQb>))
-  - Our comment: The flowers have gone soft and ghostly while the stems stay put in the glass. How did you get that blur without losing the bouquet shape? ([our reply](<https://www.threads.com/@saars.foto/post/DhS3bXmG3P->)); answered after 31.4h.
+- **@phalguna93**: I clicked it at around 2feet of distance.. ([answer](<https://www.threads.com/@phalguna93/post/DhYCrP4Cue2>))
+  - Our comment: Those eyes fill the whole frame - I think getting this close is a good call, every facet shows. How close did it let you get at 10x? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBxn7lO5e>)); answered after 0.1h.
 
-- **@kylabylilabe**: I'd not been here before so the composition was on a whim My usual speed for the beach is 1/5sec, for that nice flow Thanks 😊 ([answer](<https://www.threads.com/@kylabylilabe/post/DhWKYUvIz1V>))
-  - Our comment: Day 1076 and the water is still showing off. That white rush curling around the dark rock in front - how long was the exposure on this one? ([our reply](<https://www.threads.com/@saars.foto/post/DhVeDY1Ecz8>)); answered after 6.5h.
+- **@jayfori\_flora**: Thank you very much, early mornings are best, before the midday Sun, ([answer](<https://www.threads.com/@jayfori_flora/post/DhYCE19lmbD>))
+  - Our comment: Merry Christmas. The first frame, that green bud closed tight against the dark, and the last one with dew beaded on the purple petals. How early were you out for these? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBpDrGz3y>)); answered after 0.1h.
 
-- **@kubiemel**: I don't know! My camera is new, but I will definitely be keeping an eye out for her now ([answer](<https://www.threads.com/@kubiemel/post/DhV8SgymuXw>))
-  - Our comment: She is, and those pale patches on her wing make her unmistakable. How long has she been coming to your feeder? ([our reply](<https://www.threads.com/@saars.foto/post/DhV6jt0lJkO>)); answered after 0.3h.
+## Needs Reply (32)
 
-- **@faridmuhktarov**: thanks so much, really glad you noticed that yeah waited there for about 20-25 mins. got plenty of versions with groups and kids passing by, but i really wanted just a lone figure in that light. this one was finally the keeper ([answer](<https://www.threads.com/@faridmuhktarov/post/DhV8M1wH1RD>))
-  - Our comment: I think letting the shadow do half the walking is a good call - the figure, the long legs of shade, that hard edge of light. Did you wait in that spot for someone to cross it? ([our reply](<https://www.threads.com/@saars.foto/post/DhV6gIJFjWQ>)); answered after 0.2h.
+- **@george.s.photo**: Thank you. 🙏☺️ Yes, I framed the shot and waited for someone to walk in at the right moment (mid stride), it took a few attempts. ([answer](<https://www.threads.com/@george.s.photo/post/DhYDcaepdrN>))
+  - Our comment: Spotlight is right. The walker crossing that lit patch by the brick pillar, with those soft orbs floating in the dark in front. Did you wait for someone to step into it? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBrNLGzQ7>)); answered after 0.3h.
 
-- **@shan\_shanbaker**: She did! We got several disapproving stares. ([answer](<https://www.threads.com/@shan_shanbaker/post/DhV4tPXGKQe>))
-  - Our comment: Merry Christmas Eve. That kestrel has the fluffed-up, not-moving part down, and the reeds frame it like curtains. Did it hold that stare for long? ([our reply](<https://www.threads.com/@saars.foto/post/DhVlqOlEQng>)); answered after 2.8h.
+- **@stevef2951**: It appeared numerous times over a 2 hour period but on this occasion it landed around 25 feet right in front of me ([answer](<https://www.threads.com/@stevef2951/post/DhYCtBKDW-X>))
+  - Our comment: A Christmas Day kingfisher, and it posed both ways for you. How long was the wait on that branch? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBywDmxSe>)); answered after 0.1h.
 
-## Needs Reply (28)
+- **@phalguna93**: I clicked it at around 2feet of distance.. ([answer](<https://www.threads.com/@phalguna93/post/DhYCrP4Cue2>))
+  - Our comment: Those eyes fill the whole frame - I think getting this close is a good call, every facet shows. How close did it let you get at 10x? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBxn7lO5e>)); answered after 0.1h.
+
+- **@jayfori\_flora**: Thank you very much, early mornings are best, before the midday Sun, ([answer](<https://www.threads.com/@jayfori_flora/post/DhYCE19lmbD>))
+  - Our comment: Merry Christmas. The first frame, that green bud closed tight against the dark, and the last one with dew beaded on the purple petals. How early were you out for these? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBpDrGz3y>)); answered after 0.1h.
 
 - **@wonjong.seo**: This is a sheep ranch located in Korea. The fence is meant to confine the sheep, but because of the snow, only a small part is visible, creating a beautiful line in the photo. ([answer](<https://www.threads.com/@wonjong.seo/post/DhXL8bLEkei>))
   - Our comment: I think keeping it almost all white is a good call - that fence line does all the drawing, and the tiny figures give it scale. Where is this? ([our reply](<https://www.threads.com/@saars.foto/post/DhS3aIQGyFd>)); answered after 40.3h.
@@ -125,6 +128,45 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 
 ## All Tracked Replies
 
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBpDrGz3y>) (2026-12-25T14:46:53+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Merry Christmas. The first frame, that green bud closed tight against the dark, and the last one with dew beaded on the purple petals. How early were you out for these?
+  - Target: @jayfori\_flora; style: question; source: outward-batch-early.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBqKXG67v>) (2026-12-25T14:47:02+0000): **no_answer**; likes: 0; answers: 0.
+  - Day 1077 and the sky put on a show. That bridge marching across into the orange, doubled in the water below. How long did that colour hold?
+  - Target: @kylabylilabe; style: question; source: outward-batch-early.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBrNLGzQ7>) (2026-12-25T14:47:10+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Spotlight is right. The walker crossing that lit patch by the brick pillar, with those soft orbs floating in the dark in front. Did you wait for someone to step into it?
+  - Target: @george.s.photo; style: question; source: outward-batch-early.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBvkJG3PI>) (2026-12-25T14:47:45+0000): **no_answer**; likes: 0; answers: 0.
+  - Moonrise over Tempe, and then that last frame with the aircraft beaming light down over the city lights. What was that in the sky?
+  - Target: @briang88; style: question; source: outward-batch-early.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBwfWG7YP>) (2026-12-25T14:47:53+0000): **no_answer**; likes: 0; answers: 0.
+  - All those wires stitching the alley together over the crowd. Old Delhi at full volume. How long did you stand in that flow before this frame?
+  - Target: @tktkcamera; style: question; source: outward-batch-early.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBxn7lO5e>) (2026-12-25T14:48:02+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Those eyes fill the whole frame - I think getting this close is a good call, every facet shows. How close did it let you get at 10x?
+  - Target: @phalguna93; style: question; source: outward-batch-early.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBywDmxSe>) (2026-12-25T14:48:11+0000): **answered_by_author**; likes: 0; answers: 1.
+  - A Christmas Day kingfisher, and it posed both ways for you. How long was the wait on that branch?
+  - Target: @stevef2951; style: question; source: outward-batch-early.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBzqLGwHW>) (2026-12-25T14:48:20+0000): **no_answer**; likes: 0; answers: 0.
+  - That tree-lined path pulling you in, then the brick doorway with one small figure for scale at the end. Is Utrecht home turf, or were you passing through?
+  - Target: @william\_z00; style: question; source: outward-batch-early.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYB0y7m7r0>) (2026-12-25T14:48:28+0000): **no_answer**; likes: 0; answers: 0.
+  - Sun flaring over the cornfield path, then that lone tree standing over the stubble. Film suits this kind of quiet.
+  - Target: @analoguevibez; style: closer; source: outward-batch-early.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYB1vvm_kr>) (2026-12-25T14:48:36+0000): **no_answer**; likes: 0; answers: 0.
+  - The tower doubled in the water, lights and all, almost tidier upside down. Where were you for this one?
+  - Target: @\_\_\_xitiz.giriaphy; style: question; source: outward-batch-early.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYI3BcGges>) (2026-12-25T15:49:56+0000): **no_answer**; likes: 0; answers: 0.
+  - Merry Christmas. That second frame, wings on a diagonal and the eyes locked on you through the snow - how many passes did it make before this one?
+  - Target: @emilv\_photography; style: question; source: morning-briefing.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYI38-miwk>) (2026-12-25T15:50:04+0000): **no_answer**; likes: 0; answers: 0.
+  - How close were you for this? The mane blowing across the eye, with that copper light raking down the face and the rest falling to black - it reads like a painting.
+  - Target: @ahmad\_a.taam; style: question; source: morning-briefing.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYI47amskN>) (2026-12-25T15:50:12+0000): **no_answer**; likes: 0; answers: 0.
+  - Fluffed into a perfect round ball, with the frosted stems catching the same gold light behind it. Was that first light, or did the sun have to climb a bit?
+  - Target: @elkislandpix; style: question; source: morning-briefing.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhVd6UcoOKG>) (2026-12-24T14:56:11+0000): **answered_by_author**; likes: 0; answers: 1.
   - Happy holidays. That first pale blue bloom against the gold, with those spiky threads around it, and the orange bud closing the set - quite a send-off. Are these all from the same garden?
   - Target: @jayfori\_flora; style: question; source: outward-batch-early.
