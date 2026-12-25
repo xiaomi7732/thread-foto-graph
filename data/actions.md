@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (27)
+## Needs Reply (28)
 
 ### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
 - **hannele.heikkinen**: It was cold because of the -32 degrees, but it was worth it for that brief early January light and frosty haze. ([link](https://www.threads.com/@hannele.heikkinen/post/DhXP7iJgEdB))
@@ -19,6 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **d1xshooter**: Thank you for supporting my image ([link](https://www.threads.com/@d1xshooter/post/DhVpt_EEZ5M))
   - _Replying to: Thirty seconds well spent. Thanks for sharing the story beh…_
+- **glendagh25**: I don't remember. I was in awe of all the beauty surrounding us. The sky was clear, sun was shining, and everything just seemed to sparkle. ([link](https://www.threads.com/@glendagh25/post/DhX5hGZj6Gc))
+  - _Replying to: That plume at the base - did you hear it before you saw it …_
 - **jglass8**: We watched each other for a few minutes. ([link](https://www.threads.com/@jglass8/post/DhX2drHFIO1))
   - _Replying to: Those ears, up and listening, with the cactus framing it li…_
 
