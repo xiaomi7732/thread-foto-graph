@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (43)
+## Needs Reply (45)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **posts.by.norman**: An empty mall corridor before the rush of holiday shoppers come rushing by. ([link](https://www.threads.com/@posts.by.norman/post/DhY4Epak4uI))
+  - Photo: (photo pending description - will be described on a future run)
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhY0qlBozW1))
   - Photo: Description: A close-up shows green foliage in silhouette against a bright, out-of-focus background with circular bokeh. The leaves are backlit, with edges glowing and veins faintly visible. Photograph read: The subject is a plant with multiple branches and leaves, viewed from behind a strong light source. The background consists of soft, overlapping circular highlights. The foreground is dark, with the plant’s form defined by backlighting and edge glow. Photo type: Abstract
 - **yunihartoagus**:  ([link](https://www.threads.com/@yunihartoagus/post/DhY0WhLI6tT))
@@ -26,6 +28,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Those two rose windows and the clock between them - the who…_
 - **mari.d.zk**: Sunset 😊 and thank you very much! ([link](https://www.threads.com/@mari.d.zk/post/DhYxaXyChDl))
   - _Replying to: I think letting the sky take almost the whole frame was exa…_
+- **smilingjeannie**: Yes! Decades old. ([link](https://www.threads.com/@smilingjeannie/post/DhY4gnOkoYY))
+  - _Replying to: Merry Christmas - that blue hat and the beard have clearly …_
 - **kes_ward**: This is in Ullswater in the Lake District. It’s a beautiful and peaceful spot. For this shot though I did have to climb over a low wall to get the perfect position ([link](https://www.threads.com/@kes_ward/post/DhY1sGUDqmf))
   - _Replying to: That boathouse tucked into the green, with the lake doing n…_
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
