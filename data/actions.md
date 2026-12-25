@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (34)
+## Needs Reply (35)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **smilingjeannie**: Christmas morning has broken 12.25.2026 ([link](https://www.threads.com/@smilingjeannie/post/DhYXbjJHYFb))
+  - Photo: (photo pending description - will be described on a future run)
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DhYXFc5lkoT))
   - Photo: Description: A snow-covered coniferous tree is centered against a uniformly white, overcast sky, with visible snowfall particles in the air. Photograph read: The image has low contrast and muted tones, with the tree’s dark green needles partially obscured by snow. The background is featureless and uniformly bright, suggesting diffuse lighting. No discernible depth of field or focus plane is evident. Photo type: Natural
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
