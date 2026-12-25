@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (33)
+## Needs Reply (34)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **juliahh**:  ([link](https://www.threads.com/@juliahh/post/DhYMj8FEZ0R))
+  - Photo: (photo pending description - will be described on a future run)
 - **johnpetriella**:  ([link](https://www.threads.com/@johnpetriella/post/DhYMQeWFvIZ))
   - Photo: Description: A black-and-white photograph shows a coffee cup and sunglasses on a round table, with a blurred A-frame sign in the background advertising “Lunch and Dinner Served.” Photograph read: The image is rendered in monochrome with soft focus, particularly on the background sign. Lighting appears even and diffused, with no harsh shadows or highlights. The foreground objects are in focus, but the background is significantly out of focus, creating depth without sharp detail. Photo type: Aesthetic
     - Watch-outs: The background sign is blurred, making the text illegible and reducing its informational value. The foreground objects are in focus, but the shallow depth of field renders the background indistinct, limiting context clarity.
