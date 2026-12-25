@@ -6,13 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (28)
+## Needs Reply (27)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **darkroastpublishing**:  ([link](https://www.threads.com/@darkroastpublishing/post/DhYGX2zpSpi))
   - Photo: Description: Silhouetted palm trees are framed against a bright, hazy sky with the sun positioned behind them, partially obscured by fronds. Photograph read: The sun is a large, overexposed disc behind the main palm tree, creating a silhouette effect. The fronds are dark and detailed against the bright background. The sky is uniformly hazy with no discernible clouds or texture. A small architectural element is visible at the bottom right. Photo type: Silhouette
-- **remondiazart**: It was a day without wind, I saw it and I used the zoom to frame it ([link](https://www.threads.com/@remondiazart/post/DhYFkGJlkfY))
-  - _Replying to: No passing, no rushing - the clouds seem to be obeying the …_
 - **ulrike6417**: In meiner Ferienwohnung an der Ostsee!😍 ([link](https://www.threads.com/@ulrike6417/post/DhYFppHgDF2))
   - _Replying to: I think keeping the glass sharp and the waterfront soft was…_
 
@@ -78,7 +76,11 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (13)
+## Needs Like (15)
+
+### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- paul.moorman91: Barbados 😎 ([link](https://www.threads.com/@paul.moorman91/post/DhYG-a_FgdF))
+- tim22974: Yes& ([link](https://www.threads.com/@tim22974/post/DhYG0WZBUjd))
 
 ### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
 - nilesite: Fabulous. ([link](https://www.threads.com/@nilesite/post/DhX2-b3pegp))
