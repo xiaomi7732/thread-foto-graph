@@ -6,11 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (35)
+## Needs Reply (38)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **glendagh25**: Kusadasi ([link](https://www.threads.com/@glendagh25/post/DhYyaATjyg1))
+  - Photo: (photo pending description - will be described on a future run)
 - **difishing**: Around 4.6 miles from where i shot this ([link](https://www.threads.com/@difishing/post/DhYxWM6mE2y))
   - _Replying to: That tiny lighthouse has the whole horizon to itself. How f…_
+- **gloriamayerlyblanco**: I went to a garden and saw this plant. ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhYyipUG1Yq))
+  - _Replying to: One bright flower holding court in all that green. Is this …_
+- **tiv34**: Not too often but . It’s usually fairly quiet It’s up the far west end near the model boat pond. ([link](https://www.threads.com/@tiv34/post/DhYyY_CCltO))
+  - _Replying to: Sheringham looks like it knows how to do a quiet seafront. …_
 - **mari.d.zk**: Sunset 😊 and thank you very much! ([link](https://www.threads.com/@mari.d.zk/post/DhYxaXyChDl))
   - _Replying to: I think letting the sky take almost the whole frame was exa…_
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
