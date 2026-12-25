@@ -6,11 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (26)
 
 ### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
 - **hannele.heikkinen**: It was cold because of the -32 degrees, but it was worth it for that brief early January light and frosty haze. ([link](https://www.threads.com/@hannele.heikkinen/post/DhXP7iJgEdB))
   - _Replying to: @hannele.heikkinen slide three of the One Frame, One Year f…_
+- **d1xshooter**: Just measured the Hop Rail Car and top of the Market, with the image before. Just a slight adjustment with camera. 40 yrs shooter. Technically sound, yet some luck gives you “That Shot” ([link](https://www.threads.com/@d1xshooter/post/DhXXIQPFgft))
+  - _Replying to: @d1xshooter slide four of the One Frame, One Year favorites…_
 - **d1xshooter**: Some incredible imagery!! Honored!! Thank you ([link](https://www.threads.com/@d1xshooter/post/DhXMyvVlpsy))
   - _Replying to: @d1xshooter slide four of the One Frame, One Year favorites…_
 

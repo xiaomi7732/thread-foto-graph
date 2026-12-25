@@ -2,7 +2,7 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, water, type
+## Topic: photograph, photo, water, description
 
 - **Thread** [17923982802549574](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs): One Frame, One Year favorites 🏆 Merry Christmas. 5 frames from this year that stopped my scroll: @kes_ward - cathedral reflection @pattijphoto - owl in the hollow @hannele.heikkinen - sun through snow @d1xshooter - market light trails @suzannecheavens - turbines at sunset Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhXL7lGp58G/
   - Photo: Description: The photograph shows the interior of a large Gothic cathedral, featuring a central nave with high arched ceilings, stone pillars, and an ornate pipe organ at the far end, reflected in a pool of water in the foreground. Photograph read: The composition is symmetrical, with the reflection creating a mirrored image of the architecture. Lighting is diffuse, illuminating the stone and wood structures evenly. Rendering is sharp in the visible areas, with no apparent lens distortion or chromatic aberration. Photo type: Architectural
@@ -13,6 +13,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
   - Reply by saars.foto: @hannele.heikkinen slide three of the One Frame, One Year favorites, sun through the snow - how cold was it standing there for that light? ([link](https://www.threads.com/@saars.foto/post/DhXMLyCEWUd))
     - **[NEEDS REPLY]** Reply by hannele.heikkinen: It was cold because of the -32 degrees, but it was worth it for that brief early January light and frosty haze. ([link](https://www.threads.com/@hannele.heikkinen/post/DhXP7iJgEdB))
   - Reply by saars.foto: @d1xshooter slide four of the One Frame, One Year favorites, the market light trails - how many tries before the ribbons lined up like that? ([link](https://www.threads.com/@saars.foto/post/DhXMKDXDiUA))
+    - **[NEEDS REPLY]** Reply by d1xshooter: Just measured the Hop Rail Car and top of the Market, with the image before. Just a slight adjustment with camera. 40 yrs shooter. Technically sound, yet some luck gives you “That Shot” ([link](https://www.threads.com/@d1xshooter/post/DhXXIQPFgft))
     - **[NEEDS REPLY]** Reply by d1xshooter: Some incredible imagery!! Honored!! Thank you ([link](https://www.threads.com/@d1xshooter/post/DhXMyvVlpsy))
   _(+3 more replies elsewhere in this thread already answered, see [full thread](threads/17923982802549574.md))_
 - **Thread** [17874169608658751](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW): One Frame, One Year 📷 Before 2026 wraps up: the one photo from this year you keep coming back to. Mine is from Miner's Corner - the family crossing the path, framed by the trees. Show me ONE frame - no context needed, or give it a three-word title. Replying is consent: • Top 5 featured after Christmas, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
