@@ -2,12 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, water, photo, description
+## Topic: photograph, photo, water, description
 
 - **Thread** [17886501489630798](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV): Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, whatever it looks like where you are: show me a quiet moment - coffee by a window, an empty street, light doing nothing in a hurry. Mine is a dead end on a quiet street - nowhere to rush to. Show me ONE quiet frame from your camera roll. Replying is consent: • Top 5 featured Sunday on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A yellow diamond-shaped traffic sign with black text reading "NO OUTLET" is mounted on a metal pole, set against a clear blue sky with urban buildings and autumn trees in the background. Photograph read: The sign is in sharp focus and well-lit, with a shallow depth of field causing the background elements—buildings, trees, and a distant crane—to be blurred. Lighting is bright and even, suggesting daylight with no visible shadows or overexposure. Photo type: Street photography
   - **[NEEDS REPLY]** Reply by whoissilver: Christmas dormer... ([link](https://www.threads.com/@whoissilver/post/DhYTqQIkbxP))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: The image shows a blurred silhouette of a building against a blue sky, with a cluster of colorful, out-of-focus circular lights in the center foreground. Photograph read: The composition centers on the blurred building, with the lights forming a bokeh cluster. The lighting suggests dusk or early evening, with the sky as the primary light source. The rendering is soft and abstract, with no discernible sharpness or texture. Photo type: Abstract
   - **[NEEDS REPLY]** Reply by hannele.heikkinen: Pink light lingering on a misty bridge. ([link](https://www.threads.com/@hannele.heikkinen/post/DhYRu8qAER2))
     - Photo: Description: A cable-stayed bridge’s central pylon and cables emerge from a dense, uniform fog, with the lower portion of the structure obscured by mist. Photograph read: The image presents a low-contrast, hazy scene with a soft, diffused light. The bridge’s structure is visible only as faint outlines against a pale, uniform background. No discernible texture or detail is present on the bridge or in the fog. Photo type: Abstract
   - **[NEEDS REPLY]** Reply by kes_ward:  ([link](https://www.threads.com/@kes_ward/post/DhYRl_5mXxn))
