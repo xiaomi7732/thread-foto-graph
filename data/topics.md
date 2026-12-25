@@ -2,12 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, water, read
+## Topic: photograph, photo, water, description
 
 - **Thread** [17886501489630798](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV): Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, whatever it looks like where you are: show me a quiet moment - coffee by a window, an empty street, light doing nothing in a hurry. Mine is a dead end on a quiet street - nowhere to rush to. Show me ONE quiet frame from your camera roll. Replying is consent: • Top 5 featured Sunday on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A yellow diamond-shaped traffic sign with black text reading "NO OUTLET" is mounted on a metal pole, set against a clear blue sky with urban buildings and autumn trees in the background. Photograph read: The sign is in sharp focus and well-lit, with a shallow depth of field causing the background elements—buildings, trees, and a distant crane—to be blurred. Lighting is bright and even, suggesting daylight with no visible shadows or overexposure. Photo type: Street photography
   - **[NEEDS REPLY]** Reply by smilingjeannie: Christmas morning has broken 12.25.2026 ([link](https://www.threads.com/@smilingjeannie/post/DhYXbjJHYFb))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: A close-up of a gnome-like figurine with a blue velvet hat and fluffy white beard, positioned against a dark, ornate, curved metal background. Photograph read: The image is a close-up with shallow depth of field, focusing on the figurine’s face and beard. Lighting is directional, casting highlights on the beard and hat while leaving the background in shadow. The figurine’s facial features are somewhat indistinct due to texture and lighting. Photo type: Portrait
   - **[NEEDS REPLY]** Reply by abbytabby13:  ([link](https://www.threads.com/@abbytabby13/post/DhYXFc5lkoT))
     - Photo: Description: A snow-covered coniferous tree is centered against a uniformly white, overcast sky, with visible snowfall particles in the air. Photograph read: The image has low contrast and muted tones, with the tree’s dark green needles partially obscured by snow. The background is featureless and uniformly bright, suggesting diffuse lighting. No discernible depth of field or focus plane is evident. Photo type: Natural
   - Reply by maureenozerimages:  ([link](https://www.threads.com/@maureenozerimages/post/DhYPHN6pGoK))

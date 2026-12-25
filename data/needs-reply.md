@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **smilingjeannie**: Christmas morning has broken 12.25.2026 ([link](https://www.threads.com/@smilingjeannie/post/DhYXbjJHYFb))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up of a gnome-like figurine with a blue velvet hat and fluffy white beard, positioned against a dark, ornate, curved metal background. Photograph read: The image is a close-up with shallow depth of field, focusing on the figurine’s face and beard. Lighting is directional, casting highlights on the beard and hat while leaving the background in shadow. The figurine’s facial features are somewhat indistinct due to texture and lighting. Photo type: Portrait
+    - Watch-outs: The figurine’s face is partially obscured by the texture of the beard and uneven lighting, reducing facial detail. The background is heavily shadowed, limiting context and visual contrast.
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DhYXFc5lkoT))
   - Photo: Description: A snow-covered coniferous tree is centered against a uniformly white, overcast sky, with visible snowfall particles in the air. Photograph read: The image has low contrast and muted tones, with the tree’s dark green needles partially obscured by snow. The background is featureless and uniformly bright, suggesting diffuse lighting. No discernible depth of field or focus plane is evident. Photo type: Natural
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
