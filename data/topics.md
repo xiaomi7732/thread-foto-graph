@@ -2,15 +2,15 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: water, photograph, photo, description
+## Topic: water, photograph, photo, read
 
 - **Thread** [17886501489630798](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV): Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, whatever it looks like where you are: show me a quiet moment - coffee by a window, an empty street, light doing nothing in a hurry. Mine is a dead end on a quiet street - nowhere to rush to. Show me ONE quiet frame from your camera roll. Replying is consent: • Top 5 featured Sunday on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A yellow diamond-shaped traffic sign with black text reading "NO OUTLET" is mounted on a metal pole, set against a clear blue sky with urban buildings and autumn trees in the background. Photograph read: The sign is in sharp focus and well-lit, with a shallow depth of field causing the background elements—buildings, trees, and a distant crane—to be blurred. Lighting is bright and even, suggesting daylight with no visible shadows or overexposure. Photo type: Street photography
   - **[NEEDS REPLY]** Reply by mix4tv: This sign was on my therapist s office. Hmm ([link](https://www.threads.com/@mix4tv/post/DhYEz-1mz1n))
   - **[NEEDS REPLY]** Reply by abnerabel125: Quiet before the storm . ([link](https://www.threads.com/@abnerabel125/post/DhYEbbRoPhz))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: A young deer lies resting on a green grassy field, facing slightly away from the camera with its ears alert and head turned toward the left. Photograph read: The image is taken at natural daylight with even illumination across the subject. The deer is in focus, with clear definition of its fur, ears, and facial features. The background grass is in focus as well, with no visible motion blur or depth-of-field blur. The rendering is sharp and detailed. Photo type: Natural
   - **[NEEDS REPLY]** Reply by remondiazart:  ([link](https://www.threads.com/@remondiazart/post/DhYEZeWlhY-))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: A yellow triangular road sign reading "NO PASSING ZONE" is mounted on a pole against a sky with scattered white clouds and a teal-blue gradient. Photograph read: The sign is centrally framed, with the sky filling the background. Lighting is even and diffuse, suggesting an overcast or hazy day. The image has a slightly desaturated, vintage color tone with visible vignetting at the edges. Photo type: Aesthetic
   - **[NEEDS REPLY]** Reply by ulrike6417:  ([link](https://www.threads.com/@ulrike6417/post/DhYERKGANJu))
     - Photo: Description: A hand holds a wine glass filled with white wine, positioned near a window overlooking a waterfront scene with blurred outdoor seating and distant water under an overcast sky. Photograph read: The image is taken from a slightly elevated perspective, with the hand and glass in focus and the background softly blurred. Lighting is diffuse and even, with no harsh shadows or highlights. The glass surface shows condensation droplets, and the background includes indistinct shapes of outdoor furniture and vegetation. Photo type: Portrait
   - **[NEEDS REPLY]** Reply by craigkeepingbusy:  ([link](https://www.threads.com/@craigkeepingbusy/post/DhYEClYm-za))

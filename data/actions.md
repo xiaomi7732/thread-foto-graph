@@ -11,9 +11,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **mix4tv**: This sign was on my therapist s office. Hmm ([link](https://www.threads.com/@mix4tv/post/DhYEz-1mz1n))
 - **abnerabel125**: Quiet before the storm . ([link](https://www.threads.com/@abnerabel125/post/DhYEbbRoPhz))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A young deer lies resting on a green grassy field, facing slightly away from the camera with its ears alert and head turned toward the left. Photograph read: The image is taken at natural daylight with even illumination across the subject. The deer is in focus, with clear definition of its fur, ears, and facial features. The background grass is in focus as well, with no visible motion blur or depth-of-field blur. The rendering is sharp and detailed. Photo type: Natural
 - **remondiazart**:  ([link](https://www.threads.com/@remondiazart/post/DhYEZeWlhY-))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A yellow triangular road sign reading "NO PASSING ZONE" is mounted on a pole against a sky with scattered white clouds and a teal-blue gradient. Photograph read: The sign is centrally framed, with the sky filling the background. Lighting is even and diffuse, suggesting an overcast or hazy day. The image has a slightly desaturated, vintage color tone with visible vignetting at the edges. Photo type: Aesthetic
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhYERKGANJu))
   - Photo: Description: A hand holds a wine glass filled with white wine, positioned near a window overlooking a waterfront scene with blurred outdoor seating and distant water under an overcast sky. Photograph read: The image is taken from a slightly elevated perspective, with the hand and glass in focus and the background softly blurred. Lighting is diffuse and even, with no harsh shadows or highlights. The glass surface shows condensation droplets, and the background includes indistinct shapes of outdoor furniture and vegetation. Photo type: Portrait
 - **craigkeepingbusy**:  ([link](https://www.threads.com/@craigkeepingbusy/post/DhYEClYm-za))
