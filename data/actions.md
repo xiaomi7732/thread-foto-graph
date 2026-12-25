@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **posts.by.norman**: An empty mall corridor before the rush of holiday shoppers come rushing by. ([link](https://www.threads.com/@posts.by.norman/post/DhY4Epak4uI))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cylindrical pillar with colorful, multi-font text and arrows is centered in a brightly lit indoor space, likely a mall or exhibition hall. Behind it, large framed images are mounted on a dark wall. Photograph read: The image is taken from a slightly low angle, with even, artificial lighting. The pillar’s surface is clearly visible, and the text is legible. Background elements are in focus but less prominent. No motion blur or chromatic aberration is visible. Photo type: Commercial
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhY0qlBozW1))
   - Photo: Description: A close-up shows green foliage in silhouette against a bright, out-of-focus background with circular bokeh. The leaves are backlit, with edges glowing and veins faintly visible. Photograph read: The subject is a plant with multiple branches and leaves, viewed from behind a strong light source. The background consists of soft, overlapping circular highlights. The foreground is dark, with the plant’s form defined by backlighting and edge glow. Photo type: Abstract
 - **yunihartoagus**:  ([link](https://www.threads.com/@yunihartoagus/post/DhY0WhLI6tT))
