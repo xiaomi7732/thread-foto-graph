@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **glendagh25**: Kusadasi ([link](https://www.threads.com/@glendagh25/post/DhYyaATjyg1))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black-and-white cat sits on a reddish-brown paved surface with parallel metal rails, overlooking calm water at dusk. In the distance, a tugboat and a larger vessel are visible, along with a buoy and several birds in flight. Photograph read: The image captures a wide, horizontal composition with a soft gradient sky transitioning from pale pink to blue. The water reflects the sky’s hues with gentle ripples. The cat is in the foreground, and distant boats are rendered with moderate clarity against a hazy horizon. Photo type: Landscape
 - **difishing**: Around 4.6 miles from where i shot this ([link](https://www.threads.com/@difishing/post/DhYxWM6mE2y))
   - _Replying to: That tiny lighthouse has the whole horizon to itself. How f…_
 - **gloriamayerlyblanco**: I went to a garden and saw this plant. ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhYyipUG1Yq))
