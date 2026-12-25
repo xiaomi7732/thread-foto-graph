@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **ramh62**:  ([link](https://www.threads.com/@ramh62/post/DhYUHDmmIG6))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A thatched-roof pavilion on a wooden platform extends into calm water, with a forested hillside in the background. The structure is illuminated by warm light, casting reflections on the surface. Photograph read: The image exhibits high contrast between the warm-toned subject and cool background. Reflections are visible on the water. The image has a stylized, saturated appearance with visible color enhancement, suggesting post-processing. The pavilion is in focus, but the background is softly blurred. Photo type: Stylized landscape
 - **whoissilver**: Christmas dormer... ([link](https://www.threads.com/@whoissilver/post/DhYTqQIkbxP))
   - Photo: Description: The image shows a blurred silhouette of a building against a blue sky, with a cluster of colorful, out-of-focus circular lights in the center foreground. Photograph read: The composition centers on the blurred building, with the lights forming a bokeh cluster. The lighting suggests dusk or early evening, with the sky as the primary light source. The rendering is soft and abstract, with no discernible sharpness or texture. Photo type: Abstract
     - Watch-outs: Whole-image blur obscures the building’s details and structure. The central bokeh cluster is indistinct, lacking identifiable form or context.
