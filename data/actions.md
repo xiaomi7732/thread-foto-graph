@@ -70,7 +70,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (12)
+## Needs Like (13)
+
+### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
+- shiawasemainichi5: You're welcome. ([link](https://www.threads.com/@shiawasemainichi5/post/DhW1sj_o6NH))
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - bobdee_photo: Thank you ([link](https://www.threads.com/@bobdee_photo/post/DhU0NHCFiaf))
