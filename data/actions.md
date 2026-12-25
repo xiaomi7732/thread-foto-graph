@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (34)
+## Needs Reply (35)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **ssquiresc1290**:  ([link](https://www.threads.com/@ssquiresc1290/post/DhYIXMnIPTb))
@@ -21,6 +21,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That one arched window up top, glowing all by itself, got m…_
 - **darkroastpublishing**: This was evening ([link](https://www.threads.com/@darkroastpublishing/post/DhYITTupWk2))
   - _Replying to: Sun through palm fronds, everything else gone quiet. Is thi…_
+- **jglass8**: It was sitting there for a bit. It caused me to take a stop and capture the moment. ([link](https://www.threads.com/@jglass8/post/DhYJLmKmP_L))
+  - _Replying to: Did that cloud line sit right on the mountains the whole ti…_
 - **abnerabel125**: I can get around 30 yards away from it. They lay on the grass in front of my house all the time. The bucks I stay further away . They can move pretty quick . ([link](https://www.threads.com/@abnerabel125/post/DhYIPM_IPsI))
   - _Replying to: Ears up, body down - resting, but not entirely off duty. Ho…_
 - **ulrike6417**: In meiner Ferienwohnung an der Ostsee!😍 ([link](https://www.threads.com/@ulrike6417/post/DhYFppHgDF2))
