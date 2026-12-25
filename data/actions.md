@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (41)
+## Needs Reply (43)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **misterleroi**:  ([link](https://www.threads.com/@misterleroi/post/DhYU1hEEhH0))
+  - Photo: (photo pending description - will be described on a future run)
+- **giedregasiunas**: Merry Christmas!!! Nowhere to go… ([link](https://www.threads.com/@giedregasiunas/post/DhYUowxGA71))
+  - Photo: (photo pending description - will be described on a future run)
 - **ramh62**:  ([link](https://www.threads.com/@ramh62/post/DhYUHDmmIG6))
   - Photo: Description: A thatched-roof pavilion on a wooden platform extends into calm water, with a forested hillside in the background. The structure is illuminated by warm light, casting reflections on the surface. Photograph read: The image exhibits high contrast between the warm-toned subject and cool background. Reflections are visible on the water. The image has a stylized, saturated appearance with visible color enhancement, suggesting post-processing. The pavilion is in focus, but the background is softly blurred. Photo type: Stylized landscape
 - **whoissilver**: Christmas dormer... ([link](https://www.threads.com/@whoissilver/post/DhYTqQIkbxP))
