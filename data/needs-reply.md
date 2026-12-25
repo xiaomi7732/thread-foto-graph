@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (40)
+## Needs Reply (41)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **ramh62**:  ([link](https://www.threads.com/@ramh62/post/DhYUHDmmIG6))
+  - Photo: (photo pending description - will be described on a future run)
 - **whoissilver**: Christmas dormer... ([link](https://www.threads.com/@whoissilver/post/DhYTqQIkbxP))
   - Photo: Description: The image shows a blurred silhouette of a building against a blue sky, with a cluster of colorful, out-of-focus circular lights in the center foreground. Photograph read: The composition centers on the blurred building, with the lights forming a bokeh cluster. The lighting suggests dusk or early evening, with the sky as the primary light source. The rendering is soft and abstract, with no discernible sharpness or texture. Photo type: Abstract
     - Watch-outs: Whole-image blur obscures the building’s details and structure. The central bokeh cluster is indistinct, lacking identifiable form or context.
