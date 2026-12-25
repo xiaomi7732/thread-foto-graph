@@ -7,7 +7,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ## Needs Reply (38)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
-- **hannele.heikkinen**: Pink polar light lingering on a misty bridge. ([link](https://www.threads.com/@hannele.heikkinen/post/DhYRu8qAER2))
+- **hannele.heikkinen**: Pink light lingering on a misty bridge. ([link](https://www.threads.com/@hannele.heikkinen/post/DhYRu8qAER2))
   - Photo: Description: A cable-stayed bridge’s central pylon and cables emerge from a dense, uniform fog, with the lower portion of the structure obscured by mist. Photograph read: The image presents a low-contrast, hazy scene with a soft, diffused light. The bridge’s structure is visible only as faint outlines against a pale, uniform background. No discernible texture or detail is present on the bridge or in the fog. Photo type: Abstract
     - Watch-outs: The entire image is obscured by heavy fog, preventing identification of structural details or scale. The bridge’s cables and pylon are rendered as indistinct lines, with no visible texture or definition.
 - **kes_ward**:  ([link](https://www.threads.com/@kes_ward/post/DhYRl_5mXxn))
