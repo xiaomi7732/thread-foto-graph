@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DhYhRIyGHam))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the facade of a large, ornate Gothic-style church with twin spires, prominent rose windows, and a central clock face. The building is constructed from reddish-brown stone, and the sky is clear and light blue. Photograph read: The image is taken from a low angle, emphasizing the verticality of the structure. Lighting is even and bright, suggesting daytime. Details such as the clock face, carved statues, and window tracery are visible, though not sharply defined. The composition is symmetrical, with the clock centered between the two rose windows. Photo type: Architectural
 - **_ransomnotes_**: Empty roads… ([link](https://www.threads.com/@_ransomnotes_/post/DhYbIaUpaY3))
   - Photo: Description: A lone cyclist rides down a wide, empty asphalt road under an overcast sky, with distant trees and houses visible on the horizon. Photograph read: The image is rendered in monochrome with even, diffused lighting. The road’s white lane markings are clearly visible, and the sky is filled with textured cloud cover. The cyclist is small and centered in the frame, receding into the distance. Photo type: Documentary
 - **tuckerstyle**:  ([link](https://www.threads.com/@tuckerstyle/post/DhYa9LYIAfP))
