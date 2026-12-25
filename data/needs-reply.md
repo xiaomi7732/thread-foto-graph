@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/DhYHechGU-O))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A wooden dock extends into a calm lake under a pink-hued sky, with snow-capped mountains in the distance. Silhouettes of pine trees frame the scene, and two people stand on the dock. Photograph read: The image is taken from an elevated perspective, with the lake and mountains occupying the majority of the frame. The sky and water reflect similar warm tones, and the dock is rendered with moderate clarity. Foreground trees are dark and sharply defined, contrasting with the softer background. Photo type: Landscape
 - **ulrike6417**: In meiner Ferienwohnung an der Ostsee!😍 ([link](https://www.threads.com/@ulrike6417/post/DhYFppHgDF2))
   - _Replying to: I think keeping the glass sharp and the waterfront soft was…_
 
