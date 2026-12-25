@@ -2,12 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, water, description
+## Topic: water, photograph, photo, description
 
 - **Thread** [17886501489630798](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV): Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, whatever it looks like where you are: show me a quiet moment - coffee by a window, an empty street, light doing nothing in a hurry. Mine is a dead end on a quiet street - nowhere to rush to. Show me ONE quiet frame from your camera roll. Replying is consent: • Top 5 featured Sunday on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A yellow diamond-shaped traffic sign with black text reading "NO OUTLET" is mounted on a metal pole, set against a clear blue sky with urban buildings and autumn trees in the background. Photograph read: The sign is in sharp focus and well-lit, with a shallow depth of field causing the background elements—buildings, trees, and a distant crane—to be blurred. Lighting is bright and even, suggesting daylight with no visible shadows or overexposure. Photo type: Street photography
   - **[NEEDS REPLY]** Reply by ssquiresc1290:  ([link](https://www.threads.com/@ssquiresc1290/post/DhYIXMnIPTb))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: A red wooden building with a gabled roof sits on a grassy bank beside a calm, reflective pool. Trees surround the structure, and a few people are visible near the building’s entrance. Photograph read: The image is taken from across the water, capturing a clear reflection of the building and trees. Lighting is even and diffused, suggesting an overcast day. Colors are saturated but not oversaturated. The water surface is mostly still, with minor ripples and floating debris. Photo type: Landscape
   - **[NEEDS REPLY]** Reply by demidova_nadezda:  ([link](https://www.threads.com/@demidova_nadezda/post/DhYINiFCHaQ))
     - Photo: Description: Three road signs are partially buried in snow on a snowy surface; the top sign is square with a triangular symbol, the middle is circular, and the bottom is rectangular, all covered with snow. Photograph read: The image is taken from a high angle, showing the signs in a vertical stack. Lighting is diffuse and even, with no harsh shadows. The snow on the signs and ground is uniformly white, and the signs’ edges are visible but not sharply defined. Photo type: Still life
   - **[NEEDS REPLY]** Reply by jeffreywellsart:  ([link](https://www.threads.com/@jeffreywellsart/post/DhYH20HJVy_))
