@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17886501489630798",
-      "label": "photo, photograph, water, read",
+      "label": "photograph, photo, water, read",
       "group": 0,
       "snippet": "Stillness in the Rush \ud83d\udd6f\ufe0f Merry Christmas. Christmas Day, wh\u2026",
       "text": "Stillness in the Rush \ud83d\udd6f\ufe0f Merry Christmas. Christmas Day, whatever it looks like where you are: show me a quiet moment - coffee by a window, an empty street, light doing nothing in a hurry. Mine is a dead end on a quiet street - nowhere to rush to. Show me ONE quiet frame from your camera roll. Replying is consent: \u2022 Top 5 featured Sunday on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -17,7 +17,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@bojonvelvet2.0/post/DhYPjVQESpU",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: An empty baseball field with a large netted batting cage in the foreground, a puddle reflecting the cage and sky, and a backdrop of parked cars, buildings, and utility poles under a partly cloudy sky. Photograph read: The image is taken from within the batting cage, with the netting framing the upper portion. Lighting suggests late afternoon or early evening, with the sun low and casting long shadows. The sky is bright with scattered clouds. The puddle in the foreground reflects the netting and sky. The composition is angled, capturing the field\u2019s edge and surrounding environment. Photo type: Documentary"
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +29,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@pedro_berruecos/post/DhYPh8aFoum",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A man sits in a dimly lit interior, leaning against a window frame, with a bright street scene reflected in the glass. The reflection shows urban buildings, cars, and a \u201cWells Fargo\u201d sign. Photograph read: The image is black and white, with high contrast between the bright exterior reflection and the dark interior. The man is partially illuminated from the side, with visible shadows. The window glass reflects the street, and a framed poster is visible on the wall behind the man. Photo type: Street photography"
+          ],
+          "watch_outs": [
+            "- The man\u2019s face is partially obscured by shadow and low light, reducing facial detail. - Reflections on the window glass obscure parts of the street scene, limiting clarity of background elements."
           ],
           "needs_response": true,
           "action": "reply",
@@ -64,10 +67,16 @@
               "text": "",
               "permalink": "https://www.threads.com/@globetoppers/post/DhYPXI1lnYP",
               "photos": [
-                "(photo pending description - will be described on a future run)",
-                "(photo pending description - will be described on a future run)",
-                "(photo pending description - will be described on a future run)",
-                "(photo pending description - will be described on a future run)"
+                "Description: A calm body of water reflects a dark silhouette of trees against a bright, overexposed sky. The water surface shows minor ripples and a few lily pads near the bottom right. Photograph read: The image is split horizontally by a bright sky and its reflection. The trees are rendered as solid black silhouettes. The water\u2019s surface is mostly smooth, with slight texture from ripples. A small, bright circular artifact is visible near the center-right. Photo type: Silhouette",
+                "Description: A monarch butterfly with orange and black wings rests on the curved tip of a green leaf. The background is uniformly out of focus with indistinct green and blue tones. Photograph read: The image has a shallow depth of field, with the butterfly and leaf in focus. Lighting is even and natural, illuminating the subject without harsh shadows. The rendering is clean, with no visible noise or color distortion. Photo type: Macro",
+                "Description: The photograph shows a close-up of a Korean War memorial plaque with a bronze relief of a seated soldier, helmets, and rifles. The plaque includes engraved text and emblems, with a rainbow reflection visible across the surface. Photograph read: The image is taken through a reflective surface, likely glass or polished metal, which distorts and refracts light. A rainbow arc is visible across the frame, superimposed on the subject. The lighting is bright, causing glare and reflections. The subject is partially obscured by the reflection and surface sheen. Photo type: Reflection",
+                "Description: A sepia-toned photograph shows a weathered wooden pier extending into calm water, with a distant shoreline under a cloudy sky. The pier\u2019s silhouette is prominent against the water\u2019s surface, which reflects its structure. Photograph read: The image is rendered in monochrome with a grainy texture. The pier and its reflection are in silhouette, while the sky and water show graded tones. The horizon is flat and indistinct, with no discernible focal point or depth cues beyond the pier\u2019s structure. Photo type: Sepia-toned landscape"
+              ],
+              "watch_outs": [
+                "- The sky and its reflection are overexposed, obscuring detail in the upper half of the image. - The water surface is dark and lacks visible texture or detail beyond ripples and lily pads.",
+                "",
+                "- Rainbow reflection across the image obscures parts of the engraved text and sculpture, reducing readability. - Reflections and glare on the surface reduce contrast and detail visibility, particularly on the plaque\u2019s inscriptions.",
+                ""
               ],
               "needs_response": true,
               "action": "reply",
@@ -852,7 +861,7 @@
     },
     {
       "id": "17923982802549574",
-      "label": "photo, photograph, water, read",
+      "label": "photograph, photo, water, read",
       "group": 0,
       "snippet": "One Frame, One Year favorites \ud83c\udfc6 Merry Christmas. 5 frames f\u2026",
       "text": "One Frame, One Year favorites \ud83c\udfc6 Merry Christmas. 5 frames from this year that stopped my scroll: @kes_ward - cathedral reflection @pattijphoto - owl in the hollow @hannele.heikkinen - sun through snow @d1xshooter - market light trails @suzannecheavens - turbines at sunset Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhXL7lGp58G/",
@@ -969,7 +978,7 @@
     },
     {
       "id": "17939350020146520",
-      "label": "photo, photograph, water, read",
+      "label": "photograph, photo, water, read",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scro\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scroll: @bobdee_photo - splash in the boat @julie.cameranz - golden-hour surfer @rileycoop_t - droplets on a leaf @pattijphoto - stork in the rain @george.s.photo - puddle stride Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhUzgAJM7Jd/",
@@ -1120,7 +1129,7 @@
     },
     {
       "id": "18035092760862739",
-      "label": "photo, photograph, water, read",
+      "label": "photograph, photo, water, read",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, pud\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Today's prompt is wet - rain, droplets, puddles, anything water left shining. Mine is a glass of water on a restaurant table, throwing a ring of light onto the white top. Show me ONE photo of something wet: a rain-speckled window, a puddle reflection, droplets on a leaf. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -4397,7 +4406,7 @@
     },
     {
       "id": "18093903857538185",
-      "label": "photo, photograph, water, read",
+      "label": "photograph, photo, water, read",
       "group": 0,
       "snippet": "Thanks to the Seattle snowstorm, we got stuck in Albuquerqu\u2026",
       "text": "Thanks to the Seattle snowstorm, we got stuck in Albuquerque for two days and finally made it home. Snapped these two at Phoenix airport during our transfer back to Sea-Tac.",
