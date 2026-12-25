@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (32)
+## Needs Reply (33)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
@@ -19,6 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That yellow in front and the mist softening everything behi…_
 - **juliahh**: Yes, indeed it is 😍. We live in Hamburg, a large, vibrant city, and are very lucky that our neighbourhood is so green and quiet. Whenever possible, I sit on the balcony and enjoy the view of the greenery. ([link](https://www.threads.com/@juliahh/post/DhYVnUOkUBE))
   - _Replying to: That yellow in front and the mist softening everything behi…_
+- **johnpetriella**: It seemed to conveniently fit the minute. ([link](https://www.threads.com/@johnpetriella/post/DhYWcyxFugB))
+  - _Replying to: Coffee, sunglasses off, nowhere to be for a minute. Was the…_
 - **abnerabel125**: This guy was bedded down next to the gazebo the other day. He kinda surprised me. ([link](https://www.threads.com/@abnerabel125/post/DhYM_nwI6GW))
   - Photo: Description: A deer with antlers is captured mid-stride in a backyard setting, with a weathered wooden fence in the background and potted plants nearby. The foreground includes blurred branches and a curtain. Photograph read: The image has moderate resolution with visible grain and soft focus, particularly on the deer’s body. Lighting is diffuse, with no harsh shadows or highlights. The background fence is in focus, while foreground elements are out of focus. The deer’s head and antlers are relatively clear. Photo type: Natural
   - _Replying to: Thirty yards and a whole front-yard routine - what a neighb…_
