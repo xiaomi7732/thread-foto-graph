@@ -4,7 +4,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (13)
+## Needs Like (14)
+
+### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
+- nilesite: Fabulous. ([link](https://www.threads.com/@nilesite/post/DhX2-b3pegp))
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - shiawasemainichi5: You're welcome. ([link](https://www.threads.com/@shiawasemainichi5/post/DhW1sj_o6NH))

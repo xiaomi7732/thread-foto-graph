@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (26)
+## Needs Reply (27)
 
 ### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
 - **hannele.heikkinen**: It was cold because of the -32 degrees, but it was worth it for that brief early January light and frosty haze. ([link](https://www.threads.com/@hannele.heikkinen/post/DhXP7iJgEdB))
@@ -19,6 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - **d1xshooter**: Thank you for supporting my image ([link](https://www.threads.com/@d1xshooter/post/DhVpt_EEZ5M))
   - _Replying to: Thirty seconds well spent. Thanks for sharing the story beh…_
+- **jglass8**: We watched each other for a few minutes. ([link](https://www.threads.com/@jglass8/post/DhX2drHFIO1))
+  - _Replying to: Those ears, up and listening, with the cactus framing it li…_
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **julie.cameranz**: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
@@ -74,7 +76,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (13)
+## Needs Like (14)
+
+### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
+- nilesite: Fabulous. ([link](https://www.threads.com/@nilesite/post/DhX2-b3pegp))
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
 - shiawasemainichi5: You're welcome. ([link](https://www.threads.com/@shiawasemainichi5/post/DhW1sj_o6NH))
