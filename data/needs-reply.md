@@ -4,14 +4,18 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (25)
 
 ### One Frame, One Year 📷 Before 2026 wraps up: the one photo f… ([thread](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW))
+- **pattijphoto**: It is on a well traveled path. It seems to like the attention. Was gone for several months but has returned. ([link](https://www.threads.com/@pattijphoto/post/DhWzR6qERBY))
+  - _Replying to: That sleepy face in the crook of the tree is hard to beat. …_
 - **d1xshooter**: Thank you for supporting my image ([link](https://www.threads.com/@d1xshooter/post/DhVpt_EEZ5M))
   - _Replying to: Thirty seconds well spent. Thanks for sharing the story beh…_
 
 ### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
 - **julie.cameranz**: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
+- **pattijphoto**: Thank you for sharing 😊 I was around 20 feet away. I spent a quiet 15 minutes and left. ([link](https://www.threads.com/@pattijphoto/post/DhWzjM0kWdO))
+  - _Replying to: @pattijphoto slide four of the Wet Wednesday favorites, the…_
 - **george.s.photo**: Thank you very much 🙏☺️ I had a few minutes to kill, I saw the puddle and waited for a bit. I took a few frames, and this one turned out the best. ([link](https://www.threads.com/@george.s.photo/post/DhVLpW6pQZQ))
   - _Replying to: @george.s.photo closes the Wet Wednesday favorites with tha…_
 
