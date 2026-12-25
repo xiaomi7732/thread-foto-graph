@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **dan.farkas**:  ([link](https://www.threads.com/@dan.farkas/post/DhYDbScoH67))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A wide expanse of blue water dominates the foreground, with a wake trail visible on the right. In the distance, a forested, rolling hillside stretches across the horizon under a pale sky. Photograph read: The image exhibits a cool, blue color cast across the entire frame. The water surface shows gentle ripples, and the distant landmass is rendered with soft, slightly hazy edges. Lighting is even and diffused, with no harsh shadows or bright highlights. Photo type: Landscape
 
 ### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
 - **hannele.heikkinen**: It was cold because of the -32 degrees, but it was worth it for that brief early January light and frosty haze. ([link](https://www.threads.com/@hannele.heikkinen/post/DhXP7iJgEdB))
