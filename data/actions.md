@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (38)
+## Needs Reply (40)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **whoissilver**: Christmas dormer... ([link](https://www.threads.com/@whoissilver/post/DhYTqQIkbxP))
+  - Photo: (photo pending description - will be described on a future run)
 - **hannele.heikkinen**: Pink light lingering on a misty bridge. ([link](https://www.threads.com/@hannele.heikkinen/post/DhYRu8qAER2))
   - Photo: Description: A cable-stayed bridge’s central pylon and cables emerge from a dense, uniform fog, with the lower portion of the structure obscured by mist. Photograph read: The image presents a low-contrast, hazy scene with a soft, diffused light. The bridge’s structure is visible only as faint outlines against a pale, uniform background. No discernible texture or detail is present on the bridge or in the fog. Photo type: Abstract
     - Watch-outs: The entire image is obscured by heavy fog, preventing identification of structural details or scale. The bridge’s cables and pylon are rendered as indistinct lines, with no visible texture or definition.
@@ -25,6 +27,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: - The man’s face is partially obscured by shadow and low light, reducing facial detail. - Reflections on the window glass obscure parts of the street scene, limiting clarity of background elements.
 - **maureenozerimages**:  ([link](https://www.threads.com/@maureenozerimages/post/DhYPHN6pGoK))
   - Photo: Description: A person sits on a wooden bench in a dimly lit, long corridor with classical architectural elements, facing away from the camera and looking toward the left. Photograph read: The image features high contrast between a brightly lit area around the bench and the surrounding darkness. The subject is illuminated from the side, casting shadows across their body and the floor. The bench has a curved design with stacked books resting on it. The corridor extends into darkness, with repeating architectural columns and arches visible in the background. Photo type: Still life / interior
+- **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
+  - _Replying to: (photo reply, no text)_
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/DhYPDjWlkid))
   - Photo: Description: A person wearing a knit hat and heavy coat sits at a table in a dimly lit, brick-walled diner, facing away from the camera. A large framed poster for “Riders of the Deadline” hangs on the wall behind them. Photograph read: The image is in black and white, with a single overhead light source casting a bright, slightly diffused glow on the upper portion of the frame. The lighting creates strong contrast between the illuminated poster and the darker surroundings. The composition is casual, with the subject off-center and the foreground table cluttered with menus and condiments. Photo type: Documentary
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/DhYPXI1lnYP))
