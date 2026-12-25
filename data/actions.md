@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (36)
+## Needs Reply (38)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **hannele.heikkinen**: Pink polar light lingering on a misty bridge. ([link](https://www.threads.com/@hannele.heikkinen/post/DhYRu8qAER2))
+  - Photo: (photo pending description - will be described on a future run)
+- **kes_ward**:  ([link](https://www.threads.com/@kes_ward/post/DhYRl_5mXxn))
+  - Photo: (photo pending description - will be described on a future run)
 - **kiiraldir**:  ([link](https://www.threads.com/@kiiraldir/post/DhYQlMaowhT))
   - Photo: Description: A harbor scene under a heavy, overcast sky features a red lighthouse on a stone pier to the right, a red tugboat moving through choppy water, and a distant container ship on the horizon. Photograph read: The sky dominates the frame with dense, layered clouds. Lighting is diffused and flat, with a faint glow along the horizon. Water surface shows motion and texture. The lighthouse is clearly visible, while the tugboat and distant ship are discernible but not sharply detailed. Photo type: Documentary
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/DhYQDhomWYp))
