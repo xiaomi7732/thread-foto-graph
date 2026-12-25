@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **maureenozerimages**:  ([link](https://www.threads.com/@maureenozerimages/post/DhYPHN6pGoK))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A person sits on a wooden bench in a dimly lit, long corridor with classical architectural elements, facing away from the camera and looking toward the left. Photograph read: The image features high contrast between a brightly lit area around the bench and the surrounding darkness. The subject is illuminated from the side, casting shadows across their body and the floor. The bench has a curved design with stacked books resting on it. The corridor extends into darkness, with repeating architectural columns and arches visible in the background. Photo type: Still life / interior
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/DhYPDjWlkid))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A person wearing a knit hat and heavy coat sits at a table in a dimly lit, brick-walled diner, facing away from the camera. A large framed poster for “Riders of the Deadline” hangs on the wall behind them. Photograph read: The image is in black and white, with a single overhead light source casting a bright, slightly diffused glow on the upper portion of the frame. The lighting creates strong contrast between the illuminated poster and the darker surroundings. The composition is casual, with the subject off-center and the foreground table cluttered with menus and condiments. Photo type: Documentary
 - **miwinegirl**: Car. I drive by there a couple dozen times a year. Traverse City is a trip. ([link](https://www.threads.com/@miwinegirl/post/DhYOhR3kUgC))
   - _Replying to: Someone gave that deer a rider and a little heart - best up…_
 - **abnerabel125**: This guy was bedded down next to the gazebo the other day. He kinda surprised me. ([link](https://www.threads.com/@abnerabel125/post/DhYM_nwI6GW))
