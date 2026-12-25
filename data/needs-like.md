@@ -4,9 +4,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (15)
+## Needs Like (16)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- dulfinluvmeli:  ([link](https://www.threads.com/@dulfinluvmeli/post/DhYKHWsga3h))
 - paul.moorman91: Barbados 😎 ([link](https://www.threads.com/@paul.moorman91/post/DhYG-a_FgdF))
 - tim22974: Yes& ([link](https://www.threads.com/@tim22974/post/DhYG0WZBUjd))
 
