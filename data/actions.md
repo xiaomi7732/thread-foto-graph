@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **misterleroi**:  ([link](https://www.threads.com/@misterleroi/post/DhYU1hEEhH0))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A dark silhouette of a human figure stands on a textured, light-toned surface, casting a large shadow that dominates the foreground. The background shows faint, indistinct shapes and a white line, suggesting an outdoor or urban setting. Photograph read: The image is rendered in monochrome with high contrast between the deep black shadow and the lighter, grainy background. The surface has a rough, uneven texture, and the silhouette is defined by its dark mass against the background. No visible motion blur or focus issues are apparent. Photo type: Abstract
 - **giedregasiunas**: Merry Christmas!!! Nowhere to go… ([link](https://www.threads.com/@giedregasiunas/post/DhYUowxGA71))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A lone figure stands on a rocky hilltop under a heavy, overcast sky, overlooking a vast, hilly landscape that recedes into the distance. Photograph read: The composition is dominated by the expansive sky, which fills the upper two-thirds of the frame. Lighting is diffuse and even, with no direct light source visible. The image is rendered in monochrome, with tonal gradations from dark to light clouds and subdued terrain. Photo type: Landscape
 - **ramh62**:  ([link](https://www.threads.com/@ramh62/post/DhYUHDmmIG6))
   - Photo: Description: A thatched-roof pavilion on a wooden platform extends into calm water, with a forested hillside in the background. The structure is illuminated by warm light, casting reflections on the surface. Photograph read: The image exhibits high contrast between the warm-toned subject and cool background. Reflections are visible on the water. The image has a stylized, saturated appearance with visible color enhancement, suggesting post-processing. The pavilion is in focus, but the background is softly blurred. Photo type: Stylized landscape
 - **whoissilver**: Christmas dormer... ([link](https://www.threads.com/@whoissilver/post/DhYTqQIkbxP))
