@@ -21,7 +21,7 @@
         "Motion blur affects the foreground traffic lanes, obscuring vehicle shapes and road markings. The neon sign is bright and readable, but adjacent building windows and signage are partially obscured by the blur and low contrast.",
         ""
       ],
-      "reply_count": 6,
+      "reply_count": 7,
       "replies": [
         {
           "username": "saars.foto",
@@ -51,7 +51,18 @@
           "needs_response": false,
           "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "hannele.heikkinen",
+              "text": "It was cold because of the -32 degrees, but it was worth it for that brief early January light and frosty haze.",
+              "permalink": "https://www.threads.com/@hannele.heikkinen/post/DhXP7iJgEdB",
+              "photos": [],
+              "needs_response": true,
+              "action": "reply",
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "saars.foto",
