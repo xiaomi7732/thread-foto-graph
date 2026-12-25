@@ -8,9 +8,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **hannele.heikkinen**: Pink polar light lingering on a misty bridge. ([link](https://www.threads.com/@hannele.heikkinen/post/DhYRu8qAER2))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cable-stayed bridge’s central pylon and cables emerge from a dense, uniform fog, with the lower portion of the structure obscured by mist. Photograph read: The image presents a low-contrast, hazy scene with a soft, diffused light. The bridge’s structure is visible only as faint outlines against a pale, uniform background. No discernible texture or detail is present on the bridge or in the fog. Photo type: Abstract
+    - Watch-outs: The entire image is obscured by heavy fog, preventing identification of structural details or scale. The bridge’s cables and pylon are rendered as indistinct lines, with no visible texture or definition.
 - **kes_ward**:  ([link](https://www.threads.com/@kes_ward/post/DhYRl_5mXxn))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A wide lake stretches under an overcast sky, with rolling green hills in the distance and a stone boathouse with a wooden deck on the right shoreline. Photograph read: The image has a panoramic format with a flat, diffused lighting scheme due to cloud cover. The water surface appears smooth, suggesting a long exposure. The right foreground features a stone boathouse and dock, while the left shows distant hills and scattered vegetation. The sky is uniformly gray with soft cloud layers. Photo type: Landscape
 - **kiiraldir**:  ([link](https://www.threads.com/@kiiraldir/post/DhYQlMaowhT))
   - Photo: Description: A harbor scene under a heavy, overcast sky features a red lighthouse on a stone pier to the right, a red tugboat moving through choppy water, and a distant container ship on the horizon. Photograph read: The sky dominates the frame with dense, layered clouds. Lighting is diffused and flat, with a faint glow along the horizon. Water surface shows motion and texture. The lighthouse is clearly visible, while the tugboat and distant ship are discernible but not sharply detailed. Photo type: Documentary
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/DhYQDhomWYp))
