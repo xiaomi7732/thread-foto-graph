@@ -6,58 +6,23 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (51)
+## Needs Reply (35)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
-- **difishing**:  ([link](https://www.threads.com/@difishing/post/DhYtGpVmMVV))
-  - Photo: Description: A distant lighthouse stands on a small island in calm water, viewed from a rocky shoreline with sparse vegetation in the foreground. The sky is clear and expansive, occupying the upper two-thirds of the frame. Photograph read: The image has a wide horizontal composition with a clear horizon. Lighting is bright and even, suggesting midday. The water surface is smooth with minimal ripples. The lighthouse is silhouetted against the horizon, and foreground rocks and grass are dark and in shadow. Photo type: Landscape
-- **gloriamayerlyblanco**:  ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhYq-XUG7F8))
-  - Photo: Description: A single flower with yellow petals and a red center is surrounded by dense green foliage. The flower is centrally positioned but partially obscured by leaves. Photograph read: The image is in focus with even lighting, capturing fine surface textures on leaves and petals. Colors are saturated and distinct. No visible motion blur or overexposure. Photo type: Natural
-- **tiv34**: Sheringham, Norfolk ([link](https://www.threads.com/@tiv34/post/DhYqK0mCt5z))
-  - Photo: Description: A coastal promenade with a paved walkway and railing runs alongside a pebble beach and sea, under a partly cloudy sky. A few people are visible walking or standing near the shore, with a seawall and breakwaters extending into the water. Photograph read: The image is taken from an elevated perspective, looking down the promenade toward the sea. Lighting is diffuse, suggesting overcast or late afternoon conditions. The foreground walkway is darker than the midground, with the sea and sky showing more detail. The image lacks sharpness, with soft edges and low contrast. Photo type: Urban landscape
-- **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DhYhRIyGHam))
-  - Photo: Description: The photograph shows the facade of a large, ornate Gothic-style church with twin spires, prominent rose windows, and a central clock face. The building is constructed from reddish-brown stone, and the sky is clear and light blue. Photograph read: The image is taken from a low angle, emphasizing the verticality of the structure. Lighting is even and bright, suggesting daytime. Details such as the clock face, carved statues, and window tracery are visible, though not sharply defined. The composition is symmetrical, with the clock centered between the two rose windows. Photo type: Architectural
-- **_ransomnotes_**: Empty roads… ([link](https://www.threads.com/@_ransomnotes_/post/DhYbIaUpaY3))
-  - Photo: Description: A lone cyclist rides down a wide, empty asphalt road under an overcast sky, with distant trees and houses visible on the horizon. Photograph read: The image is rendered in monochrome with even, diffused lighting. The road’s white lane markings are clearly visible, and the sky is filled with textured cloud cover. The cyclist is small and centered in the frame, receding into the distance. Photo type: Documentary
-- **tuckerstyle**:  ([link](https://www.threads.com/@tuckerstyle/post/DhYa9LYIAfP))
-  - Photo: Description: A black-and-white photograph shows a fenced cemetery with a sign reading “MARFA CEMETERY ASSOCIATION ENTER AT YOUR OWN RISK.” Beyond the chain-link fence, numerous headstones and grave markers are scattered across a grassy, arid field under a clear sky, with sparse trees in the background. Photograph read: The image is rendered in monochrome with high contrast between the dark fence, signs, and shadows, and the bright sky. The composition is straightforward, with the fence and sign in the foreground and the cemetery extending into the midground. Lighting appears to be direct daylight, casting clear shadows. No visible motion blur or focus issues are present. Photo type: Documentary
-- **gayepietrocola**: Sunrise the other morning. So peaceful! ([link](https://www.threads.com/@gayepietrocola/post/DhYZmGOlpF5))
-  - Photo: Description: A long pier extends into calm water under a wide sky filled with scattered clouds, with a warm glow near the horizon suggesting sunrise or sunset. The foreground shows a dark shoreline with sparse vegetation. Photograph read: The sky dominates the frame with layered cloud formations and a gradient from blue to yellow. The pier is silhouetted against the water and horizon. Lighting is soft and diffused, with minimal contrast between sky and land. No visible motion blur or focus issues. Photo type: Landscape
-- **mari.d.zk**:  ([link](https://www.threads.com/@mari.d.zk/post/DhYZlkjnqEm))
-  - Photo: Description: The photograph shows a twilight landscape with dark, silhouetted terrain and distant hills under a gradient sky transitioning from deep blue to orange near the horizon. Photograph read: The sky exhibits a smooth color gradient from upper blue to lower orange, with a single small aircraft silhouette visible in the upper right. The foreground and midground are dark and featureless, with no discernible texture or detail. Photo type: Landscape
-- **smilingjeannie**: Christmas morning has broken 12.25.2026 ([link](https://www.threads.com/@smilingjeannie/post/DhYXbjJHYFb))
-  - Photo: Description: A close-up of a gnome-like figurine with a blue velvet hat and fluffy white beard, positioned against a dark, ornate, curved metal background. Photograph read: The image is a close-up with shallow depth of field, focusing on the figurine’s face and beard. Lighting is directional, casting highlights on the beard and hat while leaving the background in shadow. The figurine’s facial features are somewhat indistinct due to texture and lighting. Photo type: Portrait
-    - Watch-outs: The figurine’s face is partially obscured by the texture of the beard and uneven lighting, reducing facial detail. The background is heavily shadowed, limiting context and visual contrast.
-- **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DhYXFc5lkoT))
-  - Photo: Description: A snow-covered coniferous tree is centered against a uniformly white, overcast sky, with visible snowfall particles in the air. Photograph read: The image has low contrast and muted tones, with the tree’s dark green needles partially obscured by snow. The background is featureless and uniformly bright, suggesting diffuse lighting. No discernible depth of field or focus plane is evident. Photo type: Natural
-- **misterleroi**: it is a strategically posed selfie taken from maybe 15-20ft above ([link](https://www.threads.com/@misterleroi/post/DhYpr0PEup2))
-  - _Replying to: That shadow has stopped mid-step while the light does all t…_
-- **giedregasiunas**: For a while…but harsh wind finally got to me…the mountains are mesmerizing… ([link](https://www.threads.com/@giedregasiunas/post/DhYdSM7BxiZ))
-  - _Replying to: Merry Christmas - nowhere to go looks pretty good up there.…_
-- **whoissilver**: It was a small Christmas tree. I blurred it on purpose with manual focus and a low f*. ([link](https://www.threads.com/@whoissilver/post/DhYc6qjER-I))
-  - _Replying to: The dormer went soft and the lights turned into a tiny tree…_
-- **hannele.heikkinen**: No, it didn't. I was right between two misty bridges, stopping for a while to look at the unusual sight. ([link](https://www.threads.com/@hannele.heikkinen/post/DhYZJY5AGSN))
-  - _Replying to: Pink light, half a bridge, and the rest left to imagination…_
-- **bojonvelvet2.0**: It’s not really baseball season ([link](https://www.threads.com/@bojonvelvet2.0/post/DhYY3ipCblz))
-  - _Replying to: An empty ball field and a puddle holding the whole sky. Did…_
-- **maureenozerimages**: It was a quiet spot in the gallery of modern art. We had popped in to get away from the hustle of the city & he went round the corner & I peeked round to check on him & snapped him. The light was too good to miss ([link](https://www.threads.com/@maureenozerimages/post/DhYfEBMJKvD))
-  - _Replying to: One bench, one shaft of light, and a whole dark hall to thi…_
+- **difishing**: Around 4.6 miles from where i shot this ([link](https://www.threads.com/@difishing/post/DhYxWM6mE2y))
+  - _Replying to: That tiny lighthouse has the whole horizon to itself. How f…_
+- **mari.d.zk**: Sunset 😊 and thank you very much! ([link](https://www.threads.com/@mari.d.zk/post/DhYxaXyChDl))
+  - _Replying to: I think letting the sky take almost the whole frame was exa…_
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
   - _Replying to: (photo reply, no text)_
 - **maureenozerimages**: Yes it is 😃 ([link](https://www.threads.com/@maureenozerimages/post/DhYgPibJL7o))
   - _Replying to: ❤️ GOMA?_
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/DhYPDjWlkid))
   - Photo: Description: A person wearing a knit hat and heavy coat sits at a table in a dimly lit, brick-walled diner, facing away from the camera. A large framed poster for “Riders of the Deadline” hangs on the wall behind them. Photograph read: The image is in black and white, with a single overhead light source casting a bright, slightly diffused glow on the upper portion of the frame. The lighting creates strong contrast between the illuminated poster and the darker surroundings. The composition is casual, with the subject off-center and the foreground table cluttered with menus and condiments. Photo type: Documentary
-- **juliahh**: Same view, but in wintertime ❄️❄️❄️ ([link](https://www.threads.com/@juliahh/post/DhYVtwAkYQO))
-  - Photo: Description: Snow falls over a winter landscape featuring bare deciduous trees, evergreen shrubs, and parked cars, viewed from a slightly elevated position with a railing in the foreground. Photograph read: The image exhibits motion blur from falling snow, with visible streaks across the frame. Lighting is diffuse and flat, with no strong directional light source. Colors are muted and desaturated, with a washed-out appearance. The snowfall creates a soft, hazy veil over the scene. Photo type: Winter landscape
-    - Watch-outs: Whole-image motion blur obscures fine detail in foliage and vehicles. Low contrast and diffuse lighting reduce depth perception and texture clarity across the entire frame.
-  - _Replying to: That yellow in front and the mist softening everything behi…_
+- **globetoppers**: Both a different form of complete stillness :) ([link](https://www.threads.com/@globetoppers/post/DhYxl9CFPU9))
+  - _Replying to: That diner pause and then this mirror-still water - two kin…_
 - **juliahh**: Yes, indeed it is 😍. We live in Hamburg, a large, vibrant city, and are very lucky that our neighbourhood is so green and quiet. Whenever possible, I sit on the balcony and enjoy the view of the greenery. ([link](https://www.threads.com/@juliahh/post/DhYVnUOkUBE))
   - _Replying to: That yellow in front and the mist softening everything behi…_
-- **johnpetriella**: It seemed to conveniently fit the minute. ([link](https://www.threads.com/@johnpetriella/post/DhYWcyxFugB))
-  - _Replying to: Coffee, sunglasses off, nowhere to be for a minute. Was the…_
-- **demidova_nadezda**: It’s likely that a car hit this pole, and it ended up lying on the pedestrian path, while the snowfall decided to cover up the traces of this unfortunate incident. ([link](https://www.threads.com/@demidova_nadezda/post/DhYeO9gGDPc))
-  - _Replying to: Snow has wiped all three signs almost blank - the pedestria…_
 - **abnerabel125**: This guy was bedded down next to the gazebo the other day. He kinda surprised me. ([link](https://www.threads.com/@abnerabel125/post/DhYM_nwI6GW))
   - Photo: Description: A deer with antlers is captured mid-stride in a backyard setting, with a weathered wooden fence in the background and potted plants nearby. The foreground includes blurred branches and a curtain. Photograph read: The image has moderate resolution with visible grain and soft focus, particularly on the deer’s body. Lighting is diffuse, with no harsh shadows or highlights. The background fence is in focus, while foreground elements are out of focus. The deer’s head and antlers are relatively clear. Photo type: Natural
   - _Replying to: Thirty yards and a whole front-yard routine - what a neighb…_
@@ -128,10 +93,9 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (17)
+## Needs Like (16)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
-- amaginings: Lake Geneva ([link](https://www.threads.com/@amaginings/post/DhYpznwmand))
 - dulfinluvmeli:  ([link](https://www.threads.com/@dulfinluvmeli/post/DhYKHWsga3h))
 - paul.moorman91: Barbados 😎 ([link](https://www.threads.com/@paul.moorman91/post/DhYG-a_FgdF))
 - tim22974: Yes& ([link](https://www.threads.com/@tim22974/post/DhYG0WZBUjd))
