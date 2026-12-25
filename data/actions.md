@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (35)
+## Needs Reply (36)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **kiiraldir**:  ([link](https://www.threads.com/@kiiraldir/post/DhYQlMaowhT))
+  - Photo: (photo pending description - will be described on a future run)
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/DhYQDhomWYp))
   - Photo: Description: A flowering plant with bright yellow blooms and dark buds stands in the foreground, with a body of water and distant, hazy mountains under a clear blue sky in the background. Photograph read: The foreground plant is in focus, with visible texture and color. The background shows a smooth gradient from sky to water, with mountains rendered as soft, out-of-focus shapes. Lighting is bright and even, suggesting direct sunlight. Photo type: Landscape
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DhYPjVQESpU))
