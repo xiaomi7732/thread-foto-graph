@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (32)
+## Needs Reply (33)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **johnpetriella**:  ([link](https://www.threads.com/@johnpetriella/post/DhYMQeWFvIZ))
+  - Photo: (photo pending description - will be described on a future run)
 - **miwinegirl**:  ([link](https://www.threads.com/@miwinegirl/post/DhYLXd0kXtZ))
   - Photo: Description: A yellow diamond-shaped road sign depicting a deer silhouette with a rider, mounted on a metal post, is set against a backdrop of dense green trees. Photograph read: The image is taken in bright daylight with strong contrast between the sign and the foliage. The sign’s surface shows vertical ridges and two visible fasteners. The trees are in sharp focus, with sunlight filtering through branches, creating dappled patterns. The sign is centrally framed, with no visible motion blur or distortion. Photo type: Documentary
 - **ms.sarahking.sf**:  ([link](https://www.threads.com/@ms.sarahking.sf/post/DhYLQ-eGLMw))
