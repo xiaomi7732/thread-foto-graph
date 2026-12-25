@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **difishing**:  ([link](https://www.threads.com/@difishing/post/DhYtGpVmMVV))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A distant lighthouse stands on a small island in calm water, viewed from a rocky shoreline with sparse vegetation in the foreground. The sky is clear and expansive, occupying the upper two-thirds of the frame. Photograph read: The image has a wide horizontal composition with a clear horizon. Lighting is bright and even, suggesting midday. The water surface is smooth with minimal ripples. The lighthouse is silhouetted against the horizon, and foreground rocks and grass are dark and in shadow. Photo type: Landscape
 - **gloriamayerlyblanco**:  ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhYq-XUG7F8))
   - Photo: Description: A single flower with yellow petals and a red center is surrounded by dense green foliage. The flower is centrally positioned but partially obscured by leaves. Photograph read: The image is in focus with even lighting, capturing fine surface textures on leaves and petals. Colors are saturated and distinct. No visible motion blur or overexposure. Photo type: Natural
 - **tiv34**: Sheringham, Norfolk ([link](https://www.threads.com/@tiv34/post/DhYqK0mCt5z))
