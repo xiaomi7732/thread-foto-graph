@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/DhYQDhomWYp))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A flowering plant with bright yellow blooms and dark buds stands in the foreground, with a body of water and distant, hazy mountains under a clear blue sky in the background. Photograph read: The foreground plant is in focus, with visible texture and color. The background shows a smooth gradient from sky to water, with mountains rendered as soft, out-of-focus shapes. Lighting is bright and even, suggesting direct sunlight. Photo type: Landscape
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DhYPjVQESpU))
   - Photo: Description: An empty baseball field with a large netted batting cage in the foreground, a puddle reflecting the cage and sky, and a backdrop of parked cars, buildings, and utility poles under a partly cloudy sky. Photograph read: The image is taken from within the batting cage, with the netting framing the upper portion. Lighting suggests late afternoon or early evening, with the sun low and casting long shadows. The sky is bright with scattered clouds. The puddle in the foreground reflects the netting and sky. The composition is angled, capturing the field’s edge and surrounding environment. Photo type: Documentary
 - **pedro_berruecos**:  ([link](https://www.threads.com/@pedro_berruecos/post/DhYPh8aFoum))
