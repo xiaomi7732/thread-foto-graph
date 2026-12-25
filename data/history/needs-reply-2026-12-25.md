@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (37)
+## Needs Reply (39)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **gayepietrocola**: Sunrise the other morning. So peaceful! ([link](https://www.threads.com/@gayepietrocola/post/DhYZmGOlpF5))
+  - Photo: (photo pending description - will be described on a future run)
+- **mari.d.zk**:  ([link](https://www.threads.com/@mari.d.zk/post/DhYZlkjnqEm))
+  - Photo: (photo pending description - will be described on a future run)
 - **smilingjeannie**: Christmas morning has broken 12.25.2026 ([link](https://www.threads.com/@smilingjeannie/post/DhYXbjJHYFb))
   - Photo: Description: A close-up of a gnome-like figurine with a blue velvet hat and fluffy white beard, positioned against a dark, ornate, curved metal background. Photograph read: The image is a close-up with shallow depth of field, focusing on the figurine’s face and beard. Lighting is directional, casting highlights on the beard and hat while leaving the background in shadow. The figurine’s facial features are somewhat indistinct due to texture and lighting. Photo type: Portrait
     - Watch-outs: The figurine’s face is partially obscured by the texture of the beard and uneven lighting, reducing facial detail. The background is heavily shadowed, limiting context and visual contrast.
