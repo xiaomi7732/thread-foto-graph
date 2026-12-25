@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **kiiraldir**:  ([link](https://www.threads.com/@kiiraldir/post/DhYQlMaowhT))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A harbor scene under a heavy, overcast sky features a red lighthouse on a stone pier to the right, a red tugboat moving through choppy water, and a distant container ship on the horizon. Photograph read: The sky dominates the frame with dense, layered clouds. Lighting is diffused and flat, with a faint glow along the horizon. Water surface shows motion and texture. The lighthouse is clearly visible, while the tugboat and distant ship are discernible but not sharply detailed. Photo type: Documentary
 - **amaginings**:  ([link](https://www.threads.com/@amaginings/post/DhYQDhomWYp))
   - Photo: Description: A flowering plant with bright yellow blooms and dark buds stands in the foreground, with a body of water and distant, hazy mountains under a clear blue sky in the background. Photograph read: The foreground plant is in focus, with visible texture and color. The background shows a smooth gradient from sky to water, with mountains rendered as soft, out-of-focus shapes. Lighting is bright and even, suggesting direct sunlight. Photo type: Landscape
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DhYPjVQESpU))
