@@ -2,12 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, water, description
+## Topic: photograph, photo, water, type
 
 - **Thread** [17886501489630798](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV): Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, whatever it looks like where you are: show me a quiet moment - coffee by a window, an empty street, light doing nothing in a hurry. Mine is a dead end on a quiet street - nowhere to rush to. Show me ONE quiet frame from your camera roll. Replying is consent: • Top 5 featured Sunday on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: A yellow diamond-shaped traffic sign with black text reading "NO OUTLET" is mounted on a metal pole, set against a clear blue sky with urban buildings and autumn trees in the background. Photograph read: The sign is in sharp focus and well-lit, with a shallow depth of field causing the background elements—buildings, trees, and a distant crane—to be blurred. Lighting is bright and even, suggesting daylight with no visible shadows or overexposure. Photo type: Street photography
   - **[NEEDS REPLY]** Reply by darkroastpublishing:  ([link](https://www.threads.com/@darkroastpublishing/post/DhYGX2zpSpi))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: Silhouetted palm trees are framed against a bright, hazy sky with the sun positioned behind them, partially obscured by fronds. Photograph read: The sun is a large, overexposed disc behind the main palm tree, creating a silhouette effect. The fronds are dark and detailed against the bright background. The sky is uniformly hazy with no discernible clouds or texture. A small architectural element is visible at the bottom right. Photo type: Silhouette
   - Reply by remondiazart:  ([link](https://www.threads.com/@remondiazart/post/DhYEZeWlhY-))
     - Photo: Description: A yellow triangular road sign reading "NO PASSING ZONE" is mounted on a pole against a sky with scattered white clouds and a teal-blue gradient. Photograph read: The sign is centrally framed, with the sky filling the background. Lighting is even and diffuse, suggesting an overcast or hazy day. The image has a slightly desaturated, vintage color tone with visible vignetting at the edges. Photo type: Aesthetic
     - Reply by saars.foto: No passing, no rushing - the clouds seem to be obeying the sign too. Did you wait for them to line up like that? ([link](https://www.threads.com/@saars.foto/post/DhYFPPpG7xW))
