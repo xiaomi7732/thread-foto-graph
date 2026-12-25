@@ -4,29 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (35)
+## Needs Reply (26)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
-- **ssquiresc1290**:  ([link](https://www.threads.com/@ssquiresc1290/post/DhYIXMnIPTb))
-  - Photo: Description: A red wooden building with a gabled roof sits on a grassy bank beside a calm, reflective pool. Trees surround the structure, and a few people are visible near the building’s entrance. Photograph read: The image is taken from across the water, capturing a clear reflection of the building and trees. Lighting is even and diffused, suggesting an overcast day. Colors are saturated but not oversaturated. The water surface is mostly still, with minor ripples and floating debris. Photo type: Landscape
-- **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DhYINiFCHaQ))
-  - Photo: Description: Three road signs are partially buried in snow on a snowy surface; the top sign is square with a triangular symbol, the middle is circular, and the bottom is rectangular, all covered with snow. Photograph read: The image is taken from a high angle, showing the signs in a vertical stack. Lighting is diffuse and even, with no harsh shadows. The snow on the signs and ground is uniformly white, and the signs’ edges are visible but not sharply defined. Photo type: Still life
-- **jeffreywellsart**:  ([link](https://www.threads.com/@jeffreywellsart/post/DhYH20HJVy_))
-  - Photo: Description: A moonlit night scene over a calm body of water, with silhouetted trees and vegetation in the foreground and fog or low clouds obscuring distant landforms. Reflections of the moon and distant lights are visible on the water’s surface. Photograph read: The moon is bright and partially obscured by clouds. The water is reflective and smooth, mirroring the sky and distant lights. Foreground foliage is dark and silhouetted. Background elements are obscured by atmospheric haze or fog. Lighting is dominated by moonlight and artificial sources. Photo type: Night landscape
-- **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/DhYHechGU-O))
-  - Photo: Description: A wooden dock extends into a calm lake under a pink-hued sky, with snow-capped mountains in the distance. Silhouettes of pine trees frame the scene, and two people stand on the dock. Photograph read: The image is taken from an elevated perspective, with the lake and mountains occupying the majority of the frame. The sky and water reflect similar warm tones, and the dock is rendered with moderate clarity. Foreground trees are dark and sharply defined, contrasting with the softer background. Photo type: Landscape
-- **distraction_74**: It’s honestly one of my favorite houses in my little town, and last night it just looked perfect, and I loved the tiny little Christmas tree beside the front door ([link](https://www.threads.com/@distraction_74/post/DhYIUAPG5yO))
-  - _Replying to: That one arched window up top, glowing all by itself, got m…_
-- **darkroastpublishing**: This was evening ([link](https://www.threads.com/@darkroastpublishing/post/DhYITTupWk2))
-  - _Replying to: Sun through palm fronds, everything else gone quiet. Is thi…_
-- **jglass8**: It was sitting there for a bit. It caused me to take a stop and capture the moment. ([link](https://www.threads.com/@jglass8/post/DhYJLmKmP_L))
-  - _Replying to: Did that cloud line sit right on the mountains the whole ti…_
-- **abnerabel125**: I can get around 30 yards away from it. They lay on the grass in front of my house all the time. The bucks I stay further away . They can move pretty quick . ([link](https://www.threads.com/@abnerabel125/post/DhYIPM_IPsI))
-  - _Replying to: Ears up, body down - resting, but not entirely off duty. Ho…_
 - **ulrike6417**: In meiner Ferienwohnung an der Ostsee!😍 ([link](https://www.threads.com/@ulrike6417/post/DhYFppHgDF2))
   - _Replying to: I think keeping the glass sharp and the waterfront soft was…_
-- **dan.farkas**: Victoria, BC…on the ferry. ([link](https://www.threads.com/@dan.farkas/post/DhYIoOXIKbo))
-  - _Replying to: That wake is the only thing moving, and even it is in no hu…_
 
 ### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
 - **hannele.heikkinen**: It was cold because of the -32 degrees, but it was worth it for that brief early January light and frosty haze. ([link](https://www.threads.com/@hannele.heikkinen/post/DhXP7iJgEdB))
