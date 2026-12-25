@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (47)
+## Needs Reply (50)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **gloriamayerlyblanco**:  ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhYq-XUG7F8))
+  - Photo: (photo pending description - will be described on a future run)
+- **tiv34**: Sheringham, Norfolk ([link](https://www.threads.com/@tiv34/post/DhYqK0mCt5z))
+  - Photo: (photo pending description - will be described on a future run)
 - **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DhYhRIyGHam))
   - Photo: Description: The photograph shows the facade of a large, ornate Gothic-style church with twin spires, prominent rose windows, and a central clock face. The building is constructed from reddish-brown stone, and the sky is clear and light blue. Photograph read: The image is taken from a low angle, emphasizing the verticality of the structure. Lighting is even and bright, suggesting daytime. Details such as the clock face, carved statues, and window tracery are visible, though not sharply defined. The composition is symmetrical, with the clock centered between the two rose windows. Photo type: Architectural
 - **_ransomnotes_**: Empty roads… ([link](https://www.threads.com/@_ransomnotes_/post/DhYbIaUpaY3))
@@ -24,6 +28,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: The figurine’s face is partially obscured by the texture of the beard and uneven lighting, reducing facial detail. The background is heavily shadowed, limiting context and visual contrast.
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DhYXFc5lkoT))
   - Photo: Description: A snow-covered coniferous tree is centered against a uniformly white, overcast sky, with visible snowfall particles in the air. Photograph read: The image has low contrast and muted tones, with the tree’s dark green needles partially obscured by snow. The background is featureless and uniformly bright, suggesting diffuse lighting. No discernible depth of field or focus plane is evident. Photo type: Natural
+- **misterleroi**: it is a strategically posed selfie taken from maybe 15-20ft above ([link](https://www.threads.com/@misterleroi/post/DhYpr0PEup2))
+  - _Replying to: That shadow has stopped mid-step while the light does all t…_
 - **giedregasiunas**: For a while…but harsh wind finally got to me…the mountains are mesmerizing… ([link](https://www.threads.com/@giedregasiunas/post/DhYdSM7BxiZ))
   - _Replying to: Merry Christmas - nowhere to go looks pretty good up there.…_
 - **whoissilver**: It was a small Christmas tree. I blurred it on purpose with manual focus and a low f*. ([link](https://www.threads.com/@whoissilver/post/DhYc6qjER-I))
@@ -120,9 +126,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (16)
+## Needs Like (17)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- amaginings: Lake Geneva ([link](https://www.threads.com/@amaginings/post/DhYpznwmand))
 - dulfinluvmeli:  ([link](https://www.threads.com/@dulfinluvmeli/post/DhYKHWsga3h))
 - paul.moorman91: Barbados 😎 ([link](https://www.threads.com/@paul.moorman91/post/DhYG-a_FgdF))
 - tim22974: Yes& ([link](https://www.threads.com/@tim22974/post/DhYG0WZBUjd))
