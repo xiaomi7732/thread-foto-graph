@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (35)
+## Needs Reply (36)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **smilingjeannie**: Christmas morning has broken 12.25.2026 ([link](https://www.threads.com/@smilingjeannie/post/DhYXbjJHYFb))
@@ -14,6 +14,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: The figurine’s face is partially obscured by the texture of the beard and uneven lighting, reducing facial detail. The background is heavily shadowed, limiting context and visual contrast.
 - **abbytabby13**:  ([link](https://www.threads.com/@abbytabby13/post/DhYXFc5lkoT))
   - Photo: Description: A snow-covered coniferous tree is centered against a uniformly white, overcast sky, with visible snowfall particles in the air. Photograph read: The image has low contrast and muted tones, with the tree’s dark green needles partially obscured by snow. The background is featureless and uniformly bright, suggesting diffuse lighting. No discernible depth of field or focus plane is evident. Photo type: Natural
+- **bojonvelvet2.0**: It’s not really baseball season ([link](https://www.threads.com/@bojonvelvet2.0/post/DhYY3ipCblz))
+  - _Replying to: An empty ball field and a puddle holding the whole sky. Did…_
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
   - _Replying to: (photo reply, no text)_
 - **globetoppers**:  ([link](https://www.threads.com/@globetoppers/post/DhYPDjWlkid))
