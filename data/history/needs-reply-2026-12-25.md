@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (26)
+## Needs Reply (28)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhYERKGANJu))
+  - Photo: (photo pending description - will be described on a future run)
+- **craigkeepingbusy**:  ([link](https://www.threads.com/@craigkeepingbusy/post/DhYEClYm-za))
+  - Photo: (photo pending description - will be described on a future run)
 - **dan.farkas**:  ([link](https://www.threads.com/@dan.farkas/post/DhYDbScoH67))
   - Photo: Description: A wide expanse of blue water dominates the foreground, with a wake trail visible on the right. In the distance, a forested, rolling hillside stretches across the horizon under a pale sky. Photograph read: The image exhibits a cool, blue color cast across the entire frame. The water surface shows gentle ripples, and the distant landmass is rendered with soft, slightly hazy edges. Lighting is even and diffused, with no harsh shadows or bright highlights. Photo type: Landscape
 
