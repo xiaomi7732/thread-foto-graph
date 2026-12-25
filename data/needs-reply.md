@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (39)
+## Needs Reply (41)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **_ransomnotes_**: Empty roads… ([link](https://www.threads.com/@_ransomnotes_/post/DhYbIaUpaY3))
+  - Photo: (photo pending description - will be described on a future run)
+- **tuckerstyle**:  ([link](https://www.threads.com/@tuckerstyle/post/DhYa9LYIAfP))
+  - Photo: (photo pending description - will be described on a future run)
 - **gayepietrocola**: Sunrise the other morning. So peaceful! ([link](https://www.threads.com/@gayepietrocola/post/DhYZmGOlpF5))
   - Photo: Description: A long pier extends into calm water under a wide sky filled with scattered clouds, with a warm glow near the horizon suggesting sunrise or sunset. The foreground shows a dark shoreline with sparse vegetation. Photograph read: The sky dominates the frame with layered cloud formations and a gradient from blue to yellow. The pier is silhouetted against the water and horizon. Lighting is soft and diffused, with minimal contrast between sky and land. No visible motion blur or focus issues. Photo type: Landscape
 - **mari.d.zk**:  ([link](https://www.threads.com/@mari.d.zk/post/DhYZlkjnqEm))
