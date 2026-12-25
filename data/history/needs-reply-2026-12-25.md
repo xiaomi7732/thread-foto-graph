@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhYERKGANJu))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A hand holds a wine glass filled with white wine, positioned near a window overlooking a waterfront scene with blurred outdoor seating and distant water under an overcast sky. Photograph read: The image is taken from a slightly elevated perspective, with the hand and glass in focus and the background softly blurred. Lighting is diffuse and even, with no harsh shadows or highlights. The glass surface shows condensation droplets, and the background includes indistinct shapes of outdoor furniture and vegetation. Photo type: Portrait
 - **craigkeepingbusy**:  ([link](https://www.threads.com/@craigkeepingbusy/post/DhYEClYm-za))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A snow-covered residential street features a large, snow-laden tree on the left and a house with snow-dusted bushes on the right. A snow-covered driveway and a parked car are visible, with a low fence and distant houses in the background under a pale, cloudy sky. Photograph read: The image is taken at a low angle, with the sun visible near the horizon, casting a soft, diffused light. The foreground snow is textured and slightly uneven, while the tree branches and house siding show clear detail. The sky is bright but not overexposed, with visible cloud layers and a weak sun disc. Photo type: Natural
 - **dan.farkas**:  ([link](https://www.threads.com/@dan.farkas/post/DhYDbScoH67))
   - Photo: Description: A wide expanse of blue water dominates the foreground, with a wake trail visible on the right. In the distance, a forested, rolling hillside stretches across the horizon under a pale sky. Photograph read: The image exhibits a cool, blue color cast across the entire frame. The water surface shows gentle ripples, and the distant landmass is rendered with soft, slightly hazy edges. Lighting is even and diffused, with no harsh shadows or bright highlights. Photo type: Landscape
 
