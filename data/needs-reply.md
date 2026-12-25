@@ -4,9 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (28)
+## Needs Reply (32)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **miwinegirl**:  ([link](https://www.threads.com/@miwinegirl/post/DhYLXd0kXtZ))
+  - Photo: (photo pending description - will be described on a future run)
+- **ms.sarahking.sf**:  ([link](https://www.threads.com/@ms.sarahking.sf/post/DhYLQ-eGLMw))
+  - Photo: (photo pending description - will be described on a future run)
+- **jh1962bike**: Completely silent . It’s the old police central station in Frankfurt . It’s been empty for years . But obviously a lot happened there . ([link](https://www.threads.com/@jh1962bike/post/DhYLmB-iF6L))
+  - _Replying to: Those arches keep leading the eye back to that one bright w…_
+- **jeffreywellsart**: This photo was made in Jenner, CA. Inland fog slowly rolled in during the afternoon and evening with the moon rising ([link](https://www.threads.com/@jeffreywellsart/post/DhYLomIpe5s))
+  - _Replying to: That fog rolling in low over the water - did it arrive whil…_
 - **jessgperry**: A chilly sunrise ([link](https://www.threads.com/@jessgperry/post/DhYKJCTmQah))
   - _Replying to: Pink water, snow on the mountains, and one person at the en…_
 - **ulrike6417**: In meiner Ferienwohnung an der Ostsee!😍 ([link](https://www.threads.com/@ulrike6417/post/DhYFppHgDF2))
