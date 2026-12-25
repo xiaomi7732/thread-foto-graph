@@ -2,7 +2,17 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: water, photo, photograph, description
+## Topic: year, favorites, frame, hannele
+
+- **Thread** [17923982802549574](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs): One Frame, One Year favorites 🏆 Merry Christmas. 5 frames from this year that stopped my scroll: @kes_ward - cathedral reflection @pattijphoto - owl in the hollow @hannele.heikkinen - sun through snow @d1xshooter - market light trails @suzannecheavens - turbines at sunset Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhXL7lGp58G/
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - All 3 replies already answered. ✅ ([full thread](threads/17923982802549574.md))
+
+## Topic: water, photo, photograph, type
 
 - **Thread** [17874169608658751](https://www.threads.com/@saars.foto/post/DhVeAiCIHJW): One Frame, One Year 📷 Before 2026 wraps up: the one photo from this year you keep coming back to. Mine is from Miner's Corner - the family crossing the path, framed by the trees. Show me ONE frame - no context needed, or give it a three-word title. Replying is consent: • Top 5 featured after Christmas, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
   - Photo: Description: Three people, including a man, a woman, and a child, are walking along a path bordered by large rocks and dense green foliage, with a wooden shelter visible in the background. Photograph read: The composition is framed by tree branches and rocks in the foreground, leading the eye toward the subjects. Lighting is diffused, casting soft shadows and muted tones across the scene. The rendering is naturalistic with no visible signs of digital artifacts or overexposure. Photo type: Naturalistic
