@@ -2,14 +2,11 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: quiet, rush, featured, threads
+## Topic: water, photograph, photo, light
 
 - **Thread** [17886501489630798](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV): Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, whatever it looks like where you are: show me a quiet moment - coffee by a window, an empty street, light doing nothing in a hurry. Mine is a dead end on a quiet street - nowhere to rush to. Show me ONE quiet frame from your camera roll. Replying is consent: • Top 5 featured Sunday on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A yellow diamond-shaped traffic sign with black text reading "NO OUTLET" is mounted on a metal pole, set against a clear blue sky with urban buildings and autumn trees in the background. Photograph read: The sign is in sharp focus and well-lit, with a shallow depth of field causing the background elements—buildings, trees, and a distant crane—to be blurred. Lighting is bright and even, suggesting daylight with no visible shadows or overexposure. Photo type: Street photography
   - All 1 reply already answered. ✅ ([full thread](threads/17886501489630798.md))
-
-## Topic: water, photograph, photo, type
-
 - **Thread** [17923982802549574](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs): One Frame, One Year favorites 🏆 Merry Christmas. 5 frames from this year that stopped my scroll: @kes_ward - cathedral reflection @pattijphoto - owl in the hollow @hannele.heikkinen - sun through snow @d1xshooter - market light trails @suzannecheavens - turbines at sunset Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhXL7lGp58G/
   - Photo: Description: The photograph shows the interior of a large Gothic cathedral, featuring a central nave with high arched ceilings, stone pillars, and an ornate pipe organ at the far end, reflected in a pool of water in the foreground. Photograph read: The composition is symmetrical, with the reflection creating a mirrored image of the architecture. Lighting is diffuse, illuminating the stone and wood structures evenly. Rendering is sharp in the visible areas, with no apparent lens distortion or chromatic aberration. Photo type: Architectural
   - Photo: Description: A small owl with mottled gray and white plumage is nestled within the hollow of a large, textured tree trunk, its eyes closed and body curled. Photograph read: The owl is centrally framed within the tree’s cavity, with shallow depth of field blurring the background foliage. Light illuminates the right side of the tree and owl, casting shadows on the left. The owl’s feathers and the tree’s bark show fine texture, but the image lacks sharpness across the entire subject. Photo type: Portrait
