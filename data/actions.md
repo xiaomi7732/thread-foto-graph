@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (36)
+## Needs Reply (37)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **leearthur1109**:  ([link](https://www.threads.com/@leearthur1109/post/DhZNu4XjxBF))
@@ -14,6 +14,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: - Foreground vegetation is heavily silhouetted with no visible texture or detail, obscuring potential subject interest. - City lights in the midground appear overexposed and blended into the sky’s ambient glow, reducing contrast and detail.
 - **hamiltonhourston**: A mountain near Bend Oregon, can’t remember name. ([link](https://www.threads.com/@hamiltonhourston/post/DhZM105IAaQ))
   - _Replying to: That snowcap just sits there while everything below it stay…_
+- **shel_bee_g**: I stopped when I saw this, thinking the worst that the person from the wheelchair had gone into the ocean. Couldn't find anyone. It profoundly affected me. ([link](https://www.threads.com/@shel_bee_g/post/DhZOlijIPbP))
+  - _Replying to: Handle with care, facing the water - this one stopped me. I…_
 - **posts.by.norman**: I did for a few minutes. Looked like Christmas mall shoppers were not yet aware of this passage to the main mall area. ([link](https://www.threads.com/@posts.by.norman/post/DhZM0NGkZf5))
   - _Replying to: "Your last stop before something new begins" - and not a sh…_
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
