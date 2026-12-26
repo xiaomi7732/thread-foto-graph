@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **shel_bee_g**:  ([link](https://www.threads.com/@shel_bee_g/post/DhZBFnhoLa_))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black wheelchair and a large cardboard box labeled “HANDLE WITH CARE” and “WARDROBE” are positioned on a rocky, grassy beach with the ocean and distant cliffs in the background under an overcast sky. Photograph read: The image is evenly lit by diffuse daylight, with no harsh shadows. The composition places the wheelchair and box in the mid-ground, with the sea and cliffs forming a horizontal backdrop. The rendering is clear enough to discern text and object shapes, with no visible motion blur or distortion. Photo type: Documentary
 - **posts.by.norman**: An empty mall corridor before the rush of holiday shoppers come rushing by. ([link](https://www.threads.com/@posts.by.norman/post/DhY4Epak4uI))
   - Photo: Description: A cylindrical pillar with colorful, multi-font text and arrows is centered in a brightly lit indoor space, likely a mall or exhibition hall. Behind it, large framed images are mounted on a dark wall. Photograph read: The image is taken from a slightly low angle, with even, artificial lighting. The pillar’s surface is clearly visible, and the text is legible. Background elements are in focus but less prominent. No motion blur or chromatic aberration is visible. Photo type: Commercial
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhY0qlBozW1))
