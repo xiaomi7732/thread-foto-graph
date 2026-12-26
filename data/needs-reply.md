@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (35)
+## Needs Reply (36)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **leearthur1109**:  ([link](https://www.threads.com/@leearthur1109/post/DhZNu4XjxBF))
+  - Photo: (photo pending description - will be described on a future run)
 - **hamiltonhourston**: A mountain near Bend Oregon, can’t remember name. ([link](https://www.threads.com/@hamiltonhourston/post/DhZM105IAaQ))
   - _Replying to: That snowcap just sits there while everything below it stay…_
 - **posts.by.norman**: I did for a few minutes. Looked like Christmas mall shoppers were not yet aware of this passage to the main mall area. ([link](https://www.threads.com/@posts.by.norman/post/DhZM0NGkZf5))
