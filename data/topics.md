@@ -2,6 +2,16 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
+## Topic: rush, stillness, favorites, cat
+
+- **Thread** [18124556023755526](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan): Stillness in the Rush favorites 🏆 5 quiet frames from Christmas Day that stopped my scroll: @shel_bee_g - wheelchair by the sea @jglass8 - lone desert tree glendagh25 - cat on the red deck @giedregasiunas - figure on the ridge @ssquiresc1290 - red house reflection Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhZ2Fh1PFvG/
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - All 5 replies already answered. ✅ ([full thread](threads/18124556023755526.md))
+
 ## Topic: photograph, photo, water, type
 
 - **Thread** [17886501489630798](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV): Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, whatever it looks like where you are: show me a quiet moment - coffee by a window, an empty street, light doing nothing in a hurry. Mine is a dead end on a quiet street - nowhere to rush to. Show me ONE quiet frame from your camera roll. Replying is consent: • Top 5 featured Sunday on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel
