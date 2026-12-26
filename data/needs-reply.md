@@ -4,13 +4,10 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (47)
+## Needs Reply (44)
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
-- **abnerabel125**: Very beautiful photos ([link](https://www.threads.com/@abnerabel125/post/DhaqRRSD4An))
 - **ssquiresc1290**: Aw, thank you . ([link](https://www.threads.com/@ssquiresc1290/post/Dhapm86GjIm))
-- **dianelynnturnbull**: So much awesome work! @saars.foto you are honoring that work in a beautiful way! Thank you for your support of photographers on Threads! ([link](https://www.threads.com/@dianelynnturnbull/post/DhapNcykTEL))
-- **jglass8**: Wow! I am so grateful to be included in this series of beautiful photographs. Thank you! ☺️ ([link](https://www.threads.com/@jglass8/post/DhajqgVkWHf))
 - **giedregasiunas**: Honored to be picked by you in your top 5 !!! Thank you 🫶 ([link](https://www.threads.com/@giedregasiunas/post/DhaX5wih9tD))
   - _Replying to: @giedregasiunas slide four of the Stillness in the Rush fav…_
 - **giedregasiunas**: I was there with my camera…the figure is of my daughter 😉 ([link](https://www.threads.com/@giedregasiunas/post/DhaXuDEhS_I))
@@ -19,14 +16,13 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @ssquiresc1290 closes the Stillness in the Rush favorites w…_
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **ola.bolinska**: That no outlet sign feels like a metaphor for most of my Christmas Day, oddly peaceful though 💜 ([link](https://www.threads.com/@ola.bolinska/post/Dha1c9CILSE))
 - **bibliojo**:  ([link](https://www.threads.com/@bibliojo/post/DhaqLWRIJkX))
   - Photo: Description: Three birds are perched on bare, snow-dusted branches in a snowy, out-of-focus background. One is a bright red cardinal, another is a smaller brown bird, and a third is partially visible lower in the frame. Photograph read: The image has a shallow depth of field with the foreground branches and birds in focus, while the background is heavily blurred. Snow appears to be falling, creating motion blur. Lighting is diffuse and even, with no harsh shadows or highlights. Photo type: Natural
 - **pennyhay83**: Just one I passed that day… Clumber Park ([link](https://www.threads.com/@pennyhay83/post/DhaqkJZDRkG))
   - _Replying to: Every branch is doing its own drawing against that blue. Is…_
 - **hamiltonhourston**: I think it had something to do with Sisters. Two Sisters? Three Sisters? ([link](https://www.threads.com/@hamiltonhourston/post/DhZqGw4oLzp))
   - _Replying to: Near Bend works - some mountains keep their names to themse…_
-- **dianelynnturnbull**: I am sad to say that I am a little too human (large) to crawl into such a tiny space. ([link](https://www.threads.com/@dianelynnturnbull/post/DhaoMOuEbwE))
-  - _Replying to: All that green folded over the fallen trunk, like the fores…_
 - **mari.d.zk**: Merry Christmas to you too! ([link](https://www.threads.com/@mari.d.zk/post/DhZwxYhCkEJ))
   - _Replying to: Sunset 😊 and thank you very much!_
 - **smilingjeannie**: Merry Christmas to you as well. Thank you for building this photography community. ([link](https://www.threads.com/@smilingjeannie/post/DhZWl99HQLx))
