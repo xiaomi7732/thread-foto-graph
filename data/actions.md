@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (39)
+## Needs Reply (41)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **zuluturner**:  ([link](https://www.threads.com/@zuluturner/post/DhZVy6uGXD0))
@@ -20,6 +20,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Handle with care, facing the water - this one stopped me. I…_
 - **posts.by.norman**: I did for a few minutes. Looked like Christmas mall shoppers were not yet aware of this passage to the main mall area. ([link](https://www.threads.com/@posts.by.norman/post/DhZM0NGkZf5))
   - _Replying to: "Your last stop before something new begins" - and not a sh…_
+- **shiawasemainichi5**: Thank you very much. That's sunlight. This photo is also sunlight. ([link](https://www.threads.com/@shiawasemainichi5/post/DhZcKjJIwqV))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Those leaf edges catching the light while the background me…_
+- **glendagh25**: 🤷‍♀️I was just visiting for the day on my way to Ephesus. ([link](https://www.threads.com/@glendagh25/post/DhZbeBqjwoR))
+  - _Replying to: The cat has claimed the best seat in Kusadasi and the boat …_
 - **smilingjeannie**: Merry Christmas to you as well. Thank you for building this photography community. ([link](https://www.threads.com/@smilingjeannie/post/DhZWl99HQLx))
   - _Replying to: Decades old and still on duty - that is a proper Christmas …_
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
