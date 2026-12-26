@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (46)
+## Needs Reply (47)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **shel_bee_g**:  ([link](https://www.threads.com/@shel_bee_g/post/DhZBFnhoLa_))
+  - Photo: (photo pending description - will be described on a future run)
 - **posts.by.norman**: An empty mall corridor before the rush of holiday shoppers come rushing by. ([link](https://www.threads.com/@posts.by.norman/post/DhY4Epak4uI))
   - Photo: Description: A cylindrical pillar with colorful, multi-font text and arrows is centered in a brightly lit indoor space, likely a mall or exhibition hall. Behind it, large framed images are mounted on a dark wall. Photograph read: The image is taken from a slightly low angle, with even, artificial lighting. The pillar’s surface is clearly visible, and the text is legible. Background elements are in focus but less prominent. No motion blur or chromatic aberration is visible. Photo type: Commercial
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhY0qlBozW1))
