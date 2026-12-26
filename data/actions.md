@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (44)
+## Needs Reply (45)
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
 - **ssquiresc1290**: Aw, thank you . ([link](https://www.threads.com/@ssquiresc1290/post/Dhapm86GjIm))
@@ -18,6 +18,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @ssquiresc1290 closes the Stillness in the Rush favorites w…_
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **ola.bolinska**: That’s a lovely way to see it. I’ll remember there’s always another route. ([link](https://www.threads.com/@ola.bolinska/post/DhbAqqXFntS))
+  - _Replying to: Hey Ola, I wish it wasn’t interrupted as a dead end because…_
 - **bibliojo**:  ([link](https://www.threads.com/@bibliojo/post/DhaqLWRIJkX))
   - Photo: Description: Three birds are perched on bare, snow-dusted branches in a snowy, out-of-focus background. One is a bright red cardinal, another is a smaller brown bird, and a third is partially visible lower in the frame. Photograph read: The image has a shallow depth of field with the foreground branches and birds in focus, while the background is heavily blurred. Snow appears to be falling, creating motion blur. Lighting is diffuse and even, with no harsh shadows or highlights. Photo type: Natural
 - **pennyhay83**: Just one I passed that day… Clumber Park ([link](https://www.threads.com/@pennyhay83/post/DhaqkJZDRkG))
