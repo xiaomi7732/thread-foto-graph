@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (45)
+## Needs Reply (46)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **posts.by.norman**: An empty mall corridor before the rush of holiday shoppers come rushing by. ([link](https://www.threads.com/@posts.by.norman/post/DhY4Epak4uI))
@@ -26,6 +26,13 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Sheringham looks like it knows how to do a quiet seafront. …_
 - **kidsdrs**: And there is astronomical clock on top triangle. ([link](https://www.threads.com/@kidsdrs/post/DhY0GEAGJGu))
   - _Replying to: Those two rose windows and the clock between them - the who…_
+- **tuckerstyle**: Went in and stayed till d sundown. Then I got the heck out of there! ([link](https://www.threads.com/@tuckerstyle/post/DhY-DE2GHYQ))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: "Enter at your own risk" at a cemetery gate gave me a grin.…_
 - **mari.d.zk**: Sunset 😊 and thank you very much! ([link](https://www.threads.com/@mari.d.zk/post/DhYxaXyChDl))
   - _Replying to: I think letting the sky take almost the whole frame was exa…_
 - **smilingjeannie**: Yes! Decades old. ([link](https://www.threads.com/@smilingjeannie/post/DhY4gnOkoYY))
