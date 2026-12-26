@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (47)
+## Needs Reply (49)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **hamiltonhourston**:  ([link](https://www.threads.com/@hamiltonhourston/post/DhZDJ8PILB_))
+  - Photo: (photo pending description - will be described on a future run)
+- **dianelynnturnbull**:  ([link](https://www.threads.com/@dianelynnturnbull/post/DhZDEg7EWFq))
+  - Photo: (photo pending description - will be described on a future run)
 - **shel_bee_g**:  ([link](https://www.threads.com/@shel_bee_g/post/DhZBFnhoLa_))
   - Photo: Description: A black wheelchair and a large cardboard box labeled “HANDLE WITH CARE” and “WARDROBE” are positioned on a rocky, grassy beach with the ocean and distant cliffs in the background under an overcast sky. Photograph read: The image is evenly lit by diffuse daylight, with no harsh shadows. The composition places the wheelchair and box in the mid-ground, with the sea and cliffs forming a horizontal backdrop. The rendering is clear enough to discern text and object shapes, with no visible motion blur or distortion. Photo type: Documentary
 - **posts.by.norman**: An empty mall corridor before the rush of holiday shoppers come rushing by. ([link](https://www.threads.com/@posts.by.norman/post/DhY4Epak4uI))
