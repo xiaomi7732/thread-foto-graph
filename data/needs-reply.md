@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **sylvia_pena2004**:  ([link](https://www.threads.com/@sylvia_pena2004/post/DhZpXQsGl7T))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A wooden bench with a festive wreath and red bow sits on a concrete walkway beside a railing overlooking a large body of water, with distant landmasses and a ship visible across the water. Photograph read: The image is taken in bright daylight with clear visibility. The bench and wreath are in focus, while the water and distant land are slightly out of focus. The composition places the bench diagonally, with the railing and water forming a layered background. Shadows are sharp and cast clearly on the ground. Photo type: Documentary
 - **leearthur1109**: Mt. Datum, northern Taiwan,I was on my way down to the parking lot. ([link](https://www.threads.com/@leearthur1109/post/DhZrTpnj7o3))
   - _Replying to: That thin red line on the horizon, with the city lights jus…_
 - **hamiltonhourston**: I think it had something to do with Sisters. Two Sisters? Three Sisters? ([link](https://www.threads.com/@hamiltonhourston/post/DhZqGw4oLzp))
