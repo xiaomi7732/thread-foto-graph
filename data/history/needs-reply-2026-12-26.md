@@ -14,7 +14,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **pennyhay83**:  ([link](https://www.threads.com/@pennyhay83/post/DhaeWgyDfJg))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the bare, intricate branches of a large tree silhouetted against a clear blue sky, with some green foliage visible at the bottom edge. Photograph read: The composition is dominated by the tree’s branching structure, viewed from below. Lighting is strong backlighting, creating deep shadows and high contrast. Rendering is crisp in the silhouettes, with no visible motion blur or chromatic aberration. Photo type: Silhouette
 - **annette7926**: Fog - instantly Slowes down the mind ([link](https://www.threads.com/@annette7926/post/DhaLukuneVM))
   - Photo: Description: The photograph shows bare tree branches in the foreground with scattered autumn leaves in yellow and orange hues, set against a uniformly hazy, overcast sky with indistinct background terrain. Photograph read: The image has diffuse, even lighting with no strong directional light source. The foreground branches are relatively sharp, but the background is obscured by atmospheric haze, reducing contrast and depth. The color palette is muted, with the foreground foliage providing the only strong chromatic contrast. Photo type: Nature
 - **pat.sipatsi**:  ([link](https://www.threads.com/@pat.sipatsi/post/DhaJlMFGETd))
