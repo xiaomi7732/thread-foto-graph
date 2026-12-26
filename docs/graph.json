@@ -109,7 +109,7 @@
       "photos": [
         "Description: A yellow diamond-shaped traffic sign with black text reading \"NO OUTLET\" is mounted on a metal pole, set against a clear blue sky with urban buildings and autumn trees in the background. Photograph read: The sign is in sharp focus and well-lit, with a shallow depth of field causing the background elements\u2014buildings, trees, and a distant crane\u2014to be blurred. Lighting is bright and even, suggesting daylight with no visible shadows or overexposure. Photo type: Street photography"
       ],
-      "reply_count": 202,
+      "reply_count": 204,
       "replies": [
         {
           "username": "pennyhay83",
@@ -187,10 +187,21 @@
           "photos": [
             "Description: The photograph shows a residential courtyard at dusk, featuring brick buildings with green roofs, hanging laundry, bare trees, and illuminated windows. A pathway with low lighting and vegetation is visible in the foreground. Photograph read: The image is taken at twilight with artificial lighting from streetlamps and windows. The composition is framed by a brick wall on the right, with the courtyard extending into the background. Lighting creates contrast between illuminated areas and deep shadows, with visible tree branches in the foreground. Photo type: Urban courtyard"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think the laundry hanging out at dusk is what makes this feel lived-in rather than just quiet. Is this home, or a courtyard you pass through?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhak2bgG2YK",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "sylvia_pena2004",
@@ -263,10 +274,21 @@
                   "text": "I was staying in an old farm house in Valensole Provence France . I arrived there late at night. That was the view I woke up to. I didn\u2019t realise I\u2019d framed it with the window till I looked at the photo later. Lucky shot!!",
                   "permalink": "https://www.threads.com/@zuluturner/post/DhaGBdMmfjj",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Valensole sounds like a fine place to wake up slowly. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dhak3UZG2t9",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }

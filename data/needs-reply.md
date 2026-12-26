@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (41)
+## Needs Reply (39)
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
 - **jglass8**: Wow! I am so grateful to be included in this series of beautiful photographs. Thank you! ☺️ ([link](https://www.threads.com/@jglass8/post/DhajqgVkWHf))
@@ -14,10 +14,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @giedregasiunas slide four of the Stillness in the Rush fav…_
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
-- **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/DhZxxDZJQqy))
-  - Photo: Description: The photograph shows a residential courtyard at dusk, featuring brick buildings with green roofs, hanging laundry, bare trees, and illuminated windows. A pathway with low lighting and vegetation is visible in the foreground. Photograph read: The image is taken at twilight with artificial lighting from streetlamps and windows. The composition is framed by a brick wall on the right, with the courtyard extending into the background. Lighting creates contrast between illuminated areas and deep shadows, with visible tree branches in the foreground. Photo type: Urban courtyard
-- **zuluturner**: I was staying in an old farm house in Valensole Provence France . I arrived there late at night. That was the view I woke up to. I didn’t realise I’d framed it with the window till I looked at the photo later. Lucky shot!! ([link](https://www.threads.com/@zuluturner/post/DhaGBdMmfjj))
-  - _Replying to: I think keeping the dark window frame in was exactly right …_
 - **hamiltonhourston**: I think it had something to do with Sisters. Two Sisters? Three Sisters? ([link](https://www.threads.com/@hamiltonhourston/post/DhZqGw4oLzp))
   - _Replying to: Near Bend works - some mountains keep their names to themse…_
 - **mari.d.zk**: Merry Christmas to you too! ([link](https://www.threads.com/@mari.d.zk/post/DhZwxYhCkEJ))
