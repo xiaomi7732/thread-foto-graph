@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **annette7926**: Fog - instantly Slowes down the mind ([link](https://www.threads.com/@annette7926/post/DhaLukuneVM))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows bare tree branches in the foreground with scattered autumn leaves in yellow and orange hues, set against a uniformly hazy, overcast sky with indistinct background terrain. Photograph read: The image has diffuse, even lighting with no strong directional light source. The foreground branches are relatively sharp, but the background is obscured by atmospheric haze, reducing contrast and depth. The color palette is muted, with the foreground foliage providing the only strong chromatic contrast. Photo type: Nature
 - **pat.sipatsi**:  ([link](https://www.threads.com/@pat.sipatsi/post/DhaJlMFGETd))
   - Photo: Description: An elevated train station platform with multiple tracks, overhead catenary lines, and a covered waiting area. The platform features tactile paving and a yellow warning strip near the tracks. A distant figure walks along the platform, and hills are visible beyond the station. Photograph read: The image is taken from a low angle along the platform, with clear visibility of tracks, rails, and overhead infrastructure. Lighting is even and diffused, suggesting an overcast day. The composition leads the eye down the tracks toward the horizon. No visible motion blur or focus issues. Photo type: Documentary
 - **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/DhZxxDZJQqy))
