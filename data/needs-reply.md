@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **leearthur1109**:  ([link](https://www.threads.com/@leearthur1109/post/DhZNu4XjxBF))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image captures a twilight view from an elevated position overlooking a coastal cityscape, with a prominent red-orange horizon line and scattered city lights below, framed by silhouetted vegetation in the foreground. Photograph read: The sky transitions from a dusky red-orange near the horizon to muted purples and grays above, with large cloud masses dominating the upper right. City lights are visible across the landscape and water, with some areas appearing overexposed or washed out. Foreground vegetation is in silhouette, with no discernible texture or detail. Photo type: Landscape
+    - Watch-outs: - Foreground vegetation is heavily silhouetted with no visible texture or detail, obscuring potential subject interest. - City lights in the midground appear overexposed and blended into the sky’s ambient glow, reducing contrast and detail.
 - **hamiltonhourston**: A mountain near Bend Oregon, can’t remember name. ([link](https://www.threads.com/@hamiltonhourston/post/DhZM105IAaQ))
   - _Replying to: That snowcap just sits there while everything below it stay…_
 - **posts.by.norman**: I did for a few minutes. Looked like Christmas mall shoppers were not yet aware of this passage to the main mall area. ([link](https://www.threads.com/@posts.by.norman/post/DhZM0NGkZf5))
