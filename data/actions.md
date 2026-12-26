@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (41)
+## Needs Reply (42)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **jhuntertenbroeck**: Our street Christmas Eve ([link](https://www.threads.com/@jhuntertenbroeck/post/DhZjDojHRnd))
+  - Photo: (photo pending description - will be described on a future run)
 - **zuluturner**:  ([link](https://www.threads.com/@zuluturner/post/DhZVy6uGXD0))
   - Photo: Description: The photograph shows a view through a window frame, partially obscured by green foliage at the top and sides, looking out onto a garden and distant houses on a hillside under a partly cloudy sky. Photograph read: The image is taken from indoors, with the window frame and a visible pull-chain on the right side. The scene outside is bright and detailed, with a tall cypress tree centered in the view, surrounded by greenery and houses. The window’s interior edge shows some wear and a patterned roller blind partially rolled up. Photo type: Landscape
 - **leearthur1109**:  ([link](https://www.threads.com/@leearthur1109/post/DhZNu4XjxBF))
