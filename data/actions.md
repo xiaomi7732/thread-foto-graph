@@ -6,21 +6,16 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (43)
+## Needs Reply (41)
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
+- **jglass8**: Wow! I am so grateful to be included in this series of beautiful photographs. Thank you! ☺️ ([link](https://www.threads.com/@jglass8/post/DhajqgVkWHf))
 - **giedregasiunas**: Honored to be picked by you in your top 5 !!! Thank you 🫶 ([link](https://www.threads.com/@giedregasiunas/post/DhaX5wih9tD))
   - _Replying to: @giedregasiunas slide four of the Stillness in the Rush fav…_
 - **giedregasiunas**: I was there with my camera…the figure is of my daughter 😉 ([link](https://www.threads.com/@giedregasiunas/post/DhaXuDEhS_I))
   - _Replying to: @giedregasiunas slide four of the Stillness in the Rush fav…_
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
-- **pennyhay83**:  ([link](https://www.threads.com/@pennyhay83/post/DhaeWgyDfJg))
-  - Photo: Description: The photograph shows the bare, intricate branches of a large tree silhouetted against a clear blue sky, with some green foliage visible at the bottom edge. Photograph read: The composition is dominated by the tree’s branching structure, viewed from below. Lighting is strong backlighting, creating deep shadows and high contrast. Rendering is crisp in the silhouettes, with no visible motion blur or chromatic aberration. Photo type: Silhouette
-- **annette7926**: Fog - instantly Slowes down the mind ([link](https://www.threads.com/@annette7926/post/DhaLukuneVM))
-  - Photo: Description: The photograph shows bare tree branches in the foreground with scattered autumn leaves in yellow and orange hues, set against a uniformly hazy, overcast sky with indistinct background terrain. Photograph read: The image has diffuse, even lighting with no strong directional light source. The foreground branches are relatively sharp, but the background is obscured by atmospheric haze, reducing contrast and depth. The color palette is muted, with the foreground foliage providing the only strong chromatic contrast. Photo type: Nature
-- **pat.sipatsi**:  ([link](https://www.threads.com/@pat.sipatsi/post/DhaJlMFGETd))
-  - Photo: Description: An elevated train station platform with multiple tracks, overhead catenary lines, and a covered waiting area. The platform features tactile paving and a yellow warning strip near the tracks. A distant figure walks along the platform, and hills are visible beyond the station. Photograph read: The image is taken from a low angle along the platform, with clear visibility of tracks, rails, and overhead infrastructure. Lighting is even and diffused, suggesting an overcast day. The composition leads the eye down the tracks toward the horizon. No visible motion blur or focus issues. Photo type: Documentary
 - **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/DhZxxDZJQqy))
   - Photo: Description: The photograph shows a residential courtyard at dusk, featuring brick buildings with green roofs, hanging laundry, bare trees, and illuminated windows. A pathway with low lighting and vegetation is visible in the foreground. Photograph read: The image is taken at twilight with artificial lighting from streetlamps and windows. The composition is framed by a brick wall on the right, with the courtyard extending into the background. Lighting creates contrast between illuminated areas and deep shadows, with visible tree branches in the foreground. Photo type: Urban courtyard
 - **zuluturner**: I was staying in an old farm house in Valensole Provence France . I arrived there late at night. That was the view I woke up to. I didn’t realise I’d framed it with the window till I looked at the photo later. Lucky shot!! ([link](https://www.threads.com/@zuluturner/post/DhaGBdMmfjj))
