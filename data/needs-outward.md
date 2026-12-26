@@ -1,26 +1,74 @@
 # Needs Outward
 
-Generated 2026-12-25T10:42:12.811313-08:00 for @saars.foto. 61 of 61 registered replies checked (last 14 days; limit 120).
+Generated 2026-12-26T06:26:44.788910-08:00 for @saars.foto. 72 of 72 registered replies checked (last 14 days; limit 120).
 
 _API-only pilot. Full answer text; no photo descriptions or Threads writes. Target authors and styles come from the registry. New means first observed since the previous published snapshot, not unread._
 
-Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 36 discovery IDs not registered.
+Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 37 discovery IDs not registered.
 
-## New Answers (4)
+## New Answers (10)
 
-- **@george.s.photo**: Thank you. 🙏☺️ Yes, I framed the shot and waited for someone to walk in at the right moment (mid stride), it took a few attempts. ([answer](<https://www.threads.com/@george.s.photo/post/DhYDcaepdrN>))
-  - Our comment: Spotlight is right. The walker crossing that lit patch by the brick pillar, with those soft orbs floating in the dark in front. Did you wait for someone to step into it? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBrNLGzQ7>)); answered after 0.3h.
+- **@lostphotographer84**: From my recollection I was as close as I could manage to get. A few feet away, it was at night and this frog was resting on a big leaf, with all the bushes around I couldn't get to a position to photograph from the front. I had also just broken my mount on my flash and had to hold it firmly to my camera to take each shot. Made for a challenging night but I did my best. ([answer](<https://www.threads.com/@lostphotographer84/post/DhZFEq2GQiv>))
+  - Our comment: Festive is right - orange spots like ornaments, photographed from behind like it is posing for a portrait it cannot see. How close were you? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeT8imeFA>)); answered after 5.6h.
 
-- **@stevef2951**: It appeared numerous times over a 2 hour period but on this occasion it landed around 25 feet right in front of me ([answer](<https://www.threads.com/@stevef2951/post/DhYCtBKDW-X>))
-  - Our comment: A Christmas Day kingfisher, and it posed both ways for you. How long was the wait on that branch? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBywDmxSe>)); answered after 0.1h.
+- **@briang88**: The moon and the aircraft is in final approach inyo sky harbor airport. ([answer](<https://www.threads.com/@briang88/post/DhZAl3uoAl9>))
+  - Our comment: Moonrise over Tempe, and then that last frame with the aircraft beaming light down over the city lights. What was that in the sky? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBvkJG3PI>)); answered after 9.2h.
 
-- **@phalguna93**: I clicked it at around 2feet of distance.. ([answer](<https://www.threads.com/@phalguna93/post/DhYCrP4Cue2>))
-  - Our comment: Those eyes fill the whole frame - I think getting this close is a good call, every facet shows. How close did it let you get at 10x? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBxn7lO5e>)); answered after 0.1h.
+- **@shan\_shanbaker**: I’d guess about 100ft or so. She crossed a path we were walking on and move away before curving back closer. These were as she was moving closer. She pretty much made a half-circle around me. ([answer](<https://www.threads.com/@shan_shanbaker/post/DhY8F4dGZ64>))
+  - Our comment: That wing up, head down, skimming the grass - she gave you the full flyby. How close did she actually pass? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeMffmYrr>)); answered after 4.4h.
 
-- **@jayfori\_flora**: Thank you very much, early mornings are best, before the midday Sun, ([answer](<https://www.threads.com/@jayfori_flora/post/DhYCE19lmbD>))
-  - Our comment: Merry Christmas. The first frame, that green bud closed tight against the dark, and the last one with dew beaded on the purple petals. How early were you out for these? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBpDrGz3y>)); answered after 0.1h.
+- **@kylabylilabe**: I was out for just over 30 this particular afternoon. It wasn't all like this. The colours started low where the sunset and never really spread any more than this but there was definitely some nice colours 👌 ([answer](<https://www.threads.com/@kylabylilabe/post/DhYtRzGEjcO>))
+  - Our comment: Day 1077 and the sky put on a show. That bridge marching across into the orange, doubled in the water below. How long did that colour hold? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBqKXG67v>)); answered after 6.4h.
 
-## Needs Reply (32)
+- **@befintligt\_ljus**: To a small lake ([answer](<https://www.threads.com/@befintligt_ljus/post/DhYk6-lDQa_>))
+  - Our comment: The red cabin tucked against the trees and that wet track curving away into mist. Gloomy, yes, but in the best way. Where does that track lead? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeSpBjxik>)); answered after 1.0h.
+
+- **@asahi.ph\_**: Thanks! It was random, I even didn't know it would be a foggy day 😅 ([answer](<https://www.threads.com/@asahi.ph_/post/DhYjoZuCiFd>))
+  - Our comment: Kyiv dissolving into orange orbs and wet pavement. I think letting it go soft is a good call - the fog was doing that anyway. Was this handheld wandering, or did you stop for this corner? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeO8SmdSi>)); answered after 0.8h.
+
+- **@e2interactive**: Yeah very fortunate to grab these frames. The 780mm was one of my first shots and didn’t have my settings dialed in yet. It was a lot more underexposed and couldn’t push the exposure up of the mountains as much. ([answer](<https://www.threads.com/@e2interactive/post/DhYgSndIK_k>))
+  - Our comment: Handheld from the car between deliveries and it lands like this? The moon sitting in that lit cloud over the snowy peak. The door frame earned its keep. Did the 780mm frame hold up as well? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeNzvGbxt>)); answered after 0.3h.
+
+- **@jenswiftphoto**: I have a little flock of them in my neighborhood. ([answer](<https://www.threads.com/@jenswiftphoto/post/DhYfUT_GP0v>))
+  - Our comment: Merry birdie Christmas indeed. Red cap, frost on the branch, looking very pleased with itself. Is this a regular visitor? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeXVsmdE2>)); answered after 0.1h.
+
+- **@tomfilippi**: 5:00 a.m. dear friend! 😉😉👋🏻 ([answer](<https://www.threads.com/@tomfilippi/post/DhYexG-Hxkm>))
+  - Our comment: One rider, headlamp on, crossing all that empty curve under the halos. Padua before sunrise looks like a film set. How early is early for you? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeRT9mEmK>)); answered after 0.1h.
+
+- **@gareth\_clifford\_photography**: Went straight passed the vehicle was intense ([answer](<https://www.threads.com/@gareth_clifford_photography/post/DhYeviqkdUg>))
+  - Our comment: Straight toward the lens through the bush, eyes locked. That must have got the heart going. How close did it come before it turned? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeYX4mIpH>)); answered after 0.1h.
+
+## Needs Reply (42)
+
+- **@lostphotographer84**: From my recollection I was as close as I could manage to get. A few feet away, it was at night and this frog was resting on a big leaf, with all the bushes around I couldn't get to a position to photograph from the front. I had also just broken my mount on my flash and had to hold it firmly to my camera to take each shot. Made for a challenging night but I did my best. ([answer](<https://www.threads.com/@lostphotographer84/post/DhZFEq2GQiv>))
+  - Our comment: Festive is right - orange spots like ornaments, photographed from behind like it is posing for a portrait it cannot see. How close were you? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeT8imeFA>)); answered after 5.6h.
+
+- **@briang88**: The moon and the aircraft is in final approach inyo sky harbor airport. ([answer](<https://www.threads.com/@briang88/post/DhZAl3uoAl9>))
+  - Our comment: Moonrise over Tempe, and then that last frame with the aircraft beaming light down over the city lights. What was that in the sky? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBvkJG3PI>)); answered after 9.2h.
+
+- **@shan\_shanbaker**: I’d guess about 100ft or so. She crossed a path we were walking on and move away before curving back closer. These were as she was moving closer. She pretty much made a half-circle around me. ([answer](<https://www.threads.com/@shan_shanbaker/post/DhY8F4dGZ64>))
+  - Our comment: That wing up, head down, skimming the grass - she gave you the full flyby. How close did she actually pass? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeMffmYrr>)); answered after 4.4h.
+
+- **@kylabylilabe**: I was out for just over 30 this particular afternoon. It wasn't all like this. The colours started low where the sunset and never really spread any more than this but there was definitely some nice colours 👌 ([answer](<https://www.threads.com/@kylabylilabe/post/DhYtRzGEjcO>))
+  - Our comment: Day 1077 and the sky put on a show. That bridge marching across into the orange, doubled in the water below. How long did that colour hold? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBqKXG67v>)); answered after 6.4h.
+
+- **@befintligt\_ljus**: To a small lake ([answer](<https://www.threads.com/@befintligt_ljus/post/DhYk6-lDQa_>))
+  - Our comment: The red cabin tucked against the trees and that wet track curving away into mist. Gloomy, yes, but in the best way. Where does that track lead? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeSpBjxik>)); answered after 1.0h.
+
+- **@asahi.ph\_**: Thanks! It was random, I even didn't know it would be a foggy day 😅 ([answer](<https://www.threads.com/@asahi.ph_/post/DhYjoZuCiFd>))
+  - Our comment: Kyiv dissolving into orange orbs and wet pavement. I think letting it go soft is a good call - the fog was doing that anyway. Was this handheld wandering, or did you stop for this corner? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeO8SmdSi>)); answered after 0.8h.
+
+- **@e2interactive**: Yeah very fortunate to grab these frames. The 780mm was one of my first shots and didn’t have my settings dialed in yet. It was a lot more underexposed and couldn’t push the exposure up of the mountains as much. ([answer](<https://www.threads.com/@e2interactive/post/DhYgSndIK_k>))
+  - Our comment: Handheld from the car between deliveries and it lands like this? The moon sitting in that lit cloud over the snowy peak. The door frame earned its keep. Did the 780mm frame hold up as well? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeNzvGbxt>)); answered after 0.3h.
+
+- **@jenswiftphoto**: I have a little flock of them in my neighborhood. ([answer](<https://www.threads.com/@jenswiftphoto/post/DhYfUT_GP0v>))
+  - Our comment: Merry birdie Christmas indeed. Red cap, frost on the branch, looking very pleased with itself. Is this a regular visitor? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeXVsmdE2>)); answered after 0.1h.
+
+- **@tomfilippi**: 5:00 a.m. dear friend! 😉😉👋🏻 ([answer](<https://www.threads.com/@tomfilippi/post/DhYexG-Hxkm>))
+  - Our comment: One rider, headlamp on, crossing all that empty curve under the halos. Padua before sunrise looks like a film set. How early is early for you? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeRT9mEmK>)); answered after 0.1h.
+
+- **@gareth\_clifford\_photography**: Went straight passed the vehicle was intense ([answer](<https://www.threads.com/@gareth_clifford_photography/post/DhYeviqkdUg>))
+  - Our comment: Straight toward the lens through the bush, eyes locked. That must have got the heart going. How close did it come before it turned? ([our reply](<https://www.threads.com/@saars.foto/post/DhYeYX4mIpH>)); answered after 0.1h.
 
 - **@george.s.photo**: Thank you. 🙏☺️ Yes, I framed the shot and waited for someone to walk in at the right moment (mid stride), it took a few attempts. ([answer](<https://www.threads.com/@george.s.photo/post/DhYDcaepdrN>))
   - Our comment: Spotlight is right. The walker crossing that lit patch by the brick pillar, with those soft orbs floating in the dark in front. Did you wait for someone to step into it? ([our reply](<https://www.threads.com/@saars.foto/post/DhYBrNLGzQ7>)); answered after 0.3h.
@@ -131,13 +179,13 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhYBpDrGz3y>) (2026-12-25T14:46:53+0000): **answered_by_author**; likes: 0; answers: 1.
   - Merry Christmas. The first frame, that green bud closed tight against the dark, and the last one with dew beaded on the purple petals. How early were you out for these?
   - Target: @jayfori\_flora; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBqKXG67v>) (2026-12-25T14:47:02+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBqKXG67v>) (2026-12-25T14:47:02+0000): **answered_by_author**; likes: 0; answers: 1.
   - Day 1077 and the sky put on a show. That bridge marching across into the orange, doubled in the water below. How long did that colour hold?
   - Target: @kylabylilabe; style: question; source: outward-batch-early.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhYBrNLGzQ7>) (2026-12-25T14:47:10+0000): **answered_by_author**; likes: 0; answers: 1.
   - Spotlight is right. The walker crossing that lit patch by the brick pillar, with those soft orbs floating in the dark in front. Did you wait for someone to step into it?
   - Target: @george.s.photo; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBvkJG3PI>) (2026-12-25T14:47:45+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYBvkJG3PI>) (2026-12-25T14:47:45+0000): **answered_by_author**; likes: 0; answers: 1.
   - Moonrise over Tempe, and then that last frame with the aircraft beaming light down over the city lights. What was that in the sky?
   - Target: @briang88; style: question; source: outward-batch-early.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhYBwfWG7YP>) (2026-12-25T14:47:53+0000): **no_answer**; likes: 0; answers: 0.
@@ -167,6 +215,39 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhYI47amskN>) (2026-12-25T15:50:12+0000): **no_answer**; likes: 0; answers: 0.
   - Fluffed into a perfect round ball, with the frosted stems catching the same gold light behind it. Was that first light, or did the sun have to climb a bit?
   - Target: @elkislandpix; style: question; source: morning-briefing.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeMffmYrr>) (2026-12-25T18:56:24+0000): **answered_by_author**; likes: 0; answers: 1.
+  - That wing up, head down, skimming the grass - she gave you the full flyby. How close did she actually pass?
+  - Target: @shan\_shanbaker; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeNzvGbxt>) (2026-12-25T18:56:34+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Handheld from the car between deliveries and it lands like this? The moon sitting in that lit cloud over the snowy peak. The door frame earned its keep. Did the 780mm frame hold up as well?
+  - Target: @e2interactive; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeO8SmdSi>) (2026-12-25T18:56:43+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Kyiv dissolving into orange orbs and wet pavement. I think letting it go soft is a good call - the fog was doing that anyway. Was this handheld wandering, or did you stop for this corner?
+  - Target: @asahi.ph\_; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeQGHmfJK>) (2026-12-25T18:56:53+0000): **no_answer**; likes: 0; answers: 0.
+  - That red OK floating in the fog, doubled in the wet forecourt. How long did you wait for the place to empty out like that?
+  - Target: @natasjatot; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeRT9mEmK>) (2026-12-25T18:57:03+0000): **answered_by_author**; likes: 0; answers: 1.
+  - One rider, headlamp on, crossing all that empty curve under the halos. Padua before sunrise looks like a film set. How early is early for you?
+  - Target: @tomfilippi; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeSpBjxik>) (2026-12-25T18:57:13+0000): **answered_by_author**; likes: 0; answers: 1.
+  - The red cabin tucked against the trees and that wet track curving away into mist. Gloomy, yes, but in the best way. Where does that track lead?
+  - Target: @befintligt\_ljus; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeT8imeFA>) (2026-12-25T18:57:24+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Festive is right - orange spots like ornaments, photographed from behind like it is posing for a portrait it cannot see. How close were you?
+  - Target: @lostphotographer84; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeU9qGEIQ>) (2026-12-25T18:57:32+0000): **no_answer**; likes: 0; answers: 0.
+  - Snow-heavy boughs leaning over that frozen path, everything hushed. A proper Christmas wish of a frame.
+  - Target: @catrine.sandberg; style: closer; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeWM-mWwq>) (2026-12-25T18:57:42+0000): **no_answer**; likes: 0; answers: 0.
+  - That wave rearing up and blowing apart at the top - Erie really was in a mood. How wet did you get standing there?
+  - Target: @eddphotographyy; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeXVsmdE2>) (2026-12-25T18:57:51+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Merry birdie Christmas indeed. Red cap, frost on the branch, looking very pleased with itself. Is this a regular visitor?
+  - Target: @jenswiftphoto; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhYeYX4mIpH>) (2026-12-25T18:58:00+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Straight toward the lens through the bush, eyes locked. That must have got the heart going. How close did it come before it turned?
+  - Target: @gareth\_clifford\_photography; style: question; source: outward-batch.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhVd6UcoOKG>) (2026-12-24T14:56:11+0000): **answered_by_author**; likes: 0; answers: 1.
   - Happy holidays. That first pale blue bloom against the gold, with those spiky threads around it, and the orange bud closing the set - quite a send-off. Are these all from the same garden?
   - Target: @jayfori\_flora; style: question; source: outward-batch-early.
