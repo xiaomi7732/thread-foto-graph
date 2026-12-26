@@ -21,7 +21,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **posts.by.norman**: I did for a few minutes. Looked like Christmas mall shoppers were not yet aware of this passage to the main mall area. ([link](https://www.threads.com/@posts.by.norman/post/DhZM0NGkZf5))
   - _Replying to: "Your last stop before something new begins" - and not a sh…_
 - **shiawasemainichi5**: Thank you very much. That's sunlight. This photo is also sunlight. ([link](https://www.threads.com/@shiawasemainichi5/post/DhZcKjJIwqV))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A cluster of pink hydrangea flowers with green leaves is in focus, viewed through a foreground obstruction that creates lens flare and bokeh. The background is dark and out of focus, with blurred light sources. Photograph read: The subject is centrally framed with shallow depth of field. Light enters from the side and top, creating highlights on petals and lens flare streaks. Background bokeh is visible, but no discernible scene elements are present beyond the obstruction. Photo type: Portrait
   - _Replying to: Those leaf edges catching the light while the background me…_
 - **glendagh25**: 🤷‍♀️I was just visiting for the day on my way to Ephesus. ([link](https://www.threads.com/@glendagh25/post/DhZbeBqjwoR))
   - _Replying to: The cat has claimed the best seat in Kusadasi and the boat …_
