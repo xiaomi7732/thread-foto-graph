@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/DhZxxDZJQqy))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a residential courtyard at dusk, featuring brick buildings with green roofs, hanging laundry, bare trees, and illuminated windows. A pathway with low lighting and vegetation is visible in the foreground. Photograph read: The image is taken at twilight with artificial lighting from streetlamps and windows. The composition is framed by a brick wall on the right, with the courtyard extending into the background. Lighting creates contrast between illuminated areas and deep shadows, with visible tree branches in the foreground. Photo type: Urban courtyard
 - **hamiltonhourston**: I think it had something to do with Sisters. Two Sisters? Three Sisters? ([link](https://www.threads.com/@hamiltonhourston/post/DhZqGw4oLzp))
   - _Replying to: Near Bend works - some mountains keep their names to themse…_
 - **mari.d.zk**: Merry Christmas to you too! ([link](https://www.threads.com/@mari.d.zk/post/DhZwxYhCkEJ))
