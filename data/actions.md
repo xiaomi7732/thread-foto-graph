@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (37)
+## Needs Reply (39)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
+- **zuluturner**:  ([link](https://www.threads.com/@zuluturner/post/DhZVy6uGXD0))
+  - Photo: (photo pending description - will be described on a future run)
 - **leearthur1109**:  ([link](https://www.threads.com/@leearthur1109/post/DhZNu4XjxBF))
   - Photo: Description: The image captures a twilight view from an elevated position overlooking a coastal cityscape, with a prominent red-orange horizon line and scattered city lights below, framed by silhouetted vegetation in the foreground. Photograph read: The sky transitions from a dusky red-orange near the horizon to muted purples and grays above, with large cloud masses dominating the upper right. City lights are visible across the landscape and water, with some areas appearing overexposed or washed out. Foreground vegetation is in silhouette, with no discernible texture or detail. Photo type: Landscape
     - Watch-outs: - Foreground vegetation is heavily silhouetted with no visible texture or detail, obscuring potential subject interest. - City lights in the midground appear overexposed and blended into the sky’s ambient glow, reducing contrast and detail.
@@ -18,6 +20,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Handle with care, facing the water - this one stopped me. I…_
 - **posts.by.norman**: I did for a few minutes. Looked like Christmas mall shoppers were not yet aware of this passage to the main mall area. ([link](https://www.threads.com/@posts.by.norman/post/DhZM0NGkZf5))
   - _Replying to: "Your last stop before something new begins" - and not a sh…_
+- **smilingjeannie**: Merry Christmas to you as well. Thank you for building this photography community. ([link](https://www.threads.com/@smilingjeannie/post/DhZWl99HQLx))
+  - _Replying to: Decades old and still on duty - that is a proper Christmas …_
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
   - _Replying to: (photo reply, no text)_
 - **maureenozerimages**: Yes it is 😃 ([link](https://www.threads.com/@maureenozerimages/post/DhYgPibJL7o))
