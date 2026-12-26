@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (43)
+## Needs Reply (44)
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
 - **ssquiresc1290**: Aw, thank you . ([link](https://www.threads.com/@ssquiresc1290/post/Dhapm86GjIm))
@@ -22,6 +22,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: Three birds are perched on bare, snow-dusted branches in a snowy, out-of-focus background. One is a bright red cardinal, another is a smaller brown bird, and a third is partially visible lower in the frame. Photograph read: The image has a shallow depth of field with the foreground branches and birds in focus, while the background is heavily blurred. Snow appears to be falling, creating motion blur. Lighting is diffuse and even, with no harsh shadows or highlights. Photo type: Natural
 - **pennyhay83**: Just one I passed that day… Clumber Park ([link](https://www.threads.com/@pennyhay83/post/DhaqkJZDRkG))
   - _Replying to: Every branch is doing its own drawing against that blue. Is…_
+- **pat.sipatsi**: At that time, the wait was quite long, about 30 minutes or so.. ([link](https://www.threads.com/@pat.sipatsi/post/Dha5JyRGJot))
+  - _Replying to: An empty platform has a particular kind of patience to it. …_
 - **hamiltonhourston**: I think it had something to do with Sisters. Two Sisters? Three Sisters? ([link](https://www.threads.com/@hamiltonhourston/post/DhZqGw4oLzp))
   - _Replying to: Near Bend works - some mountains keep their names to themse…_
 - **mari.d.zk**: Merry Christmas to you too! ([link](https://www.threads.com/@mari.d.zk/post/DhZwxYhCkEJ))
