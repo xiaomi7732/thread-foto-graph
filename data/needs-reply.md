@@ -20,7 +20,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **bibliojo**:  ([link](https://www.threads.com/@bibliojo/post/DhaqLWRIJkX))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Three birds are perched on bare, snow-dusted branches in a snowy, out-of-focus background. One is a bright red cardinal, another is a smaller brown bird, and a third is partially visible lower in the frame. Photograph read: The image has a shallow depth of field with the foreground branches and birds in focus, while the background is heavily blurred. Snow appears to be falling, creating motion blur. Lighting is diffuse and even, with no harsh shadows or highlights. Photo type: Natural
 - **hamiltonhourston**: I think it had something to do with Sisters. Two Sisters? Three Sisters? ([link](https://www.threads.com/@hamiltonhourston/post/DhZqGw4oLzp))
   - _Replying to: Near Bend works - some mountains keep their names to themse…_
 - **dianelynnturnbull**: I am sad to say that I am a little too human (large) to crawl into such a tiny space. ([link](https://www.threads.com/@dianelynnturnbull/post/DhaoMOuEbwE))
