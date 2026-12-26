@@ -6,7 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (40)
+## Needs Reply (42)
+
+### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
+- **giedregasiunas**: Honored to be picked by you in your top 5 !!! Thank you 🫶 ([link](https://www.threads.com/@giedregasiunas/post/DhaX5wih9tD))
+  - _Replying to: @giedregasiunas slide four of the Stillness in the Rush fav…_
+- **giedregasiunas**: I was there with my camera…the figure is of my daughter 😉 ([link](https://www.threads.com/@giedregasiunas/post/DhaXuDEhS_I))
+  - _Replying to: @giedregasiunas slide four of the Stillness in the Rush fav…_
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **annette7926**: Fog - instantly Slowes down the mind ([link](https://www.threads.com/@annette7926/post/DhaLukuneVM))
