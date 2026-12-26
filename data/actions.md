@@ -6,11 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (35)
+## Needs Reply (36)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **hamiltonhourston**: I think it had something to do with Sisters. Two Sisters? Three Sisters? ([link](https://www.threads.com/@hamiltonhourston/post/DhZqGw4oLzp))
   - _Replying to: Near Bend works - some mountains keep their names to themse…_
+- **mari.d.zk**: Merry Christmas to you too! ([link](https://www.threads.com/@mari.d.zk/post/DhZwxYhCkEJ))
+  - _Replying to: Sunset 😊 and thank you very much!_
 - **smilingjeannie**: Merry Christmas to you as well. Thank you for building this photography community. ([link](https://www.threads.com/@smilingjeannie/post/DhZWl99HQLx))
   - _Replying to: Decades old and still on duty - that is a proper Christmas …_
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
