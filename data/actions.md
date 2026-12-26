@@ -6,27 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (42)
+## Needs Reply (37)
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
-- **jhuntertenbroeck**: Our street Christmas Eve ([link](https://www.threads.com/@jhuntertenbroeck/post/DhZjDojHRnd))
-  - Photo: Description: A nighttime street scene with glowing orange paper lanterns lining the curb and sidewalk, under a dark sky with a bright streetlight and visible stars. Bare trees and shrubs flank the road, with distant vehicles and house lights. Photograph read: The image is taken from a low angle, with a prominent streetlight flare at the top left. The lanterns cast warm light on the pavement and curb, contrasting with the cool blue night sky. The street extends into the distance, with moderate depth of field; foreground lanterns are relatively sharp, while distant objects are less distinct. Photo type: Night photography
-- **zuluturner**:  ([link](https://www.threads.com/@zuluturner/post/DhZVy6uGXD0))
-  - Photo: Description: The photograph shows a view through a window frame, partially obscured by green foliage at the top and sides, looking out onto a garden and distant houses on a hillside under a partly cloudy sky. Photograph read: The image is taken from indoors, with the window frame and a visible pull-chain on the right side. The scene outside is bright and detailed, with a tall cypress tree centered in the view, surrounded by greenery and houses. The window’s interior edge shows some wear and a patterned roller blind partially rolled up. Photo type: Landscape
-- **leearthur1109**:  ([link](https://www.threads.com/@leearthur1109/post/DhZNu4XjxBF))
-  - Photo: Description: The image captures a twilight view from an elevated position overlooking a coastal cityscape, with a prominent red-orange horizon line and scattered city lights below, framed by silhouetted vegetation in the foreground. Photograph read: The sky transitions from a dusky red-orange near the horizon to muted purples and grays above, with large cloud masses dominating the upper right. City lights are visible across the landscape and water, with some areas appearing overexposed or washed out. Foreground vegetation is in silhouette, with no discernible texture or detail. Photo type: Landscape
-    - Watch-outs: - Foreground vegetation is heavily silhouetted with no visible texture or detail, obscuring potential subject interest. - City lights in the midground appear overexposed and blended into the sky’s ambient glow, reducing contrast and detail.
-- **hamiltonhourston**: A mountain near Bend Oregon, can’t remember name. ([link](https://www.threads.com/@hamiltonhourston/post/DhZM105IAaQ))
-  - _Replying to: That snowcap just sits there while everything below it stay…_
-- **shel_bee_g**: I stopped when I saw this, thinking the worst that the person from the wheelchair had gone into the ocean. Couldn't find anyone. It profoundly affected me. ([link](https://www.threads.com/@shel_bee_g/post/DhZOlijIPbP))
-  - _Replying to: Handle with care, facing the water - this one stopped me. I…_
-- **posts.by.norman**: I did for a few minutes. Looked like Christmas mall shoppers were not yet aware of this passage to the main mall area. ([link](https://www.threads.com/@posts.by.norman/post/DhZM0NGkZf5))
-  - _Replying to: "Your last stop before something new begins" - and not a sh…_
-- **shiawasemainichi5**: Thank you very much. That's sunlight. This photo is also sunlight. ([link](https://www.threads.com/@shiawasemainichi5/post/DhZcKjJIwqV))
-  - Photo: Description: A cluster of pink hydrangea flowers with green leaves is in focus, viewed through a foreground obstruction that creates lens flare and bokeh. The background is dark and out of focus, with blurred light sources. Photograph read: The subject is centrally framed with shallow depth of field. Light enters from the side and top, creating highlights on petals and lens flare streaks. Background bokeh is visible, but no discernible scene elements are present beyond the obstruction. Photo type: Portrait
-  - _Replying to: Those leaf edges catching the light while the background me…_
-- **glendagh25**: 🤷‍♀️I was just visiting for the day on my way to Ephesus. ([link](https://www.threads.com/@glendagh25/post/DhZbeBqjwoR))
-  - _Replying to: The cat has claimed the best seat in Kusadasi and the boat …_
+- **sylvia_pena2004**:  ([link](https://www.threads.com/@sylvia_pena2004/post/DhZpXQsGl7T))
+  - Photo: (photo pending description - will be described on a future run)
+- **leearthur1109**: Mt. Datum, northern Taiwan,I was on my way down to the parking lot. ([link](https://www.threads.com/@leearthur1109/post/DhZrTpnj7o3))
+  - _Replying to: That thin red line on the horizon, with the city lights jus…_
+- **hamiltonhourston**: I think it had something to do with Sisters. Two Sisters? Three Sisters? ([link](https://www.threads.com/@hamiltonhourston/post/DhZqGw4oLzp))
+  - _Replying to: Near Bend works - some mountains keep their names to themse…_
 - **smilingjeannie**: Merry Christmas to you as well. Thank you for building this photography community. ([link](https://www.threads.com/@smilingjeannie/post/DhZWl99HQLx))
   - _Replying to: Decades old and still on duty - that is a proper Christmas …_
 - **whoissilver**: ❤️ GOMA? ([link](https://www.threads.com/@whoissilver/post/DhYTa_AEejZ))
