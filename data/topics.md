@@ -2,7 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, water, type
+## Topic: magic, evening
+
+- **Thread** [17918843157283361](https://www.threads.com/@saars.foto/post/DhcMQCkoCMZ): Evening magic 🪄
+  - Photo: (photo pending description - will be described on a future run)
+
+## Topic: photograph, photo, water, read
 
 - **Thread** [18124556023755526](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan): Stillness in the Rush favorites 🏆 5 quiet frames from Christmas Day that stopped my scroll: @shel_bee_g - wheelchair by the sea @jglass8 - lone desert tree glendagh25 - cat on the red deck @giedregasiunas - figure on the ridge @ssquiresc1290 - red house reflection Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhZ2Fh1PFvG/
   - Photo: Description: A black wheelchair and a large cardboard box labeled “HANDLE WITH CARE” and “WARDROBE” are positioned on a rocky, grassy beach beside the ocean, with a cloudy sky and distant cliffs in the background. Photograph read: The image is captured in natural, diffused daylight with even illumination across the scene. The composition places the wheelchair and box in the midground, with the ocean and sky forming a horizontal backdrop. The rendering is clear enough to discern text on the box and the structure of the wheelchair, with no visible signs of motion blur or focus issues. Photo type: Documentary
