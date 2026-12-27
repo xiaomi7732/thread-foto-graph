@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (48)
+## Needs Reply (47)
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
 - **ssquiresc1290**: Aw, thank you . ([link](https://www.threads.com/@ssquiresc1290/post/Dhapm86GjIm))
@@ -111,9 +111,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: (photo reply, no text)_
 - **d1xshooter**: Right?!?! lol ([link](https://www.threads.com/@d1xshooter/post/DhTBJDQlvWl))
   - _Replying to: A grow light with a nightclub side hustle - that explains t…_
-
-### Thanks to the Seattle snowstorm, we got stuck in Albuquerqu… ([thread](https://www.threads.com/@saars.foto/post/DhSHnEYoCHF))
-- **infamous_harsh1t**: Lovely light. The black dots kind of gave the illusion of water falling on the plane😅 ([link](https://www.threads.com/@infamous_harsh1t/post/DhTGUjJFayV))
 
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._

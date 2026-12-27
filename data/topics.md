@@ -2,7 +2,7 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, water, description
+## Topic: photograph, photo, visible, description
 
 - **Thread** [17918843157283361](https://www.threads.com/@saars.foto/post/DhcMQCkoCMZ): Evening magic 🪄
   - Photo: Description: A bubble machine emits a flurry of bubbles in an outdoor setting at dusk, with a young boy in overalls standing near a table setup, while adults and another child are nearby under trees with hanging moss. Photograph read: The image is lit by artificial sources, including a bright lamp on a cart and a light source above the bubble machine. The bubbles are visible as translucent spheres scattered across the frame. The background includes parked cars, a sign, and an arched entrance, all under dim, fading daylight. The foreground and midground are relatively in focus, but some areas are darker and less defined. Photo type: Event photography
@@ -280,8 +280,3 @@ _Compact, actionable-first view: only replies still awaiting a response are show
         - Reply by saars.foto: A grow light with a nightclub side hustle - that explains the glow perfectly. Thanks for sharing it. ([link](https://www.threads.com/@saars.foto/post/DhTAgTZkdZy))
           - **[NEEDS REPLY]** Reply by d1xshooter: Right?!?! lol ([link](https://www.threads.com/@d1xshooter/post/DhTBJDQlvWl))
   _(+188 more replies elsewhere in this thread already answered, see [full thread](threads/18035092760862739.md))_
-- **Thread** [18093903857538185](https://www.threads.com/@saars.foto/post/DhSHnEYoCHF): Thanks to the Seattle snowstorm, we got stuck in Albuquerque for two days and finally made it home. Snapped these two at Phoenix airport during our transfer back to Sea-Tac.
-  - Photo: Description: A person in a light-colored hoodie walks away down a long, modern hallway with reflective flooring and curved walls, where warm light casts elongated shadows and reflections. Photograph read: The hallway features a glossy floor mirroring light and shadows, with vertical light bands on the right wall and circular wall-mounted displays. The ceiling has linear panels, and the lighting creates strong contrast between illuminated areas and darker zones. Photo type: Interior architectural
-  - Photo: Description: A Southwest Airlines aircraft is parked at an airport gate with a jet bridge connected, viewed through a window with visible water droplets. The scene is set during twilight, with distant hills and airport infrastructure in the background. Photograph read: The image captures a wide view of the tarmac with the aircraft as the central subject. Lighting suggests late afternoon or early evening, casting soft shadows and warm tones across the scene. The window’s water droplets are prominent and scatter across the upper portion of the frame, partially obscuring the view. Photo type: Documentary
-  - **[NEEDS REPLY]** Reply by infamous_harsh1t: Lovely light. The black dots kind of gave the illusion of water falling on the plane😅 ([link](https://www.threads.com/@infamous_harsh1t/post/DhTGUjJFayV))
-  _(+2 more replies elsewhere in this thread already answered, see [full thread](threads/18093903857538185.md))_
