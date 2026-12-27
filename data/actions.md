@@ -19,8 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Stillness in the Rush 🕯️ Merry Christmas. Christmas Day, wh… ([thread](https://www.threads.com/@saars.foto/post/DhYC3AtFsXV))
 - **_aliblahblah_**: Australian Christmas ‘down the coast’ complete with fibro shack, kangaroos 🦘 and tree made of sticks and handmade decorations ([link](https://www.threads.com/@_aliblahblah_/post/DhbwIEbGSyh))
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An indoor scene features a decorated tree with string lights and ornaments near a window, with an outdoor sunset visible through the glass, framed by trees and foliage. Photograph read: The image is taken from inside a room, looking out through a multi-paned window. The interior tree is illuminated by small white lights and has hanging ornaments. The exterior shows a warm-toned sunset behind tree canopies. The window frame is white and prominent. Reflections of interior lights are visible on the glass. Photo type: Interior/Still Life
+  - Photo: Description: Two kangaroos are on a grassy lawn in front of a single-story house with a brick foundation and beige siding. Trees and another structure are visible in the background under a partly cloudy sky. Photograph read: The image is taken from a slightly elevated angle, capturing the house and yard in broad daylight. Lighting is even and natural, with no visible shadows or overexposed areas. The image appears sharp enough to discern details on the kangaroos and house, with no apparent motion blur or focus issues. Photo type: Documentary
 - **my_tiny_kingdom**: Took this Christmas morning as I was making breakfast after the chaos of gift giving. ([link](https://www.threads.com/@my_tiny_kingdom/post/DhbRWYlI_iQ))
 - **ola.bolinska**: That’s a lovely way to see it. I’ll remember there’s always another route. ([link](https://www.threads.com/@ola.bolinska/post/DhbAqqXFntS))
   - _Replying to: Hey Ola, I wish it wasn’t interrupted as a dead end because…_
