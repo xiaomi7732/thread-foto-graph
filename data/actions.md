@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (30)
+## Needs Reply (28)
 
 ### Cruise ([thread](https://www.threads.com/@saars.foto/post/DhevRDej7j8))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
@@ -73,17 +73,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **d1xshooter**: Some incredible imagery!! Honored!! Thank you ([link](https://www.threads.com/@d1xshooter/post/DhXMyvVlpsy))
   - _Replying to: @d1xshooter slide four of the One Frame, One Year favorites…_
 
-### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
-- **julie.cameranz**: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
-- **george.s.photo**: Thank you very much 🙏☺️ I had a few minutes to kill, I saw the puddle and waited for a bit. I took a few frames, and this one turned out the best. ([link](https://www.threads.com/@george.s.photo/post/DhVLpW6pQZQ))
-  - _Replying to: @george.s.photo closes the Wet Wednesday favorites with tha…_
-
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (9)
+## Needs Like (8)
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
 - suzannecheavens: Beautiful images. ([link](https://www.threads.com/@suzannecheavens/post/Dhbi5QchKCQ))
@@ -98,7 +93,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
 - nilesite: Fabulous. ([link](https://www.threads.com/@nilesite/post/DhX2-b3pegp))
-
-### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
-- bobdee_photo: Thank you ([link](https://www.threads.com/@bobdee_photo/post/DhU0NHCFiaf))
 

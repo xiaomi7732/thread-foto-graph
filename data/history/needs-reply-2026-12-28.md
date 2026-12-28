@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (30)
+## Needs Reply (28)
 
 ### Cruise ([thread](https://www.threads.com/@saars.foto/post/DhevRDej7j8))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
@@ -70,9 +70,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @d1xshooter slide four of the One Frame, One Year favorites…_
 - **d1xshooter**: Some incredible imagery!! Honored!! Thank you ([link](https://www.threads.com/@d1xshooter/post/DhXMyvVlpsy))
   - _Replying to: @d1xshooter slide four of the One Frame, One Year favorites…_
-
-### Wet Wednesday favorites 🏆 5 wet scenes that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhU0FTMlTUk))
-- **julie.cameranz**: That's nice, thank you 😊👍👍 ([link](https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x))
-- **george.s.photo**: Thank you very much 🙏☺️ I had a few minutes to kill, I saw the puddle and waited for a bit. I took a few frames, and this one turned out the best. ([link](https://www.threads.com/@george.s.photo/post/DhVLpW6pQZQ))
-  - _Replying to: @george.s.photo closes the Wet Wednesday favorites with tha…_
 

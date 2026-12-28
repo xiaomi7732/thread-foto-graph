@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17921430159490561",
-      "label": "photograph, photo, sky, visible",
+      "label": "sky, photograph, image, photo",
       "group": 0,
       "snippet": "Cruise",
       "text": "Cruise",
@@ -29,7 +29,7 @@
     },
     {
       "id": "17918843157283361",
-      "label": "photograph, photo, sky, visible",
+      "label": "sky, photograph, image, photo",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -42,7 +42,7 @@
     },
     {
       "id": "18124556023755526",
-      "label": "photograph, photo, sky, visible",
+      "label": "sky, photograph, image, photo",
       "group": 0,
       "snippet": "Stillness in the Rush favorites \ud83c\udfc6 5 quiet frames from Chris\u2026",
       "text": "Stillness in the Rush favorites \ud83c\udfc6 5 quiet frames from Christmas Day that stopped my scroll: @shel_bee_g - wheelchair by the sea @jglass8 - lone desert tree glendagh25 - cat on the red deck @giedregasiunas - figure on the ridge @ssquiresc1290 - red house reflection Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhZ2Fh1PFvG/",
@@ -235,7 +235,7 @@
     },
     {
       "id": "17886501489630798",
-      "label": "photograph, photo, sky, visible",
+      "label": "sky, photograph, image, photo",
       "group": 0,
       "snippet": "Stillness in the Rush \ud83d\udd6f\ufe0f Merry Christmas. Christmas Day, wh\u2026",
       "text": "Stillness in the Rush \ud83d\udd6f\ufe0f Merry Christmas. Christmas Day, whatever it looks like where you are: show me a quiet moment - coffee by a window, an empty street, light doing nothing in a hurry. Mine is a dead end on a quiet street - nowhere to rush to. Show me ONE quiet frame from your camera roll. Replying is consent: \u2022 Top 5 featured Sunday on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel",
@@ -2747,7 +2747,7 @@
     },
     {
       "id": "17923982802549574",
-      "label": "photograph, photo, sky, visible",
+      "label": "sky, photograph, image, photo",
       "group": 0,
       "snippet": "One Frame, One Year favorites \ud83c\udfc6 Merry Christmas. 5 frames f\u2026",
       "text": "One Frame, One Year favorites \ud83c\udfc6 Merry Christmas. 5 frames from this year that stopped my scroll: @kes_ward - cathedral reflection @pattijphoto - owl in the hollow @hannele.heikkinen - sun through snow @d1xshooter - market light trails @suzannecheavens - turbines at sunset Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhXL7lGp58G/",
@@ -2872,157 +2872,6 @@
           "replies": []
         }
       ]
-    },
-    {
-      "id": "17939350020146520",
-      "label": "photograph, photo, sky, visible",
-      "group": 0,
-      "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scro\u2026",
-      "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet scenes that stopped my scroll: @bobdee_photo - splash in the boat @julie.cameranz - golden-hour surfer @rileycoop_t - droplets on a leaf @pattijphoto - stork in the rain @george.s.photo - puddle stride Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhUzgAJM7Jd/",
-      "permalink": "https://www.threads.com/@saars.foto/post/DhU0FTMlTUk",
-      "photos": [
-        "Description: A young child with short dark hair is in a small wooden boat, splashing water with an outstretched hand, while smiling broadly at the camera. The background shows blurred water and indistinct structures, suggesting a river or canal setting. Photograph read: The image has a shallow depth of field, with the child in focus and the background significantly blurred. Lighting appears natural and diffused, illuminating the child\u2019s face and the water droplets. The water splash is rendered with visible droplets, indicating a fast shutter speed. The image has a slight softness in the skin tones and boat edges, but no obvious digital artifacts or color banding. Photo type: Portrait",
-        "Description: A surfer in a wetsuit is captured mid-air above a breaking wave, with water spray visible around them, against a golden-hued sky with scattered clouds. Photograph read: The composition centers the surfer against a wave crest, with the sky occupying the upper third. Lighting is warm and diffuse, casting a golden glow across the water and sky. The wave\u2019s surface shows texture and motion, with the surfer rendered as a silhouette with minimal visible detail on their form or board. Photo type: Action sports",
-        "Description: A close-up shows a dry, brown leaf resting on dark, textured ground, with multiple water droplets clinging to its surface. The background is out of focus and indistinct. Photograph read: The leaf is in focus with visible surface texture and droplet reflections, while the surrounding ground is blurred. Lighting appears directional, casting highlights on the droplets and leaf veins. The image has a shallow depth of field and natural color rendering. Photo type: Macro",
-        "Description: A large wading bird with a long, curved beak and wet, matted plumage stands in shallow water, with a dark, reflective surface behind it and visible raindrops falling. Photograph read: The subject is in focus but appears slightly soft; lighting is diffuse and even, with no harsh shadows or highlights. The background is blurred, and the water surface shows scattered reflections and droplets. Photo type: Nature portrait",
-        "Description: A low-angle black-and-white shot captures the lower body of a person walking past a puddle, with reflections of a traffic light and a directional sign visible in the water. Photograph read: The image is composed with the person\u2019s legs and feet in the foreground, while the puddle\u2019s reflection occupies the center. Lighting is flat and even, suggesting overcast conditions. Rendering is monochrome with moderate contrast, and the reflection is relatively clear despite the shallow depth of field. Photo type: Urban street photography"
-      ],
-      "watch_outs": [
-        "",
-        "The surfer\u2019s silhouette is underexposed relative to the background, obscuring fine details of their wetsuit or board. The spray of water around the surfer is visible as discrete droplets, but lacks sharpness or defined structure.",
-        "The background is heavily blurred, obscuring context and depth. The leaf\u2019s edges and veins are partially obscured by overlapping droplets and low contrast.",
-        "- The bird\u2019s head and beak show some texture loss due to wetness and shallow depth of field, reducing fine detail. - Background blur obscures any context or environmental detail beyond the water surface.",
-        "- Reflections in the puddle are partially obscured by ripples and debris, reducing clarity of the traffic light and sign. - The person\u2019s right foot and lower leg are slightly out of focus, with motion blur visible in the shoe and ankle area."
-      ],
-      "reply_count": 12,
-      "replies": [
-        {
-          "username": "dianelynnturnbull",
-          "text": "Seafoam heart. I know it's Thursday, but I missed the Wednresday post and I have missed being a part of your photo challenges! Merry Christmas!",
-          "permalink": "https://www.threads.com/@dianelynnturnbull/post/DhVd58yETlc",
-          "photos": [
-            "Description: The image shows a close-up of a wet, textured surface with a central, irregularly shaped patch of colorful, granular material, surrounded by a dense network of translucent, iridescent bubbles. Photograph read: The composition is dominated by the central patch, with bubbles forming a web-like pattern around it. Lighting appears diffuse, causing reflections and refractions within the bubbles, creating rainbow-like color shifts. The rendering is detailed in the central patch, showing granular texture and color gradients, while the surrounding bubbles are semi-transparent with visible internal structure. Photo type: Abstract"
-          ],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": [
-            {
-              "username": "saars.foto",
-              "text": "Merry Christmas \ud83c\udf84 Diane!",
-              "permalink": "https://www.threads.com/@saars.foto/post/DhVkPDRnzHT",
-              "photos": [],
-              "needs_response": false,
-              "action": null,
-              "hidden": false,
-              "replies": []
-            }
-          ]
-        },
-        {
-          "username": "julie.cameranz",
-          "text": "That's nice, thank you \ud83d\ude0a\ud83d\udc4d\ud83d\udc4d",
-          "permalink": "https://www.threads.com/@julie.cameranz/post/DhU8W8mGw-x",
-          "photos": [],
-          "needs_response": true,
-          "action": "reply",
-          "hidden": false,
-          "replies": []
-        },
-        {
-          "username": "saars.foto",
-          "text": "@bobdee_photo opens the Wet Wednesday favorites with the splash in the boat - that grin straight through the spray. How did you catch the moment?",
-          "permalink": "https://www.threads.com/@saars.foto/post/DhU0N3jFdbG",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": []
-        },
-        {
-          "username": "bobdee_photo",
-          "text": "Thank you",
-          "permalink": "https://www.threads.com/@bobdee_photo/post/DhU0NHCFiaf",
-          "photos": [],
-          "needs_response": true,
-          "action": "like",
-          "hidden": false,
-          "replies": []
-        },
-        {
-          "username": "saars.foto",
-          "text": "@julie.cameranz slide two of the Wet Wednesday favorites, the surfer frozen over the wave - how many frames did that one take?",
-          "permalink": "https://www.threads.com/@saars.foto/post/DhU0MFUEaOZ",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": []
-        },
-        {
-          "username": "saars.foto",
-          "text": "@rileycoop_t slide three of the Wet Wednesday favorites, droplets holding on that leaf - morning dew, or right after rain?",
-          "permalink": "https://www.threads.com/@saars.foto/post/DhU0KlLFbRp",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": []
-        },
-        {
-          "username": "saars.foto",
-          "text": "@pattijphoto slide four of the Wet Wednesday favorites, the stork standing out the rain - how close did it let you get before it moved?",
-          "permalink": "https://www.threads.com/@saars.foto/post/DhU0I5HFRVv",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": [
-            {
-              "username": "pattijphoto",
-              "text": "Thank you for sharing \ud83d\ude0a I was around 20 feet away. I spent a quiet 15 minutes and left.",
-              "permalink": "https://www.threads.com/@pattijphoto/post/DhWzjM0kWdO",
-              "photos": [],
-              "needs_response": false,
-              "action": null,
-              "hidden": false,
-              "replies": [
-                {
-                  "username": "saars.foto",
-                  "text": "Thanks for sharing the shot with us!",
-                  "permalink": "https://www.threads.com/@saars.foto/post/DhXA3bSIM0A",
-                  "photos": [],
-                  "needs_response": false,
-                  "action": null,
-                  "hidden": false,
-                  "replies": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "username": "saars.foto",
-          "text": "@george.s.photo closes the Wet Wednesday favorites with that puddle stride - the reflection does half the walking. Did you wait for the stride, or catch it passing?",
-          "permalink": "https://www.threads.com/@saars.foto/post/DhU0G2IFiL3",
-          "photos": [],
-          "needs_response": false,
-          "action": null,
-          "hidden": false,
-          "replies": [
-            {
-              "username": "george.s.photo",
-              "text": "Thank you very much \ud83d\ude4f\u263a\ufe0f I had a few minutes to kill, I saw the puddle and waited for a bit. I took a few frames, and this one turned out the best.",
-              "permalink": "https://www.threads.com/@george.s.photo/post/DhVLpW6pQZQ",
-              "photos": [],
-              "needs_response": true,
-              "action": "reply",
-              "hidden": false,
-              "replies": []
-            }
-          ]
-        }
-      ]
     }
   ],
   "edges": [
@@ -3041,10 +2890,6 @@
     {
       "from": "17921430159490561",
       "to": "17923982802549574"
-    },
-    {
-      "from": "17921430159490561",
-      "to": "17939350020146520"
     }
   ]
 }
