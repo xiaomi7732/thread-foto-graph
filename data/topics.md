@@ -2,12 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: cruise
+## Topic: ships, walkway, cruise, people
 
 - **Thread** [17921430159490561](https://www.threads.com/@saars.foto/post/DhevRDej7j8): Cruise
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Two large white cruise ships are docked side-by-side at a port, with a paved walkway between them where a few people are walking. The ships feature rows of circular portholes and yellow lifeboats mounted on their sides. Photograph read: The image is taken from a low angle along the walkway, with the ships framing the scene. Lighting is bright daylight with some cloud cover, casting soft shadows. The rendering is clear, with sharp edges on the ships’ structures and visible details on the walkway and people. Photo type: Documentary
 
-## Topic: photograph, photo, sky, visible
+## Topic: sky, photograph, photo, visible
 
 - **Thread** [17918843157283361](https://www.threads.com/@saars.foto/post/DhcMQCkoCMZ): Evening magic 🪄
   - Photo: Description: A bubble machine emits a flurry of bubbles in an outdoor setting at dusk, with a young boy in overalls standing near a table setup, while adults and another child are nearby under trees with hanging moss. Photograph read: The image is lit by artificial sources, including a bright lamp on a cart and a light source above the bubble machine. The bubbles are visible as translucent spheres scattered across the frame. The background includes parked cars, a sign, and an arched entrance, all under dim, fading daylight. The foreground and midground are relatively in focus, but some areas are darker and less defined. Photo type: Event photography
