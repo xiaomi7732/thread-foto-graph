@@ -8,8 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Cruise ([thread](https://www.threads.com/@saars.foto/post/DhevRDej7j8))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A large cruise ship is visible across a body of water, viewed from a paved road lined with trees and flags. The sky is overcast, and a person walks along a path near the water’s edge. Photograph read: The image has even, diffused lighting with no harsh shadows. The composition is straightforward, with the road leading toward the ship. The ship is the primary subject, though not sharply focused. The foreground shows parked cars and a flag, while the background features the ship and distant shoreline. Photo type: Documentary
+  - Photo: Description: A large cruise ship sails on open water under a clear sky, with several kitesurfers and windsurfers active in the foreground. A small sign reading “EIS CRÊPES STRANDKIOSK” is visible on a roof in the lower right corner, alongside green foliage. Photograph read: The image is taken from a distance with a relatively wide field of view. Lighting is bright and even, suggesting midday conditions. The water surface shows moderate texture, and the ship and kites are clearly identifiable. The foreground sign and foliage are in focus, though not sharply detailed. Photo type: Documentary
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
 - **ssquiresc1290**: Aw, thank you . ([link](https://www.threads.com/@ssquiresc1290/post/Dhapm86GjIm))
