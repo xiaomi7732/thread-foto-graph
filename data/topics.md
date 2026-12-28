@@ -6,6 +6,10 @@ _Compact, actionable-first view: only replies still awaiting a response are show
 
 - **Thread** [17921430159490561](https://www.threads.com/@saars.foto/post/DhevRDej7j8): Cruise
   - Photo: Description: Two large white cruise ships are docked side-by-side at a port, with a paved walkway between them where a few people are walking. The ships feature rows of circular portholes and yellow lifeboats mounted on their sides. Photograph read: The image is taken from a low angle along the walkway, with the ships framing the scene. Lighting is bright daylight with some cloud cover, casting soft shadows. The rendering is clear, with sharp edges on the ships’ structures and visible details on the walkway and people. Photo type: Documentary
+  - **[NEEDS REPLY]** Reply by ulrike6417:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+  ([full thread](threads/17921430159490561.md))
 
 ## Topic: sky, photograph, photo, visible
 
