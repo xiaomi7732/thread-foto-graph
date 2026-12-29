@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (15)
+## Needs Reply (16)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **akmaleky**:  ([link](https://www.threads.com/@akmaleky/post/DhiubvHnzmI))
@@ -17,6 +17,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a close-up of snow with parallel, diagonal shadows cast across its surface, creating a pattern of light and dark bands. The snow appears textured with small mounds and indentations, suggesting recent disturbance or natural settling. Photograph read: The image is composed with strong diagonal shadow lines intersecting the snow’s surface. Lighting is directional, casting sharp, high-contrast shadows. The rendering is clean, with no visible noise or chromatic aberration, and the snow’s surface texture is clearly visible. Photo type: Abstract
 - **nicoangler**: Yes it is my daughter. Was a floatable labyrint with colors.. ([link](https://www.threads.com/@nicoangler/post/Dhird5pgFfs))
   - _Replying to: Okay, I need the tour - what am I looking through here, and…_
+- **steve.cozort**: Found it…Erfurt Germany ([link](https://www.threads.com/@steve.cozort/post/DhiyC9BHbEv))
+  - _Replying to: The crossing tracks turn the cobblestones into diamonds, ge…_
 - **steve.cozort**: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
   - _Replying to: The crossing tracks turn the cobblestones into diamonds, ge…_
 - **jh1962bike**: There are quite a few . The village is also known for its traditional painting on the walls of the houses . ([link](https://www.threads.com/@jh1962bike/post/DhipG7ZpTqM))

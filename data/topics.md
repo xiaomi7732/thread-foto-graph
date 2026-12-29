@@ -2,7 +2,7 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: bubble, bubbles, machine, fading
+## Topic: bubble, bubbles, machine, magic
 
 - **Thread** [17918843157283361](https://www.threads.com/@saars.foto/post/DhcMQCkoCMZ): Evening magic 🪄
   - Photo: Description: A bubble machine emits a flurry of bubbles in an outdoor setting at dusk, with a young boy in overalls standing near a table setup, while adults and another child are nearby under trees with hanging moss. Photograph read: The image is lit by artificial sources, including a bright lamp on a cart and a light source above the bubble machine. The bubbles are visible as translucent spheres scattered across the frame. The background includes parked cars, a sign, and an arched entrance, all under dim, fading daylight. The foreground and midground are relatively in focus, but some areas are darker and less defined. Photo type: Event photography
@@ -26,6 +26,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
   - Reply by steve.cozort: Trolly tracks and Cobble Stone Street somewhere in Germany ([link](https://www.threads.com/@steve.cozort/post/DhiiXHane-1))
     - Photo: Description: The photograph shows a close-up, low-angle view of intersecting tram tracks set into a cobblestone pavement, with wet patches reflecting the stones and metal. Photograph read: The composition is symmetrical, with metal rails forming a cross and diamond-shaped patterns. Lighting is even and diffused, highlighting textures and reflections. Rendering shows visible grain and slight color saturation, with some areas appearing overexposed or washed out. Photo type: Architectural detail
     - Reply by saars.foto: The crossing tracks turn the cobblestones into diamonds, geometry doing the heavy lifting. Do you remember which town in Germany this was? ([link](https://www.threads.com/@saars.foto/post/DhioSqUieEm))
+      - **[NEEDS REPLY]** Reply by steve.cozort: Found it…Erfurt Germany ([link](https://www.threads.com/@steve.cozort/post/DhiyC9BHbEv))
       - **[NEEDS REPLY]** Reply by steve.cozort: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
   - Reply by powder_love_eat:  ([link](https://www.threads.com/@powder_love_eat/post/DhifpPDGmVq))
     - Photo: Description: A black-and-white upward-looking shot captures a multi-level spiral staircase with white structural elements and dark steps, framed by tree branches on the left and a bright circular opening at the top. Photograph read: The image is composed with strong radial symmetry, featuring concentric circular bands of staircase and structural beams. Lighting is high-contrast, with bright sky visible at the center and deep shadows in the stairwell. Rendering is monochrome, with no visible color information. Photo type: Architectural
