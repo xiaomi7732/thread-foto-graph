@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (12)
+## Needs Reply (15)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **rickthomas742**: - Dog Father Photography ([link](https://www.threads.com/@rickthomas742/post/Dhie0YZmFxb))
+  - Photo: (photo pending description - will be described on a future run)
 - **arrowood**:  ([link](https://www.threads.com/@arrowood/post/DhidoHckWqx))
   - Photo: Description: A black-and-white photograph shows a brick building facade with regularly spaced, rectangular, grid-patterned window coverings protruding outward. The windows are set in a repeating, diagonal pattern across the wall. Photograph read: The image is in monochrome, with high contrast between the dark brick and the lighter window frames. The composition is diagonal, emphasizing the repeating pattern of windows. Lighting appears even, casting minimal shadows, and the focus is consistent across the visible elements. Photo type: Architectural
 - **gnd_moments_in_paradise**:  ([link](https://www.threads.com/@gnd_moments_in_paradise/post/DhidjzwiAu8))
@@ -15,8 +17,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The bars get a second shift as shadows across the floor, an…_
 - **globetoppers**: From a city street, I'm peeking inside a building lobby- loved the shadow of the number. ([link](https://www.threads.com/@globetoppers/post/DhiddAplH2h))
   - _Replying to: Those green and rust medallions were already busy, then the…_
+- **hannele.heikkinen**: Trees and clouds are reflecting in a river. ([link](https://www.threads.com/@hannele.heikkinen/post/DhieprigFA-))
+  - _Replying to: Okay, this one made me turn my phone. How did you build tha…_
 - **george.s.photo**: Thank you. 🙏 This was the second frame in 5(?) if I remember correctly. My wife was grabbing some juice at a juice bar and I had a few minutes to kill. ([link](https://www.threads.com/@george.s.photo/post/Dhid_wEpfD_))
   - _Replying to: Momentum is right - the chevrons are basically pointing him…_
+- **jessgperry**: It’s there all the time, but is more pronounced in certain types of light ([link](https://www.threads.com/@jessgperry/post/DhieaPxmeM4))
+  - _Replying to: The seam down the middle turns all those diagonal lines int…_
 - **smilingjeannie**: The entire cemetery is this dense and the Celtic crosses are everywhere. Beautiful place for this cemetery fan. ([link](https://www.threads.com/@smilingjeannie/post/Dhid3aUHXhk))
   - Photo: Description: A prominent Celtic cross monument stands in a cemetery, surrounded by other headstones and iron fencing, under a clear sky with trees in the background. Photograph read: The image is in black and white, with high contrast between the bright cross and dark sky and foliage. The cross is centrally framed, with strong shadows cast by the fence and surrounding markers. The sky is uniformly dark, with minimal cloud detail. Photo type: High-contrast monochrome
   - _Replying to: Cross after cross, and then that cropped one on the right r…_
