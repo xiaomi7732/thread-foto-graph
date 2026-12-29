@@ -6,9 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (26)
+## Needs Reply (30)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **chasingbob**:  ([link](https://www.threads.com/@chasingbob/post/DhjBCSpCIxl))
+  - Photo: (photo pending description - will be described on a future run)
+- **camaze**:  ([link](https://www.threads.com/@camaze/post/DhjA2nfkymH))
+  - Photo: (photo pending description - will be described on a future run)
+- **whoissilver**:  ([link](https://www.threads.com/@whoissilver/post/DhjAr-Tkf78))
+  - Photo: (photo pending description - will be described on a future run)
+- **dawnofriverranch**:  ([link](https://www.threads.com/@dawnofriverranch/post/DhjAnaGoPQs))
+  - Photo: (photo pending description - will be described on a future run)
 - **shel_bee_g**: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
 - **thatturtle**:  ([link](https://www.threads.com/@thatturtle/post/Dhi72PXnwDG))
   - Photo: Description: The photograph shows a close-up of a dark gray, horizontally ribbed metal surface, likely a shutter or roll-down door, with a yellowish metal railing in the foreground featuring vertical bars and rust spots. Photograph read: The composition is dominated by repeating horizontal and vertical lines. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is clear, with visible texture on the metal surfaces and rust on the railing. Photo type: Abstract
