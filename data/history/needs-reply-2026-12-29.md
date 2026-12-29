@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **nilesite**: The Camino Inglés ([link](https://www.threads.com/@nilesite/post/DhiYm4ZCD76))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A paved road curves away from the viewer, with long, parallel shadows cast across its surface. A small, light-colored marker post with a blue and yellow emblem stands at the edge of a grassy embankment, partially in shadow. Photograph read: The image is taken from a low angle, emphasizing the shadows stretching diagonally across the asphalt. Lighting is directional, casting strong, dark silhouettes. The marker post is clearly visible, though partially in shadow. The grassy embankment shows varied green and brown tones, with some scattered white flowers. The sky is visible at the top edge, appearing overcast or hazy. Photo type: Documentary
 
 ### Cruise ([thread](https://www.threads.com/@saars.foto/post/DhevRDej7j8))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
