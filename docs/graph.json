@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "machine, bubble, bubbles, magic",
+      "label": "machine, bubbles, bubble, magic",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,8 +23,44 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 29,
+      "reply_count": 33,
       "replies": [
+        {
+          "username": "maureenozerimages",
+          "text": "Forth Bridge \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f",
+          "permalink": "https://www.threads.com/@maureenozerimages/post/DhicmD9JFe5",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "hannele.heikkinen",
+          "text": "",
+          "permalink": "https://www.threads.com/@hannele.heikkinen/post/Dhiccl6ANMt",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "corwyn671",
+          "text": "",
+          "permalink": "https://www.threads.com/@corwyn671/post/DhicM8nmDiR",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "george.s.photo",
           "text": "Mine would be this one. I titled it \"Momentum\". The striped wall caught my attention, so I waited for someone to pass by to complete the frame.",
@@ -125,7 +161,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "nilesite",
+                  "text": "If I remember correctly, it was sun up. Me and two buddies hiking the Camino.",
+                  "permalink": "https://www.threads.com/@nilesite/post/DhicFUmCCTP",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

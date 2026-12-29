@@ -6,15 +6,23 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (9)
+## Needs Reply (13)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **maureenozerimages**: Forth Bridge 🏴󠁧󠁢󠁳󠁣󠁴󠁿 ([link](https://www.threads.com/@maureenozerimages/post/DhicmD9JFe5))
+  - Photo: (photo pending description - will be described on a future run)
+- **hannele.heikkinen**:  ([link](https://www.threads.com/@hannele.heikkinen/post/Dhiccl6ANMt))
+  - Photo: (photo pending description - will be described on a future run)
+- **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/DhicM8nmDiR))
+  - Photo: (photo pending description - will be described on a future run)
 - **george.s.photo**: Mine would be this one. I titled it "Momentum". The striped wall caught my attention, so I waited for someone to pass by to complete the frame. ([link](https://www.threads.com/@george.s.photo/post/DhibR2epcPO))
   - Photo: Description: A man in a white shirt and dark trousers walks past a wall painted with bold, diagonal black and white stripes. He carries a backpack and is seen in profile, moving from left to right. Photograph read: The image is black and white, with high contrast between the stripes and the subject. The stripes form a strong geometric pattern that dominates the frame. The man is in relatively clear focus, though not sharply detailed. Lighting appears even, without obvious shadows or highlights. Photo type: Abstract
 - **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/Dhiawv-GcTJ))
   - Photo: Description: The image shows a close-up, symmetrical view of a building’s glass facade, with diagonal lines converging toward a central vertical seam. Reflections and shadows create a patterned, geometric texture across the surface. Photograph read: The composition is dominated by repeating diagonal lines and a central vertical axis, creating a strong V-shaped or chevron-like structure. Lighting is even and diffuse, with subtle tonal variations across the glass surface. Rendering is uniform, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Abstract
 - **smilingjeannie**: Glasnevin Cemetery, Dublin ([link](https://www.threads.com/@smilingjeannie/post/DhiapLdHYlD))
   - Photo: Description: The photograph shows a cluster of ornate, stone Celtic crosses and tombstones in a cemetery, with trees and a pale blue sky visible in the background. The central cross is large and detailed, with cutouts and a small cross atop its center. Photograph read: The image has a stylized, high-contrast rendering with saturated cyan skies and desaturated stone. The composition is dense with overlapping tombstones, creating a layered, almost abstract effect. Rendering appears to be digitally manipulated, with visible outlines and stylized shapes. Photo type: Stylized
+- **nilesite**: If I remember correctly, it was sun up. Me and two buddies hiking the Camino. ([link](https://www.threads.com/@nilesite/post/DhicFUmCCTP))
+  - _Replying to: Those shadow stripes do all the pointing - straight to the …_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
