@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "machine, bubbles, bubble, young",
+      "label": "bubble, bubbles, machine, emits",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -200,10 +200,10 @@
                   "text": "There are quite a few . The village is also known for its traditional painting on the walls of the houses .",
                   "permalink": "https://www.threads.com/@jh1962bike/post/DhipG7ZpTqM",
                   "photos": [
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)"
+                    "Description: A painted decorative panel depicting a stylized grapevine with clusters of grapes and leaves, set within a square frame against a textured, off-white background, bordered by dark wooden framing. Photograph read: The image is a close-up shot with even, diffuse lighting. The painted design is rendered with visible brushwork and texture, and the composition is centered. The frame is dark and shows wood grain and wear. The background has a rough, stucco-like texture. Photo type: Traditional decorative painting",
+                    "Description: A half-timbered building with decorative painted panels on its facade, featuring floral and bird motifs, stands on a cobblestone street under an overcast sky. A brown garage door is centered at the base, with a brick foundation and a small sign reading \u201cSchreiner.\u201d Photograph read: The image is taken from a frontal, slightly low angle, capturing the gable end of the building. Lighting is diffuse and even, with no harsh shadows or highlights. The colors are muted, and the image has a slightly grainy or textured appearance, suggesting a standard digital or film capture without visible lens distortion. Photo type: Documentary",
+                    "Description: A half-timbered house with decorative panels and a red roof stands at a street corner, adjacent to a tall evergreen tree and a modern building with solar panels. Photograph read: The image is taken from a slightly elevated angle, showing the building\u2019s corner. Lighting is diffuse, suggesting an overcast day. The rendering is clear, with visible textures on the timber and walls. No motion blur or focus issues are apparent. Photo type: Documentary",
+                    "Description: A close-up shows a white-painted floral and foliate motif on a textured gray panel, framed by a red wooden surface. A green house number \u201c2\u201d plaque is visible in the upper right corner. Photograph read: The image is a direct, unobstructed view with even illumination. The white motif contrasts sharply with the gray background. The red wood grain is visible around the panel. No motion blur, lens distortion, or chromatic aberration is apparent. Photo type: Still Life"
                   ],
                   "needs_response": true,
                   "action": "reply",
