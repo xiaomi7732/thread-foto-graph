@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "bubble, machine, bubbles, translucent",
+      "label": "bubble, bubbles, machine, translucent",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,8 +23,20 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 146,
+      "reply_count": 149,
       "replies": [
+        {
+          "username": "aimeeday5883",
+          "text": "",
+          "permalink": "https://www.threads.com/@aimeeday5883/post/DhjFG_kE9YR",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "42_z_photos",
           "text": "",
@@ -114,7 +126,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "gteam0",
+                  "text": "The building is called some High Line. What gives the complex away in this black-and-white shot is the way the two grid-faced towers subtly twist and lean away from each other above a multi-story podium.",
+                  "permalink": "https://www.threads.com/@gteam0/post/DhjEwPsmLI1",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -137,7 +160,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "chasingbob",
+                  "text": "It's where I walk with my dogs at least 3 times a week, and this one evening, they just lined up, and it was low tide, and I could get in deep enough to line them up. The one breaking pattern was luck\ud83e\udd1e, but I'll take it.",
+                  "permalink": "https://www.threads.com/@chasingbob/post/DhjE1MECDHL",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

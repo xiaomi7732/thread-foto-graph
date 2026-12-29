@@ -6,13 +6,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (15)
+## Needs Reply (18)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/DhjFG_kE9YR))
+  - Photo: (photo pending description - will be described on a future run)
 - **42_z_photos**:  ([link](https://www.threads.com/@42_z_photos/post/DhjEh7Wlj6K))
   - Photo: Description: The photograph captures a downward-looking view of a multi-story atrium with repeating horizontal levels, illuminated by numerous spherical pendant lights suspended at varying heights. Photograph read: The image is composed with strong vertical and horizontal symmetry, showing a grid-like pattern of floors and lights. Lighting is even and diffuse, with no visible shadows or harsh contrasts. The rendering is clean and crisp, with clear edges and uniform color tones. Photo type: Architectural
 - **joanmduffy**: NYC ([link](https://www.threads.com/@joanmduffy/post/DhjEQ5UFnnl))
   - Photo: Description: The photograph shows the interior of a modern, high-ceilinged architectural space with a geometric, layered ceiling structure composed of white panels and glass, viewed from below looking upward. Photograph read: The composition is symmetrical and radial, with strong vertical and diagonal lines converging toward a central point. Lighting is bright and even, primarily from the glass panels, creating high contrast between the white surfaces and the blue sky visible through them. Rendering is clean and sharp, with no visible distortion or chromatic aberration. Photo type: Architectural
+- **gteam0**: The building is called some High Line. What gives the complex away in this black-and-white shot is the way the two grid-faced towers subtly twist and lean away from each other above a multi-story podium. ([link](https://www.threads.com/@gteam0/post/DhjEwPsmLI1))
+  - _Replying to: New York leaning a little, in the best way. The window grid…_
+- **chasingbob**: It's where I walk with my dogs at least 3 times a week, and this one evening, they just lined up, and it was low tide, and I could get in deep enough to line them up. The one breaking pattern was luck🤞, but I'll take it. ([link](https://www.threads.com/@chasingbob/post/DhjE1MECDHL))
+  - _Replying to: Five birds, five posts, and one of them clearly has somethi…_
 - **camaze**: Oakland Museum of California ([link](https://www.threads.com/@camaze/post/DhjEoS-kzm_))
   - _Replying to: The lamp is only half the piece - the shadows finish it on …_
 - **whoissilver**: They are on the pillars of a fence/screen around a hotel car park in the Perth centre. ([link](https://www.threads.com/@whoissilver/post/DhjElPOETsu))
