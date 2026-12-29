@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "bubbles, bubble, machine, cart",
+      "label": "bubbles, bubble, machine, overalls",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -30,7 +30,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@lucillepippetti/post/DhjQCeIoMw0",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image shows a close-up of a fluffy, white, spherical seed head, likely from a dandelion or similar plant, with blurred green foliage in the background. Photograph read: The central subject is rendered with a soft, radial blur, suggesting motion or focus issues. Lighting is even and diffused, with no harsh shadows or highlights. The rendering appears painterly or digitally altered, with visible texture and streaks rather than photographic detail. Photo type: Abstract"
+          ],
+          "watch_outs": [
+            "The entire image exhibits significant motion blur or soft focus, obscuring fine structure of the seed head. Background foliage is indistinct and lacks sharp definition, reducing context and depth."
           ],
           "needs_response": true,
           "action": "reply",
