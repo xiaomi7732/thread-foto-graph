@@ -4,12 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (7)
+## Needs Reply (10)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **steve.cozort**: Trolly tracks and Cobble Stone Street somewhere in Germany ([link](https://www.threads.com/@steve.cozort/post/DhiiXHane-1))
+  - Photo: (photo pending description - will be described on a future run)
 - **rickthomas742**: Your description is a lot better than the reality😅. All patterns lead to the top of an old farm corn crib. I’m on the floor looking up. ([link](https://www.threads.com/@rickthomas742/post/DhiiNeSmGCB))
   - Photo: Description: A weathered, cylindrical grain silo with a domed roof stands in a field, partially obscured by a large tree with autumnal foliage. A cow grazes at the base of the silo, with a cornfield visible in the background under a partly cloudy sky. Photograph read: The image is taken from a low angle, emphasizing the silo’s height. Bright sunlight illuminates the sky and clouds, casting strong contrast on the silo’s textured surface. The tree’s branches frame the upper portion of the image, and the silo’s repetitive window-like openings create a patterned visual rhythm. The image exhibits high contrast and saturated colors, with visible digital enhancement artifacts. Photo type: Aesthetic
   - _Replying to: It reads like a tunnel made of polka dots, with that wooden…_
+- **arrowood**: Tilt the frame. I was on a narrow street next to the building, so I had no better angle that I could find. I did take one other shot, though: here is that same wall from directly below (but doesn’t match your repeated pattern as well) ([link](https://www.threads.com/@arrowood/post/DhiiWEvEQFo))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Those angled screens march diagonally across the brick like…_
+- **gnd_moments_in_paradise**: Saw her following me. Just waited. ([link](https://www.threads.com/@gnd_moments_in_paradise/post/Dhii6DNCP8j))
+  - _Replying to: The mirrors keep handing the plaza back to itself, and her …_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
