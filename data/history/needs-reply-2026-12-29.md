@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **jacquiadams71**:  ([link](https://www.threads.com/@jacquiadams71/post/Dhi4q69Ch9R))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black and yellow striped moth rests on a large green leaf, surrounded by other leaves with visible venation. The lighting suggests bright, direct sunlight. Photograph read: The image is a close-up with natural lighting, showing clear leaf texture and moth wing patterns. The moth is in focus relative to the background, which has some softness due to depth of field. Photo type: Natural
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhi3SnHmNZV))
   - Photo: Description: A high-angle, low-light photograph captures a modern, geometrically complex skyscraper against a solid black sky. The building’s facade features irregular, layered protrusions and recessed windows, with some illuminated from within. Photograph read: The image is rendered in monochrome, with strong contrast between bright architectural elements and deep shadows. The composition is a dramatic upward angle, emphasizing the building’s verticality. Lighting appears to originate from interior sources, casting highlights on protruding sections and leaving others in shadow. Photo type: Architectural
 - **jdicillo**:  ([link](https://www.threads.com/@jdicillo/post/Dhi2960ln6j))
