@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **rickthomas742**: - Dog Father Photography ([link](https://www.threads.com/@rickthomas742/post/Dhie0YZmFxb))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows the interior of a cylindrical tunnel with a wooden plank walkway receding into the center. The tunnel walls are lined with evenly spaced, bright, rectangular light sources, creating a radial pattern that converges at the far end. Photograph read: The composition is symmetrical, with the walkway leading toward a dark, circular opening at the center. Lighting is high-contrast, with bright, uniform illumination from the wall-mounted fixtures. The rendering is sharp in the mid-ground, with some visible texture on the wood and wall surfaces. Photo type: Architectural
 - **arrowood**:  ([link](https://www.threads.com/@arrowood/post/DhidoHckWqx))
   - Photo: Description: A black-and-white photograph shows a brick building facade with regularly spaced, rectangular, grid-patterned window coverings protruding outward. The windows are set in a repeating, diagonal pattern across the wall. Photograph read: The image is in monochrome, with high contrast between the dark brick and the lighter window frames. The composition is diagonal, emphasizing the repeating pattern of windows. Lighting appears even, casting minimal shadows, and the focus is consistent across the visible elements. Photo type: Architectural
 - **gnd_moments_in_paradise**:  ([link](https://www.threads.com/@gnd_moments_in_paradise/post/DhidjzwiAu8))
