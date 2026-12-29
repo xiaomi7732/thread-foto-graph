@@ -6,9 +6,16 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (22)
+## Needs Reply (25)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **thatturtle**:  ([link](https://www.threads.com/@thatturtle/post/Dhi72PXnwDG))
+  - Photo: (photo pending description - will be described on a future run)
+- **joffaboy1**: Sliced tree fern ([link](https://www.threads.com/@joffaboy1/post/Dhi7LOXn1AA))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **bor_z_sky**: Here we go. ([link](https://www.threads.com/@bor_z_sky/post/Dhi6veYk0V3))
+  - Photo: (photo pending description - will be described on a future run)
 - **jacquiadams71**:  ([link](https://www.threads.com/@jacquiadams71/post/Dhi4q69Ch9R))
   - Photo: Description: A black and yellow striped moth rests on a large green leaf, surrounded by other leaves with visible venation. The lighting suggests bright, direct sunlight. Photograph read: The image is a close-up with natural lighting, showing clear leaf texture and moth wing patterns. The moth is in focus relative to the background, which has some softness due to depth of field. Photo type: Natural
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhi3SnHmNZV))

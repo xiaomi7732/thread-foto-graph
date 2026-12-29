@@ -2,7 +2,7 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: bubble, bubbles, machine, fading
+## Topic: bubble, bubbles, machine, standing
 
 - **Thread** [17918843157283361](https://www.threads.com/@saars.foto/post/DhcMQCkoCMZ): Evening magic 🪄
   - Photo: Description: A bubble machine emits a flurry of bubbles in an outdoor setting at dusk, with a young boy in overalls standing near a table setup, while adults and another child are nearby under trees with hanging moss. Photograph read: The image is lit by artificial sources, including a bright lamp on a cart and a light source above the bubble machine. The bubbles are visible as translucent spheres scattered across the frame. The background includes parked cars, a sign, and an arched entrance, all under dim, fading daylight. The foreground and midground are relatively in focus, but some areas are darker and less defined. Photo type: Event photography
@@ -11,6 +11,13 @@ _Compact, actionable-first view: only replies still awaiting a response are show
 
 - **Thread** [18030023198941477](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8): Pattern Tuesday 🌀 Show me a pattern - repeating shapes, textures, shadows, tiles, anything that repeats until it becomes the picture. Mine is Karma by Do Ho Suh - figure stacked on figure, each covering the eyes of the one below, shrinking as it climbs. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What pattern stopped you?
   - Photo: Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture’s verticality. Lighting is diffuse, casting soft reflections on the sculpture’s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography
+  - **[NEEDS REPLY]** Reply by thatturtle:  ([link](https://www.threads.com/@thatturtle/post/Dhi72PXnwDG))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by joffaboy1: Sliced tree fern ([link](https://www.threads.com/@joffaboy1/post/Dhi7LOXn1AA))
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by bor_z_sky: Here we go. ([link](https://www.threads.com/@bor_z_sky/post/Dhi6veYk0V3))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by jacquiadams71:  ([link](https://www.threads.com/@jacquiadams71/post/Dhi4q69Ch9R))
     - Photo: Description: A black and yellow striped moth rests on a large green leaf, surrounded by other leaves with visible venation. The lighting suggests bright, direct sunlight. Photograph read: The image is a close-up with natural lighting, showing clear leaf texture and moth wing patterns. The moth is in focus relative to the background, which has some softness due to depth of field. Photo type: Natural
   - **[NEEDS REPLY]** Reply by bojonvelvet2.0:  ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhi3SnHmNZV))
