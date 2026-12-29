@@ -18,7 +18,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **george.s.photo**: Thank you. 🙏 This was the second frame in 5(?) if I remember correctly. My wife was grabbing some juice at a juice bar and I had a few minutes to kill. ([link](https://www.threads.com/@george.s.photo/post/Dhid_wEpfD_))
   - _Replying to: Momentum is right - the chevrons are basically pointing him…_
 - **smilingjeannie**: The entire cemetery is this dense and the Celtic crosses are everywhere. Beautiful place for this cemetery fan. ([link](https://www.threads.com/@smilingjeannie/post/Dhid3aUHXhk))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A prominent Celtic cross monument stands in a cemetery, surrounded by other headstones and iron fencing, under a clear sky with trees in the background. Photograph read: The image is in black and white, with high contrast between the bright cross and dark sky and foliage. The cross is centrally framed, with strong shadows cast by the fence and surrounding markers. The sky is uniformly dark, with minimal cloud detail. Photo type: High-contrast monochrome
   - _Replying to: Cross after cross, and then that cropped one on the right r…_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
