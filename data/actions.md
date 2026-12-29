@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (18)
+## Needs Reply (19)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **fortymoreyards**:  ([link](https://www.threads.com/@fortymoreyards/post/Dhiga9WGuJG))
+  - Photo: (photo pending description - will be described on a future run)
 - **powder_love_eat**:  ([link](https://www.threads.com/@powder_love_eat/post/DhifpPDGmVq))
   - Photo: Description: A black-and-white upward-looking shot captures a multi-level spiral staircase with white structural elements and dark steps, framed by tree branches on the left and a bright circular opening at the top. Photograph read: The image is composed with strong radial symmetry, featuring concentric circular bands of staircase and structural beams. Lighting is high-contrast, with bright sky visible at the center and deep shadows in the stairwell. Rendering is monochrome, with no visible color information. Photo type: Architectural
 - **jh1962bike**: Traditional slate work on the side of a house. Small village in Germany. ([link](https://www.threads.com/@jh1962bike/post/DhifFVmper7))
