@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **rickthomas742**: Your description is a lot better than the reality😅. All patterns lead to the top of an old farm corn crib. I’m on the floor looking up. ([link](https://www.threads.com/@rickthomas742/post/DhiiNeSmGCB))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A weathered, cylindrical grain silo with a domed roof stands in a field, partially obscured by a large tree with autumnal foliage. A cow grazes at the base of the silo, with a cornfield visible in the background under a partly cloudy sky. Photograph read: The image is taken from a low angle, emphasizing the silo’s height. Bright sunlight illuminates the sky and clouds, casting strong contrast on the silo’s textured surface. The tree’s branches frame the upper portion of the image, and the silo’s repetitive window-like openings create a patterned visual rhythm. The image exhibits high contrast and saturated colors, with visible digital enhancement artifacts. Photo type: Aesthetic
   - _Replying to: It reads like a tunnel made of polka dots, with that wooden…_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
