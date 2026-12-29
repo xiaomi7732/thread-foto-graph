@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "bubble, bubbles, machine, child",
+      "label": "machine, bubble, bubbles, boy",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,8 +23,32 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 22,
+      "reply_count": 26,
       "replies": [
+        {
+          "username": "jessgperry",
+          "text": "",
+          "permalink": "https://www.threads.com/@jessgperry/post/Dhiawv-GcTJ",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "smilingjeannie",
+          "text": "Glasnevin Cemetery, Dublin",
+          "permalink": "https://www.threads.com/@smilingjeannie/post/DhiapLdHYlD",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "tim22974",
           "text": "",
@@ -32,10 +56,21 @@
           "photos": [
             "Description: A chandelier with lit bulbs hangs above a dining area, adorned with decorative oyster shells suspended from its arms. The room has light blue walls, white-trimmed windows, and a table with chairs partially visible in the foreground. Photograph read: The image is taken from a low angle looking upward, with the chandelier as the central focus. Lighting is warm and direct from the bulbs, casting highlights on the oyster shells. The background is softly out of focus, showing windows and a door with glass panes. The rendering is clear on the chandelier and shells, with natural depth of field separating foreground from background. Photo type: Interior portrait"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The turtle gets top billing, but those tiny reflective dots are quietly doing the pattern work across the whole sign. Have you ever caught an actual crossing there, or is the sign still undefeated?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhiakNWm-XM",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "nilesite",
@@ -130,10 +165,21 @@
                   "text": "Not really, it was overcast most of the day",
                   "permalink": "https://www.threads.com/@brianroffe/post/DhiaNAsgGx3",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "That soft light lets the glass colors do the glowing. Thanks for bringing that one in.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhialEcG-go",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }

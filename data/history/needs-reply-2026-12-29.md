@@ -7,10 +7,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ## Needs Reply (8)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
-- **tim22974**:  ([link](https://www.threads.com/@tim22974/post/DhiaGUHIKfY))
-  - Photo: Description: A chandelier with lit bulbs hangs above a dining area, adorned with decorative oyster shells suspended from its arms. The room has light blue walls, white-trimmed windows, and a table with chairs partially visible in the foreground. Photograph read: The image is taken from a low angle looking upward, with the chandelier as the central focus. Lighting is warm and direct from the bulbs, casting highlights on the oyster shells. The background is softly out of focus, showing windows and a door with glass panes. The rendering is clear on the chandelier and shells, with natural depth of field separating foreground from background. Photo type: Interior portrait
-- **brianroffe**: Not really, it was overcast most of the day ([link](https://www.threads.com/@brianroffe/post/DhiaNAsgGx3))
-  - _Replying to: Five windows, five different color stories, and the stone r…_
+- **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/Dhiawv-GcTJ))
+  - Photo: (photo pending description - will be described on a future run)
+- **smilingjeannie**: Glasnevin Cemetery, Dublin ([link](https://www.threads.com/@smilingjeannie/post/DhiapLdHYlD))
+  - Photo: (photo pending description - will be described on a future run)
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
