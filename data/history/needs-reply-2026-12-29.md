@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (19)
+## Needs Reply (21)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhi3SnHmNZV))
+  - Photo: (photo pending description - will be described on a future run)
+- **jdicillo**:  ([link](https://www.threads.com/@jdicillo/post/Dhi2960ln6j))
+  - Photo: (photo pending description - will be described on a future run)
 - **popartsaints**:  ([link](https://www.threads.com/@popartsaints/post/Dhiz2AZmoSP))
   - Photo: Description: A circular mosaic floor with a geometric pattern of alternating black and beige triangles radiating outward from a central circular motif containing a four-leaf design. The mosaic is bordered by a low stone wall with a carved foot at the corner, and greenery is visible to the right. Photograph read: The image is taken from a high angle, capturing the full circular pattern. Lighting is bright and direct, casting shadows from overhead foliage across the mosaic. The mosaic’s geometric precision is visible, though some tiles show wear and discoloration. The image has no visible motion blur or focus issues. Photo type: Architectural
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
