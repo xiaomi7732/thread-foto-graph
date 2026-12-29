@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (31)
+## Needs Reply (32)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **semolacarla**:  ([link](https://www.threads.com/@semolacarla/post/DhjL_8DGAyZ))
+  - Photo: (photo pending description - will be described on a future run)
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhjKVIdI7vP))
   - Photo: Description: The photograph shows the ornate wooden entrance of a traditional Japanese temple, featuring carved dragons above a red plaque with gold characters, flanked by pillars with blue-tiled bases and arched windows. Photograph read: The image is brightly lit with clear contrast between the dark wood, red plaque, and blue-tinted windows. Details of the carvings and architecture are visible, though some areas appear slightly oversaturated. Reflections in the windows show a bright outdoor scene. Photo type: Architectural
 - **jackiepassmore4**:  ([link](https://www.threads.com/@jackiepassmore4/post/DhjJOoUjBrY))
