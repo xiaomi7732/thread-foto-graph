@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (8)
+## Needs Reply (9)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **george.s.photo**: Mine would be this one. I titled it "Momentum". The striped wall caught my attention, so I waited for someone to pass by to complete the frame. ([link](https://www.threads.com/@george.s.photo/post/DhibR2epcPO))
+  - Photo: (photo pending description - will be described on a future run)
 - **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/Dhiawv-GcTJ))
   - Photo: Description: The image shows a close-up, symmetrical view of a building’s glass facade, with diagonal lines converging toward a central vertical seam. Reflections and shadows create a patterned, geometric texture across the surface. Photograph read: The composition is dominated by repeating diagonal lines and a central vertical axis, creating a strong V-shaped or chevron-like structure. Lighting is even and diffuse, with subtle tonal variations across the glass surface. Rendering is uniform, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Abstract
 - **smilingjeannie**: Glasnevin Cemetery, Dublin ([link](https://www.threads.com/@smilingjeannie/post/DhiapLdHYlD))
@@ -35,7 +37,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (1)
+## Needs Like (2)
+
+### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- maureenozerimages: Nice capture ([link](https://www.threads.com/@maureenozerimages/post/DhibbgFpHRs))
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
 - suzannecheavens: Beautiful images. ([link](https://www.threads.com/@suzannecheavens/post/Dhbi5QchKCQ))
