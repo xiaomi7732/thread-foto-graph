@@ -4,11 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (7)
+## Needs Reply (8)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **sbsparkle**:  ([link](https://www.threads.com/@sbsparkle/post/DhioW5oIKzq))
   - Photo: Description: The photograph shows a close-up of snow with parallel, diagonal shadows cast across its surface, creating a pattern of light and dark bands. The snow appears textured with small mounds and indentations, suggesting recent disturbance or natural settling. Photograph read: The image is composed with strong diagonal shadow lines intersecting the snow’s surface. Lighting is directional, casting sharp, high-contrast shadows. The rendering is clean, with no visible noise or chromatic aberration, and the snow’s surface texture is clearly visible. Photo type: Abstract
+- **jh1962bike**: There are quite a few . The village is also known for its traditional painting on the walls of the houses . ([link](https://www.threads.com/@jh1962bike/post/DhipG7ZpTqM))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: That fan of slate inside the arch is pure craft - someone l…_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
