@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro
 - **lucillepippetti**:  ([link](https://www.threads.com/@lucillepippetti/post/DhjQCeIoMw0))
   - Photo: Description: The image shows a close-up of a fluffy, white, spherical seed head, likely from a dandelion or similar plant, with blurred green foliage in the background. Photograph read: The central subject is rendered with a soft, radial blur, suggesting motion or focus issues. Lighting is even and diffused, with no harsh shadows or highlights. The rendering appears painterly or digitally altered, with visible texture and streaks rather than photographic detail. Photo type: Abstract
     - Watch-outs: The entire image exhibits significant motion blur or soft focus, obscuring fine structure of the seed head. Background foliage is indistinct and lacks sharp definition, reducing context and depth.
@@ -57,8 +57,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Triangles all the way down, and then that little flower wai…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
 - **patricahewitt**: We went in for that ceiling! ([link](https://www.threads.com/@patricahewitt/post/DhjSVo1ny4u))
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph captures the interior of a multi-level shopping mall with a grand, ornate glass and iron dome ceiling. Several floors are visible, each with retail stores and shoppers, and large decorative butterfly sculptures hang from the central atrium. Photograph read: The image is taken from a high vantage point, looking down through the dome. Natural light floods the space through the glass, illuminating the architectural details. The composition is symmetrical, with repeating arches and balconies. Rendering is clear, with fine details visible in the ironwork and glass patterns. Photo type: Architectural
+  - Photo: Description: The photograph shows a high-angle view of a multi-level shopping mall interior, with ornate railings in the foreground and a glass-domed ceiling visible below. Several illuminated butterfly-shaped decorations hang from the ceiling, and luxury brand stores like Dior, Guerlain, and Lancôme are visible on lower floors. Photograph read: The image is taken from an elevated position, looking down through a decorative metal railing. The lighting is diffuse and even, illuminating the mall’s interior without harsh shadows. The rendering is clear enough to identify store signs and architectural features, though some details are slightly soft. Photo type: Architectural
   - _Replying to: Paris showing off, as usual. The ribs all rush to the cente…_
 - **sbsparkle**: No I do not ([link](https://www.threads.com/@sbsparkle/post/DhjGlUSoO3j))
   - _Replying to: Shadow stripes over snow, with tiny footprints wandering th…_
