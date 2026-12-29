@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **42_z_photos**:  ([link](https://www.threads.com/@42_z_photos/post/DhjEh7Wlj6K))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph captures a downward-looking view of a multi-story atrium with repeating horizontal levels, illuminated by numerous spherical pendant lights suspended at varying heights. Photograph read: The image is composed with strong vertical and horizontal symmetry, showing a grid-like pattern of floors and lights. Lighting is even and diffuse, with no visible shadows or harsh contrasts. The rendering is clean and crisp, with clear edges and uniform color tones. Photo type: Architectural
 - **joanmduffy**: NYC ([link](https://www.threads.com/@joanmduffy/post/DhjEQ5UFnnl))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the interior of a modern, high-ceilinged architectural space with a geometric, layered ceiling structure composed of white panels and glass, viewed from below looking upward. Photograph read: The composition is symmetrical and radial, with strong vertical and diagonal lines converging toward a central point. Lighting is bright and even, primarily from the glass panels, creating high contrast between the white surfaces and the blue sky visible through them. Rendering is clean and sharp, with no visible distortion or chromatic aberration. Photo type: Architectural
 - **camaze**: Oakland Museum of California ([link](https://www.threads.com/@camaze/post/DhjEoS-kzm_))
   - _Replying to: The lamp is only half the piece - the shadows finish it on …_
 - **whoissilver**: They are on the pillars of a fence/screen around a hotel car park in the Perth centre. ([link](https://www.threads.com/@whoissilver/post/DhjElPOETsu))
