@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "machine, bubble, bubbles, boy",
+      "label": "machine, bubble, bubbles, magic",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,8 +23,54 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 33,
+      "reply_count": 40,
       "replies": [
+        {
+          "username": "hippiecat51",
+          "text": "",
+          "permalink": "https://www.threads.com/@hippiecat51/post/Dhic0DFGfw-",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The bars get a second shift as shadows across the floor, and somehow that is the prettiest part. Where is this corridor?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhidEuskYVo",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
+        },
+        {
+          "username": "globetoppers",
+          "text": "",
+          "permalink": "https://www.threads.com/@globetoppers/post/DhicpmtlO3G",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Those green and rust medallions were already busy, then the shadow cut diagonally across and gave them a plot twist. Floor tiles, or a wall catching the sun?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhidF1YHrE3",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
+        },
         {
           "username": "maureenozerimages",
           "text": "Forth Bridge \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f",
@@ -32,10 +78,21 @@
           "photos": [
             "Description: A red steel truss bridge spans a wide body of water under a partly cloudy sky, with a small sailboat and an island with ruins visible below. Photograph read: The bridge dominates the frame with strong diagonal lines; lighting is even and bright, casting minimal shadows. Colors are saturated, with clear contrast between the red bridge and blue water. The image appears sharp and well-focused. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think the tiny yellow sail under all that red iron is what makes the scale land. Did you wait for it to drift into that gap, or was it just there when you framed the bridge?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhidIU7G2mR",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "hannele.heikkinen",
@@ -44,10 +101,21 @@
           "photos": [
             "Description: The image displays a vertical, symmetrical composition of a dark, elongated landform or structure against a bright blue sky, with clouds mirrored or reflected along its central axis. Photograph read: The image is vertically oriented, with a central dark vertical element flanked by mirrored cloud formations. The sky is a uniform blue with scattered white clouds. The central element appears as a dark, textured strip, possibly a forested ridge or cliff face, with a faint vertical line suggesting a path or seam. Lighting is bright and even, suggesting daylight with no visible shadows or harsh contrast. Photo type: Symmetrical abstraction"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Okay, this one made me turn my phone. How did you build that symmetry - is the dark strip a reflection, a rotation, or both?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhidJf6lh-k",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "corwyn671",
@@ -56,10 +124,21 @@
           "photos": [
             "Description: A black-and-white photograph shows a vast, repeating pattern of concrete blocks arranged in converging rows, receding into the distance under a cloudy sky. Photograph read: The composition is symmetrical and geometric, with strong leading lines created by the rows of blocks. Lighting is even and diffuse, casting minimal shadows. Rendering is monochromatic, with high contrast between the light-colored blocks and dark vertical elements, and between the sky and clouds. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Row after row until the blocks stop looking like blocks and start looking like a field. What is this place?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhidLs9lUZx",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "george.s.photo",
