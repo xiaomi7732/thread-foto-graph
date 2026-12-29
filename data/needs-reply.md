@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (32)
+## Needs Reply (33)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **lucillepippetti**:  ([link](https://www.threads.com/@lucillepippetti/post/DhjQCeIoMw0))
+  - Photo: (photo pending description - will be described on a future run)
 - **semolacarla**:  ([link](https://www.threads.com/@semolacarla/post/DhjL_8DGAyZ))
   - Photo: Description: A large flock of seabirds stands on a wet, reflective shoreline, with some birds in silhouette against a bright, hazy background. The water surface shows scattered small dark objects and faint ripples. Photograph read: The image is rendered in muted tones with a shallow depth of field, causing some birds to appear soft or indistinct. Lighting is diffuse, creating a flat, even illumination across the scene with no strong directional shadows. Reflections on the wet ground create a mirrored effect of the birds and surface texture. Photo type: Documentary
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhjKVIdI7vP))
