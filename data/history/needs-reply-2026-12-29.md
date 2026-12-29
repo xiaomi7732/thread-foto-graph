@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (23)
+## Needs Reply (25)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **kidsdrs**: My wife is quilt maker. ([link](https://www.threads.com/@kidsdrs/post/DhjG8fVGFqA))
+  - Photo: (photo pending description - will be described on a future run)
 - **posts.by.norman**: Floating walkway at Tambuli Beach Resort and Spa in Lapu-Lapu City, Cebu, Philippines ([link](https://www.threads.com/@posts.by.norman/post/DhjFTd6H0PP))
   - Photo: Description: A long, floating walkway with patterned, interlocking panels extends over calm water toward a traditional boat with outriggers. The walkway is bordered by white posts and ropes, leading to a distant vessel and horizon. Photograph read: The image is evenly lit with diffuse daylight, showing clear textures on the walkway panels and consistent exposure across the scene. The composition uses linear perspective to draw the eye along the walkway. No visible signs of motion blur, overexposure, or underexposure. Photo type: Documentary
 - **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/DhjFG_kE9YR))
@@ -33,6 +35,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **popartsaints**: It’s found at The Getty Roman Villa outside L.A. ([link](https://www.threads.com/@popartsaints/post/DhjFWaYk2cM))
   - _Replying to: Triangles all the way down, and then that little flower wai…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
+- **sbsparkle**: No I do not ([link](https://www.threads.com/@sbsparkle/post/DhjGlUSoO3j))
+  - _Replying to: Shadow stripes over snow, with tiny footprints wandering th…_
 - **steve.cozort**: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
   - _Replying to: The crossing tracks turn the cobblestones into diamonds, ge…_
 - **32groove**: You bet. Thanks for giving me the opportunity!🙏 ([link](https://www.threads.com/@32groove/post/DhipgHUj9ic))
