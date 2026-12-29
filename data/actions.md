@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (19)
+## Needs Reply (20)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **fortymoreyards**:  ([link](https://www.threads.com/@fortymoreyards/post/Dhiga9WGuJG))
@@ -27,6 +27,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The bars get a second shift as shadows across the floor, an…_
 - **globetoppers**: From a city street, I'm peeking inside a building lobby- loved the shadow of the number. ([link](https://www.threads.com/@globetoppers/post/DhiddAplH2h))
   - _Replying to: Those green and rust medallions were already busy, then the…_
+- **maureenozerimages**: The single boat was there already but there were more of them out of shot to the right. I was lucky to get this one alone ([link](https://www.threads.com/@maureenozerimages/post/Dhig_h7pGYe))
+  - _Replying to: I think the tiny yellow sail under all that red iron is wha…_
 - **hannele.heikkinen**: Trees and clouds are reflecting in a river. I rotated the photo sideways. ([link](https://www.threads.com/@hannele.heikkinen/post/DhieprigFA-))
   - _Replying to: Okay, this one made me turn my phone. How did you build tha…_
 - **george.s.photo**: Thank you. 🙏 This was the second frame in 5(?) if I remember correctly. My wife was grabbing some juice at a juice bar and I had a few minutes to kill. ([link](https://www.threads.com/@george.s.photo/post/Dhid_wEpfD_))
