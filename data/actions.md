@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **gteam0**: New York City ([link](https://www.threads.com/@gteam0/post/DhjCQU3GII3))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black-and-white photograph captures a modern, angular skyscraper with a grid of windows, set against a cloudy sky, with a smaller building and tree visible in the foreground. Photograph read: The image is taken from a low angle, emphasizing the building’s height and geometric form. Lighting is even, with no visible shadows or highlights indicating a specific time of day. The contrast between the building’s facade and the sky is moderate, with no extreme overexposure or underexposure. Photo type: Architectural
 - **chasingbob**:  ([link](https://www.threads.com/@chasingbob/post/DhjBCSpCIxl))
   - Photo: Description: Five seabirds are perched on vertical wooden pilings extending from water, with a distant, hilly shoreline under an overcast sky. Photograph read: The image is in black and white, with even, diffused lighting. The pilings are rendered in mid-to-dark tones, and the water shows gentle ripples. The birds are clearly identifiable, though not sharply detailed. The background is softly out of focus, with minimal contrast. Photo type: Documentary
 - **camaze**:  ([link](https://www.threads.com/@camaze/post/DhjA2nfkymH))
