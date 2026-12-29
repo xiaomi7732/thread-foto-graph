@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **jh1962bike**: Traditional slate work on the side of a house. Small village in Germany. ([link](https://www.threads.com/@jh1962bike/post/DhifFVmper7))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of a dark, textured roof surface composed of overlapping slate tiles arranged in a curved, fan-like pattern with decorative metal fasteners. Photograph read: The image is evenly lit with cool, neutral tones, revealing the geometric repetition and texture of the tiles. The composition is symmetrical and centered, with clear lines and defined edges. Rendering is sharp and detailed, showing surface texture and tile contours without visible noise or blur. Photo type: Architectural
 - **32groove**:  ([link](https://www.threads.com/@32groove/post/DhifDDyD3fx))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image displays a series of curved, parallel light bands against a dark background, creating a rhythmic, wave-like pattern. Photograph read: The composition consists of vertical, undulating light streaks that vary in brightness and curvature. Lighting is high-contrast, with bright highlights and deep shadows. The rendering is smooth and uniform, with no visible texture or grain. Photo type: Abstract
 - **rickthomas742**: - Dog Father Photography ([link](https://www.threads.com/@rickthomas742/post/Dhie0YZmFxb))
   - Photo: Description: The image shows the interior of a cylindrical tunnel with a wooden plank walkway receding into the center. The tunnel walls are lined with evenly spaced, bright, rectangular light sources, creating a radial pattern that converges at the far end. Photograph read: The composition is symmetrical, with the walkway leading toward a dark, circular opening at the center. Lighting is high-contrast, with bright, uniform illumination from the wall-mounted fixtures. The rendering is sharp in the mid-ground, with some visible texture on the wood and wall surfaces. Photo type: Architectural
 - **arrowood**:  ([link](https://www.threads.com/@arrowood/post/DhidoHckWqx))
