@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (10)
+## Needs Reply (11)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **j_cobisme**:  ([link](https://www.threads.com/@j_cobisme/post/DhijuKQnxia))
+  - Photo: (photo pending description - will be described on a future run)
 - **steve.cozort**: Trolly tracks and Cobble Stone Street somewhere in Germany ([link](https://www.threads.com/@steve.cozort/post/DhiiXHane-1))
   - Photo: Description: The photograph shows a close-up, low-angle view of intersecting tram tracks set into a cobblestone pavement, with wet patches reflecting the stones and metal. Photograph read: The composition is symmetrical, with metal rails forming a cross and diamond-shaped patterns. Lighting is even and diffused, highlighting textures and reflections. Rendering shows visible grain and slight color saturation, with some areas appearing overexposed or washed out. Photo type: Architectural detail
 - **rickthomas742**: Your description is a lot better than the reality😅. All patterns lead to the top of an old farm corn crib. I’m on the floor looking up. ([link](https://www.threads.com/@rickthomas742/post/DhiiNeSmGCB))
