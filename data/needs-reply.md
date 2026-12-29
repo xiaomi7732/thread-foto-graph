@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **ssquiresc1290**:  ([link](https://www.threads.com/@ssquiresc1290/post/Dhim22Bmi0z))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image displays a dense, repeating pattern of colorful, fuzzy spherical objects arranged in a grid-like fashion, likely felt or wool balls. Photograph read: The composition is uniform and fills the frame with tightly packed spheres. Lighting is even and diffused, highlighting the texture and color variations without harsh shadows or highlights. Rendering is consistent, with no visible distortion or chromatic aberration. Photo type: Macro texture
 - **j_cobisme**:  ([link](https://www.threads.com/@j_cobisme/post/DhijuKQnxia))
   - Photo: Description: The photograph shows a close-up of two adjacent modern architectural facades: one with curved, layered balconies and reflective glass, and the other with a grid of black and white squares. The structures are juxtaposed vertically, creating a strong visual contrast. Photograph read: The composition is split vertically, with the left side showing architectural curves and the right side displaying a geometric grid. Lighting appears even and diffused, with no visible shadows or highlights indicating direction. The rendering is crisp, with clear edges and defined patterns. Photo type: Architectural
 - **steve.cozort**: Trolly tracks and Cobble Stone Street somewhere in Germany ([link](https://www.threads.com/@steve.cozort/post/DhiiXHane-1))
