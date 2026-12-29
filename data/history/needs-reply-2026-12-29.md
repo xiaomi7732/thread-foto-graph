@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **patricahewitt**: Ceiling in Galeries Lafayette, Paris ([link](https://www.threads.com/@patricahewitt/post/DhirZIJIHJR))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a low-angle view of an ornate, arched glass and iron ceiling, featuring stained glass panels and intricate metalwork radiating from a central point. Photograph read: The composition is symmetrical, with radial lines converging at the center. Lighting is diffuse, illuminating the structure evenly. Rendering is clear, with fine details visible in the metalwork and glass patterns. Photo type: Architectural
 - **craigkeepingbusy**: Countless people have walked on this floor in the National Palace of Pena in Sintra, Portugal 🇵🇹 ([link](https://www.threads.com/@craigkeepingbusy/post/DhipX-QG-lB))
   - Photo: Description: The photograph shows a close-up view of an ornate, geometrically patterned wooden floor, composed of interlocking hexagonal and star-like shapes with dark grout lines. Photograph read: The image is a top-down perspective with even, diffuse lighting that highlights the wood grain and pattern. The composition is repetitive and symmetrical, with no discernible camera movement or distortion. The rendering is clear, with visible texture and detail in the wood surfaces. Photo type: Architectural
 - **sbsparkle**:  ([link](https://www.threads.com/@sbsparkle/post/DhioW5oIKzq))
