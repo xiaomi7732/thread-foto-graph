@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "machine, bubble, bubbles, setup",
+      "label": "bubbles, bubble, machine, standing",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,8 +23,32 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 40,
+      "reply_count": 48,
       "replies": [
+        {
+          "username": "arrowood",
+          "text": "",
+          "permalink": "https://www.threads.com/@arrowood/post/DhidoHckWqx",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "gnd_moments_in_paradise",
+          "text": "",
+          "permalink": "https://www.threads.com/@gnd_moments_in_paradise/post/DhidjzwiAu8",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "hippiecat51",
           "text": "",
@@ -44,7 +68,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "hippiecat51",
+                  "text": "This is at the Ohio State Reformatory, where one of my favorite movies was filmed - Shawshank Redemption. Worth the visit!",
+                  "permalink": "https://www.threads.com/@hippiecat51/post/DhidnwJmdaR",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -67,7 +102,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "globetoppers",
+                  "text": "From a city street, I'm peeking inside a building lobby- loved the shadow of the number.",
+                  "permalink": "https://www.threads.com/@globetoppers/post/DhiddAplH2h",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -147,10 +193,20 @@
           "photos": [
             "Description: A man in a white shirt and dark trousers walks past a wall painted with bold, diagonal black and white stripes. He carries a backpack and is seen in profile, moving from left to right. Photograph read: The image is black and white, with high contrast between the stripes and the subject. The stripes form a strong geometric pattern that dominates the frame. The man is in relatively clear focus, though not sharply detailed. Lighting appears even, without obvious shadows or highlights. Photo type: Abstract"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Momentum is right - the chevrons are basically pointing him across the frame. How many passersby did you let go before this stride showed up?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhidM4KkbDK",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "maureenozerimages",
               "text": "Nice capture",
@@ -181,10 +237,21 @@
           "photos": [
             "Description: The image shows a close-up, symmetrical view of a building\u2019s glass facade, with diagonal lines converging toward a central vertical seam. Reflections and shadows create a patterned, geometric texture across the surface. Photograph read: The composition is dominated by repeating diagonal lines and a central vertical axis, creating a strong V-shaped or chevron-like structure. Lighting is even and diffuse, with subtle tonal variations across the glass surface. Rendering is uniform, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Abstract"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The seam down the middle turns all those diagonal lines into a zipper. Was that diamond reflection there the whole time, or did it show up as the light changed?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhidOB1FcyR",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "smilingjeannie",
@@ -193,10 +260,21 @@
           "photos": [
             "Description: The photograph shows a cluster of ornate, stone Celtic crosses and tombstones in a cemetery, with trees and a pale blue sky visible in the background. The central cross is large and detailed, with cutouts and a small cross atop its center. Photograph read: The image has a stylized, high-contrast rendering with saturated cyan skies and desaturated stone. The composition is dense with overlapping tombstones, creating a layered, almost abstract effect. Rendering appears to be digitally manipulated, with visible outlines and stylized shapes. Photo type: Stylized"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Cross after cross, and then that cropped one on the right refuses to fit in - I love that it breaks the rhythm a little. Is Glasnevin always this dense, or did you hunt for a crowded corner?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhidO80FvZg",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "tim22974",
@@ -246,10 +324,21 @@
                   "text": "If I remember correctly, it was sun up. Me and two buddies hiking the Camino.",
                   "permalink": "https://www.threads.com/@nilesite/post/DhicFUmCCTP",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Earned light, then. Thanks for bringing that marker in.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhidQKQERl5",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }

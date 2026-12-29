@@ -7,14 +7,14 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ## Needs Reply (10)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
-- **george.s.photo**: Mine would be this one. I titled it "Momentum". The striped wall caught my attention, so I waited for someone to pass by to complete the frame. ([link](https://www.threads.com/@george.s.photo/post/DhibR2epcPO))
-  - Photo: Description: A man in a white shirt and dark trousers walks past a wall painted with bold, diagonal black and white stripes. He carries a backpack and is seen in profile, moving from left to right. Photograph read: The image is black and white, with high contrast between the stripes and the subject. The stripes form a strong geometric pattern that dominates the frame. The man is in relatively clear focus, though not sharply detailed. Lighting appears even, without obvious shadows or highlights. Photo type: Abstract
-- **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/Dhiawv-GcTJ))
-  - Photo: Description: The image shows a close-up, symmetrical view of a building’s glass facade, with diagonal lines converging toward a central vertical seam. Reflections and shadows create a patterned, geometric texture across the surface. Photograph read: The composition is dominated by repeating diagonal lines and a central vertical axis, creating a strong V-shaped or chevron-like structure. Lighting is even and diffuse, with subtle tonal variations across the glass surface. Rendering is uniform, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Abstract
-- **smilingjeannie**: Glasnevin Cemetery, Dublin ([link](https://www.threads.com/@smilingjeannie/post/DhiapLdHYlD))
-  - Photo: Description: The photograph shows a cluster of ornate, stone Celtic crosses and tombstones in a cemetery, with trees and a pale blue sky visible in the background. The central cross is large and detailed, with cutouts and a small cross atop its center. Photograph read: The image has a stylized, high-contrast rendering with saturated cyan skies and desaturated stone. The composition is dense with overlapping tombstones, creating a layered, almost abstract effect. Rendering appears to be digitally manipulated, with visible outlines and stylized shapes. Photo type: Stylized
-- **nilesite**: If I remember correctly, it was sun up. Me and two buddies hiking the Camino. ([link](https://www.threads.com/@nilesite/post/DhicFUmCCTP))
-  - _Replying to: Those shadow stripes do all the pointing - straight to the …_
+- **arrowood**:  ([link](https://www.threads.com/@arrowood/post/DhidoHckWqx))
+  - Photo: (photo pending description - will be described on a future run)
+- **gnd_moments_in_paradise**:  ([link](https://www.threads.com/@gnd_moments_in_paradise/post/DhidjzwiAu8))
+  - Photo: (photo pending description - will be described on a future run)
+- **hippiecat51**: This is at the Ohio State Reformatory, where one of my favorite movies was filmed - Shawshank Redemption. Worth the visit! ([link](https://www.threads.com/@hippiecat51/post/DhidnwJmdaR))
+  - _Replying to: The bars get a second shift as shadows across the floor, an…_
+- **globetoppers**: From a city street, I'm peeking inside a building lobby- loved the shadow of the number. ([link](https://www.threads.com/@globetoppers/post/DhiddAplH2h))
+  - _Replying to: Those green and rust medallions were already busy, then the…_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
