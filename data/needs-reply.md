@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (6)
+## Needs Reply (8)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **tim22974**:  ([link](https://www.threads.com/@tim22974/post/DhiaGUHIKfY))
+  - Photo: (photo pending description - will be described on a future run)
+- **brianroffe**: Not really, it was overcast most of the day ([link](https://www.threads.com/@brianroffe/post/DhiaNAsgGx3))
+  - _Replying to: Five windows, five different color stories, and the stone r…_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
