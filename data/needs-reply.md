@@ -4,9 +4,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (6)
+## Needs Reply (7)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **rickthomas742**: Your description is a lot better than the reality😅. All patterns lead to the top of an old farm corn crib. I’m on the floor looking up. ([link](https://www.threads.com/@rickthomas742/post/DhiiNeSmGCB))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: It reads like a tunnel made of polka dots, with that wooden…_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
