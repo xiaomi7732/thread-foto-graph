@@ -4,9 +4,10 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (26)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **shel_bee_g**: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
 - **thatturtle**:  ([link](https://www.threads.com/@thatturtle/post/Dhi72PXnwDG))
   - Photo: Description: The photograph shows a close-up of a dark gray, horizontally ribbed metal surface, likely a shutter or roll-down door, with a yellowish metal railing in the foreground featuring vertical bars and rust spots. Photograph read: The composition is dominated by repeating horizontal and vertical lines. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is clear, with visible texture on the metal surfaces and rust on the railing. Photo type: Abstract
 - **joffaboy1**: Sliced tree fern ([link](https://www.threads.com/@joffaboy1/post/Dhi7LOXn1AA))
