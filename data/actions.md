@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (9)
+## Needs Reply (10)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **wkdodds**:  ([link](https://www.threads.com/@wkdodds/post/DhiX4c8Hue-))
+  - Photo: (photo pending description - will be described on a future run)
 - **brianroffe**: Durham Cathedral ([link](https://www.threads.com/@brianroffe/post/DhiXWA8gPBR))
   - Photo: Description: The photograph shows the interior of a stone cathedral, featuring a vaulted ceiling with ribbed arches and multiple arched stained-glass windows that cast colored light into the space. Photograph read: The image is taken from a low angle looking upward, emphasizing the vaulted ceiling and the verticality of the structure. Light from the stained-glass windows creates bright patches against the darker stone. The composition is symmetrical, with windows arranged in a repeating pattern. The rendering is clear enough to discern architectural details and window designs, though some areas are in shadow. Photo type: Architectural
 - **d1xshooter**:  ([link](https://www.threads.com/@d1xshooter/post/DhiWx3LFiug))
