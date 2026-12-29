@@ -6,13 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (11)
+## Needs Reply (13)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **patricahewitt**: Ceiling in Galeries Lafayette, Paris ([link](https://www.threads.com/@patricahewitt/post/DhirZIJIHJR))
+  - Photo: (photo pending description - will be described on a future run)
 - **craigkeepingbusy**: Countless people have walked on this floor in the National Palace of Pena in Sintra, Portugal 🇵🇹 ([link](https://www.threads.com/@craigkeepingbusy/post/DhipX-QG-lB))
   - Photo: Description: The photograph shows a close-up view of an ornate, geometrically patterned wooden floor, composed of interlocking hexagonal and star-like shapes with dark grout lines. Photograph read: The image is a top-down perspective with even, diffuse lighting that highlights the wood grain and pattern. The composition is repetitive and symmetrical, with no discernible camera movement or distortion. The rendering is clear, with visible texture and detail in the wood surfaces. Photo type: Architectural
 - **sbsparkle**:  ([link](https://www.threads.com/@sbsparkle/post/DhioW5oIKzq))
   - Photo: Description: The photograph shows a close-up of snow with parallel, diagonal shadows cast across its surface, creating a pattern of light and dark bands. The snow appears textured with small mounds and indentations, suggesting recent disturbance or natural settling. Photograph read: The image is composed with strong diagonal shadow lines intersecting the snow’s surface. Lighting is directional, casting sharp, high-contrast shadows. The rendering is clean, with no visible noise or chromatic aberration, and the snow’s surface texture is clearly visible. Photo type: Abstract
+- **nicoangler**: Yes it is my daughter. Was a floatable labyrint with colors.. ([link](https://www.threads.com/@nicoangler/post/Dhird5pgFfs))
+  - _Replying to: Okay, I need the tour - what am I looking through here, and…_
 - **jh1962bike**: There are quite a few . The village is also known for its traditional painting on the walls of the houses . ([link](https://www.threads.com/@jh1962bike/post/DhipG7ZpTqM))
   - Photo: Description: A painted decorative panel depicting a stylized grapevine with clusters of grapes and leaves, set within a square frame against a textured, off-white background, bordered by dark wooden framing. Photograph read: The image is a close-up shot with even, diffuse lighting. The painted design is rendered with visible brushwork and texture, and the composition is centered. The frame is dark and shows wood grain and wear. The background has a rough, stucco-like texture. Photo type: Traditional decorative painting
   - Photo: Description: A half-timbered building with decorative painted panels on its facade, featuring floral and bird motifs, stands on a cobblestone street under an overcast sky. A brown garage door is centered at the base, with a brick foundation and a small sign reading “Schreiner.” Photograph read: The image is taken from a frontal, slightly low angle, capturing the gable end of the building. Lighting is diffuse and even, with no harsh shadows or highlights. The colors are muted, and the image has a slightly grainy or textured appearance, suggesting a standard digital or film capture without visible lens distortion. Photo type: Documentary
