@@ -6,7 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (5)
+## Needs Reply (8)
+
+### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **d1xshooter**:  ([link](https://www.threads.com/@d1xshooter/post/DhiWx3LFiug))
+  - Photo: (photo pending description - will be described on a future run)
+- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhiWql7gEYx))
+  - Photo: (photo pending description - will be described on a future run)
+- **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/DhiWkV-JKwi))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Cruise ([thread](https://www.threads.com/@saars.foto/post/DhevRDej7j8))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
