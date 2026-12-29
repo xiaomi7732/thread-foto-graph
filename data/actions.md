@@ -6,9 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (25)
+## Needs Reply (30)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhjJsooo4JF))
+  - Photo: (photo pending description - will be described on a future run)
+- **jackiepassmore4**:  ([link](https://www.threads.com/@jackiepassmore4/post/DhjJOoUjBrY))
+  - Photo: (photo pending description - will be described on a future run)
+- **tile_conscious**:  ([link](https://www.threads.com/@tile_conscious/post/DhjI7XHG7P6))
+  - Photo: (photo pending description - will be described on a future run)
+- **ronaldstamant**:  ([link](https://www.threads.com/@ronaldstamant/post/DhjIYB1nS0K))
+  - Photo: (photo pending description - will be described on a future run)
 - **kidsdrs**: My wife is quilt maker. ([link](https://www.threads.com/@kidsdrs/post/DhjG8fVGFqA))
   - Photo: Description: A quilt made of square fabric patches with nautical themes is spread across a table in a domestic interior. In the background, a television, bookshelf, potted plant, and other household items are visible. Photograph read: The image is taken from a slightly elevated angle, with even indoor lighting. The quilt occupies the foreground and midground, while background elements are in focus but less prominent. The quilt’s patchwork pattern is clearly visible, with some fabric squares showing stitching or tying threads. A hand and a pair of scissors are partially visible on the left. Photo type: Documentary
 - **posts.by.norman**: Floating walkway at Tambuli Beach Resort and Spa in Lapu-Lapu City, Cebu, Philippines ([link](https://www.threads.com/@posts.by.norman/post/DhjFTd6H0PP))
@@ -27,6 +35,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The lamp is only half the piece - the shadows finish it on …_
 - **whoissilver**: They are on the pillars of a fence/screen around a hotel car park in the Perth centre. ([link](https://www.threads.com/@whoissilver/post/DhjElPOETsu))
   - _Replying to: It reads like a volume meter for a very quiet song. What ar…_
+- **whoissilver**: The fence is curved to maybe the shape of the neighbouring Conert Hall. ([link](https://www.threads.com/@whoissilver/post/DhjJPkSEZ9r))
+  - _Replying to: They are on the pillars of a fence/screen around a hotel ca…_
 - **dawnofriverranch**: I live outside of Chicago but I was born there ([link](https://www.threads.com/@dawnofriverranch/post/DhjFhKCIOsn))
   - _Replying to: Two corn cobs of balconies and a scooter rider for scale. I…_
 - **shel_bee_g**: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
@@ -67,9 +77,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (7)
+## Needs Like (8)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- winestains.ca: Mid-construction. ([link](https://www.threads.com/@winestains.ca/post/DhjIHi0Fhqi))
 - bor_z_sky: One canvas ([link](https://www.threads.com/@bor_z_sky/post/DhjGXQqyMO8))
 - powder_love_eat: Totally planned. ([link](https://www.threads.com/@powder_love_eat/post/Dhip3YHk26T))
 - powder_love_eat: 😍👍 ([link](https://www.threads.com/@powder_love_eat/post/DhifW_QmocJ))
