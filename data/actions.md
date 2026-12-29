@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (8)
+## Needs Reply (11)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **craigkeepingbusy**: Countless people have walked on this floor in the National Palace of Pena in Sintra, Portugal 🇵🇹 ([link](https://www.threads.com/@craigkeepingbusy/post/DhipX-QG-lB))
+  - Photo: (photo pending description - will be described on a future run)
 - **sbsparkle**:  ([link](https://www.threads.com/@sbsparkle/post/DhioW5oIKzq))
   - Photo: Description: The photograph shows a close-up of snow with parallel, diagonal shadows cast across its surface, creating a pattern of light and dark bands. The snow appears textured with small mounds and indentations, suggesting recent disturbance or natural settling. Photograph read: The image is composed with strong diagonal shadow lines intersecting the snow’s surface. Lighting is directional, casting sharp, high-contrast shadows. The rendering is clean, with no visible noise or chromatic aberration, and the snow’s surface texture is clearly visible. Photo type: Abstract
 - **jh1962bike**: There are quite a few . The village is also known for its traditional painting on the walls of the houses . ([link](https://www.threads.com/@jh1962bike/post/DhipG7ZpTqM))
@@ -17,6 +19,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A half-timbered house with decorative panels and a red roof stands at a street corner, adjacent to a tall evergreen tree and a modern building with solar panels. Photograph read: The image is taken from a slightly elevated angle, showing the building’s corner. Lighting is diffuse, suggesting an overcast day. The rendering is clear, with visible textures on the timber and walls. No motion blur or focus issues are apparent. Photo type: Documentary
   - Photo: Description: A close-up shows a white-painted floral and foliate motif on a textured gray panel, framed by a red wooden surface. A green house number “2” plaque is visible in the upper right corner. Photograph read: The image is a direct, unobstructed view with even illumination. The white motif contrasts sharply with the gray background. The red wood grain is visible around the panel. No motion blur, lens distortion, or chromatic aberration is apparent. Photo type: Still Life
   - _Replying to: That fan of slate inside the arch is pure craft - someone l…_
+- **32groove**: You bet. Thanks for giving me the opportunity!🙏 ([link](https://www.threads.com/@32groove/post/DhipgHUj9ic))
+  - _Replying to: I love when editing reveals something the eye walked past i…_
+- **gnd_moments_in_paradise**: Thanks for the kind feedback. It’s one of my all time favourites that I have taken. 📸📸 ([link](https://www.threads.com/@gnd_moments_in_paradise/post/Dhiphm9COPl))
+  - _Replying to: Patience clearly paid off here. Thanks for sharing this one._
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
