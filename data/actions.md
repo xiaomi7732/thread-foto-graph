@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (33)
+## Needs Reply (35)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
+  - Photo: (photo pending description - will be described on a future run)
 - **lucillepippetti**:  ([link](https://www.threads.com/@lucillepippetti/post/DhjQCeIoMw0))
   - Photo: Description: The image shows a close-up of a fluffy, white, spherical seed head, likely from a dandelion or similar plant, with blurred green foliage in the background. Photograph read: The central subject is rendered with a soft, radial blur, suggesting motion or focus issues. Lighting is even and diffused, with no harsh shadows or highlights. The rendering appears painterly or digitally altered, with visible texture and streaks rather than photographic detail. Photo type: Abstract
     - Watch-outs: The entire image exhibits significant motion blur or soft focus, obscuring fine structure of the seed head. Background foliage is indistinct and lacks sharp definition, reducing context and depth.
@@ -54,6 +56,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **popartsaints**: It’s found at The Getty Roman Villa outside L.A. ([link](https://www.threads.com/@popartsaints/post/DhjFWaYk2cM))
   - _Replying to: Triangles all the way down, and then that little flower wai…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
+- **patricahewitt**: We went in for that ceiling! ([link](https://www.threads.com/@patricahewitt/post/DhjSVo1ny4u))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Paris showing off, as usual. The ribs all rush to the cente…_
 - **sbsparkle**: No I do not ([link](https://www.threads.com/@sbsparkle/post/DhjGlUSoO3j))
   - _Replying to: Shadow stripes over snow, with tiny footprints wandering th…_
 - **steve.cozort**: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
