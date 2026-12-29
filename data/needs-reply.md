@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (10)
+## Needs Reply (12)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **arrowood**:  ([link](https://www.threads.com/@arrowood/post/DhidoHckWqx))
@@ -15,6 +15,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The bars get a second shift as shadows across the floor, an…_
 - **globetoppers**: From a city street, I'm peeking inside a building lobby- loved the shadow of the number. ([link](https://www.threads.com/@globetoppers/post/DhiddAplH2h))
   - _Replying to: Those green and rust medallions were already busy, then the…_
+- **george.s.photo**: Thank you. 🙏 This was the second frame in 5(?) if I remember correctly. My wife was grabbing some juice at a juice bar and I had a few minutes to kill. ([link](https://www.threads.com/@george.s.photo/post/Dhid_wEpfD_))
+  - _Replying to: Momentum is right - the chevrons are basically pointing him…_
+- **smilingjeannie**: The entire cemetery is this dense and the Celtic crosses are everywhere. Beautiful place for this cemetery fan. ([link](https://www.threads.com/@smilingjeannie/post/Dhid3aUHXhk))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Cross after cross, and then that cropped one on the right r…_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
