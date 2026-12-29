@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (30)
+## Needs Reply (31)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhjKVIdI7vP))
@@ -44,6 +44,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Horizontal lines arguing with vertical ones, and the rusty …_
 - **bojonvelvet2.0**: No, it was after dark. I did filter to b&w though, which may have darkened the sky. ([link](https://www.threads.com/@bojonvelvet2.0/post/DhjFYHnGMdu))
   - _Replying to: The building seems to be turning as it climbs. Was the blac…_
+- **jdicillo**: It's a train bridge near an exit of the Rochester Public Market. I took my camera that day. It caught my eye when we were leaving. ([link](https://www.threads.com/@jdicillo/post/DhjK0SbliAn))
+  - _Replying to: The same tag marching across the bridge while a car sneaks …_
 - **popartsaints**: It’s found at The Getty Roman Villa outside L.A. ([link](https://www.threads.com/@popartsaints/post/DhjFWaYk2cM))
   - _Replying to: Triangles all the way down, and then that little flower wai…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
