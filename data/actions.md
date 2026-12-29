@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (30)
+## Needs Reply (31)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **gteam0**: New York City ([link](https://www.threads.com/@gteam0/post/DhjCQU3GII3))
+  - Photo: (photo pending description - will be described on a future run)
 - **chasingbob**:  ([link](https://www.threads.com/@chasingbob/post/DhjBCSpCIxl))
   - Photo: Description: Five seabirds are perched on vertical wooden pilings extending from water, with a distant, hilly shoreline under an overcast sky. Photograph read: The image is in black and white, with even, diffused lighting. The pilings are rendered in mid-to-dark tones, and the water shows gentle ripples. The birds are clearly identifiable, though not sharply detailed. The background is softly out of focus, with minimal contrast. Photo type: Documentary
 - **camaze**:  ([link](https://www.threads.com/@camaze/post/DhjA2nfkymH))
