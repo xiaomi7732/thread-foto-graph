@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhjKVIdI7vP))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the ornate wooden entrance of a traditional Japanese temple, featuring carved dragons above a red plaque with gold characters, flanked by pillars with blue-tiled bases and arched windows. Photograph read: The image is brightly lit with clear contrast between the dark wood, red plaque, and blue-tinted windows. Details of the carvings and architecture are visible, though some areas appear slightly oversaturated. Reflections in the windows show a bright outdoor scene. Photo type: Architectural
 - **jackiepassmore4**:  ([link](https://www.threads.com/@jackiepassmore4/post/DhjJOoUjBrY))
   - Photo: Description: The image shows a close-up of dark, fractured rock surfaces with numerous small, circular, light-colored organisms attached to the crevices and edges. Photograph read: The composition is tightly framed on the rock texture, with strong directional lighting casting shadows and highlights across the irregular surfaces. The rendering shows clear contrast between the dark rock and the lighter organisms, with visible edges and textures. Photo type: Macro
 - **tile_conscious**:  ([link](https://www.threads.com/@tile_conscious/post/DhjI7XHG7P6))
