@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "bubble, machine, bubbles, adults",
+      "label": "bubble, bubbles, machine, entrance",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,8 +23,43 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 82,
+      "reply_count": 91,
       "replies": [
+        {
+          "username": "sbsparkle",
+          "text": "",
+          "permalink": "https://www.threads.com/@sbsparkle/post/DhioW5oIKzq",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "nicoangler",
+          "text": "Labyrint Antwerp",
+          "permalink": "https://www.threads.com/@nicoangler/post/DhioHVwAPU7",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Okay, I need the tour - what am I looking through here, and is that a person silhouetted in the red circle on the left?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhioTqbifqZ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
+        },
         {
           "username": "ssquiresc1290",
           "text": "",
@@ -32,10 +67,21 @@
           "photos": [
             "Description: The image displays a dense, repeating pattern of colorful, fuzzy spherical objects arranged in a grid-like fashion, likely felt or wool balls. Photograph read: The composition is uniform and fills the frame with tightly packed spheres. Lighting is even and diffused, highlighting the texture and color variations without harsh shadows or highlights. Rendering is consistent, with no visible distortion or chromatic aberration. Photo type: Macro texture"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Edge to edge was the right call, I think - no border could contain that much color. Where did you find this packed into one spot?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhioQZQm1cV",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "j_cobisme",
@@ -44,10 +90,21 @@
           "photos": [
             "Description: The photograph shows a close-up of two adjacent modern architectural facades: one with curved, layered balconies and reflective glass, and the other with a grid of black and white squares. The structures are juxtaposed vertically, creating a strong visual contrast. Photograph read: The composition is split vertically, with the left side showing architectural curves and the right side displaying a geometric grid. Lighting appears even and diffused, with no visible shadows or highlights indicating direction. The rendering is crisp, with clear edges and defined patterns. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Curves on the left, strict grid on the right - did you spot that seam right away, or did it only line up once you cropped in?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhioRoGFtMG",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "steve.cozort",
@@ -56,10 +113,21 @@
           "photos": [
             "Description: The photograph shows a close-up, low-angle view of intersecting tram tracks set into a cobblestone pavement, with wet patches reflecting the stones and metal. Photograph read: The composition is symmetrical, with metal rails forming a cross and diamond-shaped patterns. Lighting is even and diffused, highlighting textures and reflections. Rendering shows visible grain and slight color saturation, with some areas appearing overexposed or washed out. Photo type: Architectural detail"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The crossing tracks turn the cobblestones into diamonds, geometry doing the heavy lifting. Do you remember which town in Germany this was?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhioSqUieEm",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "fortymoreyards",
@@ -155,10 +223,21 @@
                   "text": "Well, one night I decided to head out with my camera and capture some images in downtown Roanoke, Virginia. Roanoke City Public Library have these fin-like structures/partitions installed adjacent to the main building. In editing the image, I was somewhat surprised how applying vignetting highlighted the bend. I must note the lighting came from the backside of the partition. This might have something to do with it as well.",
                   "permalink": "https://www.threads.com/@32groove/post/Dhiks-Yk8zS",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "I love when editing reveals something the eye walked past in person. Thanks for telling the story behind this one.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhioU9RFRp3",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             },
@@ -248,10 +327,21 @@
                   "photos": [
                     "Description: A black-and-white photograph shows the facade of a multi-story brick building with rows of identical, rectangular windows, each featuring a grid-patterned shutter or screen. Photograph read: The image is composed in a grid pattern, with windows arranged in horizontal rows. Lighting is even and diffused, casting minimal shadows. Rendering is monochromatic, with clear contrast between the brick texture and window frames. No visible motion blur or focus issues. Photo type: Architectural"
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "The straight-on version has its own quiet rhythm, even if the diagonal one wins on pattern. Thanks for showing both.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhioWPcGAvj",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -282,10 +372,21 @@
                   "text": "Saw her following me. Just waited.",
                   "permalink": "https://www.threads.com/@gnd_moments_in_paradise/post/Dhii6DNCP8j",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Patience clearly paid off here. Thanks for sharing this one.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhioXYMicYe",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
