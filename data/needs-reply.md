@@ -4,9 +4,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (17)
+## Needs Reply (19)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **popartsaints**:  ([link](https://www.threads.com/@popartsaints/post/Dhiz2AZmoSP))
+  - Photo: (photo pending description - will be described on a future run)
+- **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
 - **akmaleky**:  ([link](https://www.threads.com/@akmaleky/post/DhiubvHnzmI))
   - Photo: Description: A red brick wall features a large circular window with a black frame, partially obscured by green leaves and branches in the foreground. Lush green foliage occupies the lower portion of the frame. Photograph read: The image is well-lit with even illumination across the brick wall and window. The circular window reflects an interior staircase and lighting. Branches with young leaves frame the window from above and to the right. The composition is centered on the window, with foreground foliage adding depth. Photo type: Architectural
 - **patricahewitt**: Ceiling in Galeries Lafayette, Paris ([link](https://www.threads.com/@patricahewitt/post/DhirZIJIHJR))
@@ -17,7 +20,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a close-up of snow with parallel, diagonal shadows cast across its surface, creating a pattern of light and dark bands. The snow appears textured with small mounds and indentations, suggesting recent disturbance or natural settling. Photograph read: The image is composed with strong diagonal shadow lines intersecting the snow’s surface. Lighting is directional, casting sharp, high-contrast shadows. The rendering is clean, with no visible noise or chromatic aberration, and the snow’s surface texture is clearly visible. Photo type: Abstract
 - **nicoangler**: Yes it is my daughter. Was a floatable labyrint with colors.. ([link](https://www.threads.com/@nicoangler/post/Dhird5pgFfs))
   - _Replying to: Okay, I need the tour - what am I looking through here, and…_
-- **ssquiresc1290**: It's a 12" sq. hot pad made of small balls of felted wool. I took a macro-photography class this summer, and bought a clip-on macro lens for my iPhone. ([link](https://www.threads.com/@ssquiresc1290/post/DhizdH4GlzZ))
+- **ssquiresc1290**: It's a 10" square inch hot pad made of small balls of felted wool. I took a macro-photography class this summer, and bought a clip-on macro lens for my iPhone. Opened up whole new worlds for this amateur! ([link](https://www.threads.com/@ssquiresc1290/post/DhizdH4GlzZ))
   - _Replying to: Edge to edge was the right call, I think - no border could …_
 - **steve.cozort**: Found it…Erfurt Germany ([link](https://www.threads.com/@steve.cozort/post/DhiyC9BHbEv))
   - _Replying to: The crossing tracks turn the cobblestones into diamonds, ge…_

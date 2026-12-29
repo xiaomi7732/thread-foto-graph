@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "bubbles, bubble, machine, event",
+      "label": "machine, bubble, bubbles, nearby",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,8 +23,30 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 102,
+      "reply_count": 104,
       "replies": [
+        {
+          "username": "popartsaints",
+          "text": "",
+          "permalink": "https://www.threads.com/@popartsaints/post/Dhiz2AZmoSP",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "ssquiresc1290",
+          "text": "This is fascinating.",
+          "permalink": "https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8",
+          "photos": [],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "akmaleky",
           "text": "",
@@ -129,7 +151,7 @@
               "replies": [
                 {
                   "username": "ssquiresc1290",
-                  "text": "It's a 12\" sq. hot pad made of small balls of felted wool. I took a macro-photography class this summer, and bought a clip-on macro lens for my iPhone.",
+                  "text": "It's a 10\" square inch hot pad made of small balls of felted wool. I took a macro-photography class this summer, and bought a clip-on macro lens for my iPhone. Opened up whole new worlds for this amateur!",
                   "permalink": "https://www.threads.com/@ssquiresc1290/post/DhizdH4GlzZ",
                   "photos": [],
                   "needs_response": true,
