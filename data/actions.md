@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **suceee_mac**:  ([link](https://www.threads.com/@suceee_mac/post/DhjCgA9G8at))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a close-up of a palm frond with a central rachis and radiating leaflets, illuminated by a warm, reddish light. The background consists of out-of-focus green foliage and bright, diffuse light patches. Photograph read: The composition is vertical, with the frond occupying the center. Lighting is directional, casting a reddish hue on the frond’s surface and creating bright highlights in the background. The image exhibits shallow depth of field, with the frond in relatively sharp focus while the background is blurred. Photo type: Macro
 - **gteam0**: New York City ([link](https://www.threads.com/@gteam0/post/DhjCQU3GII3))
   - Photo: Description: A black-and-white photograph captures a modern, angular skyscraper with a grid of windows, set against a cloudy sky, with a smaller building and tree visible in the foreground. Photograph read: The image is taken from a low angle, emphasizing the building’s height and geometric form. Lighting is even, with no visible shadows or highlights indicating a specific time of day. The contrast between the building’s facade and the sky is moderate, with no extreme overexposure or underexposure. Photo type: Architectural
 - **chasingbob**:  ([link](https://www.threads.com/@chasingbob/post/DhjBCSpCIxl))
