@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (32)
+## Needs Reply (34)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **winestains.ca**:  ([link](https://www.threads.com/@winestains.ca/post/DhjDF82FvAS))
+  - Photo: (photo pending description - will be described on a future run)
 - **suceee_mac**:  ([link](https://www.threads.com/@suceee_mac/post/DhjCgA9G8at))
   - Photo: Description: The image shows a close-up of a palm frond with a central rachis and radiating leaflets, illuminated by a warm, reddish light. The background consists of out-of-focus green foliage and bright, diffuse light patches. Photograph read: The composition is vertical, with the frond occupying the center. Lighting is directional, casting a reddish hue on the frond’s surface and creating bright highlights in the background. The image exhibits shallow depth of field, with the frond in relatively sharp focus while the background is blurred. Photo type: Macro
 - **gteam0**: New York City ([link](https://www.threads.com/@gteam0/post/DhjCQU3GII3))
@@ -62,6 +64,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: I love when editing reveals something the eye walked past i…_
 - **gnd_moments_in_paradise**: Thanks for the kind feedback. It’s one of my all time favourites that I have taken. 📸📸 ([link](https://www.threads.com/@gnd_moments_in_paradise/post/Dhiphm9COPl))
   - _Replying to: Patience clearly paid off here. Thanks for sharing this one._
+- **marcia.wills**:  ([link](https://www.threads.com/@marcia.wills/post/DhjDDQ6k1dX))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Mine would be this one. I titled it "Momentum". The striped…_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
