@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/DhjFG_kE9YR))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A rust-colored, perforated metal fence casts intricate, repeating circular shadows onto a sidewalk. Two pedestrians walk away from the camera along the sidewalk, with parked cars and street elements visible in the background. Photograph read: The image is taken in bright daylight, with strong contrast between the illuminated sidewalk and the dark shadows. The fence’s pattern is clearly visible both as a physical structure and as its shadow. The composition is angled, following the fence’s line along the sidewalk. The foreground is dominated by the shadow pattern, while the background is less detailed. Photo type: Architectural
 - **42_z_photos**:  ([link](https://www.threads.com/@42_z_photos/post/DhjEh7Wlj6K))
   - Photo: Description: The photograph captures a downward-looking view of a multi-story atrium with repeating horizontal levels, illuminated by numerous spherical pendant lights suspended at varying heights. Photograph read: The image is composed with strong vertical and horizontal symmetry, showing a grid-like pattern of floors and lights. Lighting is even and diffuse, with no visible shadows or harsh contrasts. The rendering is clean and crisp, with clear edges and uniform color tones. Photo type: Architectural
 - **joanmduffy**: NYC ([link](https://www.threads.com/@joanmduffy/post/DhjEQ5UFnnl))
