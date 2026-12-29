@@ -10,11 +10,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **d1xshooter**:  ([link](https://www.threads.com/@d1xshooter/post/DhiWx3LFiug))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph captures the interior of a large, multi-level arcade with a high, arched glass ceiling and symmetrical rows of hanging lights and columns. The perspective is from an upper level looking down into the central atrium. Photograph read: The image is taken from a mid-level vantage point, looking down a long, symmetrical corridor. Natural light filters through the glass ceiling, illuminating the space evenly. Artificial lighting from circular chandeliers and wall sconces is visible. The composition is symmetrical, with repeating architectural elements. The image appears sharp and well-lit, with no visible motion blur or distortion. Photo type: Architectural
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhiWql7gEYx))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a close-up of a decorative surface composed of a grid of metallic-looking rectangular and circular beads, with reflective, faceted elements arranged in a repeating pattern. Photograph read: The composition is uniform and repetitive, with beads aligned in rows and columns. Lighting is diffuse and even, causing reflections on the facets and creating highlights on the metallic surfaces. Rendering is clear and detailed, with no visible distortion or motion blur. Photo type: Patterned
 - **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/DhiWkV-JKwi))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of stacked, folded rugs in a market or storage setting, with one large rug partially unrolled on the right, displaying intricate patterns and fringes. Photograph read: The image is composed with a vertical arrangement of stacked rugs on the left and a partially unrolled rug on the right. Lighting is even and diffuse, illuminating the textures and colors without harsh shadows. The rendering preserves the woven texture and pattern details of the rugs. Photo type: Product
 
 ### Cruise ([thread](https://www.threads.com/@saars.foto/post/DhevRDej7j8))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
