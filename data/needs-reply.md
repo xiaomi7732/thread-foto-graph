@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (17)
+## Needs Reply (18)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **powder_love_eat**:  ([link](https://www.threads.com/@powder_love_eat/post/DhifpPDGmVq))
+  - Photo: (photo pending description - will be described on a future run)
 - **jh1962bike**: Traditional slate work on the side of a house. Small village in Germany. ([link](https://www.threads.com/@jh1962bike/post/DhifFVmper7))
   - Photo: Description: The photograph shows a close-up of a dark, textured roof surface composed of overlapping slate tiles arranged in a curved, fan-like pattern with decorative metal fasteners. Photograph read: The image is evenly lit with cool, neutral tones, revealing the geometric repetition and texture of the tiles. The composition is symmetrical and centered, with clear lines and defined edges. Rendering is sharp and detailed, showing surface texture and tile contours without visible noise or blur. Photo type: Architectural
 - **32groove**:  ([link](https://www.threads.com/@32groove/post/DhifDDyD3fx))
