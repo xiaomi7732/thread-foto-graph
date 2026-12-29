@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **semolacarla**:  ([link](https://www.threads.com/@semolacarla/post/DhjL_8DGAyZ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A large flock of seabirds stands on a wet, reflective shoreline, with some birds in silhouette against a bright, hazy background. The water surface shows scattered small dark objects and faint ripples. Photograph read: The image is rendered in muted tones with a shallow depth of field, causing some birds to appear soft or indistinct. Lighting is diffuse, creating a flat, even illumination across the scene with no strong directional shadows. Reflections on the wet ground create a mirrored effect of the birds and surface texture. Photo type: Documentary
 - **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhjKVIdI7vP))
   - Photo: Description: The photograph shows the ornate wooden entrance of a traditional Japanese temple, featuring carved dragons above a red plaque with gold characters, flanked by pillars with blue-tiled bases and arched windows. Photograph read: The image is brightly lit with clear contrast between the dark wood, red plaque, and blue-tinted windows. Details of the carvings and architecture are visible, though some areas appear slightly oversaturated. Reflections in the windows show a bright outdoor scene. Photo type: Architectural
 - **jackiepassmore4**:  ([link](https://www.threads.com/@jackiepassmore4/post/DhjJOoUjBrY))

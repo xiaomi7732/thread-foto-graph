@@ -2,17 +2,17 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: bubble, machine, bubbles, event
+## Topic: bubbles, bubble, machine, cart
 
 - **Thread** [17918843157283361](https://www.threads.com/@saars.foto/post/DhcMQCkoCMZ): Evening magic 🪄
   - Photo: Description: A bubble machine emits a flurry of bubbles in an outdoor setting at dusk, with a young boy in overalls standing near a table setup, while adults and another child are nearby under trees with hanging moss. Photograph read: The image is lit by artificial sources, including a bright lamp on a cart and a light source above the bubble machine. The bubbles are visible as translucent spheres scattered across the frame. The background includes parked cars, a sign, and an arched entrance, all under dim, fading daylight. The foreground and midground are relatively in focus, but some areas are darker and less defined. Photo type: Event photography
 
-## Topic: photograph, ship, sky, visible
+## Topic: photograph, ship, sky, lighting
 
 - **Thread** [18030023198941477](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8): Pattern Tuesday 🌀 Show me a pattern - repeating shapes, textures, shadows, tiles, anything that repeats until it becomes the picture. Mine is Karma by Do Ho Suh - figure stacked on figure, each covering the eyes of the one below, shrinking as it climbs. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What pattern stopped you?
   - Photo: Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture’s verticality. Lighting is diffuse, casting soft reflections on the sculpture’s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography
   - **[NEEDS REPLY]** Reply by semolacarla:  ([link](https://www.threads.com/@semolacarla/post/DhjL_8DGAyZ))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: A large flock of seabirds stands on a wet, reflective shoreline, with some birds in silhouette against a bright, hazy background. The water surface shows scattered small dark objects and faint ripples. Photograph read: The image is rendered in muted tones with a shallow depth of field, causing some birds to appear soft or indistinct. Lighting is diffuse, creating a flat, even illumination across the scene with no strong directional shadows. Reflections on the wet ground create a mirrored effect of the birds and surface texture. Photo type: Documentary
   - **[NEEDS REPLY]** Reply by shiawasemainichi5:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhjKVIdI7vP))
     - Photo: Description: The photograph shows the ornate wooden entrance of a traditional Japanese temple, featuring carved dragons above a red plaque with gold characters, flanked by pillars with blue-tiled bases and arched windows. Photograph read: The image is brightly lit with clear contrast between the dark wood, red plaque, and blue-tinted windows. Details of the carvings and architecture are visible, though some areas appear slightly oversaturated. Reflections in the windows show a bright outdoor scene. Photo type: Architectural
   - **[NEEDS REPLY]** Reply by jackiepassmore4:  ([link](https://www.threads.com/@jackiepassmore4/post/DhjJOoUjBrY))
