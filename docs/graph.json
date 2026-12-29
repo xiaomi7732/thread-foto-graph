@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "bubbles, bubble, machine, emits",
+      "label": "bubble, bubbles, machine, emits",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,8 +23,43 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 53,
+      "reply_count": 57,
       "replies": [
+        {
+          "username": "jh1962bike",
+          "text": "Traditional slate work on the side of a house. Small village in Germany.",
+          "permalink": "https://www.threads.com/@jh1962bike/post/DhifFVmper7",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "32groove",
+          "text": "",
+          "permalink": "https://www.threads.com/@32groove/post/DhifDDyD3fx",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": [
+            {
+              "username": "powder_love_eat",
+              "text": "\ud83d\ude0d\ud83d\udc4d",
+              "permalink": "https://www.threads.com/@powder_love_eat/post/DhifW_QmocJ",
+              "photos": [],
+              "needs_response": true,
+              "action": "like",
+              "hidden": false,
+              "replies": []
+            }
+          ]
+        },
         {
           "username": "rickthomas742",
           "text": "- Dog Father Photography",
@@ -174,7 +209,7 @@
               "replies": [
                 {
                   "username": "hannele.heikkinen",
-                  "text": "Trees and clouds are reflecting in a river.",
+                  "text": "Trees and clouds are reflecting in a river. I rotated the photo sideways.",
                   "permalink": "https://www.threads.com/@hannele.heikkinen/post/DhieprigFA-",
                   "photos": [],
                   "needs_response": true,
@@ -413,6 +448,16 @@
           "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "powder_love_eat",
+              "text": "\ud83d\udc4d",
+              "permalink": "https://www.threads.com/@powder_love_eat/post/DhifT3Hmgpa",
+              "photos": [],
+              "needs_response": true,
+              "action": "like",
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "saars.foto",
               "text": "That pink is doing something wild to the lattice - the triangles get smaller and tighter as the roof curves away, so the whole thing feels like it is breathing. Where is this?",

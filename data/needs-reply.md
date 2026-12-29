@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (15)
+## Needs Reply (17)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **jh1962bike**: Traditional slate work on the side of a house. Small village in Germany. ([link](https://www.threads.com/@jh1962bike/post/DhifFVmper7))
+  - Photo: (photo pending description - will be described on a future run)
+- **32groove**:  ([link](https://www.threads.com/@32groove/post/DhifDDyD3fx))
+  - Photo: (photo pending description - will be described on a future run)
 - **rickthomas742**: - Dog Father Photography ([link](https://www.threads.com/@rickthomas742/post/Dhie0YZmFxb))
   - Photo: Description: The image shows the interior of a cylindrical tunnel with a wooden plank walkway receding into the center. The tunnel walls are lined with evenly spaced, bright, rectangular light sources, creating a radial pattern that converges at the far end. Photograph read: The composition is symmetrical, with the walkway leading toward a dark, circular opening at the center. Lighting is high-contrast, with bright, uniform illumination from the wall-mounted fixtures. The rendering is sharp in the mid-ground, with some visible texture on the wood and wall surfaces. Photo type: Architectural
 - **arrowood**:  ([link](https://www.threads.com/@arrowood/post/DhidoHckWqx))
@@ -17,7 +21,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The bars get a second shift as shadows across the floor, an…_
 - **globetoppers**: From a city street, I'm peeking inside a building lobby- loved the shadow of the number. ([link](https://www.threads.com/@globetoppers/post/DhiddAplH2h))
   - _Replying to: Those green and rust medallions were already busy, then the…_
-- **hannele.heikkinen**: Trees and clouds are reflecting in a river. ([link](https://www.threads.com/@hannele.heikkinen/post/DhieprigFA-))
+- **hannele.heikkinen**: Trees and clouds are reflecting in a river. I rotated the photo sideways. ([link](https://www.threads.com/@hannele.heikkinen/post/DhieprigFA-))
   - _Replying to: Okay, this one made me turn my phone. How did you build tha…_
 - **george.s.photo**: Thank you. 🙏 This was the second frame in 5(?) if I remember correctly. My wife was grabbing some juice at a juice bar and I had a few minutes to kill. ([link](https://www.threads.com/@george.s.photo/post/Dhid_wEpfD_))
   - _Replying to: Momentum is right - the chevrons are basically pointing him…_
