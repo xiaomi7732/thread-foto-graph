@@ -7,8 +7,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ## Needs Reply (30)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
-- **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhjJsooo4JF))
-  - Photo: Description: A close-up shows a honeybee on the center of a sunflower, with bright yellow petals radiating outward. The flower’s disc is composed of densely packed florets, with some appearing to be in bloom and others still developing. Photograph read: The image is a macro shot with shallow depth of field, focusing sharply on the bee and the immediate center of the flower. Lighting is bright and even, likely natural daylight, with a plain white background. The bee’s wings and body are visible, and the texture of the flower’s disc is discernible. Photo type: Macro
+- **shiawasemainichi5**:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhjKVIdI7vP))
+  - Photo: (photo pending description - will be described on a future run)
 - **jackiepassmore4**:  ([link](https://www.threads.com/@jackiepassmore4/post/DhjJOoUjBrY))
   - Photo: Description: The image shows a close-up of dark, fractured rock surfaces with numerous small, circular, light-colored organisms attached to the crevices and edges. Photograph read: The composition is tightly framed on the rock texture, with strong directional lighting casting shadows and highlights across the irregular surfaces. The rendering shows clear contrast between the dark rock and the lighter organisms, with visible edges and textures. Photo type: Macro
 - **tile_conscious**:  ([link](https://www.threads.com/@tile_conscious/post/DhjI7XHG7P6))
