@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **akmaleky**:  ([link](https://www.threads.com/@akmaleky/post/DhiubvHnzmI))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A red brick wall features a large circular window with a black frame, partially obscured by green leaves and branches in the foreground. Lush green foliage occupies the lower portion of the frame. Photograph read: The image is well-lit with even illumination across the brick wall and window. The circular window reflects an interior staircase and lighting. Branches with young leaves frame the window from above and to the right. The composition is centered on the window, with foreground foliage adding depth. Photo type: Architectural
 - **patricahewitt**: Ceiling in Galeries Lafayette, Paris ([link](https://www.threads.com/@patricahewitt/post/DhirZIJIHJR))
   - Photo: Description: The photograph shows a low-angle view of an ornate, arched glass and iron ceiling, featuring stained glass panels and intricate metalwork radiating from a central point. Photograph read: The composition is symmetrical, with radial lines converging at the center. Lighting is diffuse, illuminating the structure evenly. Rendering is clear, with fine details visible in the metalwork and glass patterns. Photo type: Architectural
 - **craigkeepingbusy**: Countless people have walked on this floor in the National Palace of Pena in Sintra, Portugal 🇵🇹 ([link](https://www.threads.com/@craigkeepingbusy/post/DhipX-QG-lB))
