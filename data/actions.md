@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (21)
+## Needs Reply (22)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **jacquiadams71**:  ([link](https://www.threads.com/@jacquiadams71/post/Dhi4q69Ch9R))
+  - Photo: (photo pending description - will be described on a future run)
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhi3SnHmNZV))
   - Photo: Description: A high-angle, low-light photograph captures a modern, geometrically complex skyscraper against a solid black sky. The building’s facade features irregular, layered protrusions and recessed windows, with some illuminated from within. Photograph read: The image is rendered in monochrome, with strong contrast between bright architectural elements and deep shadows. The composition is a dramatic upward angle, emphasizing the building’s verticality. Lighting appears to originate from interior sources, casting highlights on protruding sections and leaving others in shadow. Photo type: Architectural
 - **jdicillo**:  ([link](https://www.threads.com/@jdicillo/post/Dhi2960ln6j))
