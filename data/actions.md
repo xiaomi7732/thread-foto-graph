@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (31)
+## Needs Reply (32)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **suceee_mac**:  ([link](https://www.threads.com/@suceee_mac/post/DhjCgA9G8at))
+  - Photo: (photo pending description - will be described on a future run)
 - **gteam0**: New York City ([link](https://www.threads.com/@gteam0/post/DhjCQU3GII3))
   - Photo: Description: A black-and-white photograph captures a modern, angular skyscraper with a grid of windows, set against a cloudy sky, with a smaller building and tree visible in the foreground. Photograph read: The image is taken from a low angle, emphasizing the building’s height and geometric form. Lighting is even, with no visible shadows or highlights indicating a specific time of day. The contrast between the building’s facade and the sky is moderate, with no extreme overexposure or underexposure. Photo type: Architectural
 - **chasingbob**:  ([link](https://www.threads.com/@chasingbob/post/DhjBCSpCIxl))
