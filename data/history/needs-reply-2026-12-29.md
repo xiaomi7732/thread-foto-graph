@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **arrowood**:  ([link](https://www.threads.com/@arrowood/post/DhidoHckWqx))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black-and-white photograph shows a brick building facade with regularly spaced, rectangular, grid-patterned window coverings protruding outward. The windows are set in a repeating, diagonal pattern across the wall. Photograph read: The image is in monochrome, with high contrast between the dark brick and the lighter window frames. The composition is diagonal, emphasizing the repeating pattern of windows. Lighting appears even, casting minimal shadows, and the focus is consistent across the visible elements. Photo type: Architectural
 - **gnd_moments_in_paradise**:  ([link](https://www.threads.com/@gnd_moments_in_paradise/post/DhidjzwiAu8))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A woman walks away from the camera through a plaza with mirrored panels that reflect surrounding buildings and trees. The scene is urban, with architectural details and greenery visible in the background. Photograph read: The image is in black and white, with strong contrast between bright reflections and deep shadows. The composition uses the mirrored panels as leading lines, and the woman’s back is the primary focal point. Lighting is direct, casting sharp shadows on the pavement. Photo type: Urban installation
 - **hippiecat51**: This is at the Ohio State Reformatory, where one of my favorite movies was filmed - Shawshank Redemption. Worth the visit! ([link](https://www.threads.com/@hippiecat51/post/DhidnwJmdaR))
   - _Replying to: The bars get a second shift as shadows across the floor, an…_
 - **globetoppers**: From a city street, I'm peeking inside a building lobby- loved the shadow of the number. ([link](https://www.threads.com/@globetoppers/post/DhiddAplH2h))
