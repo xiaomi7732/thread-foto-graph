@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/Dhiawv-GcTJ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a close-up, symmetrical view of a building’s glass facade, with diagonal lines converging toward a central vertical seam. Reflections and shadows create a patterned, geometric texture across the surface. Photograph read: The composition is dominated by repeating diagonal lines and a central vertical axis, creating a strong V-shaped or chevron-like structure. Lighting is even and diffuse, with subtle tonal variations across the glass surface. Rendering is uniform, with no visible signs of motion blur, chromatic aberration, or sensor noise. Photo type: Abstract
 - **smilingjeannie**: Glasnevin Cemetery, Dublin ([link](https://www.threads.com/@smilingjeannie/post/DhiapLdHYlD))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a cluster of ornate, stone Celtic crosses and tombstones in a cemetery, with trees and a pale blue sky visible in the background. The central cross is large and detailed, with cutouts and a small cross atop its center. Photograph read: The image has a stylized, high-contrast rendering with saturated cyan skies and desaturated stone. The composition is dense with overlapping tombstones, creating a layered, almost abstract effect. Rendering appears to be digitally manipulated, with visible outlines and stylized shapes. Photo type: Stylized
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
