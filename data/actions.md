@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (8)
+## Needs Reply (9)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **brianroffe**: Durham Cathedral ([link](https://www.threads.com/@brianroffe/post/DhiXWA8gPBR))
+  - Photo: (photo pending description - will be described on a future run)
 - **d1xshooter**:  ([link](https://www.threads.com/@d1xshooter/post/DhiWx3LFiug))
   - Photo: Description: The photograph captures the interior of a large, multi-level arcade with a high, arched glass ceiling and symmetrical rows of hanging lights and columns. The perspective is from an upper level looking down into the central atrium. Photograph read: The image is taken from a mid-level vantage point, looking down a long, symmetrical corridor. Natural light filters through the glass ceiling, illuminating the space evenly. Artificial lighting from circular chandeliers and wall sconces is visible. The composition is symmetrical, with repeating architectural elements. The image appears sharp and well-lit, with no visible motion blur or distortion. Photo type: Architectural
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhiWql7gEYx))
