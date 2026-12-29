@@ -4,7 +4,7 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (8)
+## Needs Like (7)
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
 - suzannecheavens: Beautiful images. ([link](https://www.threads.com/@suzannecheavens/post/Dhbi5QchKCQ))
@@ -16,7 +16,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - dulfinluvmeli:  ([link](https://www.threads.com/@dulfinluvmeli/post/DhYKHWsga3h))
 - paul.moorman91: Barbados 😎 ([link](https://www.threads.com/@paul.moorman91/post/DhYG-a_FgdF))
 - tim22974: Yes& ([link](https://www.threads.com/@tim22974/post/DhYG0WZBUjd))
-
-### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
-- nilesite: Fabulous. ([link](https://www.threads.com/@nilesite/post/DhX2-b3pegp))
 

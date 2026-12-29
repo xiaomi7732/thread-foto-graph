@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (28)
+## Needs Reply (24)
 
 ### Cruise ([thread](https://www.threads.com/@saars.foto/post/DhevRDej7j8))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
@@ -63,22 +63,12 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **dan.farkas**: My pleasure. Thank you again. ([link](https://www.threads.com/@dan.farkas/post/DhYNZhWoNI9))
   - _Replying to: A ferry wake toward Victoria sounds like a fine kind of slo…_
 
-### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
-- **kes_ward**: Thank you so much. Congratulations to all with your amazing images. Well done. A mirrored table is perfectly placed in the centre and with a little patience lining up the camera for the correct composition I managed to capture this image. 😁 ([link](https://www.threads.com/@kes_ward/post/DhY1Ys1jtBk))
-  - _Replying to: @kes_ward opens the One Frame, One Year favorites with the …_
-- **hannele.heikkinen**: It was cold because of the -32 degrees, but it was worth it for that brief early January light and frosty haze. ([link](https://www.threads.com/@hannele.heikkinen/post/DhXP7iJgEdB))
-  - _Replying to: @hannele.heikkinen slide three of the One Frame, One Year f…_
-- **d1xshooter**: Just measured the Hop Rail Car and top of the Market, with the image before. Just a slight adjustment with camera. 40 yrs shooter. Technically sound, yet some luck gives you “That Shot” ([link](https://www.threads.com/@d1xshooter/post/DhXXIQPFgft))
-  - _Replying to: @d1xshooter slide four of the One Frame, One Year favorites…_
-- **d1xshooter**: Some incredible imagery!! Honored!! Thank you ([link](https://www.threads.com/@d1xshooter/post/DhXMyvVlpsy))
-  - _Replying to: @d1xshooter slide four of the One Frame, One Year favorites…_
-
 
 _Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (8)
+## Needs Like (7)
 
 ### Stillness in the Rush favorites 🏆 5 quiet frames from Chris… ([thread](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan))
 - suzannecheavens: Beautiful images. ([link](https://www.threads.com/@suzannecheavens/post/Dhbi5QchKCQ))
@@ -90,7 +80,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - dulfinluvmeli:  ([link](https://www.threads.com/@dulfinluvmeli/post/DhYKHWsga3h))
 - paul.moorman91: Barbados 😎 ([link](https://www.threads.com/@paul.moorman91/post/DhYG-a_FgdF))
 - tim22974: Yes& ([link](https://www.threads.com/@tim22974/post/DhYG0WZBUjd))
-
-### One Frame, One Year favorites 🏆 Merry Christmas. 5 frames f… ([thread](https://www.threads.com/@saars.foto/post/DhXMGj4lYKs))
-- nilesite: Fabulous. ([link](https://www.threads.com/@nilesite/post/DhX2-b3pegp))
 
