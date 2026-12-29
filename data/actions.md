@@ -6,19 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (10)
+## Needs Reply (6)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
-- **wkdodds**:  ([link](https://www.threads.com/@wkdodds/post/DhiX4c8Hue-))
-  - Photo: Description: The photograph captures an upward view of a large, geometrically patterned ceiling with a repeating triangular lattice structure, illuminated by pinkish-purple lighting. A portion of a train station interior is visible, including a digital display board and brickwork on the left. Photograph read: The ceiling’s lattice structure dominates the frame, with strong diagonal and horizontal lines creating a tessellated pattern. Lighting is uniform across the ceiling, casting a saturated pink hue. The perspective is angled upward, emphasizing the scale and geometry. The lower portion includes a partially visible digital display and structural elements. Photo type: Architecture
-- **brianroffe**: Durham Cathedral ([link](https://www.threads.com/@brianroffe/post/DhiXWA8gPBR))
-  - Photo: Description: The photograph shows the interior of a stone cathedral, featuring a vaulted ceiling with ribbed arches and multiple arched stained-glass windows that cast colored light into the space. Photograph read: The image is taken from a low angle looking upward, emphasizing the vaulted ceiling and the verticality of the structure. Light from the stained-glass windows creates bright patches against the darker stone. The composition is symmetrical, with windows arranged in a repeating pattern. The rendering is clear enough to discern architectural details and window designs, though some areas are in shadow. Photo type: Architectural
-- **d1xshooter**:  ([link](https://www.threads.com/@d1xshooter/post/DhiWx3LFiug))
-  - Photo: Description: The photograph captures the interior of a large, multi-level arcade with a high, arched glass ceiling and symmetrical rows of hanging lights and columns. The perspective is from an upper level looking down into the central atrium. Photograph read: The image is taken from a mid-level vantage point, looking down a long, symmetrical corridor. Natural light filters through the glass ceiling, illuminating the space evenly. Artificial lighting from circular chandeliers and wall sconces is visible. The composition is symmetrical, with repeating architectural elements. The image appears sharp and well-lit, with no visible motion blur or distortion. Photo type: Architectural
-- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhiWql7gEYx))
-  - Photo: Description: The image shows a close-up of a decorative surface composed of a grid of metallic-looking rectangular and circular beads, with reflective, faceted elements arranged in a repeating pattern. Photograph read: The composition is uniform and repetitive, with beads aligned in rows and columns. Lighting is diffuse and even, causing reflections on the facets and creating highlights on the metallic surfaces. Rendering is clear and detailed, with no visible distortion or motion blur. Photo type: Patterned
-- **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/DhiWkV-JKwi))
-  - Photo: Description: The photograph shows a close-up of stacked, folded rugs in a market or storage setting, with one large rug partially unrolled on the right, displaying intricate patterns and fringes. Photograph read: The image is composed with a vertical arrangement of stacked rugs on the left and a partially unrolled rug on the right. Lighting is even and diffuse, illuminating the textures and colors without harsh shadows. The rendering preserves the woven texture and pattern details of the rugs. Photo type: Product
+- **nilesite**: The Camino Inglés ([link](https://www.threads.com/@nilesite/post/DhiYm4ZCD76))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Cruise ([thread](https://www.threads.com/@saars.foto/post/DhevRDej7j8))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
