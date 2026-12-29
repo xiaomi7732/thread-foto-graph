@@ -4,11 +4,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (34)
+## Needs Reply (32)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
-- **winestains.ca**:  ([link](https://www.threads.com/@winestains.ca/post/DhjDF82FvAS))
-  - Photo: Description: An interior view of a large, unfinished wooden structure with exposed framing, showing a grid of beams and rafters casting sharp shadows across the gravel floor and walls. Photograph read: The composition is symmetrical, with strong diagonal and horizontal lines created by the wooden framework. Lighting is bright and direct, casting crisp, repeating shadows. The rendering is clear, with high contrast between light and shadow areas. Photo type: Architectural
 - **suceee_mac**:  ([link](https://www.threads.com/@suceee_mac/post/DhjCgA9G8at))
   - Photo: Description: The image shows a close-up of a palm frond with a central rachis and radiating leaflets, illuminated by a warm, reddish light. The background consists of out-of-focus green foliage and bright, diffuse light patches. Photograph read: The composition is vertical, with the frond occupying the center. Lighting is directional, casting a reddish hue on the frond’s surface and creating bright highlights in the background. The image exhibits shallow depth of field, with the frond in relatively sharp focus while the background is blurred. Photo type: Macro
 - **gteam0**: New York City ([link](https://www.threads.com/@gteam0/post/DhjCQU3GII3))
@@ -64,12 +62,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: I love when editing reveals something the eye walked past i…_
 - **gnd_moments_in_paradise**: Thanks for the kind feedback. It’s one of my all time favourites that I have taken. 📸📸 ([link](https://www.threads.com/@gnd_moments_in_paradise/post/Dhiphm9COPl))
   - _Replying to: Patience clearly paid off here. Thanks for sharing this one._
-- **marcia.wills**:  ([link](https://www.threads.com/@marcia.wills/post/DhjDDQ6k1dX))
-  - Photo: Description: A single dried, brown oak leaf rests on a grid of reddish-brown, textured paving tiles. The leaf is centrally positioned and casts a distinct shadow, with minor debris and small twigs scattered nearby. Photograph read: The image is a top-down, close-up shot with strong directional lighting casting sharp shadows. The leaf and tiles show clear texture, with high contrast between illuminated and shadowed areas. The composition is geometric, with the leaf breaking the uniformity of the tile grid. Photo type: Still life
-  - Photo: Description: The image displays a wall tiled with dark green rectangular tiles, interrupted by a decorative border of lighter green patterned tiles at the top and a single heart-shaped tile with pink tulip motifs in the center. Photograph read: The composition is vertical, with the heart tile centered horizontally in the lower half. Lighting is even and diffuse, casting minimal shadows. The rendering is flat, with no visible depth or texture beyond the tile surfaces and grout lines. Photo type: Architectural
-  - Photo: Description: A framed painting depicting a blue pitcher, a bowl with fruit, and a green bottle is mounted on a red brick wall with visible window openings. Photograph read: The painting is rendered in a flat, stylized manner with bold outlines and simplified forms. The background of the painting is a uniform golden-yellow. The frame is light-colored and rectangular. The brick wall behind it has a grid of dark window openings. The image has a digital or pixelated texture, with visible horizontal lines across the entire frame. Photo type: Digital/Screen Capture
-    - Watch-outs: The entire image exhibits a visible pixelated texture and horizontal line artifacts, reducing clarity of detail across the entire frame. The painting’s subject is rendered in a simplified, non-photographic style, limiting the perception of fine detail or texture.
-  - _Replying to: Mine would be this one. I titled it "Momentum". The striped…_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 

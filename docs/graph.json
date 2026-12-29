@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "machine, bubbles, bubble, entrance",
+      "label": "bubbles, bubble, machine, dim",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,7 +23,7 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 119,
+      "reply_count": 121,
       "replies": [
         {
           "username": "winestains.ca",
@@ -32,10 +32,21 @@
           "photos": [
             "Description: An interior view of a large, unfinished wooden structure with exposed framing, showing a grid of beams and rafters casting sharp shadows across the gravel floor and walls. Photograph read: The composition is symmetrical, with strong diagonal and horizontal lines created by the wooden framework. Lighting is bright and direct, casting crisp, repeating shadows. The rendering is clear, with high contrast between light and shadow areas. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The shadows are doing as much building as the wood here. Is this a finished space, or did you catch it mid-construction?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhjEEGKo74E",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "suceee_mac",
@@ -937,10 +948,21 @@
                 "",
                 "The entire image exhibits a visible pixelated texture and horizontal line artifacts, reducing clarity of detail across the entire frame. The painting\u2019s subject is rendered in a simplified, non-photographic style, limiting the perception of fine detail or texture."
               ],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "That little green heart tile in the middle of all that green - I think it is the one that pulls the whole set together. Where did you find that wall?",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DhjEFWMGPU2",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "saars.foto",
