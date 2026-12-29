@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "bubbles, bubble, machine, emits",
+      "label": "machine, bubble, bubbles, moss",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,7 +23,7 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 79,
+      "reply_count": 81,
       "replies": [
         {
           "username": "j_cobisme",
@@ -137,7 +137,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "32groove",
+                  "text": "Well, one night I decided to head out with my camera and capture some images in downtown Roanoke, Virginia. Roanoke City Public Library have these fin-like structures/partitions installed adjacent to the main building. In editing the image, I was somewhat surprised how applying vignetting highlighted the bend. I must note the lighting came from the backside of the partition. This might have something to do with it as well.",
+                  "permalink": "https://www.threads.com/@32groove/post/Dhiks-Yk8zS",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "powder_love_eat",
@@ -178,10 +189,21 @@
                   "photos": [
                     "Description: A weathered, cylindrical grain silo with a domed roof stands in a field, partially obscured by a large tree with autumnal foliage. A cow grazes at the base of the silo, with a cornfield visible in the background under a partly cloudy sky. Photograph read: The image is taken from a low angle, emphasizing the silo\u2019s height. Bright sunlight illuminates the sky and clouds, casting strong contrast on the silo\u2019s textured surface. The tree\u2019s branches frame the upper portion of the image, and the silo\u2019s repetitive window-like openings create a patterned visual rhythm. The image exhibits high contrast and saturated colors, with visible digital enhancement artifacts. Photo type: Aesthetic"
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "I describe what I see \ud83d\ude09",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dhik7gxmgqc",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
