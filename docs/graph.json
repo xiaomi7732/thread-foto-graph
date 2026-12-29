@@ -23,8 +23,20 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 149,
+      "reply_count": 154,
       "replies": [
+        {
+          "username": "posts.by.norman",
+          "text": "Floating walkway at Tambuli Beach Resort and Spa in Lapu-Lapu City, Cebu, Philippines",
+          "permalink": "https://www.threads.com/@posts.by.norman/post/DhjFTd6H0PP",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "aimeeday5883",
           "text": "",
@@ -262,7 +274,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "dawnofriverranch",
+                  "text": "I live outside of Chicago but I was born there",
+                  "permalink": "https://www.threads.com/@dawnofriverranch/post/DhjFhKCIOsn",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -295,7 +318,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "thatturtle",
+                  "text": "The clash. I dig tension in my images.",
+                  "permalink": "https://www.threads.com/@thatturtle/post/DhjFrtfn1Py",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -388,7 +422,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "bojonvelvet2.0",
+                  "text": "No, it was after dark. I did filter to b&w though, which may have darkened the sky.",
+                  "permalink": "https://www.threads.com/@bojonvelvet2.0/post/DhjFYHnGMdu",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -434,7 +479,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "popartsaints",
+                  "text": "It\u2019s found at The Getty Roman Villa outside L.A.",
+                  "permalink": "https://www.threads.com/@popartsaints/post/DhjFWaYk2cM",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

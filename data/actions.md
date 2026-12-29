@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (18)
+## Needs Reply (23)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **posts.by.norman**: Floating walkway at Tambuli Beach Resort and Spa in Lapu-Lapu City, Cebu, Philippines ([link](https://www.threads.com/@posts.by.norman/post/DhjFTd6H0PP))
+  - Photo: (photo pending description - will be described on a future run)
 - **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/DhjFG_kE9YR))
   - Photo: Description: A rust-colored, perforated metal fence casts intricate, repeating circular shadows onto a sidewalk. Two pedestrians walk away from the camera along the sidewalk, with parked cars and street elements visible in the background. Photograph read: The image is taken in bright daylight, with strong contrast between the illuminated sidewalk and the dark shadows. The fence’s pattern is clearly visible both as a physical structure and as its shadow. The composition is angled, following the fence’s line along the sidewalk. The foreground is dominated by the shadow pattern, while the background is less detailed. Photo type: Architectural
 - **42_z_photos**:  ([link](https://www.threads.com/@42_z_photos/post/DhjEh7Wlj6K))
@@ -23,7 +25,15 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The lamp is only half the piece - the shadows finish it on …_
 - **whoissilver**: They are on the pillars of a fence/screen around a hotel car park in the Perth centre. ([link](https://www.threads.com/@whoissilver/post/DhjElPOETsu))
   - _Replying to: It reads like a volume meter for a very quiet song. What ar…_
+- **dawnofriverranch**: I live outside of Chicago but I was born there ([link](https://www.threads.com/@dawnofriverranch/post/DhjFhKCIOsn))
+  - _Replying to: Two corn cobs of balconies and a scooter rider for scale. I…_
 - **shel_bee_g**: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
+- **thatturtle**: The clash. I dig tension in my images. ([link](https://www.threads.com/@thatturtle/post/DhjFrtfn1Py))
+  - _Replying to: Horizontal lines arguing with vertical ones, and the rusty …_
+- **bojonvelvet2.0**: No, it was after dark. I did filter to b&w though, which may have darkened the sky. ([link](https://www.threads.com/@bojonvelvet2.0/post/DhjFYHnGMdu))
+  - _Replying to: The building seems to be turning as it climbs. Was the blac…_
+- **popartsaints**: It’s found at The Getty Roman Villa outside L.A. ([link](https://www.threads.com/@popartsaints/post/DhjFWaYk2cM))
+  - _Replying to: Triangles all the way down, and then that little flower wai…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
 - **steve.cozort**: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
   - _Replying to: The crossing tracks turn the cobblestones into diamonds, ge…_
