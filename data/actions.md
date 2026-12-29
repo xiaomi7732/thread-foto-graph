@@ -6,19 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (10)
+## Needs Reply (6)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
-- **nilesite**: The Camino Inglés ([link](https://www.threads.com/@nilesite/post/DhiYm4ZCD76))
-  - Photo: Description: A paved road curves away from the viewer, with long, parallel shadows cast across its surface. A small, light-colored marker post with a blue and yellow emblem stands at the edge of a grassy embankment, partially in shadow. Photograph read: The image is taken from a low angle, emphasizing the shadows stretching diagonally across the asphalt. Lighting is directional, casting strong, dark silhouettes. The marker post is clearly visible, though partially in shadow. The grassy embankment shows varied green and brown tones, with some scattered white flowers. The sky is visible at the top edge, appearing overcast or hazy. Photo type: Documentary
-- **wkdodds**: Kings Cross Railway Station. .. London ([link](https://www.threads.com/@wkdodds/post/DhiY3PhnuDM))
-  - _Replying to: That pink is doing something wild to the lattice - the tria…_
-- **d1xshooter**: Maybe 15-20 minutes, we do what we have too!! lol ([link](https://www.threads.com/@d1xshooter/post/DhiYtvultD_))
-  - _Replying to: How long did you have to wait for it to empty out like that…_
 - **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
   - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
-- **auerbach_photos**: It was a market stall in Istanbul. Talim/rugs piled high in every corner ! ([link](https://www.threads.com/@auerbach_photos/post/DhiY55wpHIh))
-  - _Replying to: That fringe poking out in the middle is my favorite interru…_
 
 ### Cruise ([thread](https://www.threads.com/@saars.foto/post/DhevRDej7j8))
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
