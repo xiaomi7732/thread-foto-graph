@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "machine, bubbles, bubble, flurry",
+      "label": "bubble, machine, bubbles, moss",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,7 +23,7 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 228,
+      "reply_count": 240,
       "replies": [
         {
           "username": "swishykitty",
@@ -32,10 +32,21 @@
           "photos": [
             "Description: A series of red, geometrically framed hammocks arranged in a receding, tunnel-like pattern on a paved plaza, with trees and a modern building in the background. Photograph read: The image is taken from a low angle, looking down the central axis of the structure. Lighting is diffuse and even, suggesting an overcast day. The rendering is clear, with sharp edges on the red frames and visible texture on the hammock fabric. Depth is conveyed through repetition and perspective. Photo type: Installation"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A row of red houses with hammocks for floors - did you try one out, or just walk the tunnel?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj62XJJU7w",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "ccaldwellrn",
@@ -44,10 +55,21 @@
           "photos": [
             "Description: The photograph shows a ceiling-mounted chandelier composed of numerous circular, gold-toned elements arranged in a radial pattern, with some elements illuminated and others dim or unlit. Photograph read: The image is taken from below, looking upward at the chandelier. Lighting is directional, emanating from the circular elements, creating bright spots against a dark ceiling. The chandelier\u2019s structure is visible as a dense, geometric pattern of circular elements, with some appearing as silhouettes or dimmer than others. The image has a shallow depth of field, with the central cluster in focus and the outer elements slightly blurred. Photo type: Abstract"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That ceiling is doing its own star chart, dot after dot. Where were you when you spotted it?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj63gKFkPN",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "mcoger55",
@@ -66,10 +88,21 @@
           "photos": [
             "Description: The photograph shows a multi-level interior atrium with repeating structural elements, including black metal railings, grid panels, and vertical pipes, viewed from a low angle looking upward. The walls are a uniform beige tone, and lighting fixtures are mounted on the ceiling. Photograph read: The composition is symmetrical and linear, with strong vertical and horizontal lines creating a sense of depth. Lighting is artificial and even, illuminating the structure without harsh shadows. The rendering is clear, with visible textures and details on the metalwork and walls. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "I think the glass on the right is what saves it from pure symmetry - it keeps doubling the rails. Do you work in that building, or just pass through?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj64bplkBD",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "fugitivelightphotoco",
@@ -82,10 +115,21 @@
             "Description: The photograph shows the underside of a wooden pier extending over a beach, with waves crashing against the pilings. The scene is illuminated by warm, low-angle light, likely from sunrise or sunset. Photograph read: The composition uses repeating vertical and horizontal lines of the pier\u2019s structure to create a leading line into the distance. Lighting is directional, casting highlights on the wood and shadows in crevices. The rendering shows texture in the wood and sand, with visible wave spray and ocean surface detail. Photo type: Architectural",
             "Description: The photograph shows a silhouetted fire escape structure against a pale sky, framed between two dark building facades. The metal framework is visible as a geometric pattern, with stairs and railings forming angular, repeating shapes. Photograph read: The image is composed vertically, with the fire escape dominating the center. Lighting is high-contrast, with the escape and buildings in deep shadow against a bright, overcast sky. Rendering is flat and lacks texture or depth, with no visible depth-of-field variation. Photo type: Silhouette"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Five patterns in one set, and the pier pilings are my pick - that tunnel of weathered wood with the surf pushing through. Same pier in both of those frames?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj65n-jniK",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "sofyanvintage",
@@ -94,10 +138,21 @@
           "photos": [
             "Description: The photograph shows a dense, stacked arrangement of cylindrical pipes, viewed from above, with some pipes lying horizontally and others vertically or in overlapping layers. Photograph read: The image is in black and white, with high contrast between the dark pipe interiors and lighter outer surfaces. The composition is repetitive and geometric, with circular openings dominating the frame. Lighting appears even, casting minimal shadows, and the rendering is crisp, with clear edges and no visible motion blur or chromatic aberration. Photo type: Industrial"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Pipes on a truck, and suddenly it is all circles - the black-and-white makes the rows hum. Did you spot it loaded, or waiting to go?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj66g5lexz",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "68nursekelly",
@@ -106,10 +161,21 @@
           "photos": [
             "Description: The photograph shows a downward staircase with dark, reflective walls and wooden handrails, leading to a dimly lit landing where a person sits on a chair. The ceiling features recessed lighting and parallel structural beams. Photograph read: The image is taken from a low angle looking up the staircase, with strong vertical lines and symmetrical reflections on the walls. Lighting is artificial, with bright spots from ceiling fixtures and darker shadows. The rendering is sharp in the foreground and midground, with some visible texture on the stairs and handrails. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Those ceiling lights march straight down the hall and the handrails answer in gold. Where is this corridor?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj67mElSSX",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "kathip_21",
@@ -118,10 +184,21 @@
           "photos": [
             "Description: A modern pedestrian walkway with a white, slatted overhead canopy extends into the distance under a clear blue sky. People are visible walking along the path, with buildings and a distant monument visible in the background. Photograph read: The image is taken from a low angle, emphasizing the repeating structure of the canopy. Bright sunlight casts sharp, elongated shadows across the pavement. The sky is a uniform, vivid blue with no clouds. The foreground shows wet patches on the pavement, reflecting the canopy\u2019s structure. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The canopy writes its shadow right across the walkway, stripe after stripe. Is that a daily route for you?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj68g3lg06",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "agausemel",
@@ -130,10 +207,21 @@
           "photos": [
             "Description: The photograph captures a sky filled with white, wispy clouds against a blue background, framed by the silhouettes of bare trees and utility wires at the bottom. Photograph read: The clouds are arranged in elongated, somewhat parallel bands, with bright illumination from above. The foreground trees are dark and lack detail, with branches visible only as outlines. The sky occupies most of the frame, with no visible motion blur or distortion. Photo type: Aerial landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The sky laid out in rows like it was combed. How long did that pattern hold before it broke up?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj69kFDXBA",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "alice_lin__",
@@ -142,10 +230,21 @@
           "photos": [
             "Description: The photograph captures a sky filled with scattered, wispy clouds against a blue backdrop, with tree silhouettes and traffic lights visible at the bottom. Two green traffic lights are illuminated, and power lines crisscross the frame. Photograph read: The sky occupies the majority of the frame, with clouds arranged in a patterned, somewhat regular formation. Lighting suggests late afternoon or early evening, with a soft gradient near the horizon. The foreground elements are silhouetted, and the image has a slightly soft focus, particularly in the lower third. Photo type: Urban landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Mackerel sky over a green light - even the traffic got the go-ahead. Was that morning or evening?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj6-fTACq0",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "7oquinn",
@@ -154,10 +253,21 @@
           "photos": [
             "Description: A modern building facade with three rows of windows, some open and others boarded up with plywood. Two workers wearing blue hard hats are visible in the middle row, peeking out from an open window. Photograph read: The image is composed in a grid of nine rectangular window openings. Lighting is directional, casting sharp shadows across the gray tiled wall. The windows are framed by metallic sills, and the plywood boards show visible grain and fasteners. The middle row contains the only visible human subjects. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Nine windows, and the middle row is the only one with people in it - they really do steal the grid. Did they know you were shooting?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj6_czkQ2w",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "john_bilderback",
@@ -166,10 +276,21 @@
           "photos": [
             "Description: A dense field of flowering plants with predominantly red and orange blooms and green foliage fills the frame, with a few small purple flowers scattered among them. Photograph read: The image is evenly lit with natural daylight, showing a full-frame composition of dense vegetation. Color saturation is high, and the image appears to be a direct capture without visible post-processing artifacts or distortion. Photo type: Natural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Red and orange all the way to the edges, with a few purple dots hiding in it. What are these called?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj7Abmln8U",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "dasimscas",
@@ -178,10 +299,21 @@
           "photos": [
             "Description: A close-up shows a frozen pine branch with ice encasing its needles, culminating in a single droplet at the tip. The background is blurred green foliage. Photograph read: The image is a vertical close-up with shallow depth of field. Lighting is diffuse and even, illuminating the ice\u2019s crystalline texture. Rendering is clear on the main subject, with background elements out of focus. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One frozen drip doing all the work, with the needles frosted white around it. How cold was that morning?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhj7BVhFqVx",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "___nila.savitri",
