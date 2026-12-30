@@ -7,6 +7,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ## Needs Reply (39)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **ericpalonen**:  ([link](https://www.threads.com/@ericpalonen/post/Dhjbzp-CJpc))
+  - Photo: (photo pending description - will be described on a future run)
 - **robingpaulsen**:  ([link](https://www.threads.com/@robingpaulsen/post/DhjajxxFIT_))
   - Photo: Description: A long, arched tunnel with corrugated metal walls and a concrete floor, illuminated by overhead lights, leading to a closed metal door at the far end. Photograph read: The image is taken from a central perspective down the tunnel, with evenly spaced lights along the ceiling and yellow safety edges on the sides. The floor has small green lights embedded, and the walls show visible structural elements and wear. Lighting is functional and consistent, with no apparent motion blur or focus issues. Photo type: Industrial
 - **qwerasd_0800**:  ([link](https://www.threads.com/@qwerasd_0800/post/DhjXdD-DxpA))
@@ -15,8 +17,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: Three ceramic bowls with radial grooves and scattered white dots are arranged on a light-colored surface. The bowls have a dark, glossy finish and show reflections from ambient light. Photograph read: The image is taken from a slightly elevated angle, showing the bowls in a triangular arrangement. Lighting is diffuse, creating soft highlights on the glossy surfaces. The rendering is clear enough to discern the texture and pattern of the bowls, with no visible motion blur or distortion. Photo type: Still life
 - **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
   - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro
-- **atmananda1958**: Nice picture! Wish you a happy day❤️🌹🙏 ([link](https://www.threads.com/@atmananda1958/post/DhjYBcJjyGj))
-  - _Replying to: The quiet geometry of wild ferns. Looking closely at how ev…_
 - **lucillepippetti**:  ([link](https://www.threads.com/@lucillepippetti/post/DhjQCeIoMw0))
   - Photo: Description: The image shows a close-up of a fluffy, white, spherical seed head, likely from a dandelion or similar plant, with blurred green foliage in the background. Photograph read: The central subject is rendered with a soft, radial blur, suggesting motion or focus issues. Lighting is even and diffused, with no harsh shadows or highlights. The rendering appears painterly or digitally altered, with visible texture and streaks rather than photographic detail. Photo type: Abstract
     - Watch-outs: The entire image exhibits significant motion blur or soft focus, obscuring fine structure of the seed head. Background foliage is indistinct and lacks sharp definition, reducing context and depth.
