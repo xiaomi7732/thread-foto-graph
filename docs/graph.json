@@ -17,7 +17,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@yvonnepevie/post/DhlxtvblIwf",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: Two whales are partially submerged in calm water, each exhaling a large plume of mist or water vapor into the air. Distant, hazy mountains form the background under a pale sky. Photograph read: The image has a soft, slightly out-of-focus quality. Lighting is even and diffused, with no harsh shadows or highlights. The water surface reflects the sky, and the mist plumes are rendered as diffuse, cloud-like shapes. The whales are visible only as dark silhouettes with minimal surface detail. Photo type: Natural"
+          ],
+          "watch_outs": [
+            "The whales\u2019 dorsal regions are indistinct and lack texture, appearing as flat, dark shapes. The mist plumes are blurred and lack fine structure, obscuring any internal detail or motion."
           ],
           "needs_response": true,
           "action": "reply",
@@ -1274,14 +1277,24 @@
                   "text": "The while tree came down during the storm. Missed my car by about 5 or 6 inches but it blocked the road into the court. More pictures below in case you're curious. During and after the storm. Got someone from landscaping out to cut up the tree during the storm so it didn't keep blocking the drain.",
                   "permalink": "https://www.threads.com/@rustyb1965/post/DhlzjsSoEVG",
                   "photos": [
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)",
-                    "(photo pending description - will be described on a future run)"
+                    "Description: A rainy, overcast outdoor scene viewed through a wet window, showing a driveway with a silver van parked on the right, surrounded by bare trees, shrubs, and decorative garden items. Photograph read: The image is captured through a rain-splattered window, resulting in visible water droplets across the frame. Lighting is flat and diffused due to overcast conditions. The composition is straightforward, with the van and foreground garden items as primary subjects. Rendering is muted with low contrast and no discernible depth of field. Photo type: Documentary",
+                    "Description: A fallen tree with moss-covered branches lies across a grassy yard adjacent to a brick house, with a street and commercial buildings visible in the background under an overcast sky. Photograph read: The image is taken from a slightly elevated angle, showing a wide view of the yard and street. Lighting is diffuse and even, with no harsh shadows. The image has a moderate level of detail, with visible texture on the tree bark and grass. No signs of motion blur, focus issues, or chromatic aberration are evident. Photo type: Documentary",
+                    "Description: A fallen tree with moss-covered branches lies across a grassy yard adjacent to a brick house and sidewalk. In the background, a street, bare trees, and commercial buildings are visible under an overcast sky. Photograph read: The image is taken from a slightly elevated angle, capturing the fallen tree as the central subject. Lighting is diffuse and even, typical of an overcast day. The image has moderate resolution, with visible texture in the grass, bark, and moss. No signs of motion blur, overexposure, or underexposure are evident. Photo type: Documentary",
+                    "Description: A large, uprooted tree lies on a sidewalk, with exposed roots and a broken trunk, surrounded by green and reddish shrubs. In the background, a street, residential houses, and tall pine trees are visible. Photograph read: The image is taken from a slightly elevated angle, with natural daylight illuminating the scene. The focus is reasonably sharp on the tree and surrounding vegetation, though some areas show mild softness. The composition places the fallen tree as the central subject, with background elements providing context. Photo type: Documentary",
+                    "Description: A cut tree trunk lies on muddy ground near a riverbank, with exposed roots and a second stump visible behind it. Green shrubs and scattered leaves surround the scene. Photograph read: The image is taken from a slightly elevated angle, showing natural daylight with even illumination. The focus is reasonably sharp on the tree trunks and surrounding ground, though some texture detail is lost in the mud and foliage. No visible signs of motion blur or lens distortion. Photo type: Documentary",
+                    "Description: A white car drives through flooded street water, with tall pine trees lining the background and a street sign reading \"King George Ct\" visible. Raindrops obscure the foreground, and a wind chime and small flag stand in the grassy area near the curb. Photograph read: The image is taken through a rain-splattered window, resulting in visible droplets across the frame. Lighting is diffuse and overcast, with muted tones and low contrast. The scene appears wet and foggy, with no discernible shadows or highlights. The car and background are slightly blurred, likely due to motion or atmospheric conditions. Photo type: Documentary",
+                    "Description: The photograph shows rain falling onto a wet, gray paved surface, with a patch of green grass and some dry leaves visible in the bottom right corner. Photograph read: The image is captured from a high angle, showing the raindrops impacting the pavement and creating ripples. Lighting is diffuse and even, with no strong directional highlights or shadows. The surface texture of the pavement is visible, though not sharply defined. The grass and leaves are in the lower right, slightly out of focus relative to the pavement. Photo type: Documentary",
+                    "Description: A wet concrete sidewalk features a storm drain grate partially clogged with fallen leaves and debris, with a small puddle flowing toward it. A discarded card lies on the curb beside the drain. Photograph read: The image is taken from a high angle, showing the drain and surrounding wet pavement. Lighting is diffuse and even, suggesting overcast conditions. The image has no visible motion blur or lens distortion, and the focus is adequate for the subject, though not sharp. Photo type: Documentary"
+                  ],
+                  "watch_outs": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "- Raindrops obscure the foreground, reducing clarity of the grass, flag, and wind chime. - Motion blur and atmospheric haze reduce sharpness and detail of the car and distant trees.",
+                    "",
+                    ""
                   ],
                   "needs_response": true,
                   "action": "reply",
