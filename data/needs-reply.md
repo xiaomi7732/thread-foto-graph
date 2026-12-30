@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (35)
+## Needs Reply (36)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **swishykitty**:  ([link](https://www.threads.com/@swishykitty/post/Dhj5oWAloUC))
+  - Photo: (photo pending description - will be described on a future run)
 - **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/Dhj2sxyoMz2))
   - Photo: Description: The photograph shows a ceiling-mounted chandelier composed of numerous circular, gold-toned elements arranged in a radial pattern, with some elements illuminated and others dim or unlit. Photograph read: The image is taken from below, looking upward at the chandelier. Lighting is directional, emanating from the circular elements, creating bright spots against a dark ceiling. The chandelier’s structure is visible as a dense, geometric pattern of circular elements, with some appearing as silhouettes or dimmer than others. The image has a shallow depth of field, with the central cluster in focus and the outer elements slightly blurred. Photo type: Abstract
 - **sfbaynative**: View of the interior tower, Pioneer Endicott Building, St. Paul, MN. ([link](https://www.threads.com/@sfbaynative/post/Dhjy3b6mQDa))
