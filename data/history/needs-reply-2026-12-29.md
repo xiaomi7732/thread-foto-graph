@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **dasimscas**: Frosty morning ([link](https://www.threads.com/@dasimscas/post/Dhjfa7EjE5b))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows a frozen pine branch with ice encasing its needles, culminating in a single droplet at the tip. The background is blurred green foliage. Photograph read: The image is a vertical close-up with shallow depth of field. Lighting is diffuse and even, illuminating the ice’s crystalline texture. Rendering is clear on the main subject, with background elements out of focus. Photo type: Macro
 - **___nila.savitri**: Thank you! Wishing you a peaceful, happy day filled with good vibes 🌿🙏😊 ([link](https://www.threads.com/@___nila.savitri/post/DhjccQrGjsJ))
 - **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
   - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro

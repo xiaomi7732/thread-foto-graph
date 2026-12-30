@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "bubble, machine, bubbles, event",
+      "label": "bubble, bubbles, machine, child",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -30,7 +30,7 @@
           "text": "Frosty morning",
           "permalink": "https://www.threads.com/@dasimscas/post/Dhjfa7EjE5b",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up shows a frozen pine branch with ice encasing its needles, culminating in a single droplet at the tip. The background is blurred green foliage. Photograph read: The image is a vertical close-up with shallow depth of field. Lighting is diffuse and even, illuminating the ice\u2019s crystalline texture. Rendering is clear on the main subject, with background elements out of focus. Photo type: Macro"
           ],
           "needs_response": true,
           "action": "reply",
