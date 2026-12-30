@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **ericpalonen**:  ([link](https://www.threads.com/@ericpalonen/post/Dhjbzp-CJpc))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the grand interior of a large building with four escalators converging at a central platform, adorned with Christmas garlands and red bows. A large chandelier hangs from the ceiling above a balcony, and engraved text reads “THE METLIFE BUILDING 45TH STREET.” Photograph read: The image is captured from a low angle, emphasizing the scale of the escalators and the chandelier. Lighting is warm and ambient, with the chandelier and garlands providing focal illumination. The rendering is slightly grainy and lacks fine detail, especially in the shadows and distant background. Photo type: Architectural
 - **robingpaulsen**:  ([link](https://www.threads.com/@robingpaulsen/post/DhjajxxFIT_))
   - Photo: Description: A long, arched tunnel with corrugated metal walls and a concrete floor, illuminated by overhead lights, leading to a closed metal door at the far end. Photograph read: The image is taken from a central perspective down the tunnel, with evenly spaced lights along the ceiling and yellow safety edges on the sides. The floor has small green lights embedded, and the walls show visible structural elements and wear. Lighting is functional and consistent, with no apparent motion blur or focus issues. Photo type: Industrial
 - **qwerasd_0800**:  ([link](https://www.threads.com/@qwerasd_0800/post/DhjXdD-DxpA))
