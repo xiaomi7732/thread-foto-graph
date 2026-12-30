@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **sofyanvintage**: Pipe..on the truck ([link](https://www.threads.com/@sofyanvintage/post/Dhjqvpqk2JM))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a dense, stacked arrangement of cylindrical pipes, viewed from above, with some pipes lying horizontally and others vertically or in overlapping layers. Photograph read: The image is in black and white, with high contrast between the dark pipe interiors and lighter outer surfaces. The composition is repetitive and geometric, with circular openings dominating the frame. Lighting appears even, casting minimal shadows, and the rendering is crisp, with clear edges and no visible motion blur or chromatic aberration. Photo type: Industrial
 - **68nursekelly**:  ([link](https://www.threads.com/@68nursekelly/post/DhjpvWcHfYM))
   - Photo: Description: The photograph shows a downward staircase with dark, reflective walls and wooden handrails, leading to a dimly lit landing where a person sits on a chair. The ceiling features recessed lighting and parallel structural beams. Photograph read: The image is taken from a low angle looking up the staircase, with strong vertical lines and symmetrical reflections on the walls. Lighting is artificial, with bright spots from ceiling fixtures and darker shadows. The rendering is sharp in the foreground and midground, with some visible texture on the stairs and handrails. Photo type: Architectural
 - **kathip_21**:  ([link](https://www.threads.com/@kathip_21/post/Dhjkki7mH0f))
