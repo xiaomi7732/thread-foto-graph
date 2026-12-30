@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (32)
+## Needs Reply (33)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **fugitivelightphotoco**:  ([link](https://www.threads.com/@fugitivelightphotoco/post/Dhjr0ESH77I))
@@ -45,6 +45,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two grids meeting at the corner, and the shadows tucked int…_
 - **ronaldstamant**: Yes that is one of the Royal Bank Towers. It was the building from the first scene of the movie Kick Ass ([link](https://www.threads.com/@ronaldstamant/post/DhjllBknaP5))
   - _Replying to: Windows shrinking to a point, with that black wedge of a ne…_
+- **posts.by.norman**: Oh, yes it did! I didn't dare walk near the edge. Hahaha! ([link](https://www.threads.com/@posts.by.norman/post/Dhjx1_hn2P-))
+  - _Replying to: The walkway panels look like scales, and the whole path flo…_
 - **aimeeday5883**: I don’t know the name of the street. This is the fence surrounding the state archives of Oaxaca, Mexico ([link](https://www.threads.com/@aimeeday5883/post/Dhjg3sAGBKA))
   - _Replying to: Lace shadows spilling across the sidewalk while everyone ju…_
 - **42_z_photos**: The Sheraton Downtown Nashville ([link](https://www.threads.com/@42_z_photos/post/DhjhmBEFgoO))
