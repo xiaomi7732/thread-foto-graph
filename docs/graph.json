@@ -23,8 +23,32 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 213,
+      "reply_count": 216,
       "replies": [
+        {
+          "username": "kathip_21",
+          "text": "",
+          "permalink": "https://www.threads.com/@kathip_21/post/Dhjkki7mH0f",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "agausemel",
+          "text": "",
+          "permalink": "https://www.threads.com/@agausemel/post/DhjkYZHpfr1",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "alice_lin__",
           "text": "",
@@ -367,7 +391,21 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "tile_conscious",
+                  "text": "This is One New York Plaza near the South Street Seaport and Staten Island Ferry (Whitehall Terminal). Taken from the Brooklyn Bridge.",
+                  "permalink": "https://www.threads.com/@tile_conscious/post/DhjkfhHG0iK",
+                  "photos": [
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)"
+                  ],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
