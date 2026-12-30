@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (28)
+## Needs Reply (29)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **68nursekelly**:  ([link](https://www.threads.com/@68nursekelly/post/DhjpvWcHfYM))
+  - Photo: (photo pending description - will be described on a future run)
 - **kathip_21**:  ([link](https://www.threads.com/@kathip_21/post/Dhjkki7mH0f))
   - Photo: Description: A modern pedestrian walkway with a white, slatted overhead canopy extends into the distance under a clear blue sky. People are visible walking along the path, with buildings and a distant monument visible in the background. Photograph read: The image is taken from a low angle, emphasizing the repeating structure of the canopy. Bright sunlight casts sharp, elongated shadows across the pavement. The sky is a uniform, vivid blue with no clouds. The foreground shows wet patches on the pavement, reflecting the canopy’s structure. Photo type: Architectural
 - **agausemel**:  ([link](https://www.threads.com/@agausemel/post/DhjkYZHpfr1))
