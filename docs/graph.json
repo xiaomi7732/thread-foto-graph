@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "machine, bubble, bubbles, flurry",
+      "label": "machine, bubble, bubbles, emits",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -30,7 +30,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@68nursekelly/post/DhjpvWcHfYM",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph shows a downward staircase with dark, reflective walls and wooden handrails, leading to a dimly lit landing where a person sits on a chair. The ceiling features recessed lighting and parallel structural beams. Photograph read: The image is taken from a low angle looking up the staircase, with strong vertical lines and symmetrical reflections on the walls. Lighting is artificial, with bright spots from ceiling fixtures and darker shadows. The rendering is sharp in the foreground and midground, with some visible texture on the stairs and handrails. Photo type: Architectural"
           ],
           "needs_response": true,
           "action": "reply",

@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **68nursekelly**:  ([link](https://www.threads.com/@68nursekelly/post/DhjpvWcHfYM))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a downward staircase with dark, reflective walls and wooden handrails, leading to a dimly lit landing where a person sits on a chair. The ceiling features recessed lighting and parallel structural beams. Photograph read: The image is taken from a low angle looking up the staircase, with strong vertical lines and symmetrical reflections on the walls. Lighting is artificial, with bright spots from ceiling fixtures and darker shadows. The rendering is sharp in the foreground and midground, with some visible texture on the stairs and handrails. Photo type: Architectural
 - **kathip_21**:  ([link](https://www.threads.com/@kathip_21/post/Dhjkki7mH0f))
   - Photo: Description: A modern pedestrian walkway with a white, slatted overhead canopy extends into the distance under a clear blue sky. People are visible walking along the path, with buildings and a distant monument visible in the background. Photograph read: The image is taken from a low angle, emphasizing the repeating structure of the canopy. Bright sunlight casts sharp, elongated shadows across the pavement. The sky is a uniform, vivid blue with no clouds. The foreground shows wet patches on the pavement, reflecting the canopy’s structure. Photo type: Architectural
 - **agausemel**:  ([link](https://www.threads.com/@agausemel/post/DhjkYZHpfr1))
