@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (31)
+## Needs Reply (32)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **fugitivelightphotoco**:  ([link](https://www.threads.com/@fugitivelightphotoco/post/Dhjr0ESH77I))
@@ -55,6 +55,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **bojonvelvet2.0**: It didn’t really change it that much, just took some color out of the lower windows. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhjgph0ET7R))
   - _Replying to: After dark explains that sky - the filter just finished the…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
+- **akmaleky**: It's a coffee shop we visited during our last holiday ([link](https://www.threads.com/@akmaleky/post/DhjvXp0n2Zp))
+  - _Replying to: Brick grid, one round window, and the new green shoots refu…_
 - **j_cobisme**: I spot them right away ([link](https://www.threads.com/@j_cobisme/post/DhjlppjH4y5))
   - _Replying to: Curves on the left, strict grid on the right - did you spot…_
 - **steve.cozort**: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
