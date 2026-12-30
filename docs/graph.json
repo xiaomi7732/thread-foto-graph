@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "machine, bubble, bubbles, boy",
+      "label": "bubble, machine, bubbles, magic",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -30,7 +30,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@ulkaraut211/post/DhkB1lMlpJh",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: An elevated view of a residential street with parked cars, bare trees, and a multi-story building in the background, viewed through a window with visible condensation or fog. Photograph read: The image is captured from a high vantage point, with tree branches in the foreground partially obscuring the view. Lighting is diffuse and muted, suggesting overcast or foggy conditions. The image has a soft, slightly hazy quality, with no sharp focus or defined depth of field evident. Photo type: Urban documentary"
+          ],
+          "watch_outs": [
+            "- Foreground tree branches obscure significant portions of the scene, reducing visibility of vehicles and street details. - Overall image has a hazy, low-contrast appearance, limiting detail resolution across the entire frame."
           ],
           "needs_response": true,
           "action": "reply",
