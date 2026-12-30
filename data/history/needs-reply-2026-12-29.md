@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (20)
+## Needs Reply (21)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **7oquinn**:  ([link](https://www.threads.com/@7oquinn/post/DhjiMqUjfcX))
+  - Photo: (photo pending description - will be described on a future run)
 - **john_bilderback**:  ([link](https://www.threads.com/@john_bilderback/post/DhjhlPLpV36))
   - Photo: Description: A dense field of flowering plants with predominantly red and orange blooms and green foliage fills the frame, with a few small purple flowers scattered among them. Photograph read: The image is evenly lit with natural daylight, showing a full-frame composition of dense vegetation. Color saturation is high, and the image appears to be a direct capture without visible post-processing artifacts or distortion. Photo type: Natural
 - **dasimscas**: Frosty morning ([link](https://www.threads.com/@dasimscas/post/Dhjfa7EjE5b))
