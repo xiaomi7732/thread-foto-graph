@@ -8,11 +8,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **raigasanda**:  ([link](https://www.threads.com/@raigasanda/post/DhlqR0enVjI))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up of a red rose with visible water droplets on its petals, set against a blurred green background. Photograph read: The rose is centrally framed with shallow depth of field, isolating it from the background. Lighting is even and diffused, highlighting petal texture and droplets. Rendering preserves color saturation and surface detail without visible noise or distortion. Photo type: Macro
 - **monihaitzfrau**: A droplet at sunrise.⁠⁠⁠⁠ ([link](https://www.threads.com/@monihaitzfrau/post/DhlpgMKDrad))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single grass blade with a dewdrop at its tip is in focus, set against a blurred background of warm and cool tones. The background shows soft gradients and indistinct shapes. Photograph read: The composition centers the blade vertically, with shallow depth of field blurring the background. Lighting appears to be backlighting, creating a glowing rim around the blade and a reflective sphere in the dewdrop. The rendering is smooth with no visible noise or distortion. Photo type: Macro
 - **rlynncass3**: A droplet of Lily nectar. ([link](https://www.threads.com/@rlynncass3/post/DhlpUiRHyNx))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up of a flower’s reproductive parts, featuring a dewdrop on a green stigma and dried anthers, with soft-focus petals in the foreground and background. Photograph read: The image has a shallow depth of field, with the dewdrop and stigma in focus while surrounding elements are blurred. Lighting is bright and even, casting subtle highlights on the dewdrop and petal surfaces. Rendering is smooth with no visible noise or distortion. Photo type: Macro
 - **severina_moone**: Four droplets, the fourth slightly offset. Yes, the hair is so fine that it doesn't puncture the surface tension and just rolls off. The leaves are as soft as the finest velvet. ([link](https://www.threads.com/@severina_moone/post/DhlqYAJjGRj))
   - _Replying to: One droplet on all that soft gray fuzz - it barely looks re…_
 - **chandlerwarren**: Daughter’s back yard. Puyallup WA ([link](https://www.threads.com/@chandlerwarren/post/DhlrcB9o43r))
@@ -28,26 +28,28 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **snappy.one**: This was in early spring, no ferns now the ground is bare and frozen here. ([link](https://www.threads.com/@snappy.one/post/DhlrVyYGIAK))
   - _Replying to: Still unfurling and already carrying droplets on every fron…_
 - **westheadmonicamarie**:  ([link](https://www.threads.com/@westheadmonicamarie/post/DhlXYofoLwW))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A partially consumed Stella Artois beer can and a frosted glass sit on a granite countertop, beside a lit candle in a glass jar and a tray with snacks. A pair of sunglasses rests nearby, with a window and outdoor patio furniture visible in the background. Photograph read: The image is taken from a slightly elevated angle, with natural daylight illuminating the scene. The candle provides a warm, localized glow, contrasting with the cooler ambient light. The focus is generally adequate, though some areas, like the glass and can, show slight softness. Reflections and condensation are visible on the glass. Photo type: Casual lifestyle
 - **harleynana60**: Yes, it was. The air was so clean 😊 ([link](https://www.threads.com/@harleynana60/post/Dhlpn1NH7Ym))
   - _Replying to: The droplets are strung along those needles like tiny light…_
 - **pamwilhelmhinderleider**: The Robert in NYC ([link](https://www.threads.com/@pamwilhelmhinderleider/post/DhlUXTJk1fU))
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image captures an interior space with a ceiling featuring illuminated geometric panels and a large mirror reflecting people and colorful furniture below. Photograph read: The composition is tilted, with the ceiling and mirror dominating the frame. Lighting is artificial, with bright linear LEDs and ambient room light. Reflections in the mirror show distorted, low-contrast images of people and objects. Photo type: Abstract
+  - Photo: Description: The image shows a modern staircase with glowing orange rectangular steps, viewed from a low angle. To the right, a mirrored wall reflects the staircase and surrounding elements, including a ceiling with pink-lit geometric shapes. Photograph read: The composition is vertical, emphasizing the staircase’s ascent. Lighting is artificial, with warm orange illumination from within the steps and cooler ambient tones from the mirrored surfaces. Rendering is clean and sharp, with no visible distortion or motion blur. Photo type: Architecture
 - **dominicfrancistorino**: eh ([link](https://www.threads.com/@dominicfrancistorino/post/DhlS29Hm3xu))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up black-and-white photograph of a rose with water droplets on its petals, surrounded by leaves in the foreground and blurred foliage in the background. Photograph read: The rose is centrally framed, with shallow depth of field blurring the background. Lighting appears even, highlighting petal texture and droplets. Rendering is monochromatic, with high contrast between light and dark areas, preserving fine detail on the rose and leaves. Photo type: Portrait
 - **howellbch**:  ([link](https://www.threads.com/@howellbch/post/DhlR43WGCDX))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image depicts a stylized, abstracted garden scene with agave-like plants and red flowering spikes, rendered with high-contrast, painterly strokes and glowing edges. Photograph read: The composition is dominated by vertical and radial plant forms with saturated, luminous colors. Lighting appears flat and diffused, with no discernible direction or shadow. The rendering style applies exaggerated edge highlights and color separation, creating a stylized, non-realistic appearance. Photo type: Digital Artistic Rendering
+    - Watch-outs: Whole image exhibits heavy stylization with visible brushstroke-like artifacts, obscuring fine detail and natural texture. The central plant forms are rendered as glowing, abstracted shapes with no discernible surface detail or structure.
   - _Replying to: Going to my driveway turned and turned around after recent …_
 - **howellbch**: This time of the year ([link](https://www.threads.com/@howellbch/post/DhlR77ImD3W))
   - _Replying to: (photo reply, no text)_
 - **rehmeyermary**: Your welcome, He definitely wasn't expecting that big of a splash. ([link](https://www.threads.com/@rehmeyermary/post/DhlN7FNm60Y))
   - _Replying to: One and done sounds exactly right for a splash like that. T…_
 - **corwyn671**:  ([link](https://www.threads.com/@corwyn671/post/DhlAR2FGExh))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image displays a monochromatic abstract pattern of irregular, branching white and gray shapes against a solid black background, filling the entire frame. Photograph read: The composition is uniform and fills the frame with repetitive, organic-looking forms. Lighting is flat and even, with no discernible directional light source or shadows. The rendering is digital or digitally simulated, with consistent contrast and no visible sensor noise or film grain. Photo type: Abstract
 - **lolaspop38**: My gf vagina ([link](https://www.threads.com/@lolaspop38/post/Dhk_SxdADhh))
 - **medium.gords7**: Trying to escape the effects of a blowhole in Ensenada, Mexico! ([link](https://www.threads.com/@medium.gords7/post/Dhk-RNkm8W7))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A group of people stands before a large, misty waterfall cascading down a rocky cliff face. A woman in a green jacket and sunglasses smiles toward the camera, while others, including a child in a yellow outfit, are positioned nearby. Photograph read: The image is taken in bright daylight, with the waterfall dominating the right side of the frame. The water appears as a dense, sparkling spray, obscuring fine detail in that area. The subjects are relatively in focus, but the overall image has a slight softness and visible digital noise. Photo type: Documentary
+    - Watch-outs: The waterfall’s spray creates a bright, overexposed area that reduces contrast and detail in the right half of the image. The woman’s face is partially obscured by the spray’s brightness and the image’s overall softness, limiting facial detail clarity.
 - **nimaalaa1**: What a beautiful capture. So lovely 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DhlSGN5mSLx))
   - _Replying to: Great capture!_
 - **simona.koenig_09**: One of my favourites ☺️✨. Thank you Nirmala ▓ ([link](https://www.threads.com/@simona.koenig_09/post/DhlnhQ7kXD5))
@@ -55,13 +57,14 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **sireteris**: In Estonia, November and December are a time of golden light—provided, of course, that the sun makes an appearance. ([link](https://www.threads.com/@sireteris/post/DhlS8WFJQZv))
   - _Replying to: Mid-December light is stingy like that. Glad you caught som…_
 - **ben.bennion**: Thanks. I spotted this one in a stately home nearby that has been kept in the state it was when handed over to the National Trust . It preserved the house rather than repair and repaint ([link](https://www.threads.com/@ben.bennion/post/Dhk_HJQmks6))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a close-up of a weathered wooden surface with peeling white paint, viewed through a window with a dark frame. The background is out of focus, showing blurred green and white tones. Photograph read: The image is a horizontal close-up with shallow depth of field. Lighting is even and diffuse, with no harsh shadows or highlights. The focus is sharp on the wood’s texture, while the background and window frame are blurred. The surface shows clear cracks and flaking paint. Photo type: Macro
   - _Replying to: The humble clothes line, quietly stealing the show. Perfect._
 - **kidsdrs**:  ([link](https://www.threads.com/@kidsdrs/post/DhlADqFGs4F))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A multi-story building with classical columns and arched windows is illuminated with a rainbow gradient of colored lights along its facade, set against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the building’s height and architectural features. The lighting is artificial and saturated, casting vivid hues across the structure. The rendering appears to be a digital photograph with visible color banding and slight overexposure in the brightest areas. Photo type: Commercial
   - _Replying to: Pattern Tuesday favorites are up - five patterns that stopp…_
 - **rajeshwar8380**:  ([link](https://www.threads.com/@rajeshwar8380/post/Dhk-v-XjrNi))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows the interior of a large, ornate train station with a high, arched glass and metal roof structure. A digital clock display hangs prominently in the upper portion of the frame, with platform numbers visible below. Photograph read: The image is taken from a low angle looking upward, capturing the ceiling’s intricate framework and decorative elements. Natural light filters through the glass panels, creating bright areas contrasted with shadowed structural beams. The digital clock is clearly legible, but surrounding details are partially obscured by structural elements and shadows. Photo type: Architectural
+    - Watch-outs: - The digital clock display is partially obscured by reflections and mounting hardware, reducing legibility of the digits. - Structural beams and overhead pipes cast shadows across the ceiling, obscuring fine decorative details in those areas.
   - _Replying to: Pattern Tuesday favorites are up - five patterns that stopp…_
 
 ### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhkJhdoG1px))
