@@ -6,16 +6,22 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (14)
+## Needs Reply (17)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **dasimscas**: Frosty morning ([link](https://www.threads.com/@dasimscas/post/Dhjfa7EjE5b))
   - Photo: Description: A close-up shows a frozen pine branch with ice encasing its needles, culminating in a single droplet at the tip. The background is blurred green foliage. Photograph read: The image is a vertical close-up with shallow depth of field. Lighting is diffuse and even, illuminating the ice’s crystalline texture. Rendering is clear on the main subject, with background elements out of focus. Photo type: Macro
+- **___nila.savitri**: I spotted this one out on a trail—nature’s quiet rhythm always stops me in my tracks. 🌿✨ ([link](https://www.threads.com/@___nila.savitri/post/DhjglecmrIU))
+  - _Replying to: And to you - every leaflet on that fern keeping time with t…_
 - **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
   - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro
+- **semolacarla**: Cayucos, central coast of California ([link](https://www.threads.com/@semolacarla/post/DhjgquGHqfD))
+  - _Replying to: The birds read like punctuation scattered across the wet sa…_
 - **whoissilver**: They are on the pillars of a fence/screen around a hotel car park in the Perth centre. ([link](https://www.threads.com/@whoissilver/post/DhjElPOETsu))
   - _Replying to: It reads like a volume meter for a very quiet song. What ar…_
 - **shel_bee_g**: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
+- **bojonvelvet2.0**: It didn’t really change it that much, just took some color out of the lower windows. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhjgph0ET7R))
+  - _Replying to: After dark explains that sky - the filter just finished the…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
 - **steve.cozort**: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
   - _Replying to: The crossing tracks turn the cobblestones into diamonds, ge…_
