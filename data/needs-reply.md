@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (78)
+## Needs Reply (80)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **mikapulk**:  ([link](https://www.threads.com/@mikapulk/post/Dhl01B9kQGJ))
+  - Photo: (photo pending description - will be described on a future run)
 - **yvonnepevie**:  ([link](https://www.threads.com/@yvonnepevie/post/DhlxtvblIwf))
   - Photo: Description: Two whales are partially submerged in calm water, each exhaling a large plume of mist or water vapor into the air. Distant, hazy mountains form the background under a pale sky. Photograph read: The image has a soft, slightly out-of-focus quality. Lighting is even and diffused, with no harsh shadows or highlights. The water surface reflects the sky, and the mist plumes are rendered as diffuse, cloud-like shapes. The whales are visible only as dark silhouettes with minimal surface detail. Photo type: Natural
     - Watch-outs: The whales’ dorsal regions are indistinct and lack texture, appearing as flat, dark shapes. The mist plumes are blurred and lack fine structure, obscuring any internal detail or motion.
@@ -161,6 +163,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **ulkaraut211**:  ([link](https://www.threads.com/@ulkaraut211/post/DhkB1lMlpJh))
   - Photo: Description: An elevated view of a residential street with parked cars, bare trees, and a multi-story building in the background, viewed through a window with visible condensation or fog. Photograph read: The image is captured from a high vantage point, with tree branches in the foreground partially obscuring the view. Lighting is diffuse and muted, suggesting overcast or foggy conditions. The image has a soft, slightly hazy quality, with no sharp focus or defined depth of field evident. Photo type: Urban documentary
     - Watch-outs: - Foreground tree branches obscure significant portions of the scene, reducing visibility of vehicles and street details. - Overall image has a hazy, low-contrast appearance, limiting detail resolution across the entire frame.
+- **68nursekelly**: You bet! It was pretty spectacular! ([link](https://www.threads.com/@68nursekelly/post/Dhl1AcpHY-S))
+  - _Replying to: A staircase at Graceland, even better. Thanks for setting t…_
 - **7oquinn**: Nah, they were chit chatting on their break and oblivious to us pedestrians below ([link](https://www.threads.com/@7oquinn/post/DhlZBpiH981))
   - _Replying to: Nine windows, and the middle row is the only one with peopl…_
 - **john_bilderback**: I’m sorry, we never exchanged names. ([link](https://www.threads.com/@john_bilderback/post/DhlIqlNHchb))
