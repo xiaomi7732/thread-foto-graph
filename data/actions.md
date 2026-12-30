@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (38)
+## Needs Reply (39)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **robingpaulsen**:  ([link](https://www.threads.com/@robingpaulsen/post/DhjajxxFIT_))
+  - Photo: (photo pending description - will be described on a future run)
 - **qwerasd_0800**:  ([link](https://www.threads.com/@qwerasd_0800/post/DhjXdD-DxpA))
   - Photo: Description: The photograph shows a modern building facade with a grid of dark, square panels, overlaid with abstract, elongated rectangular light patterns cast by windows or architectural elements. Photograph read: The image is in black and white, with high contrast between the dark wall and bright light shapes. The light patterns are arranged in diagonal and horizontal rows, creating a rhythmic, geometric composition. The wall’s grid lines are visible but not sharply defined, and some areas are in deep shadow. Photo type: Abstract
 - **sirpatuunanen**:  ([link](https://www.threads.com/@sirpatuunanen/post/DhjVMNrCuqr))
