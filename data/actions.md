@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (73)
+## Needs Reply (78)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **yvonnepevie**:  ([link](https://www.threads.com/@yvonnepevie/post/DhlxtvblIwf))
+  - Photo: (photo pending description - will be described on a future run)
 - **colpod_movement**:  ([link](https://www.threads.com/@colpod_movement/post/Dhlw6-KoCjJ))
   - Photo: Description: A white flower with five petals and a yellow center, speckled with water droplets, is in focus against a blurred background of green leaves and branches. A partially visible bud and a dark branch are in the foreground. Photograph read: The main subject is in focus with visible texture and droplets. Background is softly blurred with bokeh from out-of-focus foliage and sky. Lighting is natural, illuminating the flower from above. Rendering is clean with no visible digital artifacts. Photo type: Macro
 - **patricahewitt**: I’m rather fond of my French raindrops! ([link](https://www.threads.com/@patricahewitt/post/DhlwYHLH3-N))
@@ -27,6 +29,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: One droplet on all that soft gray fuzz - it barely looks re…_
 - **chandlerwarren**: Daughter’s back yard. Puyallup WA ([link](https://www.threads.com/@chandlerwarren/post/DhlrcB9o43r))
   - _Replying to: That mushroom is holding its own tiny puddle. Spotted it on…_
+- **alice_lin__**: About December 12th. ([link](https://www.threads.com/@alice_lin__/post/DhlzZ5Fowzq))
+  - _Replying to: A yellow rose after rain, leaves still beaded around it. St…_
 - **oznatureart**: This is another shot of the complete iris ([link](https://www.threads.com/@oznatureart/post/DhlustVmKrS))
   - Photo: Description: A pale yellow iris flower with water droplets on its petals is the central subject, set against a softly blurred natural background of green and brown tones. Photograph read: The image features a shallow depth of field, with the flower in focus and the background rendered as a smooth bokeh. Lighting is diffused, illuminating the petals evenly without harsh shadows or highlights. The rendering preserves surface texture and droplet detail on the petals. Photo type: Portrait
   - _Replying to: That yellow petal is all folds and droplets, almost abstrac…_
@@ -65,6 +69,20 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A close-up black-and-white photograph of a rose with water droplets on its petals, surrounded by leaves in the foreground and blurred foliage in the background. Photograph read: The rose is centrally framed, with shallow depth of field blurring the background. Lighting appears even, highlighting petal texture and droplets. Rendering is monochromatic, with high contrast between light and dark areas, preserving fine detail on the rose and leaves. Photo type: Portrait
 - **jmcullbeck**: Yes, these are all morning shots.. ([link](https://www.threads.com/@jmcullbeck/post/DhlvRh7oH6d))
   - _Replying to: Each petal is outlined in dew, like the flower traced itsel…_
+- **whoissilver**: A geranium, not sure which variety, in my garden. ([link](https://www.threads.com/@whoissilver/post/DhlyqsXkeUy))
+  - _Replying to: A purple bell wearing its raindrops like jewelry. What flow…_
+- **rustyb1965**: The tree line reflected in the water is across the street. ([link](https://www.threads.com/@rustyb1965/post/DhlznreIOrK))
+  - _Replying to: That puddle is holding a whole second treeline. Did the fal…_
+- **rustyb1965**: The while tree came down during the storm. Missed my car by about 5 or 6 inches but it blocked the road into the court. More pictures below in case you're curious. During and after the storm. Got someone from landscaping out to cut up the tree during the storm so it didn't keep blocking the drain. ([link](https://www.threads.com/@rustyb1965/post/DhlzjsSoEVG))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: That puddle is holding a whole second treeline. Did the fal…_
 - **foxtrotet**: Thank you for all the well-wishes. The joy was entirely mine as well. Prayers and blessings, right back to you, in large quantities.😇 ([link](https://www.threads.com/@foxtrotet/post/DhlsuOIHiCE))
   - _Replying to: Rain at both ends and blessings all the way. Safe travels, …_
 - **howellbch**:  ([link](https://www.threads.com/@howellbch/post/DhlR43WGCDX))

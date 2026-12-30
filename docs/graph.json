@@ -10,8 +10,20 @@
       "photos": [
         "Description: A close-up of a sharply pointed, dark green leaf with small water droplets clinging to its surface, set against a softly blurred background. Photograph read: The leaf is in focus and occupies the center of the frame, with water droplets visible along its edge. The background is uniformly out of focus with indistinct color gradients. Lighting appears even and diffused, without harsh shadows or highlights. Photo type: Macro"
       ],
-      "reply_count": 390,
+      "reply_count": 395,
       "replies": [
+        {
+          "username": "yvonnepevie",
+          "text": "",
+          "permalink": "https://www.threads.com/@yvonnepevie/post/DhlxtvblIwf",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "colpod_movement",
           "text": "",
@@ -181,7 +193,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "alice_lin__",
+                  "text": "About December 12th.",
+                  "permalink": "https://www.threads.com/@alice_lin__/post/DhlzZ5Fowzq",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -1098,7 +1121,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "whoissilver",
+                  "text": "A geranium, not sure which variety, in my garden.",
+                  "permalink": "https://www.threads.com/@whoissilver/post/DhlyqsXkeUy",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -1224,7 +1258,37 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "rustyb1965",
+                  "text": "The tree line reflected in the water is across the street.",
+                  "permalink": "https://www.threads.com/@rustyb1965/post/DhlznreIOrK",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                },
+                {
+                  "username": "rustyb1965",
+                  "text": "The while tree came down during the storm. Missed my car by about 5 or 6 inches but it blocked the road into the court. More pictures below in case you're curious. During and after the storm. Got someone from landscaping out to cut up the tree during the storm so it didn't keep blocking the drain.",
+                  "permalink": "https://www.threads.com/@rustyb1965/post/DhlzjsSoEVG",
+                  "photos": [
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)",
+                    "(photo pending description - will be described on a future run)"
+                  ],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
