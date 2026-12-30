@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (33)
+## Needs Reply (34)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **sfbaynative**: View of the interior tower, Pioneer Endicott Building, St. Paul, MN. ([link](https://www.threads.com/@sfbaynative/post/Dhjy3b6mQDa))
+  - Photo: (photo pending description - will be described on a future run)
 - **fugitivelightphotoco**:  ([link](https://www.threads.com/@fugitivelightphotoco/post/Dhjr0ESH77I))
   - Photo: Description: A nighttime view of a large, illuminated, conical-roofed building with an American flag atop its tower, surrounded by palm trees and string lights, viewed from a paved walkway. Photograph read: The image is taken at night with artificial lighting illuminating the building’s facade and pathway. The foreground path is lit by ground-level lights, while the building’s windows and decorative lights create a warm glow against the dark sky. The composition is centered on the building, with the path leading toward it. The sky is uniformly dark with no visible stars or moon. Photo type: Night photography
   - Photo: Description: A wooden pier extends toward the ocean under a partly cloudy sky, lined with ornate white lampposts and flanked by railings and trash bins. Photograph read: The image features a symmetrical composition with repeating lampposts leading into the distance. Lighting is even and diffused, with soft shadows and muted tones. The sky shows subtle color gradients, and the ocean is calm and distant. Rendered with a shallow depth of field, the foreground pier is in focus while the background is slightly softer. Photo type: Aesthetic
