@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (80)
+## Needs Reply (81)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **patriciafullerforcier**:  ([link](https://www.threads.com/@patriciafullerforcier/post/Dhl3q5eGP7k))
+  - Photo: (photo pending description - will be described on a future run)
 - **mikapulk**:  ([link](https://www.threads.com/@mikapulk/post/Dhl01B9kQGJ))
   - Photo: Description: A flowing stream cascades over a moss-covered rock, with autumn leaves scattered across its surface and in the water. The water appears turbulent on the left and calmer on the right, with light reflecting off the surface. Photograph read: The composition is a close-up, angled view of the stream and rock. Lighting is directional, creating bright reflections on the water and highlighting the wet moss and leaves. The image has a shallow depth of field, with the central rock and leaves in focus while surrounding water and background are blurred. Photo type: Natural
 - **yvonnepevie**:  ([link](https://www.threads.com/@yvonnepevie/post/DhlxtvblIwf))
