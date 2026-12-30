@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (34)
+## Needs Reply (35)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **ccaldwellrn**:  ([link](https://www.threads.com/@ccaldwellrn/post/Dhj2sxyoMz2))
+  - Photo: (photo pending description - will be described on a future run)
 - **sfbaynative**: View of the interior tower, Pioneer Endicott Building, St. Paul, MN. ([link](https://www.threads.com/@sfbaynative/post/Dhjy3b6mQDa))
   - Photo: Description: The photograph shows a multi-level interior atrium with repeating structural elements, including black metal railings, grid panels, and vertical pipes, viewed from a low angle looking upward. The walls are a uniform beige tone, and lighting fixtures are mounted on the ceiling. Photograph read: The composition is symmetrical and linear, with strong vertical and horizontal lines creating a sense of depth. Lighting is artificial and even, illuminating the structure without harsh shadows. The rendering is clear, with visible textures and details on the metalwork and walls. Photo type: Architectural
 - **fugitivelightphotoco**:  ([link](https://www.threads.com/@fugitivelightphotoco/post/Dhjr0ESH77I))
