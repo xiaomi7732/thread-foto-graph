@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (36)
+## Needs Reply (37)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **qwerasd_0800**:  ([link](https://www.threads.com/@qwerasd_0800/post/DhjXdD-DxpA))
+  - Photo: (photo pending description - will be described on a future run)
 - **sirpatuunanen**:  ([link](https://www.threads.com/@sirpatuunanen/post/DhjVMNrCuqr))
   - Photo: Description: Three ceramic bowls with radial grooves and scattered white dots are arranged on a light-colored surface. The bowls have a dark, glossy finish and show reflections from ambient light. Photograph read: The image is taken from a slightly elevated angle, showing the bowls in a triangular arrangement. Lighting is diffuse, creating soft highlights on the glossy surfaces. The rendering is clear enough to discern the texture and pattern of the bowls, with no visible motion blur or distortion. Photo type: Still life
 - **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
