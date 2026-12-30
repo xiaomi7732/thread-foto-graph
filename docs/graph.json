@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "machine, bubble, bubbles, emits",
+      "label": "machine, bubble, bubbles, boy",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,8 +23,20 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 255,
+      "reply_count": 258,
       "replies": [
+        {
+          "username": "ulkaraut211",
+          "text": "",
+          "permalink": "https://www.threads.com/@ulkaraut211/post/DhkB1lMlpJh",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "swishykitty",
           "text": "",
@@ -167,10 +179,21 @@
                   "text": "Is front of me while i ride my motorbike The truck stop front of me",
                   "permalink": "https://www.threads.com/@sofyanvintage/post/Dhj83oSk14c",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Glad the truck stopped long enough for you to catch it. Thanks for sharing this one.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhkBAbimvFK",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -350,10 +373,21 @@
                   "text": "It was a balmy 44F.",
                   "permalink": "https://www.threads.com/@dasimscas/post/Dhj-69AmU57",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Balmy is doing some heavy lifting there, but the drip wore it well. Thanks for sharing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhkBB9qmcdH",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
