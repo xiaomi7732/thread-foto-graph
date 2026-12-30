@@ -4,39 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (24)
+## Needs Reply (14)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
-- **___nila.savitri**: I spotted this one out on a trail—nature’s quiet rhythm always stops me in my tracks. 🌿✨ ([link](https://www.threads.com/@___nila.savitri/post/DhjglecmrIU))
-  - _Replying to: And to you - every leaflet on that fern keeping time with t…_
 - **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
   - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro
-- **semolacarla**: Cayucos, central coast of California ([link](https://www.threads.com/@semolacarla/post/DhjgquGHqfD))
-  - _Replying to: The birds read like punctuation scattered across the wet sa…_
-- **shiawasemainichi5**: Thank you very much. A small, rural temple. There are countless temples and shrines of this type in Japan. ([link](https://www.threads.com/@shiawasemainichi5/post/Dhjj4NEo4Wh))
-  - _Replying to: Lattice windows in a neat grid, and carved dragons keeping …_
-- **tile_conscious**: This is One New York Plaza near the South Street Seaport and Staten Island Ferry (Whitehall Terminal). Taken from the Brooklyn Bridge and Brooklyn Heights Promenade. ([link](https://www.threads.com/@tile_conscious/post/DhjkfhHG0iK))
-  - Photo: Description: The image captures a wide view of a harbor with the Statue of Liberty visible in the distance, framed by a city skyline on the right and a stone structure on the left. A boat is moving across the water, and several buildings and docks are visible near the shore. Photograph read: The scene is lit by bright, even daylight with a clear sky. The water surface shows gentle ripples and reflections. The foreground is partially occluded by a dark stone structure, and the distant statue and skyline are rendered with moderate clarity. The image appears to be a standard digital capture with no obvious distortion or color aberration. Photo type: Urban landscape
-  - Photo: Description: The photograph shows a city skyline across a body of water, with several tall buildings and a ferry in the midground. The sky is clear with a visible contrail. Photograph read: The image is taken from a distance across water, with the skyline occupying the right and center. Lighting is bright and even, casting clear shadows. Rendering is clean, with visible architectural details on buildings and water surface reflections. Photo type: Urban landscape
-  - _Replying to: Two grids meeting at the corner, and the shadows tucked int…_
-- **ronaldstamant**: Yes that is one of the Royal Bank Towers. It was the building from the first scene of the movie Kick Ass ([link](https://www.threads.com/@ronaldstamant/post/DhjllBknaP5))
-  - _Replying to: Windows shrinking to a point, with that black wedge of a ne…_
-- **posts.by.norman**: Oh, yes it did! I didn't dare walk near the edge. Hahaha! ([link](https://www.threads.com/@posts.by.norman/post/Dhjx1_hn2P-))
-  - _Replying to: The walkway panels look like scales, and the whole path flo…_
-- **aimeeday5883**: I don’t know the name of the street. This is the fence surrounding the state archives of Oaxaca, Mexico ([link](https://www.threads.com/@aimeeday5883/post/Dhjg3sAGBKA))
-  - _Replying to: Lace shadows spilling across the sidewalk while everyone ju…_
-- **42_z_photos**: The Sheraton Downtown Nashville ([link](https://www.threads.com/@42_z_photos/post/DhjhmBEFgoO))
-  - _Replying to: Level after level of railings, and the globe lights dotted …_
 - **whoissilver**: They are on the pillars of a fence/screen around a hotel car park in the Perth centre. ([link](https://www.threads.com/@whoissilver/post/DhjElPOETsu))
   - _Replying to: It reads like a volume meter for a very quiet song. What ar…_
 - **shel_bee_g**: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
 - **bojonvelvet2.0**: It didn’t really change it that much, just took some color out of the lower windows. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhjgph0ET7R))
   - _Replying to: After dark explains that sky - the filter just finished the…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
-- **akmaleky**: It's a coffee shop we visited during our last holiday ([link](https://www.threads.com/@akmaleky/post/DhjvXp0n2Zp))
-  - _Replying to: Brick grid, one round window, and the new green shoots refu…_
-- **j_cobisme**: I spot them right away ([link](https://www.threads.com/@j_cobisme/post/DhjlppjH4y5))
-  - _Replying to: Curves on the left, strict grid on the right - did you spot…_
 - **steve.cozort**: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
   - _Replying to: The crossing tracks turn the cobblestones into diamonds, ge…_
 - **32groove**: You bet. Thanks for giving me the opportunity!🙏 ([link](https://www.threads.com/@32groove/post/DhipgHUj9ic))
