@@ -24,7 +24,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - **[NEEDS REPLY]** Reply by chasingbob: This photo is a long time coming; it's one of the places I take my dogs for their evening walk, and I always bring my Fujifilm compact. This evening, it was low tide; the birds were lined up, and I could go deep enough to line them up square. And the middle one, having something to say, was where luck meets opportunity. ([link](https://www.threads.com/@chasingbob/post/DhkcGtDCAmG))
   _(+3 more replies elsewhere in this thread already answered, see [full thread](threads/18119828921126673.md))_
 
-## Topic: photograph, rain, read, image
+## Topic: photograph, rain, image, read
 
 - **Thread** [18139152881500388](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv): Wet Wednesday 💧 Show me something wet - rain on a window, droplets on a leaf, a puddle holding the sky, steam, spray, anything still dripping. Mine is one leaf blade after the rain, every droplet holding on. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What got wet in yours?
   - Photo: (photo pending description - will be described on a future run)
@@ -38,6 +38,10 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Photo: (photo pending description - will be described on a future run)
     - Reply by saars.foto: One droplet on all that soft gray fuzz - it barely looks real. Does the water always bead up like that on these leaves? ([link](https://www.threads.com/@saars.foto/post/Dhlp1vLEoHt))
       - **[NEEDS REPLY]** Reply by severina_moone: Four droplets, the fourth slightly offset. Yes, the hair is so fine that it doesn't puncture the surface tension and just rolls off. The leaves are as soft as the finest velvet. ([link](https://www.threads.com/@severina_moone/post/DhlqYAJjGRj))
+  - Reply by chandlerwarren:  ([link](https://www.threads.com/@chandlerwarren/post/DhlmDdtI_eq))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: That mushroom is holding its own tiny puddle. Spotted it on a walk? ([link](https://www.threads.com/@saars.foto/post/DhlpxSqgSce))
+      - **[NEEDS REPLY]** Reply by chandlerwarren: Daughter’s back yard. Puyallup WA ([link](https://www.threads.com/@chandlerwarren/post/DhlrcB9o43r))
   - Reply by tallymountain:  ([link](https://www.threads.com/@tallymountain/post/DhlgJuokq2v))
     - Photo: (photo pending description - will be described on a future run)
     - Reply by saars.foto: Spray everywhere - the trees look like they are standing in the rain on purpose. How close could you get before getting soaked? ([link](https://www.threads.com/@saars.foto/post/DhlpoymAaXH))
@@ -54,6 +58,10 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Photo: (photo pending description - will be described on a future run)
     - Reply by saars.foto: Dark water, white splash, that black rock taking the hit. Windy day out there? ([link](https://www.threads.com/@saars.foto/post/DhlpZL6gRAJ))
       - **[NEEDS REPLY]** Reply by cam_conlin: Wet and windy, standard Scottish weather. The rock wasn't the only one taking a few hits! ([link](https://www.threads.com/@cam_conlin/post/Dhlp6B1GWPP))
+  - Reply by snappy.one: Fern emerging in spring. Taken right after a spring shower ([link](https://www.threads.com/@snappy.one/post/DhlXi6MmLdV))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Still unfurling and already carrying droplets on every frond. Spring shower timing worked out - how often do you check on this one? ([link](https://www.threads.com/@saars.foto/post/DhlpX6FEqS0))
+      - **[NEEDS REPLY]** Reply by snappy.one: This was in early spring, no ferns now the ground is bare and frozen here. ([link](https://www.threads.com/@snappy.one/post/DhlrVyYGIAK))
   - **[NEEDS REPLY]** Reply by westheadmonicamarie:  ([link](https://www.threads.com/@westheadmonicamarie/post/DhlXYofoLwW))
     - Photo: (photo pending description - will be described on a future run)
   - Reply by harleynana60:  ([link](https://www.threads.com/@harleynana60/post/DhlWRvilpPV))
@@ -142,7 +150,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
       - Photo: (photo pending description - will be described on a future run)
     - **[NEEDS REPLY]** Reply by rajeshwar8380:  ([link](https://www.threads.com/@rajeshwar8380/post/Dhk-v-XjrNi))
       - Photo: (photo pending description - will be described on a future run)
-  _(+288 more replies elsewhere in this thread already answered, see [full thread](threads/18139152881500388.md))_
+  _(+284 more replies elsewhere in this thread already answered, see [full thread](threads/18139152881500388.md))_
 - **Thread** [18030023198941477](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8): Pattern Tuesday 🌀 Show me a pattern - repeating shapes, textures, shadows, tiles, anything that repeats until it becomes the picture. Mine is Karma by Do Ho Suh - figure stacked on figure, each covering the eyes of the one below, shrinking as it climbs. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What pattern stopped you?
   - Photo: Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture’s verticality. Lighting is diffuse, casting soft reflections on the sculpture’s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography
   - **[NEEDS REPLY]** Reply by amandagoay: World Expo 2025 ([link](https://www.threads.com/@amandagoay/post/DhlA4GhoHa6))

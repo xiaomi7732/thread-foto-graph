@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (55)
+## Needs Reply (57)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **raigasanda**:  ([link](https://www.threads.com/@raigasanda/post/DhlqR0enVjI))
@@ -15,6 +15,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: (photo pending description - will be described on a future run)
 - **severina_moone**: Four droplets, the fourth slightly offset. Yes, the hair is so fine that it doesn't puncture the surface tension and just rolls off. The leaves are as soft as the finest velvet. ([link](https://www.threads.com/@severina_moone/post/DhlqYAJjGRj))
   - _Replying to: One droplet on all that soft gray fuzz - it barely looks re…_
+- **chandlerwarren**: Daughter’s back yard. Puyallup WA ([link](https://www.threads.com/@chandlerwarren/post/DhlrcB9o43r))
+  - _Replying to: That mushroom is holding its own tiny puddle. Spotted it on…_
 - **tallymountain**: I was actually in behind it. ([link](https://www.threads.com/@tallymountain/post/DhlqrUvsLR4))
   - _Replying to: Spray everywhere - the trees look like they are standing in…_
 - **philsphotohub**: Found it later ([link](https://www.threads.com/@philsphotohub/post/DhlqYaCgKAA))
@@ -23,6 +25,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Snow piled thick and icicles starting underneath - winter i…_
 - **cam_conlin**: Wet and windy, standard Scottish weather. The rock wasn't the only one taking a few hits! ([link](https://www.threads.com/@cam_conlin/post/Dhlp6B1GWPP))
   - _Replying to: Dark water, white splash, that black rock taking the hit. W…_
+- **snappy.one**: This was in early spring, no ferns now the ground is bare and frozen here. ([link](https://www.threads.com/@snappy.one/post/DhlrVyYGIAK))
+  - _Replying to: Still unfurling and already carrying droplets on every fron…_
 - **westheadmonicamarie**:  ([link](https://www.threads.com/@westheadmonicamarie/post/DhlXYofoLwW))
   - Photo: (photo pending description - will be described on a future run)
 - **harleynana60**: Yes, it was. The air was so clean 😊 ([link](https://www.threads.com/@harleynana60/post/Dhlpn1NH7Ym))
