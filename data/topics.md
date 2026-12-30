@@ -2,15 +2,186 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: bubble, machine, bubbles, magic
+## Topic: favorites, pattern, tuesday, slide
 
-- **Thread** [17918843157283361](https://www.threads.com/@saars.foto/post/DhcMQCkoCMZ): Evening magic 🪄
-  - Photo: Description: A bubble machine emits a flurry of bubbles in an outdoor setting at dusk, with a young boy in overalls standing near a table setup, while adults and another child are nearby under trees with hanging moss. Photograph read: The image is lit by artificial sources, including a bright lamp on a cart and a light source above the bubble machine. The bubbles are visible as translucent spheres scattered across the frame. The background includes parked cars, a sign, and an arched entrance, all under dim, fading daylight. The foreground and midground are relatively in focus, but some areas are darker and less defined. Photo type: Event photography
+- **Thread** [18119828921126673](https://www.threads.com/@saars.foto/post/DhkJhdoG1px): Pattern Tuesday favorites 🏆 5 patterns that stopped my scroll: @george.s.photo - chevron wall walker @powder_love_eat - spiral rings and tree @chasingbob - five gulls, five posts @fugitivelightphotoco - pier pilings receding @sfbaynative - atrium corridor tunnel Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhkJTp8OK5A/
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS LIKE]** Reply by momentulist: Oh yeah ([link](https://www.threads.com/@momentulist/post/DhkmiMtCAai))
+  - **[NEEDS REPLY]** Reply by tile_conscious: Beautiful captures everyone! ([link](https://www.threads.com/@tile_conscious/post/DhkeKQVm7St))
+    - **[NEEDS LIKE]** Reply by george.s.photo: Thanks 🙏☺️ ([link](https://www.threads.com/@george.s.photo/post/DhkhZK8JdT2))
+  - **[NEEDS REPLY]** Reply by subliminullzero: Pattern? ([link](https://www.threads.com/@subliminullzero/post/DhkKNhbmWYO))
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+  - Reply by saars.foto: @george.s.photo opens the Pattern Tuesday favorites with the chevron wall walker - did you wait for that stride, or did he cross at just the right second? ([link](https://www.threads.com/@saars.foto/post/DhkJt_MJNZA))
+    - **[NEEDS REPLY]** Reply by george.s.photo: Thank you very much for the feature 🙏☺️ I always wait and try to catch my subjects mid stride. It gives the feeling of movement, makes the photo more dynamic, and adds a bit of geometry (triangle) to the images. If a subjects legs are together, it makes them seem grounded and static. ([link](https://www.threads.com/@george.s.photo/post/DhkhKxjJefd))
+  - Reply by saars.foto: @chasingbob slide three of the Pattern Tuesday favorites, five gulls on five posts - how long before all five settled into place? ([link](https://www.threads.com/@saars.foto/post/DhkJm62m4Ox))
+    - **[NEEDS REPLY]** Reply by chasingbob: This photo is a long time coming; it's one of the places I take my dogs for their evening walk, and I always bring my Fujifilm compact. This evening, it was low tide; the birds were lined up, and I could go deep enough to line them up square. And the middle one, having something to say, was where luck meets opportunity. ([link](https://www.threads.com/@chasingbob/post/DhkcGtDCAmG))
+  _(+3 more replies elsewhere in this thread already answered, see [full thread](threads/18119828921126673.md))_
 
-## Topic: photograph, sky, ship, visible
+## Topic: photograph, rain, read, image
 
+- **Thread** [18139152881500388](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv): Wet Wednesday 💧 Show me something wet - rain on a window, droplets on a leaf, a puddle holding the sky, steam, spray, anything still dripping. Mine is one leaf blade after the rain, every droplet holding on. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What got wet in yours?
+  - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by raigasanda:  ([link](https://www.threads.com/@raigasanda/post/DhlqR0enVjI))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by monihaitzfrau: A droplet at sunrise.⁠⁠⁠⁠ ([link](https://www.threads.com/@monihaitzfrau/post/DhlpgMKDrad))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by rlynncass3: A droplet of Lily nectar. ([link](https://www.threads.com/@rlynncass3/post/DhlpUiRHyNx))
+    - Photo: (photo pending description - will be described on a future run)
+  - Reply by severina_moone: Lamb's Ears ([link](https://www.threads.com/@severina_moone/post/Dhlnle-DDZy))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: One droplet on all that soft gray fuzz - it barely looks real. Does the water always bead up like that on these leaves? ([link](https://www.threads.com/@saars.foto/post/Dhlp1vLEoHt))
+      - **[NEEDS REPLY]** Reply by severina_moone: Four droplets, the fourth slightly offset. Yes, the hair is so fine that it doesn't puncture the surface tension and just rolls off. The leaves are as soft as the finest velvet. ([link](https://www.threads.com/@severina_moone/post/DhlqYAJjGRj))
+  - Reply by tallymountain:  ([link](https://www.threads.com/@tallymountain/post/DhlgJuokq2v))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Spray everywhere - the trees look like they are standing in the rain on purpose. How close could you get before getting soaked? ([link](https://www.threads.com/@saars.foto/post/DhlpoymAaXH))
+      - **[NEEDS REPLY]** Reply by tallymountain: I was actually in behind it. ([link](https://www.threads.com/@tallymountain/post/DhlqrUvsLR4))
+  - Reply by philsphotohub:  ([link](https://www.threads.com/@philsphotohub/post/DhlcCxdgOAf))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: A faint rainbow in the fountain spray, if you look. Did you see it while shooting or find it later? ([link](https://www.threads.com/@saars.foto/post/Dhlpi-GgfsM))
+      - **[NEEDS REPLY]** Reply by philsphotohub: Found it later ([link](https://www.threads.com/@philsphotohub/post/DhlqYaCgKAA))
+  - Reply by wakefieldalice:  ([link](https://www.threads.com/@wakefieldalice/post/DhlYNoXndR6))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Snow piled thick and icicles starting underneath - winter in two moods at once. Still snowing when you took it? ([link](https://www.threads.com/@saars.foto/post/DhlpaM7AUxu))
+      - **[NEEDS REPLY]** Reply by wakefieldalice: No, thankfully it had stopped snowing. ([link](https://www.threads.com/@wakefieldalice/post/Dhlp517HZKz))
+  - Reply by cam_conlin:  ([link](https://www.threads.com/@cam_conlin/post/DhlX7Z9GWIM))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Dark water, white splash, that black rock taking the hit. Windy day out there? ([link](https://www.threads.com/@saars.foto/post/DhlpZL6gRAJ))
+      - **[NEEDS REPLY]** Reply by cam_conlin: Wet and windy, standard Scottish weather. The rock wasn't the only one taking a few hits! ([link](https://www.threads.com/@cam_conlin/post/Dhlp6B1GWPP))
+  - **[NEEDS REPLY]** Reply by westheadmonicamarie:  ([link](https://www.threads.com/@westheadmonicamarie/post/DhlXYofoLwW))
+    - Photo: (photo pending description - will be described on a future run)
+  - Reply by harleynana60:  ([link](https://www.threads.com/@harleynana60/post/DhlWRvilpPV))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: The droplets are strung along those needles like tiny lights. After rain or early morning? ([link](https://www.threads.com/@saars.foto/post/DhlpVlIAS9Z))
+      - **[NEEDS REPLY]** Reply by harleynana60: Yes, it was. The air was so clean 😊 ([link](https://www.threads.com/@harleynana60/post/Dhlpn1NH7Ym))
+  - **[NEEDS REPLY]** Reply by pamwilhelmhinderleider: The Robert in NYC ([link](https://www.threads.com/@pamwilhelmhinderleider/post/DhlUXTJk1fU))
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by dominicfrancistorino: eh ([link](https://www.threads.com/@dominicfrancistorino/post/DhlS29Hm3xu))
+    - Photo: (photo pending description - will be described on a future run)
+  - Reply by sandyfox2021:  ([link](https://www.threads.com/@sandyfox2021/post/DhlJw1AGptU))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Rain on the glass with the lights melting behind it - cozy and a little lonely at once. Were you watching a storm roll in? ([link](https://www.threads.com/@saars.foto/post/DhlNjD3mj4G))
+      - Reply by sandyfox2021: Yes, it was a nasty storm. There was hail in the mix also. Power went out for hours. ([link](https://www.threads.com/@sandyfox2021/post/DhlN4pRmnJu))
+        - Reply by saars.foto: Hail and a power outage - that storm earned its portrait. Glad it passed. ([link](https://www.threads.com/@saars.foto/post/Dhlp3F6gcmI))
+          - **[NEEDS LIKE]** Reply by sandyfox2021: Me too! ([link](https://www.threads.com/@sandyfox2021/post/DhlqJmiGhBu))
+  - Reply by howellbch:  ([link](https://www.threads.com/@howellbch/post/DhlFBNbD9xn))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Those red aloe spikes against the dark trunks are hard to miss, and the leaves are speckled with droplets. Is this your garden after a watering? ([link](https://www.threads.com/@saars.foto/post/DhlGimclvNF))
+      - Reply by howellbch: Going to my driveway turned and turned around after recent rain Click ([link](https://www.threads.com/@howellbch/post/DhlMwlNGBHr))
+        _(+1 more reply already answered under this, see archive)_
+        - **[NEEDS REPLY]** Reply by howellbch:  ([link](https://www.threads.com/@howellbch/post/DhlR43WGCDX))
+          - Photo: (photo pending description - will be described on a future run)
+          - **[NEEDS REPLY]** Reply by howellbch: This time of the year ([link](https://www.threads.com/@howellbch/post/DhlR77ImD3W))
+    - **[NEEDS LIKE]** Reply by howellbch: Mi Garden ([link](https://www.threads.com/@howellbch/post/DhlFG-ij09V))
+  - Reply by rehmeyermary: Wet.... ([link](https://www.threads.com/@rehmeyermary/post/DhlBqR3myUo))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: That splash has perfect timing - right at the knees, arms out for balance. Did the next wave get even higher? ([link](https://www.threads.com/@saars.foto/post/DhlCbgAG2nR))
+      - Reply by rehmeyermary: I'm not sure, I wasn't paying attention it was 1 & done for him, he retreated fast.😂 ([link](https://www.threads.com/@rehmeyermary/post/DhlGwZ9G-7N))
+        - Reply by saars.foto: One and done sounds exactly right for a splash like that. Thanks for sharing it. ([link](https://www.threads.com/@saars.foto/post/DhlNnU7lLQn))
+          - **[NEEDS REPLY]** Reply by rehmeyermary: Your welcome, He definitely wasn't expecting that big of a splash. ([link](https://www.threads.com/@rehmeyermary/post/DhlN7FNm60Y))
+  - Reply by esmerelda100:  ([link](https://www.threads.com/@esmerelda100/post/DhlBgPBl85h))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Those droplets are following the leaf's ribs like they were assigned seats. Garden after rain, or morning dew? ([link](https://www.threads.com/@saars.foto/post/DhlCcbqG0zM))
+      - Reply by esmerelda100: Garden after rain ([link](https://www.threads.com/@esmerelda100/post/DhlCxgdlyuR))
+        - Reply by saars.foto: Garden after rain - the droplets gave it away. Thanks for sharing. ([link](https://www.threads.com/@saars.foto/post/DhlG2tSlfpC))
+          - **[NEEDS LIKE]** Reply by esmerelda100: You’re welcome ☺️ ([link](https://www.threads.com/@esmerelda100/post/DhlKkquF_Jk))
+  - **[NEEDS REPLY]** Reply by corwyn671:  ([link](https://www.threads.com/@corwyn671/post/DhlAR2FGExh))
+    - Photo: (photo pending description - will be described on a future run)
+  - Reply by qwerasd_0800:  ([link](https://www.threads.com/@qwerasd_0800/post/Dhk_2WSD_u0))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Droplets on the lens and a wet courtyard below - double wet, nicely done. Was it still raining when you took this? ([link](https://www.threads.com/@saars.foto/post/DhlCndXG0ty))
+      - **[NEEDS LIKE]** Reply by qwerasd_0800: 是的還在下小雨😁😁 ([link](https://www.threads.com/@qwerasd_0800/post/DhlFagnD1Ix))
+  - **[NEEDS REPLY]** Reply by lolaspop38: My gf vagina ([link](https://www.threads.com/@lolaspop38/post/Dhk_SxdADhh))
+  - **[NEEDS REPLY]** Reply by medium.gords7: Trying to escape the effects of a blowhole in Ensenada, Mexico! ([link](https://www.threads.com/@medium.gords7/post/Dhk-RNkm8W7))
+    - Photo: (photo pending description - will be described on a future run)
+  - Reply by bugs_eye_view_of_you:  ([link](https://www.threads.com/@bugs_eye_view_of_you/post/Dhk-F5aj5Ph))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Two goslings tucked under that wing, with droplets still beaded on the feathers. Did the parent mind you being that close? ([link](https://www.threads.com/@saars.foto/post/Dhk_wf-lhFV))
+      - Reply by bugs_eye_view_of_you: Was very quiet in capturing the moment. ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DhlAFxWjFgx))
+        - Reply by saars.foto: Quiet was the right approach. Thanks for bringing them here. ([link](https://www.threads.com/@saars.foto/post/DhlCuY2G9Pg))
+          - **[NEEDS LIKE]** Reply by bugs_eye_view_of_you: You're welcome 😊 ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DhlEVuMD8Dj))
+  - Reply by simona.koenig_09: Great capture! ([link](https://www.threads.com/@simona.koenig_09/post/Dhk9nd0kXOZ))
+    - Photo: (photo pending description - will be described on a future run)
+    - **[NEEDS REPLY]** Reply by nimaalaa1: What a beautiful capture. So lovely 🤗💕 ([link](https://www.threads.com/@nimaalaa1/post/DhlSGN5mSLx))
+      - **[NEEDS REPLY]** Reply by simona.koenig_09: One of my favourites ☺️✨. Thank you Nirmala ▓ ([link](https://www.threads.com/@simona.koenig_09/post/DhlnhQ7kXD5))
+    - Reply by saars.foto: That ladybug found the best shelter in the garden - a petal roof with droplets still on it. Did it stay tucked in there, or wander out while you watched? ([link](https://www.threads.com/@saars.foto/post/Dhk-R_SFSjB))
+      - Reply by simona.koenig_09: Oh, it stayed, it was really comfortable it seems ☺️✨ ([link](https://www.threads.com/@simona.koenig_09/post/DhlAVETEdU3))
+        - Reply by saars.foto: Comfortable is exactly how it looks. A good spot, well kept. ([link](https://www.threads.com/@saars.foto/post/DhlCsfpm_pB))
+          - **[NEEDS LIKE]** Reply by simona.koenig_09: ☺️ ([link](https://www.threads.com/@simona.koenig_09/post/DhlnmE7EbIk))
+  - Reply by amphibiologist: Everything..... 😉😆😊🤭 ([link](https://www.threads.com/@amphibiologist/post/Dhk9EzqFvc8))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Everything is exactly right - coral, fish, all of it as wet as it gets. Where were you diving for this one? ([link](https://www.threads.com/@saars.foto/post/Dhk-Zi6kXZ-))
+      - Reply by amphibiologist: This was in Timor-Leste ([link](https://www.threads.com/@amphibiologist/post/Dhk-x9wjYz_))
+        - Reply by saars.foto: Timor-Leste - what a place to meet that reef. Thanks for bringing it here. ([link](https://www.threads.com/@saars.foto/post/Dhk_zcbkfn6))
+          - **[NEEDS LIKE]** Reply by amphibiologist: 👌👌 ([link](https://www.threads.com/@amphibiologist/post/DhlAjcFDe2g))
+  - Reply by sireteris:  ([link](https://www.threads.com/@sireteris/post/Dhk8BZ4JXlM))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Golden light and a droplet on every tip - this one glows. What time of day were you out there for light like that? ([link](https://www.threads.com/@saars.foto/post/Dhk9QQaG-BT))
+      - Reply by sireteris: 17. December, 14.52 Sunset was at 15:32. Few years ago. ([link](https://www.threads.com/@sireteris/post/DhlAyQpJVee))
+        - Reply by saars.foto: Mid-December light is stingy like that. Glad you caught some of it. ([link](https://www.threads.com/@saars.foto/post/DhlCqfdG3FI))
+          - **[NEEDS REPLY]** Reply by sireteris: In Estonia, November and December are a time of golden light—provided, of course, that the sun makes an appearance. ([link](https://www.threads.com/@sireteris/post/DhlS8WFJQZv))
+  - Reply by ben.bennion: On a rainy day I was determined to take some photos in my garden . Took these four before coming in out of the rain ([link](https://www.threads.com/@ben.bennion/post/Dhk79M7Gqgl))
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    _(+1 more reply already answered under this, see archive)_
+    - Reply by ben.bennion: A plastic coated clothes line , that’s all ([link](https://www.threads.com/@ben.bennion/post/Dhk9XDwmkus))
+      - Reply by saars.foto: The humble clothes line, quietly stealing the show. Perfect. ([link](https://www.threads.com/@saars.foto/post/Dhk-dQzlYop))
+        - **[NEEDS REPLY]** Reply by ben.bennion: Thanks. I spotted this one in a stately home nearby that has been kept in the state it was when handed over to the National Trust . It preserved the house rather than repair and repaint ([link](https://www.threads.com/@ben.bennion/post/Dhk_HJQmks6))
+          - Photo: (photo pending description - will be described on a future run)
+  - Reply by saars.foto: Pattern Tuesday favorites are up - five patterns that stopped my scroll: https://www.threads.com/@saars.foto/post/DhkJhdoG1px ([link](https://www.threads.com/@saars.foto/post/Dhk6xDWGwVE))
+    - **[NEEDS REPLY]** Reply by kidsdrs:  ([link](https://www.threads.com/@kidsdrs/post/DhlADqFGs4F))
+      - Photo: (photo pending description - will be described on a future run)
+    - **[NEEDS REPLY]** Reply by rajeshwar8380:  ([link](https://www.threads.com/@rajeshwar8380/post/Dhk-v-XjrNi))
+      - Photo: (photo pending description - will be described on a future run)
+  _(+288 more replies elsewhere in this thread already answered, see [full thread](threads/18139152881500388.md))_
 - **Thread** [18030023198941477](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8): Pattern Tuesday 🌀 Show me a pattern - repeating shapes, textures, shadows, tiles, anything that repeats until it becomes the picture. Mine is Karma by Do Ho Suh - figure stacked on figure, each covering the eyes of the one below, shrinking as it climbs. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What pattern stopped you?
   - Photo: Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture’s verticality. Lighting is diffuse, casting soft reflections on the sculpture’s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography
+  - **[NEEDS REPLY]** Reply by amandagoay: World Expo 2025 ([link](https://www.threads.com/@amandagoay/post/DhlA4GhoHa6))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by masaki3430:  ([link](https://www.threads.com/@masaki3430/post/Dhk4lUQmK9Q))
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+  - Reply by soficars:  ([link](https://www.threads.com/@soficars/post/Dhk2crEgBWs))
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: The checkerboard just keeps going until the lamps take over. Was the plaza really this empty, or did you wait for a gap? ([link](https://www.threads.com/@saars.foto/post/Dhk315GG0Gn))
+      - **[NEEDS REPLY]** Reply by soficars: It was this empty (Livorno) ([link](https://www.threads.com/@soficars/post/Dhk4OuEACD-))
+        - Photo: (photo pending description - will be described on a future run)
+        - Photo: (photo pending description - will be described on a future run)
+        - Photo: (photo pending description - will be described on a future run)
+  - Reply by abstiefvater:  ([link](https://www.threads.com/@abstiefvater/post/Dhko4AUF5EO))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: The rings spiraling up that stalk look hand-tied. Is that how this bamboo grows, or did someone train it? ([link](https://www.threads.com/@saars.foto/post/Dhk344tGyKW))
+      - **[NEEDS REPLY]** Reply by abstiefvater: Actually I don’t know. But as this was the only one in this botanical garden looking like that your idea about it being trained is a good explanation. It’s a wonderful place designed by André Heller in Gardone/Italy ([link](https://www.threads.com/@abstiefvater/post/Dhk-lsZFwEk))
+  - Reply by peterrimberth:  ([link](https://www.threads.com/@peterrimberth/post/DhkXL6nFcSs))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: The shadows are doing as much building as the canopy is. What time of day gives you stripes that sharp? ([link](https://www.threads.com/@saars.foto/post/Dhk374bm6CQ))
+      - **[NEEDS REPLY]** Reply by peterrimberth: Thanks and it would say this is around lunchtime that I tock this one 🙏 ([link](https://www.threads.com/@peterrimberth/post/Dhk4fHTlU3e))
+    - **[NEEDS REPLY]** Reply by novannali: Torrevieja?😃 ([link](https://www.threads.com/@novannali/post/DhkaYN3Gm_X))
+      - **[NEEDS REPLY]** Reply by peterrimberth: Stämmer bra det ☺️ ([link](https://www.threads.com/@peterrimberth/post/DhknqNNFY2E))
+  - Reply by kennethekelov:  ([link](https://www.threads.com/@kennethekelov/post/DhkUPs5io5d))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: The railing shadows land like a second fence laid flat. Did you notice them before you raised the camera, or after? ([link](https://www.threads.com/@saars.foto/post/Dhk4C5Zm3hN))
+      - **[NEEDS REPLY]** Reply by kennethekelov: Long before, I was waiting for the right light ([link](https://www.threads.com/@kennethekelov/post/Dhk6L_ACvVl))
+  - Reply by madebyrenars:  ([link](https://www.threads.com/@madebyrenars/post/DhkPQMrkQsq))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Those planks pull you straight across, and the railings close in like a funnel. How long is this bridge? ([link](https://www.threads.com/@saars.foto/post/Dhk4D1VG2X0))
+      - **[NEEDS REPLY]** Reply by madebyrenars: I’m not sure… approximately 40m 🤷🏻‍♂️ ([link](https://www.threads.com/@madebyrenars/post/Dhk-puUERkJ))
+  - Reply by pb_201pv8:  ([link](https://www.threads.com/@pb_201pv8/post/DhkN2TaElIu))
+    - Photo: (photo pending description - will be described on a future run)
+    - Reply by saars.foto: Every diamond gets its own sign and its own color - a pattern that refuses to be quiet. Is this a bar wall or a whole street? ([link](https://www.threads.com/@saars.foto/post/Dhk4ITVGyDU))
+      - **[NEEDS REPLY]** Reply by pb_201pv8: It's part of a street. ([link](https://www.threads.com/@pb_201pv8/post/Dhk59KEEkbb))
   - **[NEEDS REPLY]** Reply by ulkaraut211:  ([link](https://www.threads.com/@ulkaraut211/post/DhkB1lMlpJh))
     - Photo: Description: An elevated view of a residential street with parked cars, bare trees, and a multi-story building in the background, viewed through a window with visible condensation or fog. Photograph read: The image is captured from a high vantage point, with tree branches in the foreground partially obscuring the view. Lighting is diffuse and muted, suggesting overcast or foggy conditions. The image has a soft, slightly hazy quality, with no sharp focus or defined depth of field evident. Photo type: Urban documentary
   - Reply by swishykitty:  ([link](https://www.threads.com/@swishykitty/post/Dhj5oWAloUC))
@@ -18,10 +189,24 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Reply by saars.foto: A row of red houses with hammocks for floors - did you try one out, or just walk the tunnel? ([link](https://www.threads.com/@saars.foto/post/Dhj62XJJU7w))
       - **[NEEDS LIKE]** Reply by swishykitty: Very comfortable! ([link](https://www.threads.com/@swishykitty/post/Dhj9tb_FqX2))
   - **[NEEDS LIKE]** Reply by mcoger55:  ([link](https://www.threads.com/@mcoger55/post/Dhj0ke1CFHG))
+  - Reply by sofyanvintage: Pipe..on the truck ([link](https://www.threads.com/@sofyanvintage/post/Dhjqvpqk2JM))
+    - Photo: Description: The photograph shows a dense, stacked arrangement of cylindrical pipes, viewed from above, with some pipes lying horizontally and others vertically or in overlapping layers. Photograph read: The image is in black and white, with high contrast between the dark pipe interiors and lighter outer surfaces. The composition is repetitive and geometric, with circular openings dominating the frame. Lighting appears even, casting minimal shadows, and the rendering is crisp, with clear edges and no visible motion blur or chromatic aberration. Photo type: Industrial
+    - Reply by saars.foto: Pipes on a truck, and suddenly it is all circles - the black-and-white makes the rows hum. Did you spot it loaded, or waiting to go? ([link](https://www.threads.com/@saars.foto/post/Dhj66g5lexz))
+      - Reply by sofyanvintage: Is front of me while i ride my motorbike The truck stop front of me ([link](https://www.threads.com/@sofyanvintage/post/Dhj83oSk14c))
+        - Reply by saars.foto: Glad the truck stopped long enough for you to catch it. Thanks for sharing this one. ([link](https://www.threads.com/@saars.foto/post/DhkBAbimvFK))
+          - **[NEEDS LIKE]** Reply by sofyanvintage: You welcome ([link](https://www.threads.com/@sofyanvintage/post/DhkIDozkzhN))
   - Reply by alice_lin__:  ([link](https://www.threads.com/@alice_lin__/post/DhjjKesAFGa))
     - Photo: Description: The photograph captures a sky filled with scattered, wispy clouds against a blue backdrop, with tree silhouettes and traffic lights visible at the bottom. Two green traffic lights are illuminated, and power lines crisscross the frame. Photograph read: The sky occupies the majority of the frame, with clouds arranged in a patterned, somewhat regular formation. Lighting suggests late afternoon or early evening, with a soft gradient near the horizon. The foreground elements are silhouetted, and the image has a slightly soft focus, particularly in the lower third. Photo type: Urban landscape
     - Reply by saars.foto: Mackerel sky over a green light - even the traffic got the go-ahead. Was that morning or evening? ([link](https://www.threads.com/@saars.foto/post/Dhj6-fTACq0))
       - **[NEEDS LIKE]** Reply by alice_lin__: Evening. ([link](https://www.threads.com/@alice_lin__/post/Dhj8uBOI-XT))
+  - Reply by 7oquinn:  ([link](https://www.threads.com/@7oquinn/post/DhjiMqUjfcX))
+    - Photo: Description: A modern building facade with three rows of windows, some open and others boarded up with plywood. Two workers wearing blue hard hats are visible in the middle row, peeking out from an open window. Photograph read: The image is composed in a grid of nine rectangular window openings. Lighting is directional, casting sharp shadows across the gray tiled wall. The windows are framed by metallic sills, and the plywood boards show visible grain and fasteners. The middle row contains the only visible human subjects. Photo type: Architectural
+    - Reply by saars.foto: Nine windows, and the middle row is the only one with people in it - they really do steal the grid. Did they know you were shooting? ([link](https://www.threads.com/@saars.foto/post/Dhj6_czkQ2w))
+      - **[NEEDS REPLY]** Reply by 7oquinn: Nah, they were chit chatting on their break and oblivious to us pedestrians below ([link](https://www.threads.com/@7oquinn/post/DhlZBpiH981))
+  - Reply by john_bilderback:  ([link](https://www.threads.com/@john_bilderback/post/DhjhlPLpV36))
+    - Photo: Description: A dense field of flowering plants with predominantly red and orange blooms and green foliage fills the frame, with a few small purple flowers scattered among them. Photograph read: The image is evenly lit with natural daylight, showing a full-frame composition of dense vegetation. Color saturation is high, and the image appears to be a direct capture without visible post-processing artifacts or distortion. Photo type: Natural
+    - Reply by saars.foto: Red and orange all the way to the edges, with a few purple dots hiding in it. What are these called? ([link](https://www.threads.com/@saars.foto/post/Dhj7Abmln8U))
+      - **[NEEDS REPLY]** Reply by john_bilderback: I’m sorry, we never exchanged names. ([link](https://www.threads.com/@john_bilderback/post/DhlIqlNHchb))
   - Reply by ericpalonen:  ([link](https://www.threads.com/@ericpalonen/post/Dhjbzp-CJpc))
     - Photo: Description: The photograph shows the grand interior of a large building with four escalators converging at a central platform, adorned with Christmas garlands and red bows. A large chandelier hangs from the ceiling above a balcony, and engraved text reads “THE METLIFE BUILDING 45TH STREET.” Photograph read: The image is captured from a low angle, emphasizing the scale of the escalators and the chandelier. Lighting is warm and ambient, with the chandelier and garlands providing focal illumination. The rendering is slightly grainy and lacks fine detail, especially in the shadows and distant background. Photo type: Architectural
     - Reply by saars.foto: Four escalators in a row, garlands sagging in matching curves, and one lone walker crossing all that symmetry. Did you wait for the floor to clear, or did he just happen through? ([link](https://www.threads.com/@saars.foto/post/DhjfbQUmCO1))
@@ -32,12 +217,26 @@ _Compact, actionable-first view: only replies still awaiting a response are show
       - **[NEEDS LIKE]** Reply by qwerasd_0800: 他是下午四點時刻，由窗外光線投射所形成😁😁 ([link](https://www.threads.com/@qwerasd_0800/post/DhjjE9_Dxqw))
   - **[NEEDS REPLY]** Reply by ___nila.savitri: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
     - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro
+    - **[NEEDS REPLY]** Reply by atmananda1958: Nice picture! Wish you a happy day❤️🌹🙏 ([link](https://www.threads.com/@atmananda1958/post/DhjYBcJjyGj))
+      _(+4 more replies already answered under this, see archive)_
   - Reply by shiawasemainichi5:  ([link](https://www.threads.com/@shiawasemainichi5/post/DhjKVIdI7vP))
     - Photo: Description: The photograph shows the ornate wooden entrance of a traditional Japanese temple, featuring carved dragons above a red plaque with gold characters, flanked by pillars with blue-tiled bases and arched windows. Photograph read: The image is brightly lit with clear contrast between the dark wood, red plaque, and blue-tinted windows. Details of the carvings and architecture are visible, though some areas appear slightly oversaturated. Reflections in the windows show a bright outdoor scene. Photo type: Architectural
     - Reply by saars.foto: Lattice windows in a neat grid, and carved dragons keeping watch over the whole arrangement. Which temple is this? ([link](https://www.threads.com/@saars.foto/post/DhjfiAbGjcC))
       - Reply by shiawasemainichi5: Thank you very much. A small, rural temple. There are countless temples and shrines of this type in Japan. ([link](https://www.threads.com/@shiawasemainichi5/post/Dhjj4NEo4Wh))
         - Reply by saars.foto: Countless of them, and each one still worth a stop. Thank you for sharing this one. ([link](https://www.threads.com/@saars.foto/post/Dhj7HkrgH0j))
           - **[NEEDS LIKE]** Reply by shiawasemainichi5: You're welcome. ([link](https://www.threads.com/@shiawasemainichi5/post/Dhj_El_o8vu))
+  - Reply by jackiepassmore4:  ([link](https://www.threads.com/@jackiepassmore4/post/DhjJOoUjBrY))
+    - Photo: Description: The image shows a close-up of dark, fractured rock surfaces with numerous small, circular, light-colored organisms attached to the crevices and edges. Photograph read: The composition is tightly framed on the rock texture, with strong directional lighting casting shadows and highlights across the irregular surfaces. The rendering shows clear contrast between the dark rock and the lighter organisms, with visible edges and textures. Photo type: Macro
+    - Reply by saars.foto: Cracked into a hundred little tiles, with gold light catching every seam between them. Is this rock, or dried mud? ([link](https://www.threads.com/@saars.foto/post/Dhjfi7XmCQH))
+      - Reply by jackiepassmore4: It's rock. The whole beach is covered with this pattern! ([link](https://www.threads.com/@jackiepassmore4/post/DhkP4UmDExw))
+        - Reply by saars.foto: A whole beach wearing that pattern sounds like a place worth lingering. Thanks for sharing it. ([link](https://www.threads.com/@saars.foto/post/Dhk4LmfG_6p))
+          - **[NEEDS REPLY]** Reply by jackiepassmore4: It was fascinating... I don't think I've seen anything like it before! ([link](https://www.threads.com/@jackiepassmore4/post/Dhk4vy6pP2U))
+  - Reply by 42_z_photos:  ([link](https://www.threads.com/@42_z_photos/post/DhjEh7Wlj6K))
+    - Photo: Description: The photograph captures a downward-looking view of a multi-story atrium with repeating horizontal levels, illuminated by numerous spherical pendant lights suspended at varying heights. Photograph read: The image is composed with strong vertical and horizontal symmetry, showing a grid-like pattern of floors and lights. Lighting is even and diffuse, with no visible shadows or harsh contrasts. The rendering is clean and crisp, with clear edges and uniform color tones. Photo type: Architectural
+    - Reply by saars.foto: Level after level of railings, and the globe lights dotted through it all like stars in a shaft. Where is this atrium? ([link](https://www.threads.com/@saars.foto/post/DhjfomqCQsG))
+      _(+2 more replies already answered under this, see archive)_
+      - **[NEEDS REPLY]** Reply by 42_z_photos: Elevator shaft ([link](https://www.threads.com/@42_z_photos/post/DhlChU9lkMl))
+        - Photo: (photo pending description - will be described on a future run)
   - Reply by winestains.ca:  ([link](https://www.threads.com/@winestains.ca/post/DhjDF82FvAS))
     - Photo: Description: An interior view of a large, unfinished wooden structure with exposed framing, showing a grid of beams and rafters casting sharp shadows across the gravel floor and walls. Photograph read: The composition is symmetrical, with strong diagonal and horizontal lines created by the wooden framework. Lighting is bright and direct, casting crisp, repeating shadows. The rendering is clear, with high contrast between light and shadow areas. Photo type: Architectural
     - Reply by saars.foto: The shadows are doing as much building as the wood here. Is this a finished space, or did you catch it mid-construction? ([link](https://www.threads.com/@saars.foto/post/DhjEEGKo74E))
@@ -60,6 +259,11 @@ _Compact, actionable-first view: only replies still awaiting a response are show
       - Reply by thatturtle: The clash. I dig tension in my images. ([link](https://www.threads.com/@thatturtle/post/DhjFrtfn1Py))
         - Reply by saars.foto: Tension suits it. The rusty yellow would not have it any other way. ([link](https://www.threads.com/@saars.foto/post/DhjfvH2Gn7P))
           - **[NEEDS LIKE]** Reply by thatturtle: Agreed. ([link](https://www.threads.com/@thatturtle/post/DhjnBMhlVN6))
+  - Reply by joffaboy1: Sliced tree fern ([link](https://www.threads.com/@joffaboy1/post/Dhi7LOXn1AA))
+    - Photo: Description: The image shows a close-up of a tree trunk with intricate, carved or naturally formed patterns resembling stylized leaves or feathers, featuring dark gray wood with lighter, wavy edges and orange-brown inner tones. Photograph read: The composition is centered on the carved pattern, with even lighting that highlights the texture and contrast. Rendering is clear enough to discern the layered, organic shapes and color variations within the wood. Photo type: Macro
+    - Photo: Description: A close-up of a dark, textured tree stump with a hollowed-out center revealing intricate, layered wood grain patterns. The background includes rocks, fallen branches, and green foliage under natural daylight. Photograph read: The image is in focus, capturing fine surface texture and internal wood patterns. Lighting is even and diffused, illuminating the subject without harsh shadows. Rendering preserves detail in both the rough outer bark and the detailed inner rings. Photo type: Natural detail
+    - Reply by saars.foto: Nature carving its own calligraphy in there. How big is that sliced section in real life? ([link](https://www.threads.com/@saars.foto/post/DhjEOqYFcNf))
+      - **[NEEDS REPLY]** Reply by joffaboy1: About 12-15 cm across ([link](https://www.threads.com/@joffaboy1/post/DhlYJu6H4Qm))
   - Reply by bor_z_sky: Here we go. ([link](https://www.threads.com/@bor_z_sky/post/Dhi6veYk0V3))
     - Photo: Description: A large, vertically oriented sculptural installation composed of numerous stylized bird heads mounted on a textured, light-colored surface, displayed against a solid blue wall. Photograph read: The image is evenly lit with direct illumination from the front, casting soft shadows between the bird heads. The composition is dense and uniform, with the bird heads arranged in rows. The rendering is consistent, with visible texture on the surface and clear definition of the bird heads' features. Photo type: Sculptural
     - Reply by saars.foto: A whole flock, frozen mid-honk. Is this one piece, or a wall of separate birds? ([link](https://www.threads.com/@saars.foto/post/DhjEPqFFTHE))
@@ -106,25 +310,12 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Photo: Description: The image shows a close-up of a decorative surface composed of a grid of metallic-looking rectangular and circular beads, with reflective, faceted elements arranged in a repeating pattern. Photograph read: The composition is uniform and repetitive, with beads aligned in rows and columns. Lighting is diffuse and even, causing reflections on the facets and creating highlights on the metallic surfaces. Rendering is clear and detailed, with no visible distortion or motion blur. Photo type: Patterned
     - Reply by saars.foto: I keep changing my mind about what this is - jewelry, a curtain, something on a bag? The little round beads do all the rhythm work while the big rectangles steal the reflections. What am I looking at? ([link](https://www.threads.com/@saars.foto/post/DhiYS5NmxE4))
       - **[NEEDS REPLY]** Reply by ulrike6417: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
-  _(+175 more replies elsewhere in this thread already answered, see [full thread](threads/18030023198941477.md))_
+  _(+178 more replies elsewhere in this thread already answered, see [full thread](threads/18030023198941477.md))_
 - **Thread** [17921430159490561](https://www.threads.com/@saars.foto/post/DhevRDej7j8): Cruise
   - Photo: Description: Two large white cruise ships are docked side-by-side at a port, with a paved walkway between them where a few people are walking. The ships feature rows of circular portholes and yellow lifeboats mounted on their sides. Photograph read: The image is taken from a low angle along the walkway, with the ships framing the scene. Lighting is bright daylight with some cloud cover, casting soft shadows. The rendering is clear, with sharp edges on the ships’ structures and visible details on the walkway and people. Photo type: Documentary
   - **[NEEDS REPLY]** Reply by ulrike6417:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
     - Photo: Description: A large cruise ship is visible across a body of water, viewed from a paved road lined with trees and flags. The sky is overcast, and a person walks along a path near the water’s edge. Photograph read: The image has even, diffused lighting with no harsh shadows. The composition is straightforward, with the road leading toward the ship. The ship is the primary subject, though not sharply focused. The foreground shows parked cars and a flag, while the background features the ship and distant shoreline. Photo type: Documentary
     - Photo: Description: A large cruise ship sails on open water under a clear sky, with several kitesurfers and windsurfers active in the foreground. A small sign reading “EIS CRÊPES STRANDKIOSK” is visible on a roof in the lower right corner, alongside green foliage. Photograph read: The image is taken from a distance with a relatively wide field of view. Lighting is bright and even, suggesting midday conditions. The water surface shows moderate texture, and the ship and kites are clearly identifiable. The foreground sign and foliage are in focus, though not sharply detailed. Photo type: Documentary
   ([full thread](threads/17921430159490561.md))
-- **Thread** [18124556023755526](https://www.threads.com/@saars.foto/post/DhZ5EYtFgan): Stillness in the Rush favorites 🏆 5 quiet frames from Christmas Day that stopped my scroll: @shel_bee_g - wheelchair by the sea @jglass8 - lone desert tree glendagh25 - cat on the red deck @giedregasiunas - figure on the ridge @ssquiresc1290 - red house reflection Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhZ2Fh1PFvG/
-  - Photo: Description: A black wheelchair and a large cardboard box labeled “HANDLE WITH CARE” and “WARDROBE” are positioned on a rocky, grassy beach beside the ocean, with a cloudy sky and distant cliffs in the background. Photograph read: The image is captured in natural, diffused daylight with even illumination across the scene. The composition places the wheelchair and box in the midground, with the ocean and sky forming a horizontal backdrop. The rendering is clear enough to discern text on the box and the structure of the wheelchair, with no visible signs of motion blur or focus issues. Photo type: Documentary
-  - Photo: Description: A solitary tree with a dense, rounded canopy stands in a dry, open plain under a clear blue sky, with distant, rolling mountains and scattered clouds visible on the horizon. Photograph read: The tree is centered in the frame, with the sky occupying the upper portion and the landscape below. Lighting suggests late afternoon or early morning, casting warm tones on the ground and mountains. The image appears sharp, with natural color saturation and no visible signs of motion blur or focus issues. Photo type: Landscape
-  - Photo: Description: A black-and-white cat sits on a reddish-brown pier with parallel metal rails, facing the calm sea under a soft, gradient sky at dusk or dawn, with distant boats and birds visible. Photograph read: The image has a shallow depth of field, with the cat in focus and the sea and sky softly blurred in the background. Lighting is even and diffused, with no harsh shadows or overexposed areas. The rendering preserves color gradients and surface textures without visible compression artifacts or noise. Photo type: Landscape
-  - Photo: Description: A lone figure stands on a rocky hilltop under a heavily clouded sky, overlooking a vast, hilly landscape that recedes into the distance. Photograph read: The composition is vertical, with the figure positioned on the right side of the frame. Lighting is diffuse, with no strong directional highlights or shadows. The image is rendered in monochrome, with tonal gradations from dark to light across the sky and terrain. Photo type: Black and white landscape
-  - Photo: Description: A red wooden building with a gabled roof sits on a grassy bank beside a calm, reflective pool of water, surrounded by trees under a pale sky. Photograph read: The composition is centered on the building and its reflection in the water. Lighting is even and diffused, suggesting an overcast day. The water surface is smooth, showing clear reflections. The image has a natural color palette with no visible signs of color distortion or exposure issues. Photo type: Landscape
-  - **[NEEDS LIKE]** Reply by suzannecheavens: Beautiful images. ([link](https://www.threads.com/@suzannecheavens/post/Dhbi5QchKCQ))
-  - **[NEEDS REPLY]** Reply by ssquiresc1290: Aw, thank you . ([link](https://www.threads.com/@ssquiresc1290/post/Dhapm86GjIm))
-  - Reply by saars.foto: @giedregasiunas slide four of the Stillness in the Rush favorites, the figure on the ridge - were you up there alone with that sky? ([link](https://www.threads.com/@saars.foto/post/DhZ5H3gkTCH))
-    _(+1 more reply already answered under this, see archive)_
-    - **[NEEDS REPLY]** Reply by giedregasiunas: Honored to be picked by you in your top 5 !!! Thank you 🫶 ([link](https://www.threads.com/@giedregasiunas/post/DhaX5wih9tD))
-    - **[NEEDS REPLY]** Reply by giedregasiunas: I was there with my camera…the figure is of my daughter 😉 ([link](https://www.threads.com/@giedregasiunas/post/DhaXuDEhS_I))
-  - Reply by saars.foto: @ssquiresc1290 closes the Stillness in the Rush favorites with the red house reflection - is that pond on a regular walk for you? ([link](https://www.threads.com/@saars.foto/post/DhZ5GA1m9wx))
-    - **[NEEDS REPLY]** Reply by ssquiresc1290: Yes. It’s in Golden Gate Park. A hidden gem. ([link](https://www.threads.com/@ssquiresc1290/post/Dhapfb3GhS9))
-  _(+9 more replies elsewhere in this thread already answered, see [full thread](threads/18124556023755526.md))_
+- **Thread** [17918843157283361](https://www.threads.com/@saars.foto/post/DhcMQCkoCMZ): Evening magic 🪄
+  - Photo: Description: A bubble machine emits a flurry of bubbles in an outdoor setting at dusk, with a young boy in overalls standing near a table setup, while adults and another child are nearby under trees with hanging moss. Photograph read: The image is lit by artificial sources, including a bright lamp on a cart and a light source above the bubble machine. The bubbles are visible as translucent spheres scattered across the frame. The background includes parked cars, a sign, and an arched entrance, all under dim, fading daylight. The foreground and midground are relatively in focus, but some areas are darker and less defined. Photo type: Event photography

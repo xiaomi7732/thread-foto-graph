@@ -1,0 +1,39 @@
+# Needs Like
+
+_Flat list of short text-only acknowledgements and common thanks/praise still awaiting a like -- no topic grouping, each thread's link shown only once. See data/needs-reply.md for photos, questions, and substantive text that need an actual reply._
+
+_This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
+
+## Needs Like (25)
+
+### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- sandyfox2021: Me too! ([link](https://www.threads.com/@sandyfox2021/post/DhlqJmiGhBu))
+- howellbch: Mi Garden ([link](https://www.threads.com/@howellbch/post/DhlFG-ij09V))
+- esmerelda100: You’re welcome ☺️ ([link](https://www.threads.com/@esmerelda100/post/DhlKkquF_Jk))
+- qwerasd_0800: 是的還在下小雨😁😁 ([link](https://www.threads.com/@qwerasd_0800/post/DhlFagnD1Ix))
+- bugs_eye_view_of_you: You're welcome 😊 ([link](https://www.threads.com/@bugs_eye_view_of_you/post/DhlEVuMD8Dj))
+- simona.koenig_09: ☺️ ([link](https://www.threads.com/@simona.koenig_09/post/DhlnmE7EbIk))
+- amphibiologist: 👌👌 ([link](https://www.threads.com/@amphibiologist/post/DhlAjcFDe2g))
+
+### Pattern Tuesday favorites 🏆 5 patterns that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/DhkJhdoG1px))
+- momentulist: Oh yeah ([link](https://www.threads.com/@momentulist/post/DhkmiMtCAai))
+- george.s.photo: Thanks 🙏☺️ ([link](https://www.threads.com/@george.s.photo/post/DhkhZK8JdT2))
+
+### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- swishykitty: Very comfortable! ([link](https://www.threads.com/@swishykitty/post/Dhj9tb_FqX2))
+- mcoger55:  ([link](https://www.threads.com/@mcoger55/post/Dhj0ke1CFHG))
+- sofyanvintage: You welcome ([link](https://www.threads.com/@sofyanvintage/post/DhkIDozkzhN))
+- alice_lin__: Evening. ([link](https://www.threads.com/@alice_lin__/post/Dhj8uBOI-XT))
+- ericpalonen: Luck 🍀 ([link](https://www.threads.com/@ericpalonen/post/DhjgF1oCG0b))
+- qwerasd_0800: 他是下午四點時刻，由窗外光線投射所形成😁😁 ([link](https://www.threads.com/@qwerasd_0800/post/DhjjE9_Dxqw))
+- shiawasemainichi5: You're welcome. ([link](https://www.threads.com/@shiawasemainichi5/post/Dhj_El_o8vu))
+- winestains.ca: Mid-construction. ([link](https://www.threads.com/@winestains.ca/post/DhjIHi0Fhqi))
+- gteam0: My pleasure ([link](https://www.threads.com/@gteam0/post/DhjhBLBmA6b))
+- thatturtle: Agreed. ([link](https://www.threads.com/@thatturtle/post/DhjnBMhlVN6))
+- bor_z_sky: One canvas ([link](https://www.threads.com/@bor_z_sky/post/DhjGXQqyMO8))
+- powder_love_eat: Totally planned. ([link](https://www.threads.com/@powder_love_eat/post/Dhip3YHk26T))
+- powder_love_eat: 😍👍 ([link](https://www.threads.com/@powder_love_eat/post/DhifW_QmocJ))
+- maureenozerimages: Nice capture ([link](https://www.threads.com/@maureenozerimages/post/DhibbgFpHRs))
+- george.s.photo: Thank you 🙏 ([link](https://www.threads.com/@george.s.photo/post/Dhibwm6pfct))
+- powder_love_eat: 👍 ([link](https://www.threads.com/@powder_love_eat/post/DhifT3Hmgpa))
+
