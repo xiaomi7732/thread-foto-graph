@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **robingpaulsen**:  ([link](https://www.threads.com/@robingpaulsen/post/DhjajxxFIT_))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A long, arched tunnel with corrugated metal walls and a concrete floor, illuminated by overhead lights, leading to a closed metal door at the far end. Photograph read: The image is taken from a central perspective down the tunnel, with evenly spaced lights along the ceiling and yellow safety edges on the sides. The floor has small green lights embedded, and the walls show visible structural elements and wear. Lighting is functional and consistent, with no apparent motion blur or focus issues. Photo type: Industrial
 - **qwerasd_0800**:  ([link](https://www.threads.com/@qwerasd_0800/post/DhjXdD-DxpA))
   - Photo: Description: The photograph shows a modern building facade with a grid of dark, square panels, overlaid with abstract, elongated rectangular light patterns cast by windows or architectural elements. Photograph read: The image is in black and white, with high contrast between the dark wall and bright light shapes. The light patterns are arranged in diagonal and horizontal rows, creating a rhythmic, geometric composition. The wall’s grid lines are visible but not sharply defined, and some areas are in deep shadow. Photo type: Abstract
 - **sirpatuunanen**:  ([link](https://www.threads.com/@sirpatuunanen/post/DhjVMNrCuqr))
