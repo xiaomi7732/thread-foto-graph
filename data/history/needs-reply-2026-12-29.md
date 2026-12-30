@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (21)
+## Needs Reply (22)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **alice_lin__**:  ([link](https://www.threads.com/@alice_lin__/post/DhjjKesAFGa))
+  - Photo: (photo pending description - will be described on a future run)
 - **7oquinn**:  ([link](https://www.threads.com/@7oquinn/post/DhjiMqUjfcX))
   - Photo: Description: A modern building facade with three rows of windows, some open and others boarded up with plywood. Two workers wearing blue hard hats are visible in the middle row, peeking out from an open window. Photograph read: The image is composed in a grid of nine rectangular window openings. Lighting is directional, casting sharp shadows across the gray tiled wall. The windows are framed by metallic sills, and the plywood boards show visible grain and fasteners. The middle row contains the only visible human subjects. Photo type: Architectural
 - **john_bilderback**:  ([link](https://www.threads.com/@john_bilderback/post/DhjhlPLpV36))
