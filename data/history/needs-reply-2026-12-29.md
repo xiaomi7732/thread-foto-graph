@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (30)
+## Needs Reply (31)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **fugitivelightphotoco**:  ([link](https://www.threads.com/@fugitivelightphotoco/post/Dhjr0ESH77I))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **sofyanvintage**: Pipe..on the truck ([link](https://www.threads.com/@sofyanvintage/post/Dhjqvpqk2JM))
   - Photo: Description: The photograph shows a dense, stacked arrangement of cylindrical pipes, viewed from above, with some pipes lying horizontally and others vertically or in overlapping layers. Photograph read: The image is in black and white, with high contrast between the dark pipe interiors and lighter outer surfaces. The composition is repetitive and geometric, with circular openings dominating the frame. Lighting appears even, casting minimal shadows, and the rendering is crisp, with clear edges and no visible motion blur or chromatic aberration. Photo type: Industrial
 - **68nursekelly**:  ([link](https://www.threads.com/@68nursekelly/post/DhjpvWcHfYM))
