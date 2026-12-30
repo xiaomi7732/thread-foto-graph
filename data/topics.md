@@ -2,7 +2,7 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: machine, bubble, bubbles, magic
+## Topic: machine, bubble, bubbles, flurry
 
 - **Thread** [17918843157283361](https://www.threads.com/@saars.foto/post/DhcMQCkoCMZ): Evening magic 🪄
   - Photo: Description: A bubble machine emits a flurry of bubbles in an outdoor setting at dusk, with a young boy in overalls standing near a table setup, while adults and another child are nearby under trees with hanging moss. Photograph read: The image is lit by artificial sources, including a bright lamp on a cart and a light source above the bubble machine. The bubbles are visible as translucent spheres scattered across the frame. The background includes parked cars, a sign, and an arched entrance, all under dim, fading daylight. The foreground and midground are relatively in focus, but some areas are darker and less defined. Photo type: Event photography
@@ -78,6 +78,12 @@ _Compact, actionable-first view: only replies still awaiting a response are show
       - **[NEEDS REPLY]** Reply by whoissilver: They are on the pillars of a fence/screen around a hotel car park in the Perth centre. ([link](https://www.threads.com/@whoissilver/post/DhjElPOETsu))
         _(+2 more replies already answered under this, see archive)_
   - **[NEEDS REPLY]** Reply by shel_bee_g: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
+  - Reply by thatturtle:  ([link](https://www.threads.com/@thatturtle/post/Dhi72PXnwDG))
+    - Photo: Description: The photograph shows a close-up of a dark gray, horizontally ribbed metal surface, likely a shutter or roll-down door, with a yellowish metal railing in the foreground featuring vertical bars and rust spots. Photograph read: The composition is dominated by repeating horizontal and vertical lines. Lighting is even and diffuse, with no harsh shadows or highlights. The rendering is clear, with visible texture on the metal surfaces and rust on the railing. Photo type: Abstract
+    - Reply by saars.foto: Horizontal lines arguing with vertical ones, and the rusty yellow gets the last word. Did you spot the clash first, or the color? ([link](https://www.threads.com/@saars.foto/post/DhjENxoGBr4))
+      - Reply by thatturtle: The clash. I dig tension in my images. ([link](https://www.threads.com/@thatturtle/post/DhjFrtfn1Py))
+        - Reply by saars.foto: Tension suits it. The rusty yellow would not have it any other way. ([link](https://www.threads.com/@saars.foto/post/DhjfvH2Gn7P))
+          - **[NEEDS LIKE]** Reply by thatturtle: Agreed. ([link](https://www.threads.com/@thatturtle/post/DhjnBMhlVN6))
   - Reply by bor_z_sky: Here we go. ([link](https://www.threads.com/@bor_z_sky/post/Dhi6veYk0V3))
     - Photo: Description: A large, vertically oriented sculptural installation composed of numerous stylized bird heads mounted on a textured, light-colored surface, displayed against a solid blue wall. Photograph read: The image is evenly lit with direct illumination from the front, casting soft shadows between the bird heads. The composition is dense and uniform, with the bird heads arranged in rows. The rendering is consistent, with visible texture on the surface and clear definition of the bird heads' features. Photo type: Sculptural
     - Reply by saars.foto: A whole flock, frozen mid-honk. Is this one piece, or a wall of separate birds? ([link](https://www.threads.com/@saars.foto/post/DhjEPqFFTHE))
@@ -128,7 +134,7 @@ _Compact, actionable-first view: only replies still awaiting a response are show
     - Photo: Description: The image shows a close-up of a decorative surface composed of a grid of metallic-looking rectangular and circular beads, with reflective, faceted elements arranged in a repeating pattern. Photograph read: The composition is uniform and repetitive, with beads aligned in rows and columns. Lighting is diffuse and even, causing reflections on the facets and creating highlights on the metallic surfaces. Rendering is clear and detailed, with no visible distortion or motion blur. Photo type: Patterned
     - Reply by saars.foto: I keep changing my mind about what this is - jewelry, a curtain, something on a bag? The little round beads do all the rhythm work while the big rectangles steal the reflections. What am I looking at? ([link](https://www.threads.com/@saars.foto/post/DhiYS5NmxE4))
       - **[NEEDS REPLY]** Reply by ulrike6417: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
-  _(+123 more replies elsewhere in this thread already answered, see [full thread](threads/18030023198941477.md))_
+  _(+119 more replies elsewhere in this thread already answered, see [full thread](threads/18030023198941477.md))_
 - **Thread** [17921430159490561](https://www.threads.com/@saars.foto/post/DhevRDej7j8): Cruise
   - Photo: Description: Two large white cruise ships are docked side-by-side at a port, with a paved walkway between them where a few people are walking. The ships feature rows of circular portholes and yellow lifeboats mounted on their sides. Photograph read: The image is taken from a low angle along the walkway, with the ships framing the scene. Lighting is bright daylight with some cloud cover, casting soft shadows. The rendering is clear, with sharp edges on the ships’ structures and visible details on the walkway and people. Photo type: Documentary
   - **[NEEDS REPLY]** Reply by ulrike6417:  ([link](https://www.threads.com/@ulrike6417/post/DheyDfkgA4C))
