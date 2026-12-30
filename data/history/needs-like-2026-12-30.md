@@ -4,9 +4,12 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (25)
+## Needs Like (29)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- grpalisade: Loveland Colorado ([link](https://www.threads.com/@grpalisade/post/DhlxLs-oExO))
+- grpalisade: Loveland Colorado ([link](https://www.threads.com/@grpalisade/post/DhlxIvtIGqA))
+- abbytabby13: Passing shower... ([link](https://www.threads.com/@abbytabby13/post/DhlulxMFt4E))
 - sandyfox2021: Me too! ([link](https://www.threads.com/@sandyfox2021/post/DhlqJmiGhBu))
 - howellbch: Mi Garden ([link](https://www.threads.com/@howellbch/post/DhlFG-ij09V))
 - esmerelda100: You’re welcome ☺️ ([link](https://www.threads.com/@esmerelda100/post/DhlKkquF_Jk))
@@ -20,6 +23,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - george.s.photo: Thanks 🙏☺️ ([link](https://www.threads.com/@george.s.photo/post/DhkhZK8JdT2))
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- wjfgaby_98: It's luck ([link](https://www.threads.com/@wjfgaby_98/post/DhlvMv2By4n))
 - swishykitty: Very comfortable! ([link](https://www.threads.com/@swishykitty/post/Dhj9tb_FqX2))
 - mcoger55:  ([link](https://www.threads.com/@mcoger55/post/Dhj0ke1CFHG))
 - sofyanvintage: You welcome ([link](https://www.threads.com/@sofyanvintage/post/DhkIDozkzhN))
