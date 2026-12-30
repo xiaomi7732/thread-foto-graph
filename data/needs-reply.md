@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (17)
+## Needs Reply (18)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **dasimscas**: Frosty morning ([link](https://www.threads.com/@dasimscas/post/Dhjfa7EjE5b))
@@ -15,6 +15,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro
 - **semolacarla**: Cayucos, central coast of California ([link](https://www.threads.com/@semolacarla/post/DhjgquGHqfD))
   - _Replying to: The birds read like punctuation scattered across the wet sa…_
+- **aimeeday5883**: I don’t know the name of the street. This is the fence surrounding the state archives of Oaxaca, Mexico ([link](https://www.threads.com/@aimeeday5883/post/Dhjg3sAGBKA))
+  - _Replying to: Lace shadows spilling across the sidewalk while everyone ju…_
 - **whoissilver**: They are on the pillars of a fence/screen around a hotel car park in the Perth centre. ([link](https://www.threads.com/@whoissilver/post/DhjElPOETsu))
   - _Replying to: It reads like a volume meter for a very quiet song. What ar…_
 - **shel_bee_g**: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
