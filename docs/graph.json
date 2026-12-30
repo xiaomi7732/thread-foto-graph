@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "bubble, bubbles, machine, child",
+      "label": "bubble, machine, bubbles, magic",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,7 +23,7 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 183,
+      "reply_count": 202,
       "replies": [
         {
           "username": "dasimscas",
@@ -42,10 +42,21 @@
           "text": "Thank you! Wishing you a peaceful, happy day filled with good vibes \ud83c\udf3f\ud83d\ude4f\ud83d\ude0a",
           "permalink": "https://www.threads.com/@___nila.savitri/post/DhjccQrGjsJ",
           "photos": [],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "And to you - every leaflet on that fern keeping time with the next one, all the way down the frond. Was it in a garden, or did you find it out on a trail?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhjf6CUmHP8",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "ericpalonen",
@@ -66,7 +77,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "ericpalonen",
+                  "text": "Luck \ud83c\udf40",
+                  "permalink": "https://www.threads.com/@ericpalonen/post/DhjgF1oCG0b",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "like",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -276,10 +298,21 @@
           "photos": [
             "Description: A low-angle view of a modern skyscraper with a grid of windows, tapering toward a pointed top, set against a bright sky. A dark, angular structure is partially visible on the left. Photograph read: The image is in black and white, with high contrast between the building\u2019s facade and the sky. The building\u2019s grid pattern is clearly visible, and the perspective emphasizes verticality. The left edge shows a solid dark shape, possibly another building or structure. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Windows shrinking to a point, with that black wedge of a neighbor crashing the frame. Do you know which tower this is?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhjfk1zGicx",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "kidsdrs",
@@ -288,10 +321,21 @@
           "photos": [
             "Description: A quilt made of square fabric patches with nautical themes is spread across a table in a domestic interior. In the background, a television, bookshelf, potted plant, and other household items are visible. Photograph read: The image is taken from a slightly elevated angle, with even indoor lighting. The quilt occupies the foreground and midground, while background elements are in focus but less prominent. The quilt\u2019s patchwork pattern is clearly visible, with some fabric squares showing stitching or tying threads. A hand and a pair of scissors are partially visible on the left. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Your wife clearly knows her way around a pattern - nautical squares, polka dots, and not a dull patch in the bunch. How long did this one take her?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhjfl0cmuvB",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "posts.by.norman",
@@ -300,10 +344,21 @@
           "photos": [
             "Description: A long, floating walkway with patterned, interlocking panels extends over calm water toward a traditional boat with outriggers. The walkway is bordered by white posts and ropes, leading to a distant vessel and horizon. Photograph read: The image is evenly lit with diffuse daylight, showing clear textures on the walkway panels and consistent exposure across the scene. The composition uses linear perspective to draw the eye along the walkway. No visible signs of motion blur, overexposure, or underexposure. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The walkway panels look like scales, and the whole path floats out to meet the boat. Did it bob under your feet as you crossed?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhjfm3_mrYo",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "aimeeday5883",
@@ -312,10 +367,21 @@
           "photos": [
             "Description: A rust-colored, perforated metal fence casts intricate, repeating circular shadows onto a sidewalk. Two pedestrians walk away from the camera along the sidewalk, with parked cars and street elements visible in the background. Photograph read: The image is taken in bright daylight, with strong contrast between the illuminated sidewalk and the dark shadows. The fence\u2019s pattern is clearly visible both as a physical structure and as its shadow. The composition is angled, following the fence\u2019s line along the sidewalk. The foreground is dominated by the shadow pattern, while the background is less detailed. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Lace shadows spilling across the sidewalk while everyone just walks through the pattern like it is nothing. Which street gets this show?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhjfnv9Glhu",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "42_z_photos",
@@ -324,10 +390,21 @@
           "photos": [
             "Description: The photograph captures a downward-looking view of a multi-story atrium with repeating horizontal levels, illuminated by numerous spherical pendant lights suspended at varying heights. Photograph read: The image is composed with strong vertical and horizontal symmetry, showing a grid-like pattern of floors and lights. Lighting is even and diffuse, with no visible shadows or harsh contrasts. The rendering is clean and crisp, with clear edges and uniform color tones. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Level after level of railings, and the globe lights dotted through it all like stars in a shaft. Where is this atrium?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhjfomqCQsG",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "joanmduffy",
@@ -336,10 +413,21 @@
           "photos": [
             "Description: The photograph shows the interior of a modern, high-ceilinged architectural space with a geometric, layered ceiling structure composed of white panels and glass, viewed from below looking upward. Photograph read: The composition is symmetrical and radial, with strong vertical and diagonal lines converging toward a central point. Lighting is bright and even, primarily from the glass panels, creating high contrast between the white surfaces and the blue sky visible through them. Rendering is clean and sharp, with no visible distortion or chromatic aberration. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "White ribs fanning out in every direction - New York does not do subtle, even indoors. Which building were you in?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhjfpfniXrM",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "winestains.ca",
@@ -423,10 +511,21 @@
                   "text": "The building is called some High Line. What gives the complex away in this black-and-white shot is the way the two grid-faced towers subtly twist and lean away from each other above a multi-story podium.",
                   "permalink": "https://www.threads.com/@gteam0/post/DhjEwPsmLI1",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "That subtle twist is the kind of thing you only catch by looking twice. Thanks for naming it for me.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhjfqfiGv0c",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -457,10 +556,21 @@
                   "text": "It's where I walk with my dogs at least 3 times a week, and this one evening, they just lined up, and it was low tide, and I could get in deep enough to line them up. The one breaking pattern was luck\ud83e\udd1e, but I'll take it.",
                   "permalink": "https://www.threads.com/@chasingbob/post/DhjE1MECDHL",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Luck counts double when you show up three times a week to meet it. Lovely one.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhjfrVwmFL1",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -491,10 +601,21 @@
                   "text": "Oakland Museum of California",
                   "permalink": "https://www.threads.com/@camaze/post/DhjEoS-kzm_",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Oakland Museum, noted - that lamp clearly earns its floor space.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhjfsRImrNv",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -534,10 +655,21 @@
                       "text": "The fence is curved to maybe the shape of the neighbouring Conert Hall.",
                       "permalink": "https://www.threads.com/@whoissilver/post/DhjJPkSEZ9r",
                       "photos": [],
-                      "needs_response": true,
-                      "action": "reply",
+                      "needs_response": false,
+                      "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "saars.foto",
+                          "text": "A curved fence with a light show built in - Perth hid that one in plain sight. Thanks for solving it.",
+                          "permalink": "https://www.threads.com/@saars.foto/post/DhjftPZmEZu",
+                          "photos": [],
+                          "needs_response": false,
+                          "action": null,
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -570,10 +702,21 @@
                   "text": "I live outside of Chicago but I was born there",
                   "permalink": "https://www.threads.com/@dawnofriverranch/post/DhjFhKCIOsn",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Born there, living just outside - those towers still get to claim you a little.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhjfuILGKLM",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -614,10 +757,21 @@
                   "text": "The clash. I dig tension in my images.",
                   "permalink": "https://www.threads.com/@thatturtle/post/DhjFrtfn1Py",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Tension suits it. The rusty yellow would not have it any other way.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhjfvH2Gn7P",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -729,10 +883,21 @@
                   "text": "No, it was after dark. I did filter to b&w though, which may have darkened the sky.",
                   "permalink": "https://www.threads.com/@bojonvelvet2.0/post/DhjFYHnGMdu",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "After dark explains that sky - the filter just finished the job nicely.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhjfwDnGJC6",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -763,10 +928,21 @@
                   "text": "It's a train bridge near an exit of the Rochester Public Market. I took my camera that day. It caught my eye when we were leaving.",
                   "permalink": "https://www.threads.com/@jdicillo/post/DhjK0SbliAn",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Good thing the camera came along that day. Leaving turned out to be the best part.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dhjf0UjGBXS",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -797,10 +973,21 @@
                   "text": "It\u2019s found at The Getty Roman Villa outside L.A.",
                   "permalink": "https://www.threads.com/@popartsaints/post/DhjFWaYk2cM",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "The Getty Villa keeps its patterns classy. Thanks for placing it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dhjf1TemLBH",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -867,10 +1054,21 @@
                     "Description: The photograph captures the interior of a multi-level shopping mall with a grand, ornate glass and iron dome ceiling. Several floors are visible, each with retail stores and shoppers, and large decorative butterfly sculptures hang from the central atrium. Photograph read: The image is taken from a high vantage point, looking down through the dome. Natural light floods the space through the glass, illuminating the architectural details. The composition is symmetrical, with repeating arches and balconies. Rendering is clear, with fine details visible in the ironwork and glass patterns. Photo type: Architectural",
                     "Description: The photograph shows a high-angle view of a multi-level shopping mall interior, with ornate railings in the foreground and a glass-domed ceiling visible below. Several illuminated butterfly-shaped decorations hang from the ceiling, and luxury brand stores like Dior, Guerlain, and Lanc\u00f4me are visible on lower floors. Photograph read: The image is taken from an elevated position, looking down through a decorative metal railing. The lighting is diffuse and even, illuminating the mall\u2019s interior without harsh shadows. The rendering is clear enough to identify store signs and architectural features, though some details are slightly soft. Photo type: Architectural"
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Worth going in for - and those butterflies under the dome are a bonus pattern of their own.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dhjf2P-Gtq8",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -924,10 +1122,21 @@
                   "text": "No I do not",
                   "permalink": "https://www.threads.com/@sbsparkle/post/DhjGlUSoO3j",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Fair enough - tiny mystery tracks it is. Thanks for bringing the snow along.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dhjf3NXGBBb",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }

@@ -4,54 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (32)
+## Needs Reply (14)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **dasimscas**: Frosty morning ([link](https://www.threads.com/@dasimscas/post/Dhjfa7EjE5b))
   - Photo: Description: A close-up shows a frozen pine branch with ice encasing its needles, culminating in a single droplet at the tip. The background is blurred green foliage. Photograph read: The image is a vertical close-up with shallow depth of field. Lighting is diffuse and even, illuminating the ice’s crystalline texture. Rendering is clear on the main subject, with background elements out of focus. Photo type: Macro
-- **___nila.savitri**: Thank you! Wishing you a peaceful, happy day filled with good vibes 🌿🙏😊 ([link](https://www.threads.com/@___nila.savitri/post/DhjccQrGjsJ))
 - **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
   - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro
-- **ronaldstamant**:  ([link](https://www.threads.com/@ronaldstamant/post/DhjIYB1nS0K))
-  - Photo: Description: A low-angle view of a modern skyscraper with a grid of windows, tapering toward a pointed top, set against a bright sky. A dark, angular structure is partially visible on the left. Photograph read: The image is in black and white, with high contrast between the building’s facade and the sky. The building’s grid pattern is clearly visible, and the perspective emphasizes verticality. The left edge shows a solid dark shape, possibly another building or structure. Photo type: Architectural
-- **kidsdrs**: My wife is quilt maker. ([link](https://www.threads.com/@kidsdrs/post/DhjG8fVGFqA))
-  - Photo: Description: A quilt made of square fabric patches with nautical themes is spread across a table in a domestic interior. In the background, a television, bookshelf, potted plant, and other household items are visible. Photograph read: The image is taken from a slightly elevated angle, with even indoor lighting. The quilt occupies the foreground and midground, while background elements are in focus but less prominent. The quilt’s patchwork pattern is clearly visible, with some fabric squares showing stitching or tying threads. A hand and a pair of scissors are partially visible on the left. Photo type: Documentary
-- **posts.by.norman**: Floating walkway at Tambuli Beach Resort and Spa in Lapu-Lapu City, Cebu, Philippines ([link](https://www.threads.com/@posts.by.norman/post/DhjFTd6H0PP))
-  - Photo: Description: A long, floating walkway with patterned, interlocking panels extends over calm water toward a traditional boat with outriggers. The walkway is bordered by white posts and ropes, leading to a distant vessel and horizon. Photograph read: The image is evenly lit with diffuse daylight, showing clear textures on the walkway panels and consistent exposure across the scene. The composition uses linear perspective to draw the eye along the walkway. No visible signs of motion blur, overexposure, or underexposure. Photo type: Documentary
-- **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/DhjFG_kE9YR))
-  - Photo: Description: A rust-colored, perforated metal fence casts intricate, repeating circular shadows onto a sidewalk. Two pedestrians walk away from the camera along the sidewalk, with parked cars and street elements visible in the background. Photograph read: The image is taken in bright daylight, with strong contrast between the illuminated sidewalk and the dark shadows. The fence’s pattern is clearly visible both as a physical structure and as its shadow. The composition is angled, following the fence’s line along the sidewalk. The foreground is dominated by the shadow pattern, while the background is less detailed. Photo type: Architectural
-- **42_z_photos**:  ([link](https://www.threads.com/@42_z_photos/post/DhjEh7Wlj6K))
-  - Photo: Description: The photograph captures a downward-looking view of a multi-story atrium with repeating horizontal levels, illuminated by numerous spherical pendant lights suspended at varying heights. Photograph read: The image is composed with strong vertical and horizontal symmetry, showing a grid-like pattern of floors and lights. Lighting is even and diffuse, with no visible shadows or harsh contrasts. The rendering is clean and crisp, with clear edges and uniform color tones. Photo type: Architectural
-- **joanmduffy**: NYC ([link](https://www.threads.com/@joanmduffy/post/DhjEQ5UFnnl))
-  - Photo: Description: The photograph shows the interior of a modern, high-ceilinged architectural space with a geometric, layered ceiling structure composed of white panels and glass, viewed from below looking upward. Photograph read: The composition is symmetrical and radial, with strong vertical and diagonal lines converging toward a central point. Lighting is bright and even, primarily from the glass panels, creating high contrast between the white surfaces and the blue sky visible through them. Rendering is clean and sharp, with no visible distortion or chromatic aberration. Photo type: Architectural
-- **gteam0**: The building is called some High Line. What gives the complex away in this black-and-white shot is the way the two grid-faced towers subtly twist and lean away from each other above a multi-story podium. ([link](https://www.threads.com/@gteam0/post/DhjEwPsmLI1))
-  - _Replying to: New York leaning a little, in the best way. The window grid…_
-- **chasingbob**: It's where I walk with my dogs at least 3 times a week, and this one evening, they just lined up, and it was low tide, and I could get in deep enough to line them up. The one breaking pattern was luck🤞, but I'll take it. ([link](https://www.threads.com/@chasingbob/post/DhjE1MECDHL))
-  - _Replying to: Five birds, five posts, and one of them clearly has somethi…_
-- **camaze**: Oakland Museum of California ([link](https://www.threads.com/@camaze/post/DhjEoS-kzm_))
-  - _Replying to: The lamp is only half the piece - the shadows finish it on …_
 - **whoissilver**: They are on the pillars of a fence/screen around a hotel car park in the Perth centre. ([link](https://www.threads.com/@whoissilver/post/DhjElPOETsu))
   - _Replying to: It reads like a volume meter for a very quiet song. What ar…_
-- **whoissilver**: The fence is curved to maybe the shape of the neighbouring Conert Hall. ([link](https://www.threads.com/@whoissilver/post/DhjJPkSEZ9r))
-  - _Replying to: They are on the pillars of a fence/screen around a hotel ca…_
-- **dawnofriverranch**: I live outside of Chicago but I was born there ([link](https://www.threads.com/@dawnofriverranch/post/DhjFhKCIOsn))
-  - _Replying to: Two corn cobs of balconies and a scooter rider for scale. I…_
 - **shel_bee_g**: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
-- **thatturtle**: The clash. I dig tension in my images. ([link](https://www.threads.com/@thatturtle/post/DhjFrtfn1Py))
-  - _Replying to: Horizontal lines arguing with vertical ones, and the rusty …_
-- **bojonvelvet2.0**: No, it was after dark. I did filter to b&w though, which may have darkened the sky. ([link](https://www.threads.com/@bojonvelvet2.0/post/DhjFYHnGMdu))
-  - _Replying to: The building seems to be turning as it climbs. Was the blac…_
-- **jdicillo**: It's a train bridge near an exit of the Rochester Public Market. I took my camera that day. It caught my eye when we were leaving. ([link](https://www.threads.com/@jdicillo/post/DhjK0SbliAn))
-  - _Replying to: The same tag marching across the bridge while a car sneaks …_
-- **popartsaints**: It’s found at The Getty Roman Villa outside L.A. ([link](https://www.threads.com/@popartsaints/post/DhjFWaYk2cM))
-  - _Replying to: Triangles all the way down, and then that little flower wai…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
-- **patricahewitt**: We went in for that ceiling! ([link](https://www.threads.com/@patricahewitt/post/DhjSVo1ny4u))
-  - Photo: Description: The photograph captures the interior of a multi-level shopping mall with a grand, ornate glass and iron dome ceiling. Several floors are visible, each with retail stores and shoppers, and large decorative butterfly sculptures hang from the central atrium. Photograph read: The image is taken from a high vantage point, looking down through the dome. Natural light floods the space through the glass, illuminating the architectural details. The composition is symmetrical, with repeating arches and balconies. Rendering is clear, with fine details visible in the ironwork and glass patterns. Photo type: Architectural
-  - Photo: Description: The photograph shows a high-angle view of a multi-level shopping mall interior, with ornate railings in the foreground and a glass-domed ceiling visible below. Several illuminated butterfly-shaped decorations hang from the ceiling, and luxury brand stores like Dior, Guerlain, and Lancôme are visible on lower floors. Photograph read: The image is taken from an elevated position, looking down through a decorative metal railing. The lighting is diffuse and even, illuminating the mall’s interior without harsh shadows. The rendering is clear enough to identify store signs and architectural features, though some details are slightly soft. Photo type: Architectural
-  - _Replying to: Paris showing off, as usual. The ribs all rush to the cente…_
-- **sbsparkle**: No I do not ([link](https://www.threads.com/@sbsparkle/post/DhjGlUSoO3j))
-  - _Replying to: Shadow stripes over snow, with tiny footprints wandering th…_
 - **steve.cozort**: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
   - _Replying to: The crossing tracks turn the cobblestones into diamonds, ge…_
 - **32groove**: You bet. Thanks for giving me the opportunity!🙏 ([link](https://www.threads.com/@32groove/post/DhipgHUj9ic))
