@@ -2,7 +2,7 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: machine, bubble, bubbles, emits
+## Topic: bubble, bubbles, machine, magic
 
 - **Thread** [17918843157283361](https://www.threads.com/@saars.foto/post/DhcMQCkoCMZ): Evening magic 🪄
   - Photo: Description: A bubble machine emits a flurry of bubbles in an outdoor setting at dusk, with a young boy in overalls standing near a table setup, while adults and another child are nearby under trees with hanging moss. Photograph read: The image is lit by artificial sources, including a bright lamp on a cart and a light source above the bubble machine. The bubbles are visible as translucent spheres scattered across the frame. The background includes parked cars, a sign, and an arched entrance, all under dim, fading daylight. The foreground and midground are relatively in focus, but some areas are darker and less defined. Photo type: Event photography
@@ -11,6 +11,8 @@ _Compact, actionable-first view: only replies still awaiting a response are show
 
 - **Thread** [18030023198941477](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8): Pattern Tuesday 🌀 Show me a pattern - repeating shapes, textures, shadows, tiles, anything that repeats until it becomes the picture. Mine is Karma by Do Ho Suh - figure stacked on figure, each covering the eyes of the one below, shrinking as it climbs. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What pattern stopped you?
   - Photo: Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture’s verticality. Lighting is diffuse, casting soft reflections on the sculpture’s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography
+  - **[NEEDS REPLY]** Reply by sofyanvintage: Pipe..on the truck ([link](https://www.threads.com/@sofyanvintage/post/Dhjqvpqk2JM))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by 68nursekelly:  ([link](https://www.threads.com/@68nursekelly/post/DhjpvWcHfYM))
     - Photo: Description: The photograph shows a downward staircase with dark, reflective walls and wooden handrails, leading to a dimly lit landing where a person sits on a chair. The ceiling features recessed lighting and parallel structural beams. Photograph read: The image is taken from a low angle looking up the staircase, with strong vertical lines and symmetrical reflections on the walls. Lighting is artificial, with bright spots from ceiling fixtures and darker shadows. The rendering is sharp in the foreground and midground, with some visible texture on the stairs and handrails. Photo type: Architectural
   - **[NEEDS REPLY]** Reply by kathip_21:  ([link](https://www.threads.com/@kathip_21/post/Dhjkki7mH0f))

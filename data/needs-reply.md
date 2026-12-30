@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (29)
+## Needs Reply (30)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **sofyanvintage**: Pipe..on the truck ([link](https://www.threads.com/@sofyanvintage/post/Dhjqvpqk2JM))
+  - Photo: (photo pending description - will be described on a future run)
 - **68nursekelly**:  ([link](https://www.threads.com/@68nursekelly/post/DhjpvWcHfYM))
   - Photo: Description: The photograph shows a downward staircase with dark, reflective walls and wooden handrails, leading to a dimly lit landing where a person sits on a chair. The ceiling features recessed lighting and parallel structural beams. Photograph read: The image is taken from a low angle looking up the staircase, with strong vertical lines and symmetrical reflections on the walls. Lighting is artificial, with bright spots from ceiling fixtures and darker shadows. The rendering is sharp in the foreground and midground, with some visible texture on the stairs and handrails. Photo type: Architectural
 - **kathip_21**:  ([link](https://www.threads.com/@kathip_21/post/Dhjkki7mH0f))
