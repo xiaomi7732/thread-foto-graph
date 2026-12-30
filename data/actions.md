@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **patriciafullerforcier**:  ([link](https://www.threads.com/@patriciafullerforcier/post/Dhl3q5eGP7k))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image captures a cityscape along a waterfront with a visible rainbow arching across a cloudy sky, featuring buildings, trees, palm trees, and distant mountains. Photograph read: The composition is wide, with the rainbow dominating the upper half. Lighting is diffused by clouds, creating soft shadows and muted tones. The rendering shows natural color saturation and visible cloud texture, with no apparent distortion or compression artifacts. Photo type: Landscape
 - **mikapulk**:  ([link](https://www.threads.com/@mikapulk/post/Dhl01B9kQGJ))
   - Photo: Description: A flowing stream cascades over a moss-covered rock, with autumn leaves scattered across its surface and in the water. The water appears turbulent on the left and calmer on the right, with light reflecting off the surface. Photograph read: The composition is a close-up, angled view of the stream and rock. Lighting is directional, creating bright reflections on the water and highlighting the wet moss and leaves. The image has a shallow depth of field, with the central rock and leaves in focus while surrounding water and background are blurred. Photo type: Natural
 - **yvonnepevie**:  ([link](https://www.threads.com/@yvonnepevie/post/DhlxtvblIwf))
