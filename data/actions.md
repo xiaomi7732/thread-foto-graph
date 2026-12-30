@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (26)
+## Needs Reply (28)
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
 - **kathip_21**:  ([link](https://www.threads.com/@kathip_21/post/Dhjkki7mH0f))
@@ -33,6 +33,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The image captures a wide view of a harbor with the Statue of Liberty visible in the distance, framed by a city skyline on the right and a stone structure on the left. A boat is moving across the water, and several buildings and docks are visible near the shore. Photograph read: The scene is lit by bright, even daylight with a clear sky. The water surface shows gentle ripples and reflections. The foreground is partially occluded by a dark stone structure, and the distant statue and skyline are rendered with moderate clarity. The image appears to be a standard digital capture with no obvious distortion or color aberration. Photo type: Urban landscape
   - Photo: Description: The photograph shows a city skyline across a body of water, with several tall buildings and a ferry in the midground. The sky is clear with a visible contrail. Photograph read: The image is taken from a distance across water, with the skyline occupying the right and center. Lighting is bright and even, casting clear shadows. Rendering is clean, with visible architectural details on buildings and water surface reflections. Photo type: Urban landscape
   - _Replying to: Two grids meeting at the corner, and the shadows tucked int…_
+- **ronaldstamant**: Yes that is one of the Royal Bank Towers. It was the building from the first scene of the movie Kick Ass ([link](https://www.threads.com/@ronaldstamant/post/DhjllBknaP5))
+  - _Replying to: Windows shrinking to a point, with that black wedge of a ne…_
 - **aimeeday5883**: I don’t know the name of the street. This is the fence surrounding the state archives of Oaxaca, Mexico ([link](https://www.threads.com/@aimeeday5883/post/Dhjg3sAGBKA))
   - _Replying to: Lace shadows spilling across the sidewalk while everyone ju…_
 - **42_z_photos**: The Sheraton Downtown Nashville ([link](https://www.threads.com/@42_z_photos/post/DhjhmBEFgoO))
@@ -43,6 +45,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **bojonvelvet2.0**: It didn’t really change it that much, just took some color out of the lower windows. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhjgph0ET7R))
   - _Replying to: After dark explains that sky - the filter just finished the…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
+- **j_cobisme**: I spot them right away ([link](https://www.threads.com/@j_cobisme/post/DhjlppjH4y5))
+  - _Replying to: Curves on the left, strict grid on the right - did you spot…_
 - **steve.cozort**: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
   - _Replying to: The crossing tracks turn the cobblestones into diamonds, ge…_
 - **32groove**: You bet. Thanks for giving me the opportunity!🙏 ([link](https://www.threads.com/@32groove/post/DhipgHUj9ic))
