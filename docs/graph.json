@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "17918843157283361",
-      "label": "machine, bubbles, bubble, boy",
+      "label": "bubble, machine, bubbles, event",
       "group": 0,
       "snippet": "Evening magic \ud83e\ude84",
       "text": "Evening magic \ud83e\ude84",
@@ -23,8 +23,20 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 173,
+      "reply_count": 183,
       "replies": [
+        {
+          "username": "dasimscas",
+          "text": "Frosty morning",
+          "permalink": "https://www.threads.com/@dasimscas/post/Dhjfa7EjE5b",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "___nila.savitri",
           "text": "Thank you! Wishing you a peaceful, happy day filled with good vibes \ud83c\udf3f\ud83d\ude4f\ud83d\ude0a",
@@ -42,10 +54,21 @@
           "photos": [
             "Description: The photograph shows the grand interior of a large building with four escalators converging at a central platform, adorned with Christmas garlands and red bows. A large chandelier hangs from the ceiling above a balcony, and engraved text reads \u201cTHE METLIFE BUILDING 45TH STREET.\u201d Photograph read: The image is captured from a low angle, emphasizing the scale of the escalators and the chandelier. Lighting is warm and ambient, with the chandelier and garlands providing focal illumination. The rendering is slightly grainy and lacks fine detail, especially in the shadows and distant background. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Four escalators in a row, garlands sagging in matching curves, and one lone walker crossing all that symmetry. Did you wait for the floor to clear, or did he just happen through?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhjfbQUmCO1",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "robingpaulsen",
@@ -54,10 +77,21 @@
           "photos": [
             "Description: A long, arched tunnel with corrugated metal walls and a concrete floor, illuminated by overhead lights, leading to a closed metal door at the far end. Photograph read: The image is taken from a central perspective down the tunnel, with evenly spaced lights along the ceiling and yellow safety edges on the sides. The floor has small green lights embedded, and the walls show visible structural elements and wear. Lighting is functional and consistent, with no apparent motion blur or focus issues. Photo type: Industrial"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The ribs just keep coming, ring after ring, until the door at the end feels very far away. Where does this tunnel actually lead?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhjfcM0mG5Z",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "qwerasd_0800",
@@ -66,10 +100,21 @@
           "photos": [
             "Description: The photograph shows a modern building facade with a grid of dark, square panels, overlaid with abstract, elongated rectangular light patterns cast by windows or architectural elements. Photograph read: The image is in black and white, with high contrast between the dark wall and bright light shapes. The light patterns are arranged in diagonal and horizontal rows, creating a rhythmic, geometric composition. The wall\u2019s grid lines are visible but not sharply defined, and some areas are in deep shadow. Photo type: Abstract"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The wall is almost plain until the light starts drawing its own windows across it, bending around the corner. What time of day does it put on this show?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhjfdH_GKDZ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "sirpatuunanen",
@@ -78,10 +123,21 @@
           "photos": [
             "Description: Three ceramic bowls with radial grooves and scattered white dots are arranged on a light-colored surface. The bowls have a dark, glossy finish and show reflections from ambient light. Photograph read: The image is taken from a slightly elevated angle, showing the bowls in a triangular arrangement. Lighting is diffuse, creating soft highlights on the glossy surfaces. The rendering is clear enough to discern the texture and pattern of the bowls, with no visible motion blur or distortion. Photo type: Still life"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Dots and fine lines radiating out like little brown starbursts - I think the trio together is what makes it sing. Did you make these bowls yourself?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhjfeL5nXHk",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "___nila.savitri",
@@ -105,10 +161,21 @@
           "watch_outs": [
             "The entire image exhibits significant motion blur or soft focus, obscuring fine structure of the seed head. Background foliage is indistinct and lacks sharp definition, reducing context and depth."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A firework caught the second before it goes off, every strand still holding its place. Did it survive the next breeze, or was this its last portrait?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhjfgGkGIn0",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "semolacarla",
@@ -117,10 +184,21 @@
           "photos": [
             "Description: A large flock of seabirds stands on a wet, reflective shoreline, with some birds in silhouette against a bright, hazy background. The water surface shows scattered small dark objects and faint ripples. Photograph read: The image is rendered in muted tones with a shallow depth of field, causing some birds to appear soft or indistinct. Lighting is diffuse, creating a flat, even illumination across the scene with no strong directional shadows. Reflections on the wet ground create a mirrored effect of the birds and surface texture. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The birds read like punctuation scattered across the wet sand, each one with its own little reflection. Where were they gathered?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhjfhESGO3Q",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "shiawasemainichi5",
@@ -129,10 +207,21 @@
           "photos": [
             "Description: The photograph shows the ornate wooden entrance of a traditional Japanese temple, featuring carved dragons above a red plaque with gold characters, flanked by pillars with blue-tiled bases and arched windows. Photograph read: The image is brightly lit with clear contrast between the dark wood, red plaque, and blue-tinted windows. Details of the carvings and architecture are visible, though some areas appear slightly oversaturated. Reflections in the windows show a bright outdoor scene. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Lattice windows in a neat grid, and carved dragons keeping watch over the whole arrangement. Which temple is this?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhjfiAbGjcC",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "jackiepassmore4",
@@ -141,10 +230,21 @@
           "photos": [
             "Description: The image shows a close-up of dark, fractured rock surfaces with numerous small, circular, light-colored organisms attached to the crevices and edges. Photograph read: The composition is tightly framed on the rock texture, with strong directional lighting casting shadows and highlights across the irregular surfaces. The rendering shows clear contrast between the dark rock and the lighter organisms, with visible edges and textures. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Cracked into a hundred little tiles, with gold light catching every seam between them. Is this rock, or dried mud?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhjfi7XmCQH",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "tile_conscious",
@@ -153,10 +253,21 @@
           "photos": [
             "Description: The photograph shows a close-up of a modern high-rise building\u2019s facade, featuring a grid of windows with recessed, geometrically shaped frames. The building\u2019s surface is composed of repeating rectangular and diamond-like modules, creating a structured, repetitive pattern. Photograph read: The image is evenly lit with diffuse daylight, revealing clear geometric patterns and sharp edges of the architectural elements. The composition is tightly framed on the building\u2019s corner, emphasizing the grid and repetition. No visible motion blur, chromatic aberration, or distortion is present. Photo type: Architectural"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Two grids meeting at the corner, and the shadows tucked into each recess make the whole facade ripple. Which building is this?",
+              "permalink": "https://www.threads.com/@saars.foto/post/Dhjfj2HmLFk",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "ronaldstamant",
