@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (77)
+## Needs Reply (80)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **harleynana60**:  ([link](https://www.threads.com/@harleynana60/post/DhnsFY3lv3N))
+  - Photo: (photo pending description - will be described on a future run)
+- **fhinafee2023**: A calm, late summer's day on the North Sea. Oddly, this is a colour photo, the black and white effects caught me quite by surprise! ([link](https://www.threads.com/@fhinafee2023/post/DhnsTnJgHE-))
+  - _Replying to: The sea has turned into a sheet of white light here, with t…_
 - **thomchesney**: A long time, several minutes with shifting waves of red and indigo. 🌅 ([link](https://www.threads.com/@thomchesney/post/Dhnrwv7Eram))
   - _Replying to: That sky is doing all the talking - red cloud after red clo…_
 
@@ -43,6 +47,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a low-angle view of a wet, textured surface in the foreground, with a blurred silhouette of a person standing on a deck or balcony in the midground, facing a sunset over distant hills and trees. Photograph read: The foreground surface is in focus, displaying water droplets reflecting light, while the background is softly blurred. The sun is low and bright, creating lens flare and backlighting the silhouette. The sky transitions from golden near the horizon to darker blue above. Photo type: Aesthetic
 - **lilbitomagic**: You're welcome 😊 Honesty is the way 🙏 ([link](https://www.threads.com/@lilbitomagic/post/DhnTbcgm9WE))
   - _Replying to: Both at once is usually the honest answer. Thanks for sayin…_
+- **localnavy433photography**: You are welcome Wna thanks for the kind words ([link](https://www.threads.com/@localnavy433photography/post/DhnsVEAGSw3))
+  - _Replying to: Magical is exactly the word for light like that after rain.…_
 - **colpod_movement**: This is in an old quarry and is looked after to help nature make the most of the situation. Often something in bloom. It is a great place to wander around. This was happening earlier today. It's a little oasis of joy. ([link](https://www.threads.com/@colpod_movement/post/DhnkYUcIByB))
   - Photo: Description: A close-up of a purple lavender flower head on a slender stem, with blurred green foliage and earthy ground in the background. Photograph read: The image has a shallow depth of field, with the flower in focus and the background heavily blurred. Lighting appears natural and diffused, casting soft shadows. The rendering is smooth with no visible digital artifacts or noise. Photo type: Macro
   - Photo: Description: A cluster of light pink flowers with dew droplets on their petals, set against a blurred green background of foliage. Photograph read: The image is a close-up with shallow depth of field, focusing on the flowers. Lighting is even and diffused, illuminating the dew without harsh shadows. The rendering preserves surface texture and droplet detail, though the background is indistinct. Photo type: Macro
