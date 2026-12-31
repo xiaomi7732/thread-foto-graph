@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **oneillwendie**: Kitchener Ontario December sunset ([link](https://www.threads.com/@oneillwendie/post/DhngKDTDXNi))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph captures a twilight sky with streaks of pink, orange, and gray clouds above a dark silhouette of bare trees and residential rooftops. The foreground is dimly lit, showing a fence and pavement. Photograph read: The sky dominates the frame with layered cloud formations illuminated by the setting or rising sun. The horizon is dark, with tree and house silhouettes contrasting against the vibrant sky. The image lacks visible sharpness or texture in the foreground elements. Photo type: Landscape
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
