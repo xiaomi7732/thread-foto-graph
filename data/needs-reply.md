@@ -4,11 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (63)
+## Needs Reply (65)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **marecki_photography**:  ([link](https://www.threads.com/@marecki_photography/post/Dhmh_2OkSHD))
+  - Photo: (photo pending description - will be described on a future run)
 - **news693677**:  ([link](https://www.threads.com/@news693677/post/DhmaNuXnam4))
   - Photo: Description: The image displays several blue and yellow frangipani flowers with water droplets on their petals and surrounding green leaves, set against a blurred green background with a bright light source in the upper left. Photograph read: The composition is a close-up with shallow depth of field, emphasizing the flowers in the foreground. Lighting is bright and diffused, with a sun flare visible in the upper left corner. The rendering shows smooth surfaces and saturated colors, with visible water droplets and leaf veins. Photo type: Digital illustration
+- **___nila.savitri**: It was still hanging on when I left—a tiny bit of quiet resilience in the dark. 🌿💧 ([link](https://www.threads.com/@___nila.savitri/post/Dhmh72MmtVv))
+  - _Replying to: That one stubborn droplet is doing a lot of work against al…_
 - **ranger1dog**:  ([link](https://www.threads.com/@ranger1dog/post/DhmD8lDnQ6j))
   - Photo: Description: A painted canvas depicts a stylized sunset or sunrise with a gradient sky transitioning from purple to pink to orange, featuring a white circular sun. Silhouettes of tall, spiky trees and grasses occupy the foreground against a purple-hued ground. Photograph read: The composition is divided horizontally, with the sky occupying the upper two-thirds and the land the lower third. The rendering is painterly, with visible canvas texture and brushstrokes. The sun is a simple white disc, and the trees are rendered in dark, sketchy outlines. No lighting effects beyond the painted gradient are visible. Photo type: Painting
 - **meoluoidilac2026**: Điện thoại samsung S25 Ultra ạ. ([link](https://www.threads.com/@meoluoidilac2026/post/DhmFlGppBu4))
