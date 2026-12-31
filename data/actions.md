@@ -6,13 +6,16 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (70)
+## Needs Reply (71)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
   - _Replying to: @nyankichi5656 slide four of the Wet Wednesday favorites, t…_
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **actuallyashley_daily1**:  ([link](https://www.threads.com/@actuallyashley_daily1/post/DhnfW8zE9OZ))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **cnh_images**: This little pool of water in a hollowed-out tree stump stopped me dead in my tracks, especially after I saw the sky reflected within it. ([link](https://www.threads.com/@cnh_images/post/DhnfAm6IFJR))
   - Photo: Description: The photograph shows a natural frame formed by a mossy, weathered tree root or branch, through which a small pool of water reflects a blue sky and tree silhouettes. The foreground is out of focus, with fallen leaves and bark visible. Photograph read: The composition uses a shallow depth of field, with the foreground elements blurred and the reflection in the water in focus. Lighting appears to be natural daylight, with highlights on the moss and leaves. The rendering shows a clear contrast between the blurred foreground and the sharp reflection. Photo type: Nature
 - **j3ffreydwilliams**: Just one. I noticed a drop falling about every 2 seconds and just timed it. I let about 6 or 7 go by as I got the timing down. The droplet trail was not noticed with the naked eye. That part was just a serendipitous extra. I shot it at f/1.4 to isolate the drop which I had already focused on the spot where it was dripping. ([link](https://www.threads.com/@j3ffreydwilliams/post/Dhndh7bDT36))
