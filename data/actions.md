@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (67)
+## Needs Reply (68)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **mcdonald6162**:  ([link](https://www.threads.com/@mcdonald6162/post/DhmsX4gGOQy))
+  - Photo: (photo pending description - will be described on a future run)
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhmmCIIkdGB))
   - Photo: Description: A close-up of a red rose with water droplets on its petals, set against a blurred background of green foliage and a partially visible orange fruit. Photograph read: The rose is in sharp focus with visible water droplets, while the background is softly blurred. Lighting is even and diffused, illuminating the petals without harsh shadows or overexposure. The rendering preserves texture and color saturation of the rose. Photo type: Portrait
   - Photo: Description: A close-up of a cluster of purple, tubular flowers, likely lilac, with numerous water droplets clinging to their surfaces. The background is a soft, out-of-focus green, suggesting foliage. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower cluster. Lighting is even and diffused, illuminating the droplets and petals without harsh shadows. The rendering is clear on the subject, with visible texture and detail on the petals and water beads. Photo type: Macro
