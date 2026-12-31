@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (102)
+## Needs Reply (103)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **leoleo693005**:  ([link](https://www.threads.com/@leoleo693005/post/Dhn6hyvmnvP))
+  - Photo: (photo pending description - will be described on a future run)
 - **wendyloveswalking**:  ([link](https://www.threads.com/@wendyloveswalking/post/Dhn5w7GGikv))
   - Photo: Description: A four-lamp streetlight fixture dominates the foreground, illuminated against a twilight sky, with modern office buildings and a frozen, partially ice-covered water surface in the background. Photograph read: The image is taken from a low angle, emphasizing the streetlight against a sky with soft, wispy clouds. The lamps emit a warm, yellow glow, contrasting with the cool blue tones of the sky and buildings. Reflections of the buildings and sky are visible on the icy surface. The composition is framed by the streetlight, with the buildings and water occupying the midground and background. Photo type: Urban landscape
 - **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/Dhn46niGsUP))
