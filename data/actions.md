@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **abnerabel125**: Rays of sunshine though a droplet. ([link](https://www.threads.com/@abnerabel125/post/DhnvbYXI4hC))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows a textured, golden-brown plant structure against a dark background, with a bright specular highlight on a surface below it. Photograph read: The subject is sharply defined against a uniformly dark background. A bright, starburst-like reflection is visible on a glossy surface, suggesting a reflective element or droplet. The lighting is directional, creating strong contrast and highlights on the subject’s ridges. Photo type: Macro
 - **5938crest**:  ([link](https://www.threads.com/@5938crest/post/Dhntl3sGcPb))
   - Photo: Description: The image shows a distant view of the pyramids of Giza silhouetted against a vibrant orange and yellow sky, with clouds illuminated by the setting or rising sun. A cityscape and an elevated roadway occupy the foreground. Photograph read: The sky dominates the frame with strong backlighting, creating bright, glowing cloud edges and deep shadows. The pyramids are rendered as dark, simplified shapes. The foreground buildings are mostly indistinct due to atmospheric haze and low contrast. The image exhibits a warm, monochromatic color cast. Photo type: Landscape
 - **vuurenbernadettevan**: A cloudy sunset, with little pieces of the setting sun breaking through ([link](https://www.threads.com/@vuurenbernadettevan/post/DhntYTLF9-W))
