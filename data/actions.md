@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (69)
+## Needs Reply (71)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **chenguangzhan**:  ([link](https://www.threads.com/@chenguangzhan/post/DhmJOqKmO53))
@@ -29,11 +29,22 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a low-angle view of a wet, textured surface in the foreground, with a blurred silhouette of a person standing on a deck or balcony in the midground, facing a sunset over distant hills and trees. Photograph read: The foreground surface is in focus, displaying water droplets reflecting light, while the background is softly blurred. The sun is low and bright, creating lens flare and backlighting the silhouette. The sky transitions from golden near the horizon to darker blue above. Photo type: Aesthetic
 - **patriciafullerforcier**: It stayed for a while. The photo was taken in Cairns Australia ([link](https://www.threads.com/@patriciafullerforcier/post/DhmE5elmCtK))
   - _Replying to: A double rainbow over the waterfront - the second one is fa…_
+- **mikapulk**: This small stream is in the woods near where I used to live. I don’t return to the spot often. Just a few times a year. ([link](https://www.threads.com/@mikapulk/post/DhmJ_DUkaoP))
+  - _Replying to: I love how the water splits around that mossy rock and the …_
 - **smilingjeannie**: Kulen Mountains, Cambodia ([link](https://www.threads.com/@smilingjeannie/post/Dhls7Vunavg))
   - Photo: Description: A young boy sits in shallow water, laughing with his head tilted back, as water splashes around him. The background is a dense, bright spray of water droplets, obscuring any discernible environment. Photograph read: The image is captured with high contrast between the bright, sparkling water droplets and the darker tones of the boy’s skin and wet hair. The subject is centrally framed, but the water spray creates a textured, overexposed background. The water droplets are visible as individual bright spots, indicating motion or spray. Photo type: Action
     - Watch-outs: The water spray in the background is so bright and dense that it obscures background context and reduces contrast for the subject. The boy’s face and upper body are partially obscured by water droplets and motion blur, limiting facial detail and skin texture.
 - **rlynncass3**: I noticed it right away, which caught my eye to photograph it. ([link](https://www.threads.com/@rlynncass3/post/DhmFPU6H-dZ))
   - _Replying to: That droplet is balancing right on the tip like it was plac…_
+- **alice_lin__**: It’s my pleasure. ([link](https://www.threads.com/@alice_lin__/post/DhmKL39IxUL))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Mid-December roses are a gift. Thanks for bringing this one…_
 - **oznatureart**: I was using the zoom on my digital camera and quite close. It was natural daylight and I just loved the ethereal feel of softness rather than sharp clear focus ([link](https://www.threads.com/@oznatureart/post/DhlumG5GNWx))
   - _Replying to: That yellow petal is all folds and droplets, almost abstrac…_
 - **semolacarla**: If you know the 405, it's rarely peaceful, lol. It's a pain if you have to use it. ([link](https://www.threads.com/@semolacarla/post/DhmF2C5GD_4))
