@@ -6,15 +6,22 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (87)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **glendagh25**: Highland cow on a friend's farm on a December afternoon ([link](https://www.threads.com/@glendagh25/post/Dhn0gb0j4oo))
+  - Photo: (photo pending description - will be described on a future run)
 - **thedaveatkins**:  ([link](https://www.threads.com/@thedaveatkins/post/DhnzwnHmEXP))
   - Photo: Description: A twilight scene shows a building with a lit number “30” and a streetlight against a sky transitioning from deep blue to magenta near the horizon, framed by dark tree silhouettes. Photograph read: The image captures a low-light urban or suburban setting with a warm artificial light source illuminating part of a wall, while the sky displays a gradient of twilight colors. Silhouettes of trees and utility poles dominate the foreground and midground. The overall exposure is uneven, with the sky and foreground elements appearing dark. Photo type: Urban twilight
 - **amaginings**: sunset at Ocean Beach, San Francisco ([link](https://www.threads.com/@amaginings/post/DhnzKktmdtd))
   - Photo: Description: The image captures a sunset over the ocean with silhouettes of birds in flight, a sailboat on the horizon, and people on the beach. The sun is bright and partially visible on the left, casting a warm orange glow across the sky and water. Photograph read: The composition is dominated by the expansive sky and sea, with the sun positioned in the upper-left quadrant. Lighting is high-contrast, with the sun creating a bright glare and silhouettes of the subjects. Rendering is uniform in tone, with no visible texture or detail in the silhouettes or water surface. Photo type: Silhouette
 - **suzannecheavens**: Wildfire smoke over the valley one summer morning ([link](https://www.threads.com/@suzannecheavens/post/DhnyKwZmW2a))
   - Photo: Description: A stream flows through a grassy valley with scattered rocks and a lone pine tree, set against layered mountain ranges under a hazy, golden sky with a visible sun. Photograph read: The sun casts a warm, diffuse glow across the scene, with its reflection shimmering on the water. The foreground shows textured rocks and grass, while midground and background mountains recede in atmospheric haze. The image has a soft, slightly muted tonal range with no obvious sharpness or contrast issues. Photo type: Landscape
+- **bojonvelvet2.0**: It’s a fish eye. The entire SF Embarcadero is full of large scale art. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhn0SQzkcHX))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: The whole waterfront squeezed into one shiny dome, sky and …_
+- **5938crest**: Taken at a surprisingly smog free day from a hotel room in Cairo a month ago ([link](https://www.threads.com/@5938crest/post/Dhn0HpBGSLi))
+  - _Replying to: Pyramids reduced to two dark triangles under all that gold …_
 - **vuurenbernadettevan**: No... just got darker. ([link](https://www.threads.com/@vuurenbernadettevan/post/Dhnyfbyksas))
   - _Replying to: Just embers of sun left under all that grey, like the day i…_
 - **ben.bennion**: I tried to take a photo from my window before it disappeared but went outside to get a better angle . It could be better but pleased with it even the reflection on its own ([link](https://www.threads.com/@ben.bennion/post/DhnzfvIGEQH))
