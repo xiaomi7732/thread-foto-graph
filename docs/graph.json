@@ -10,7 +10,7 @@
       "photos": [
         "Description: A close-up of a sharply pointed, dark green leaf with small water droplets clinging to its surface, set against a softly blurred background. Photograph read: The leaf is in focus and occupies the center of the frame, with water droplets visible along its edge. The background is uniformly out of focus with indistinct color gradients. Lighting appears even and diffused, without harsh shadows or highlights. Photo type: Macro"
       ],
-      "reply_count": 410,
+      "reply_count": 411,
       "replies": [
         {
           "username": "kennenkaufmann",
@@ -1794,7 +1794,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "dougkeel",
+                  "text": "It was a dark and stormy night\u2026",
+                  "permalink": "https://www.threads.com/@dougkeel/post/DhmDMXsANV9",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

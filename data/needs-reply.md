@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (95)
+## Needs Reply (96)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhmCHB2H505))
@@ -120,6 +120,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The checkered umbrella and those orange boots are doing all…_
 - **foxtrotet**: Thank you for all the well-wishes. The joy was entirely mine as well. Prayers and blessings, right back to you, in large quantities.😇 ([link](https://www.threads.com/@foxtrotet/post/DhlsuOIHiCE))
   - _Replying to: Rain at both ends and blessings all the way. Safe travels, …_
+- **dougkeel**: It was a dark and stormy night… ([link](https://www.threads.com/@dougkeel/post/DhmDMXsANV9))
+  - _Replying to: Christmas lights through a rain-covered window - everything…_
 - **howellbch**:  ([link](https://www.threads.com/@howellbch/post/DhlR43WGCDX))
   - Photo: Description: The image depicts a stylized, abstracted garden scene with agave-like plants and red flowering spikes, rendered with high-contrast, painterly strokes and glowing edges. Photograph read: The composition is dominated by vertical and radial plant forms with saturated, luminous colors. Lighting appears flat and diffused, with no discernible direction or shadow. The rendering style applies exaggerated edge highlights and color separation, creating a stylized, non-realistic appearance. Photo type: Digital Artistic Rendering
     - Watch-outs: Whole image exhibits heavy stylization with visible brushstroke-like artifacts, obscuring fine detail and natural texture. The central plant forms are rendered as glowing, abstracted shapes with no discernible surface detail or structure.
