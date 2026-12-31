@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (81)
+## Needs Reply (83)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **keltainentalorannalla**:  ([link](https://www.threads.com/@keltainentalorannalla/post/DhnJs7fFol-))
@@ -45,6 +45,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two droplets hanging off the leaf edge like they are decidi…_
 - **lilbitomagic**: after the storm ([link](https://www.threads.com/@lilbitomagic/post/Dhl6uEsmzRA))
   - Photo: Description: The photograph shows a low-angle view of a wet, textured surface in the foreground, with a blurred silhouette of a person standing on a deck or balcony in the midground, facing a sunset over distant hills and trees. Photograph read: The foreground surface is in focus, displaying water droplets reflecting light, while the background is softly blurred. The sun is low and bright, creating lens flare and backlighting the silhouette. The sky transitions from golden near the horizon to darker blue above. Photo type: Aesthetic
+- **lilbitomagic**: You're welcome 😊 Honesty is the way 🙏 ([link](https://www.threads.com/@lilbitomagic/post/DhnTbcgm9WE))
+  - _Replying to: Both at once is usually the honest answer. Thanks for sayin…_
+- **localnavy433photography**: Oh this was on a hike in the mountains it had just stopped raining while on trail. It truly was a magical day for photography ([link](https://www.threads.com/@localnavy433photography/post/DhnTTQWmTIB))
+  - _Replying to: Purple petals over green fern fronds, both beaded - that co…_
 - **yvonnepevie**: This close. That’s me in the Kayak earlier. Their spray is not pleasant. Lol. ([link](https://www.threads.com/@yvonnepevie/post/DhnJ3honhsU))
   - Photo: Description: A whale’s dorsal fin and back emerge from calm water, with a kayaker visible in the distance. A green, hilly coastline forms the background under a hazy sky. Photograph read: The image has a flat, muted color palette with diffuse lighting. Reflections of light appear on the water surface near the whale. The whale and kayaker are visible but not sharply defined. The horizon is soft and indistinct. Photo type: Natural
   - _Replying to: Two spouts at once, almost in sync. How close were you when…_
