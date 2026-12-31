@@ -10,8 +10,20 @@
       "photos": [
         "Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape"
       ],
-      "reply_count": 59,
+      "reply_count": 60,
       "replies": [
+        {
+          "username": "abnerabel125",
+          "text": "Rays of sunshine though a droplet.",
+          "permalink": "https://www.threads.com/@abnerabel125/post/DhnvbYXI4hC",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "5938crest",
           "text": "",
@@ -719,7 +731,7 @@
         "",
         ""
       ],
-      "reply_count": 6,
+      "reply_count": 7,
       "replies": [
         {
           "username": "saars.foto",
@@ -765,10 +777,21 @@
               "text": "One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next\u2014so I increased my shutter speed and waited for the cat to shake itself dry.",
               "permalink": "https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "It was a nice capture. I didn\u2019t know cats do that \ud83d\ude02",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DhnvX_kn318",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

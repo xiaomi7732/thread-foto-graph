@@ -7,6 +7,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ## Needs Reply (88)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **abnerabel125**: Rays of sunshine though a droplet. ([link](https://www.threads.com/@abnerabel125/post/DhnvbYXI4hC))
+  - Photo: (photo pending description - will be described on a future run)
 - **5938crest**:  ([link](https://www.threads.com/@5938crest/post/Dhntl3sGcPb))
   - Photo: Description: The image shows a distant view of the pyramids of Giza silhouetted against a vibrant orange and yellow sky, with clouds illuminated by the setting or rising sun. A cityscape and an elevated roadway occupy the foreground. Photograph read: The sky dominates the frame with strong backlighting, creating bright, glowing cloud edges and deep shadows. The pyramids are rendered as dark, simplified shapes. The foreground buildings are mostly indistinct due to atmospheric haze and low contrast. The image exhibits a warm, monochromatic color cast. Photo type: Landscape
 - **vuurenbernadettevan**: A cloudy sunset, with little pieces of the setting sun breaking through ([link](https://www.threads.com/@vuurenbernadettevan/post/DhntYTLF9-W))
@@ -27,10 +29,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The sea has turned into a sheet of white light here, with t…_
 - **thomchesney**: A long time, several minutes with shifting waves of red and indigo. 🌅 ([link](https://www.threads.com/@thomchesney/post/Dhnrwv7Eram))
   - _Replying to: That sky is doing all the talking - red cloud after red clo…_
-
-### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
-- **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
-  - _Replying to: @nyankichi5656 slide four of the Wet Wednesday favorites, t…_
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **jaimeperezc**:  ([link](https://www.threads.com/@jaimeperezc/post/Dhng7MpIOma))
