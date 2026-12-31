@@ -2,10 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, description
+## Topic: photograph, photo, read, type
 
 - **Thread** [18167852293506422](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT): The Light We're Leaving Behind 🌅 Last day of the year. Show me the light you're carrying out of it - a sunset, a window, a streetlamp, the last glow on something you love. Mine: desert plants in silhouette near Albuquerque, watching the sun go down. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What light are you leaving behind?
   - Photo: Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape
+  - **[NEEDS REPLY]** Reply by olde_hippie_dude: Sunrise Cerrillos Hills State Park New Year's Eve 12/31/26 ([link](https://www.threads.com/@olde_hippie_dude/post/DhnmKgljsRO))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by 32groove: The light we’re leaving behind: Dry Tortugas, Gulf of Mexico. ([link](https://www.threads.com/@32groove/post/DhnlfKBmG1g))
     - Photo: Description: A silhouetted bird in flight is positioned against a bright, diffuse orange-yellow light source, likely the sun, partially obscured by clouds. Photograph read: The bird is rendered as a dark silhouette with visible wing and tail outlines. The background consists of a glowing, out-of-focus circular area of warm light surrounded by darker, indistinct cloud formations. The image exhibits a shallow depth of field, with the bird in relative focus and the background blurred. Photo type: Abstract
   - **[NEEDS REPLY]** Reply by silmarillioncollector: Late afternoon sun on the clouds. ([link](https://www.threads.com/@silmarillioncollector/post/Dhnk7HhAMxO))

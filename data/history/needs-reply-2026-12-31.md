@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (76)
+## Needs Reply (77)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **olde_hippie_dude**: Sunrise Cerrillos Hills State Park New Year's Eve 12/31/26 ([link](https://www.threads.com/@olde_hippie_dude/post/DhnmKgljsRO))
+  - Photo: (photo pending description - will be described on a future run)
 - **32groove**: The light we’re leaving behind: Dry Tortugas, Gulf of Mexico. ([link](https://www.threads.com/@32groove/post/DhnlfKBmG1g))
   - Photo: Description: A silhouetted bird in flight is positioned against a bright, diffuse orange-yellow light source, likely the sun, partially obscured by clouds. Photograph read: The bird is rendered as a dark silhouette with visible wing and tail outlines. The background consists of a glowing, out-of-focus circular area of warm light surrounded by darker, indistinct cloud formations. The image exhibits a shallow depth of field, with the bird in relative focus and the background blurred. Photo type: Abstract
     - Watch-outs: The bird’s silhouette is indistinct, lacking fine feather detail due to backlighting and low contrast. The background light source is overexposed, causing a loss of texture and detail in the surrounding clouds.
