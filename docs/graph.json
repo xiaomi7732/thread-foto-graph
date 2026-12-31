@@ -85,8 +85,32 @@
       "photos": [
         "Description: A close-up of a sharply pointed, dark green leaf with small water droplets clinging to its surface, set against a softly blurred background. Photograph read: The leaf is in focus and occupies the center of the frame, with water droplets visible along its edge. The background is uniformly out of focus with indistinct color gradients. Lighting appears even and diffused, without harsh shadows or highlights. Photo type: Macro"
       ],
-      "reply_count": 525,
+      "reply_count": 528,
       "replies": [
+        {
+          "username": "keltainentalorannalla",
+          "text": "",
+          "permalink": "https://www.threads.com/@keltainentalorannalla/post/DhnJs7fFol-",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "patriceadamico",
+          "text": "",
+          "permalink": "https://www.threads.com/@patriceadamico/post/DhnJTY3EUE5",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "gertvk79",
           "text": "",
@@ -1116,7 +1140,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "patricahewitt",
+                  "text": "No, I\u2019m from Canada. That was on a trip in 2025!",
+                  "permalink": "https://www.threads.com/@patricahewitt/post/DhnIZEKGzof",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (77)
+## Needs Reply (80)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **keltainentalorannalla**:  ([link](https://www.threads.com/@keltainentalorannalla/post/DhnJs7fFol-))
+  - Photo: (photo pending description - will be described on a future run)
+- **patriceadamico**:  ([link](https://www.threads.com/@patriceadamico/post/DhnJTY3EUE5))
+  - Photo: (photo pending description - will be described on a future run)
 - **biggestbeardphotography74**:  ([link](https://www.threads.com/@biggestbeardphotography74/post/Dhm8b7LCOrn))
   - Photo: Description: The photograph shows a close-up view of water droplets and flowing water on a transparent surface, likely glass, with a blurred, dark background visible through the water. Photograph read: The image is in black and white, with high contrast between bright, reflective water surfaces and dark, shadowed areas. Water forms irregular droplets and streaks across the surface, with some areas appearing wet and others dry. The composition is dominated by the texture and flow of water, with no discernible foreground or background objects. Photo type: Abstract
 - **joey1love22**:  ([link](https://www.threads.com/@joey1love22/post/Dhm1AJLkRC6))
@@ -45,6 +49,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a low-angle view of a wet, textured surface in the foreground, with a blurred silhouette of a person standing on a deck or balcony in the midground, facing a sunset over distant hills and trees. Photograph read: The foreground surface is in focus, displaying water droplets reflecting light, while the background is softly blurred. The sun is low and bright, creating lens flare and backlighting the silhouette. The sky transitions from golden near the horizon to darker blue above. Photo type: Aesthetic
 - **colpod_movement**: Yes it was a couple of weeks back, a welcome beacon in the winter gloom ([link](https://www.threads.com/@colpod_movement/post/Dhm4052oMT1))
   - _Replying to: White petals, green center, droplets everywhere - it looks …_
+- **patricahewitt**: No, I’m from Canada. That was on a trip in 2025! ([link](https://www.threads.com/@patricahewitt/post/DhnIZEKGzof))
+  - _Replying to: French raindrops have excellent taste in architecture, appa…_
 - **smilingjeannie**: Kulen Mountains, Cambodia ([link](https://www.threads.com/@smilingjeannie/post/Dhls7Vunavg))
   - Photo: Description: A young boy sits in shallow water, laughing with his head tilted back, as water splashes around him. The background is a dense, bright spray of water droplets, obscuring any discernible environment. Photograph read: The image is captured with high contrast between the bright, sparkling water droplets and the darker tones of the boy’s skin and wet hair. The subject is centrally framed, but the water spray creates a textured, overexposed background. The water droplets are visible as individual bright spots, indicating motion or spray. Photo type: Action
     - Watch-outs: The water spray in the background is so bright and dense that it obscures background context and reduces contrast for the subject. The boy’s face and upper body are partially obscured by water droplets and motion blur, limiting facial detail and skin texture.
