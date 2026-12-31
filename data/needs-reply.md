@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (89)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **debbiedunlap79**: A gaggle of geese down by the river... 😄 ([link](https://www.threads.com/@debbiedunlap79/post/Dhl-26YlZb7))
+  - Photo: (photo pending description - will be described on a future run)
 - **mandopoly**: This iris in my yard after the rain ☔️ ([link](https://www.threads.com/@mandopoly/post/Dhl9KX1mVtT))
   - Photo: Description: A close-up of a purple iris petal with water droplets, featuring a central orange-yellow reproductive structure and white-striped markings on the petal. Photograph read: The image is a macro shot with shallow depth of field, focusing on the petal’s surface and central structure. Lighting is even and bright, highlighting water droplets and petal texture. Color saturation is high, with vivid purples and contrasting orange-yellow. Photo type: Macro
 - **meoluoidilac2026**:  ([link](https://www.threads.com/@meoluoidilac2026/post/Dhl7z6GpDK_))
