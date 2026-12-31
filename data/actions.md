@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (119)
+## Needs Reply (120)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **giedregasiunas**:  ([link](https://www.threads.com/@giedregasiunas/post/DhoHlJEpe3g))
+  - Photo: (photo pending description - will be described on a future run)
 - **swishykitty**: Pensacola FL ([link](https://www.threads.com/@swishykitty/post/DhoGaE4li04))
   - Photo: Description: The photograph shows a beach scene with tall, slender grasses in the foreground, set against a bright blue sky with scattered clouds and a distant ocean horizon. The sand appears white and textured, with footprints visible. Photograph read: The image is taken from a low angle, with the grasses framing the view. Lighting is bright and even, suggesting daylight. The sky and ocean are rendered with high contrast, and the grasses are mostly in silhouette or mid-tone. No visible signs of motion blur, focus issues, or color distortion. Photo type: Landscape
 - **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/DhoFeQVGH_X))
