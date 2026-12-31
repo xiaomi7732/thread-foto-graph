@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (88)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **5938crest**:  ([link](https://www.threads.com/@5938crest/post/Dhntl3sGcPb))
@@ -116,6 +116,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That puddle is holding a whole second treeline. Did the fal…_
 - **foxtrotet**: Thank you for all the well-wishes. The joy was entirely mine as well. Prayers and blessings, right back to you, in large quantities.😇 ([link](https://www.threads.com/@foxtrotet/post/DhlsuOIHiCE))
   - _Replying to: Rain at both ends and blessings all the way. Safe travels, …_
+- **susan19382**: It absolutely is !! Especially during Covid! ([link](https://www.threads.com/@susan19382/post/DhnvEtfiq0y))
+  - _Replying to: A hidden wetland a mile from home sounds like a gift. Thank…_
 - **howellbch**:  ([link](https://www.threads.com/@howellbch/post/DhlR43WGCDX))
   - Photo: Description: The image depicts a stylized, abstracted garden scene with agave-like plants and red flowering spikes, rendered with high-contrast, painterly strokes and glowing edges. Photograph read: The composition is dominated by vertical and radial plant forms with saturated, luminous colors. Lighting appears flat and diffused, with no discernible direction or shadow. The rendering style applies exaggerated edge highlights and color separation, creating a stylized, non-realistic appearance. Photo type: Digital Artistic Rendering
     - Watch-outs: Whole image exhibits heavy stylization with visible brushstroke-like artifacts, obscuring fine detail and natural texture. The central plant forms are rendered as glowing, abstracted shapes with no discernible surface detail or structure.
