@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (74)
+## Needs Reply (75)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **biggestbeardphotography74**:  ([link](https://www.threads.com/@biggestbeardphotography74/post/Dhm8b7LCOrn))
+  - Photo: (photo pending description - will be described on a future run)
 - **joey1love22**:  ([link](https://www.threads.com/@joey1love22/post/Dhm1AJLkRC6))
   - Photo: Description: A close-up shows a purple morning glory flower with water droplets, surrounded by green leaves and vines. Other flowers and buds are visible in the blurred background. Photograph read: The main subject is in focus, with shallow depth of field blurring the background. Lighting is soft and diffused, likely from an overcast sky or indirect sunlight. Color saturation is moderate, with no visible color casts or overexposure. Photo type: Natural
 - **chris26fu**:  ([link](https://www.threads.com/@chris26fu/post/Dhmw7BejgPG))
