@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (71)
+## Needs Reply (73)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **joey1love22**:  ([link](https://www.threads.com/@joey1love22/post/Dhm1AJLkRC6))
@@ -28,12 +28,17 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The image displays several blue and yellow frangipani flowers with water droplets on their petals and surrounding green leaves, set against a blurred green background with a bright light source in the upper left. Photograph read: The composition is a close-up with shallow depth of field, emphasizing the flowers in the foreground. Lighting is bright and diffused, with a sun flare visible in the upper left corner. The rendering shows smooth surfaces and saturated colors, with visible water droplets and leaf veins. Photo type: Digital illustration
 - **adriennemdenyer**: Yes! It’s an outdoor sauna. Lovely addition to the garden. ([link](https://www.threads.com/@adriennemdenyer/post/Dhm3ETaljXs))
   - _Replying to: One wet leaf on the gravel and suddenly the whole path has …_
+- **thallam08**:  ([link](https://www.threads.com/@thallam08/post/Dhm4rJTjytC))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: (photo reply, no text)_
 - **ranger1dog**:  ([link](https://www.threads.com/@ranger1dog/post/DhmD8lDnQ6j))
   - Photo: Description: A painted canvas depicts a stylized sunset or sunrise with a gradient sky transitioning from purple to pink to orange, featuring a white circular sun. Silhouettes of tall, spiky trees and grasses occupy the foreground against a purple-hued ground. Photograph read: The composition is divided horizontally, with the sky occupying the upper two-thirds and the land the lower third. The rendering is painterly, with visible canvas texture and brushstrokes. The sun is a simple white disc, and the trees are rendered in dark, sketchy outlines. No lighting effects beyond the painted gradient are visible. Photo type: Painting
 - **meoluoidilac2026**: Điện thoại samsung S25 Ultra ạ. ([link](https://www.threads.com/@meoluoidilac2026/post/DhmFlGppBu4))
   - _Replying to: Two droplets hanging off the leaf edge like they are decidi…_
 - **lilbitomagic**: after the storm ([link](https://www.threads.com/@lilbitomagic/post/Dhl6uEsmzRA))
   - Photo: Description: The photograph shows a low-angle view of a wet, textured surface in the foreground, with a blurred silhouette of a person standing on a deck or balcony in the midground, facing a sunset over distant hills and trees. Photograph read: The foreground surface is in focus, displaying water droplets reflecting light, while the background is softly blurred. The sun is low and bright, creating lens flare and backlighting the silhouette. The sky transitions from golden near the horizon to darker blue above. Photo type: Aesthetic
+- **colpod_movement**: Yes it was a couple of weeks back, a welcome beacon in the winter gloom ([link](https://www.threads.com/@colpod_movement/post/Dhm4052oMT1))
+  - _Replying to: White petals, green center, droplets everywhere - it looks …_
 - **smilingjeannie**: Kulen Mountains, Cambodia ([link](https://www.threads.com/@smilingjeannie/post/Dhls7Vunavg))
   - Photo: Description: A young boy sits in shallow water, laughing with his head tilted back, as water splashes around him. The background is a dense, bright spray of water droplets, obscuring any discernible environment. Photograph read: The image is captured with high contrast between the bright, sparkling water droplets and the darker tones of the boy’s skin and wet hair. The subject is centrally framed, but the water spray creates a textured, overexposed background. The water droplets are visible as individual bright spots, indicating motion or spray. Photo type: Action
     - Watch-outs: The water spray in the background is so bright and dense that it obscures background context and reduces contrast for the subject. The boy’s face and upper body are partially obscured by water droplets and motion blur, limiting facial detail and skin texture.
