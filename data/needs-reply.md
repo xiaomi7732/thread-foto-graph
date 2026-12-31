@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (75)
+## Needs Reply (76)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **32groove**: The light we’re leaving behind: Dry Tortugas, Gulf of Mexico. ([link](https://www.threads.com/@32groove/post/DhnlfKBmG1g))
+  - Photo: (photo pending description - will be described on a future run)
 - **silmarillioncollector**: Late afternoon sun on the clouds. ([link](https://www.threads.com/@silmarillioncollector/post/Dhnk7HhAMxO))
   - Photo: Description: The image shows a rural scene with a wooden gate in the foreground, leading to a green field bordered by a fence and a line of bare trees under a partly cloudy sky with soft pink and blue hues. Photograph read: The composition is horizontal, with the gate and foreground foliage occupying the lower half and the sky and treeline above. Lighting is diffuse, with the sky showing subtle color gradients; foreground elements are in shadow, while the field and sky are moderately illuminated. Photo type: Landscape
 - **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/DhnkzTUmQfz))
