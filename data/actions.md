@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **shannongb70**:  ([link](https://www.threads.com/@shannongb70/post/Dhl_xZtEcrX))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A monarch butterfly rests on a large, wet, peach-colored dahlia flower, with other similar blooms and purple flowers in the background. The scene is set outdoors, with visible water droplets on petals and stems. Photograph read: The foreground is in focus, showing the butterfly and flower in detail. The background is softly blurred, with purple flowers and a yellow wall. Lighting is even and diffused, with no harsh shadows or overexposed areas. The image has a shallow depth of field, emphasizing the butterfly and flower. Photo type: Natural
 - **debbiedunlap79**: A gaggle of geese down by the river... 😄 ([link](https://www.threads.com/@debbiedunlap79/post/Dhl-26YlZb7))
   - Photo: Description: A group of Canada geese stands on a grassy bank near a river, with some in the water; bare trees and a house are visible across the riverbank. Photograph read: The image has even, diffused lighting with no harsh shadows. The river surface shows gentle ripples. The foreground grass and rocks are in focus, while the background trees and house are slightly softer. The image has a natural color palette with no obvious color casts or saturation extremes. Photo type: Natural
 - **mandopoly**: This iris in my yard after the rain ☔️ ([link](https://www.threads.com/@mandopoly/post/Dhl9KX1mVtT))
