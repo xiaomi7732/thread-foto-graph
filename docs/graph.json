@@ -17,7 +17,10 @@
           "text": "The light we\u2019re leaving behind: Dry Tortugas, Gulf of Mexico.",
           "permalink": "https://www.threads.com/@32groove/post/DhnlfKBmG1g",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A silhouetted bird in flight is positioned against a bright, diffuse orange-yellow light source, likely the sun, partially obscured by clouds. Photograph read: The bird is rendered as a dark silhouette with visible wing and tail outlines. The background consists of a glowing, out-of-focus circular area of warm light surrounded by darker, indistinct cloud formations. The image exhibits a shallow depth of field, with the bird in relative focus and the background blurred. Photo type: Abstract"
+          ],
+          "watch_outs": [
+            "The bird\u2019s silhouette is indistinct, lacking fine feather detail due to backlighting and low contrast. The background light source is overexposed, causing a loss of texture and detail in the surrounding clouds."
           ],
           "needs_response": true,
           "action": "reply",
