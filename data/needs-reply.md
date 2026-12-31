@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (80)
+## Needs Reply (82)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhnoM7dAGyY))
+  - Photo: (photo pending description - will be described on a future run)
+- **thomchesney**:  ([link](https://www.threads.com/@thomchesney/post/Dhnn-uxkp_R))
+  - Photo: (photo pending description - will be described on a future run)
 - **jh1962bike**: Last rays of sunlight for the year. Happy new year to all. ([link](https://www.threads.com/@jh1962bike/post/DhnnynvpbYU))
   - Photo: Description: An open grassy field stretches toward a dark tree line under a cloudy sky with a bright, diffused light source near the horizon. Photograph read: The sky dominates the upper portion with layered clouds, some illuminated from below. The field is evenly lit with soft, diffuse light, showing texture in the grass. The tree line is a dark silhouette. No visible lens distortion or chromatic aberration. Photo type: Landscape
 - **olde_hippie_dude**: I always look out the window when I get up. If I see the sky developing, I grab my camera and walk around my property. This is from my porch. ([link](https://www.threads.com/@olde_hippie_dude/post/Dhnn14fjsvl))
