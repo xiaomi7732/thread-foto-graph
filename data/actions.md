@@ -6,15 +6,23 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (82)
+## Needs Reply (84)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **thedaveatkins**:  ([link](https://www.threads.com/@thedaveatkins/post/DhnzwnHmEXP))
+  - Photo: (photo pending description - will be described on a future run)
 - **amaginings**: sunset at Ocean Beach, San Francisco ([link](https://www.threads.com/@amaginings/post/DhnzKktmdtd))
   - Photo: Description: The image captures a sunset over the ocean with silhouettes of birds in flight, a sailboat on the horizon, and people on the beach. The sun is bright and partially visible on the left, casting a warm orange glow across the sky and water. Photograph read: The composition is dominated by the expansive sky and sea, with the sun positioned in the upper-left quadrant. Lighting is high-contrast, with the sun creating a bright glare and silhouettes of the subjects. Rendering is uniform in tone, with no visible texture or detail in the silhouettes or water surface. Photo type: Silhouette
 - **suzannecheavens**: Wildfire smoke over the valley one summer morning ([link](https://www.threads.com/@suzannecheavens/post/DhnyKwZmW2a))
   - Photo: Description: A stream flows through a grassy valley with scattered rocks and a lone pine tree, set against layered mountain ranges under a hazy, golden sky with a visible sun. Photograph read: The sun casts a warm, diffuse glow across the scene, with its reflection shimmering on the water. The foreground shows textured rocks and grass, while midground and background mountains recede in atmospheric haze. The image has a soft, slightly muted tonal range with no obvious sharpness or contrast issues. Photo type: Landscape
 - **vuurenbernadettevan**: No... just got darker. ([link](https://www.threads.com/@vuurenbernadettevan/post/Dhnyfbyksas))
   - _Replying to: Just embers of sun left under all that grey, like the day i…_
+- **ben.bennion**: I tried to take a photo from my window before it disappeared but went outside to get a better angle . It could be better but pleased with it even the reflection on its own ([link](https://www.threads.com/@ben.bennion/post/DhnzfvIGEQH))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Four years of sunsets and the white car finally earns its k…_
 - **hollymm63**: This is a view to the vineyards at Monte Creek Winery near Kamloops, BC. We pass the winery often, but this view takes a special drive up to the winery itself. ([link](https://www.threads.com/@hollymm63/post/DhnzIbUzpuh))
   - _Replying to: Those two dark trees make a perfect doorway for that orange…_
 
