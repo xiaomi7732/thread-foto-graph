@@ -6,13 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (80)
+## Needs Reply (82)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **amaginings**: sunset at Ocean Beach, San Francisco ([link](https://www.threads.com/@amaginings/post/DhnzKktmdtd))
+  - Photo: (photo pending description - will be described on a future run)
 - **suzannecheavens**: Wildfire smoke over the valley one summer morning ([link](https://www.threads.com/@suzannecheavens/post/DhnyKwZmW2a))
   - Photo: Description: A stream flows through a grassy valley with scattered rocks and a lone pine tree, set against layered mountain ranges under a hazy, golden sky with a visible sun. Photograph read: The sun casts a warm, diffuse glow across the scene, with its reflection shimmering on the water. The foreground shows textured rocks and grass, while midground and background mountains recede in atmospheric haze. The image has a soft, slightly muted tonal range with no obvious sharpness or contrast issues. Photo type: Landscape
 - **vuurenbernadettevan**: No... just got darker. ([link](https://www.threads.com/@vuurenbernadettevan/post/Dhnyfbyksas))
   - _Replying to: Just embers of sun left under all that grey, like the day i…_
+- **hollymm63**: This is a view to the vineyards at Monte Creek Winery near Kamloops, BC. We pass the winery often, but this view takes a special drive up to the winery itself. ([link](https://www.threads.com/@hollymm63/post/DhnzIbUzpuh))
+  - _Replying to: Those two dark trees make a perfect doorway for that orange…_
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **jaimeperezc**:  ([link](https://www.threads.com/@jaimeperezc/post/Dhng7MpIOma))
