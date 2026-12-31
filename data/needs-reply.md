@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (108)
+## Needs Reply (109)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **kazz_bo_**: Perth Western Australia. ([link](https://www.threads.com/@kazz_bo_/post/DhoYgoXk6L4))
@@ -19,6 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The sky went full bonfire and left the tree and wires to dr…_
 - **anneseaweed**: This was in Yosemite. There’s a reimagined Native American village in the valley. ([link](https://www.threads.com/@anneseaweed/post/DhoRTSvGs6W))
   - _Replying to: All that dark wood, and the light still finds the gaps at t…_
+- **rikki_nidley**: He was grazing and there was a female he was watching as well. Lots of time for photos. Stayed a respectful distance away from him. ([link](https://www.threads.com/@rikki_nidley/post/DhobQxBj_4I))
+  - _Replying to: A bison in golden grass is a strong way to carry October in…_
 - **demidova_nadezda**: These are the lights of the cars and the traffic light. ([link](https://www.threads.com/@demidova_nadezda/post/DhoRCtwCOSf))
   - _Replying to: Two droplets holding all those blurred lights like tiny lan…_
 - **kona_bob_4**: I didn’t see it until I was reviewing the photo later. ([link](https://www.threads.com/@kona_bob_4/post/DhoXnzTk8oV))
