@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (82)
+## Needs Reply (84)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **fhinafee2023**:  ([link](https://www.threads.com/@fhinafee2023/post/DhnpgjFgHZt))
+  - Photo: (photo pending description - will be described on a future run)
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhnoM7dAGyY))
   - Photo: Description: The photograph shows a view through a window frame, with a dark, indistinct foreground and a sky at dusk or dawn displaying pink and orange hues above silhouetted vegetation. Photograph read: The composition is framed by a window’s wooden and metallic border. The sky occupies the upper portion, with clouds illuminated by low light. The lower portion is dominated by a dark, featureless mass, likely foliage or a wall, with only the top edge showing silhouetted branches. Photo type: Still life
 - **thomchesney**:  ([link](https://www.threads.com/@thomchesney/post/Dhnn-uxkp_R))
@@ -76,6 +78,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That yellow petal is all folds and droplets, almost abstrac…_
 - **jacquiadams71**: It is and im always captivated by trees in streams and puddles ([link](https://www.threads.com/@jacquiadams71/post/Dhnnqy3CuXh))
   - _Replying to: The bare trees get a second life in that still creek water.…_
+- **mcblubbernuggs**: He had just surfaced. Was kicking up sediment with its feet and then bobbing under. ([link](https://www.threads.com/@mcblubbernuggs/post/DhnpSzklvOb))
+  - _Replying to: That last drip off the beak - perfect timing. Was he shakin…_
 - **semolacarla**: If you know the 405, it's rarely peaceful, lol. It's a pain if you have to use it. ([link](https://www.threads.com/@semolacarla/post/DhmF2C5GD_4))
   - _Replying to: The 405 looks almost peaceful from a conference room. Thank…_
 - **westheadmonicamarie**:  ([link](https://www.threads.com/@westheadmonicamarie/post/DhlXYofoLwW))
