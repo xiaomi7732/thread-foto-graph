@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (112)
+## Needs Reply (113)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **monaw17**:  ([link](https://www.threads.com/@monaw17/post/DhoBZRamQC5))
+  - Photo: (photo pending description - will be described on a future run)
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DhoA1aMCNNW))
   - Photo: Description: The photograph shows two water droplets clinging to a dark, wet branch against a blurred background of out-of-focus lights and tree limbs. The scene appears to be taken at night or in low-light conditions. Photograph read: The image has a shallow depth of field, with the droplets in sharp focus while the background is heavily blurred. Lighting is low, with bokeh from distant artificial lights. The droplets reflect light, creating bright specular highlights. The branch surface shows minor texture and moisture. Photo type: Macro
 - **kona_bob_4**:  ([link](https://www.threads.com/@kona_bob_4/post/Dhn-u8SmBdJ))
