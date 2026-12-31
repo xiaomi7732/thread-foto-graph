@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (94)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **newtoem**:  ([link](https://www.threads.com/@newtoem/post/Dhn16cTm9v2))
+  - Photo: (photo pending description - will be described on a future run)
 - **abbytabby13**: Evening view from my porch...never gets old. ([link](https://www.threads.com/@abbytabby13/post/Dhn1UV1lqhr))
   - Photo: Description: The photograph shows a twilight sky with layered clouds in shades of pink, purple, and orange, framed by the dark silhouettes of bare tree branches on the left. Photograph read: The sky occupies the majority of the frame, with horizontal cloud bands and a gradient from deep purple to warm orange near the horizon. Tree silhouettes are prominent on the left, with some branches showing sparse leaves. The lighting is atmospheric, with no direct light source visible, suggesting the sun is below the horizon. Photo type: Aesthetic landscape
 - **mlaj69**: Here's NYE '26 sunrise with a sun pillar and sundog ([link](https://www.threads.com/@mlaj69/post/Dhn1NLsJUjp))
