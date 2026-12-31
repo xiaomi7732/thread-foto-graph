@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (110)
+## Needs Reply (111)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **kona_bob_4**:  ([link](https://www.threads.com/@kona_bob_4/post/Dhn-u8SmBdJ))
+  - Photo: (photo pending description - will be described on a future run)
 - **oznatureart**: Last rays ([link](https://www.threads.com/@oznatureart/post/Dhn8gEbmJx7))
   - Photo: Description: The photograph shows a dense canopy of trees with leaves illuminated by warm, low-angle sunlight, viewed through a foreground branch structure. The background is softly blurred, suggesting depth and a forested environment. Photograph read: The image is composed with foreground branches framing the view, and light filters through leaves, casting golden highlights. Rendering is naturalistic, with visible texture in bark and foliage, and a shallow depth of field blurring the background. Photo type: Nature
 - **johnpetriella**: Palm silhouettes never get old … ([link](https://www.threads.com/@johnpetriella/post/Dhn7qZvlore))
