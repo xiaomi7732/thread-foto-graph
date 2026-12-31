@@ -8,7 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **giedregasiunas**:  ([link](https://www.threads.com/@giedregasiunas/post/DhoHlJEpe3g))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a body of water with scattered, bright specular reflections, likely from a light source above, against a dark, indistinct background. The surface appears textured with ripples and waves, but no identifiable objects or landforms are visible. Photograph read: The composition is dominated by vertical and horizontal bands of light and shadow. The lighting is high-contrast, with bright, out-of-focus circular highlights (bokeh) against a dark water surface. The rendering is soft and diffuse, with no discernible sharp edges or fine textures. Photo type: Abstract
+    - Watch-outs: Whole image is blurred, obscuring fine detail and texture of the water surface. Bright highlights dominate the frame, reducing contrast and obscuring darker areas of the water and background.
 - **swishykitty**: Pensacola FL ([link](https://www.threads.com/@swishykitty/post/DhoGaE4li04))
   - Photo: Description: The photograph shows a beach scene with tall, slender grasses in the foreground, set against a bright blue sky with scattered clouds and a distant ocean horizon. The sand appears white and textured, with footprints visible. Photograph read: The image is taken from a low angle, with the grasses framing the view. Lighting is bright and even, suggesting daylight. The sky and ocean are rendered with high contrast, and the grasses are mostly in silhouette or mid-tone. No visible signs of motion blur, focus issues, or color distortion. Photo type: Landscape
 - **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/DhoFeQVGH_X))

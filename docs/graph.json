@@ -17,7 +17,10 @@
           "text": "",
           "permalink": "https://www.threads.com/@giedregasiunas/post/DhoHlJEpe3g",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image shows a body of water with scattered, bright specular reflections, likely from a light source above, against a dark, indistinct background. The surface appears textured with ripples and waves, but no identifiable objects or landforms are visible. Photograph read: The composition is dominated by vertical and horizontal bands of light and shadow. The lighting is high-contrast, with bright, out-of-focus circular highlights (bokeh) against a dark water surface. The rendering is soft and diffuse, with no discernible sharp edges or fine textures. Photo type: Abstract"
+          ],
+          "watch_outs": [
+            "Whole image is blurred, obscuring fine detail and texture of the water surface. Bright highlights dominate the frame, reducing contrast and obscuring darker areas of the water and background."
           ],
           "needs_response": true,
           "action": "reply",
