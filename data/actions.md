@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (75)
+## Needs Reply (77)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **tamara.p.smith**: July 4th - sunset, star, bonfire, fireworks - all favorites, all in one place Lake Erie, NY state ([link](https://www.threads.com/@tamara.p.smith/post/Dhnic07GvCt))
+  - Photo: (photo pending description - will be described on a future run)
+- **auerbach_photos**: The light of a rainbow kissed by a storm. ([link](https://www.threads.com/@auerbach_photos/post/DhniXhKpBW2))
+  - Photo: (photo pending description - will be described on a future run)
 - **rhinebeck**:  ([link](https://www.threads.com/@rhinebeck/post/DhnhzFpmzV-))
   - Photo: Description: The image captures a sunset sky dominated by warm orange and red hues, with scattered clouds and a faint vertical light beam visible. A small, silhouetted cloud formation appears in the lower-left corner. Photograph read: The sky fills the frame with a gradient from deep orange at the top to pale yellow near the horizon. A vertical beam of light is visible, suggesting atmospheric scattering. Clouds are mostly soft-edged and low-contrast, with some areas appearing slightly hazy or out of focus. Photo type: Atmospheric
 - **dawnofriverranch**: She is always beautiful ([link](https://www.threads.com/@dawnofriverranch/post/Dhnh7XEIPUp))
