@@ -10,8 +10,20 @@
       "photos": [
         "Description: A close-up of a sharply pointed, dark green leaf with small water droplets clinging to its surface, set against a softly blurred background. Photograph read: The leaf is in focus and occupies the center of the frame, with water droplets visible along its edge. The background is uniformly out of focus with indistinct color gradients. Lighting appears even and diffused, without harsh shadows or highlights. Photo type: Macro"
       ],
-      "reply_count": 464,
+      "reply_count": 466,
       "replies": [
+        {
+          "username": "chenguangzhan",
+          "text": "",
+          "permalink": "https://www.threads.com/@chenguangzhan/post/DhmJOqKmO53",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "joeumba",
           "text": "Poco the wet cow!",
@@ -135,7 +147,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "bnopp",
+                  "text": "This was Pacifica Beach in August this year. It was mid afternoon and somewhat overcast. I do not know the surfer, and yes, was just catching anyone who caught a wave! It was fun for them and me!\ud83d\ude0a",
+                  "permalink": "https://www.threads.com/@bnopp/post/DhmJR9IlpdQ",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

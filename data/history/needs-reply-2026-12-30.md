@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (67)
+## Needs Reply (69)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **chenguangzhan**:  ([link](https://www.threads.com/@chenguangzhan/post/DhmJOqKmO53))
+  - Photo: (photo pending description - will be described on a future run)
 - **joeumba**: Poco the wet cow! ([link](https://www.threads.com/@joeumba/post/DhmHxo5ke-H))
   - Photo: Description: A close-up black-and-white portrait of a cow’s face, focusing on its forehead, eyes, and nose, with wet or matted fur texture visible. Photograph read: The image is a high-contrast monochrome portrait with strong directional lighting from the front, emphasizing fur texture and facial contours. The subject is centrally framed, with the nose and eyes as primary focal points. The background is uniformly dark and indistinct. Photo type: Portrait
 - **yvettemjarrell**:  ([link](https://www.threads.com/@yvettemjarrell/post/DhmHZAOlh1U))
@@ -15,6 +17,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A painted canvas depicts a stylized sunset or sunrise with a gradient sky transitioning from purple to pink to orange, featuring a white circular sun. Silhouettes of tall, spiky trees and grasses occupy the foreground against a purple-hued ground. Photograph read: The composition is divided horizontally, with the sky occupying the upper two-thirds and the land the lower third. The rendering is painterly, with visible canvas texture and brushstrokes. The sun is a simple white disc, and the trees are rendered in dark, sketchy outlines. No lighting effects beyond the painted gradient are visible. Photo type: Painting
 - **kennenkaufmann**: No, this is Balian Beach in west Bali. Black sand beaches. ([link](https://www.threads.com/@kennenkaufmann/post/DhmGv1Snzzz))
   - _Replying to: Waves rolling in, dark sand, and that green foreground fram…_
+- **bnopp**: This was Pacifica Beach in August this year. It was mid afternoon and somewhat overcast. I do not know the surfer, and yes, was just catching anyone who caught a wave! It was fun for them and me!😊 ([link](https://www.threads.com/@bnopp/post/DhmJR9IlpdQ))
+  - _Replying to: That green board against the gray water pops even mid-spray…_
 - **debbiedunlap79**: 😄 They are there quite often... they don't seem to mind the colder winter weather... ([link](https://www.threads.com/@debbiedunlap79/post/DhmGneplf8X))
   - _Replying to: A whole gaggle lined up along the bank like they are waitin…_
 - **meoluoidilac2026**: Điện thoại samsung S25 Ultra ạ. ([link](https://www.threads.com/@meoluoidilac2026/post/DhmFlGppBu4))
