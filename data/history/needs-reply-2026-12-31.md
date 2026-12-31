@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (69)
+## Needs Reply (70)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **joey1love22**:  ([link](https://www.threads.com/@joey1love22/post/Dhm1AJLkRC6))
+  - Photo: (photo pending description - will be described on a future run)
 - **chris26fu**:  ([link](https://www.threads.com/@chris26fu/post/Dhmw7BejgPG))
   - Photo: Description: Performers in elaborate, colorful traditional costumes dance in the rain on a wet surface, with spectators holding umbrellas seated on tiered steps behind them. Photograph read: The image captures motion with visible rain droplets and motion blur on the dancers. Lighting is diffuse, likely from overcast conditions, with saturated colors. The foreground dancers are in sharper focus than the background spectators, who are blurred and partially obscured by umbrellas and rain. Photo type: Cultural Performance
 - **mcdonald6162**:  ([link](https://www.threads.com/@mcdonald6162/post/DhmsX4gGOQy))
