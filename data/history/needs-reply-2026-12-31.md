@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (80)
+## Needs Reply (81)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **keltainentalorannalla**:  ([link](https://www.threads.com/@keltainentalorannalla/post/DhnJs7fFol-))
@@ -45,6 +45,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two droplets hanging off the leaf edge like they are decidi…_
 - **lilbitomagic**: after the storm ([link](https://www.threads.com/@lilbitomagic/post/Dhl6uEsmzRA))
   - Photo: Description: The photograph shows a low-angle view of a wet, textured surface in the foreground, with a blurred silhouette of a person standing on a deck or balcony in the midground, facing a sunset over distant hills and trees. Photograph read: The foreground surface is in focus, displaying water droplets reflecting light, while the background is softly blurred. The sun is low and bright, creating lens flare and backlighting the silhouette. The sky transitions from golden near the horizon to darker blue above. Photo type: Aesthetic
+- **yvonnepevie**: This close. That’s me in the Kayak earlier. Their spray is not pleasant. Lol. ([link](https://www.threads.com/@yvonnepevie/post/DhnJ3honhsU))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Two spouts at once, almost in sync. How close were you when…_
 - **colpod_movement**: Yes it was a couple of weeks back, a welcome beacon in the winter gloom ([link](https://www.threads.com/@colpod_movement/post/Dhm4052oMT1))
   - _Replying to: White petals, green center, droplets everywhere - it looks …_
 - **patricahewitt**: No, I’m from Canada. That was on a trip in 2025! ([link](https://www.threads.com/@patricahewitt/post/DhnIZEKGzof))
