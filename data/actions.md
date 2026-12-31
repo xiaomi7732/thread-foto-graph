@@ -54,7 +54,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **wilfriedschagl**: Its the evening, but the morning was nice too ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0nfJmJBW))
   - _Replying to: That sidewalk turned into a runway of gold, with the sun la…_
 - **toddawg001**: From December 6th ([link](https://www.threads.com/@toddawg001/post/Dhn-KJFlm0s))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A snow-dusted mountain range under a clear blue sky, with a large, puffy cloud dominating the upper center. Bare tree branches frame the foreground on the left and right. Photograph read: The sky is bright blue with a single large, well-defined cloud. The mountain peaks are covered in snow, with darker, tree-covered slopes below. Lighting is direct, casting shadows on the mountain ridges. The foreground vegetation is in silhouette. Photo type: Landscape
   - _Replying to: A yard with a mountain that changes moods - I think that is…_
 - **toddawg001**: Pretty often… the watermelon color comes from a golden bright sunset to the west, usually from a clear sky. ([link](https://www.threads.com/@toddawg001/post/Dhn-CVrN-Ac))
   - _Replying to: A yard with a mountain that changes moods - I think that is…_
