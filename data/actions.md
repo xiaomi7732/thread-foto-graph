@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (66)
+## Needs Reply (67)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhmmCIIkdGB))
@@ -14,6 +14,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A close-up of a cluster of purple, tubular flowers, likely lilac, with numerous water droplets clinging to their surfaces. The background is a soft, out-of-focus green, suggesting foliage. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower cluster. Lighting is even and diffused, illuminating the droplets and petals without harsh shadows. The rendering is clear on the subject, with visible texture and detail on the petals and water beads. Photo type: Macro
   - Photo: Description: A curved green plant stem with thorns and a single dewdrop hanging from its tip, set against a uniformly gray, out-of-focus background. Photograph read: The image is a close-up with shallow depth of field, focusing on the stem and dewdrop. Lighting is even and diffused, with no harsh shadows. The dewdrop reflects a distorted, small, bright object. The stem’s surface texture and thorns are visible but not sharply defined. Background is uniformly blurred. Photo type: Macro
     - Watch-outs: - Dewdrop reflection is small and distorted, limiting identifiable content within it. - Stem surface and thorns show soft focus, reducing fine detail clarity.
+- **conny_bogers**: It was there a few seconds ([link](https://www.threads.com/@conny_bogers/post/DhmpJlYADxD))
+  - _Replying to: That single droplet at the twig tip, holding all that light…_
 - **marecki_photography**: That was fresh rain, as soon as rain stopped I jumped out with my camera 😁 ([link](https://www.threads.com/@marecki_photography/post/Dhml70zkSuV))
   - _Replying to: Those droplets turn the red petals into little red lenses, …_
 - **writtentoteach**: Some post-editing, I would say ([link](https://www.threads.com/@writtentoteach/post/DhmoWwFCJfM))
