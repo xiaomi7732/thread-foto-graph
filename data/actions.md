@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **___nila.savitri**: A single blade of grass meeting a wild fern after the rain—one stubborn droplet holding on to the whole world inside it. 🌿💧 ([link](https://www.threads.com/@___nila.savitri/post/DhmL62jGujJ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A single dewdrop hangs from a slender, light-green fern frond against a dark, out-of-focus background. The frond’s delicate, segmented structure is visible, with the droplet reflecting its surroundings. Photograph read: The image features a shallow depth of field, with the droplet and adjacent frond in focus while the background is uniformly dark and blurred. Lighting appears to be directional, illuminating the frond and droplet from the side, creating highlights and subtle shadows. The rendering is clean, with no visible noise or chromatic aberration. Photo type: Macro
 - **chenguangzhan**:  ([link](https://www.threads.com/@chenguangzhan/post/DhmJOqKmO53))
   - Photo: Description: The image shows close-up plant stems covered in numerous small, frozen droplets, with a dark, blurred background featuring bokeh highlights. Photograph read: The foreground is in focus, revealing crystalline droplets and green stems. Background elements are out of focus, creating circular bokeh. Lighting appears diffused, illuminating the droplets with soft reflections. The image has a shallow depth of field. Photo type: Macro
 - **joeumba**: Poco the wet cow! ([link](https://www.threads.com/@joeumba/post/DhmHxo5ke-H))
