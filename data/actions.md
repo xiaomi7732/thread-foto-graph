@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (89)
+## Needs Reply (90)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **shannongb70**:  ([link](https://www.threads.com/@shannongb70/post/Dhl_xZtEcrX))
+  - Photo: (photo pending description - will be described on a future run)
 - **debbiedunlap79**: A gaggle of geese down by the river... 😄 ([link](https://www.threads.com/@debbiedunlap79/post/Dhl-26YlZb7))
   - Photo: Description: A group of Canada geese stands on a grassy bank near a river, with some in the water; bare trees and a house are visible across the riverbank. Photograph read: The image has even, diffused lighting with no harsh shadows. The river surface shows gentle ripples. The foreground grass and rocks are in focus, while the background trees and house are slightly softer. The image has a natural color palette with no obvious color casts or saturation extremes. Photo type: Natural
 - **mandopoly**: This iris in my yard after the rain ☔️ ([link](https://www.threads.com/@mandopoly/post/Dhl9KX1mVtT))
