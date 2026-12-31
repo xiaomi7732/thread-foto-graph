@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (94)
+## Needs Reply (96)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **mazpaz46**:  ([link](https://www.threads.com/@mazpaz46/post/Dhn2mBiCKwr))
+  - Photo: (photo pending description - will be described on a future run)
 - **newtoem**:  ([link](https://www.threads.com/@newtoem/post/Dhn16cTm9v2))
   - Photo: Description: The image shows the interior of a grand, ornate church or cathedral with a high arched ceiling, illuminated by dramatic colored lighting. A central altar is flanked by stained-glass windows and adorned with religious iconography, while a starburst figure is visible above the altar. Photograph read: The composition is symmetrical, centered on the altar. Lighting is theatrical, with a blue, starry ceiling contrasting with warm orange and green illumination on the altar and walls. The rendering is detailed but lacks fine texture resolution, with some areas appearing slightly soft or indistinct. Photo type: Theatrical interior
 - **abbytabby13**: Evening view from my porch...never gets old. ([link](https://www.threads.com/@abbytabby13/post/Dhn1UV1lqhr))
@@ -68,6 +70,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Black and white suits this - the streaks read like a little…_
 - **joey1love22**: Isn't it beautiful? 💜 I think it's a morning glory. It does open in the morning! The raindrops made it even prettier. 😊 ([link](https://www.threads.com/@joey1love22/post/Dhntw4ckULQ))
   - _Replying to: That purple bloom holding its droplets like it dressed up f…_
+- **chris26fu**: That was at the temple festival in Thimphu / Bhutan ([link](https://www.threads.com/@chris26fu/post/Dhn2vpIhVGN))
+  - _Replying to: Dancing in the rain in full color, umbrellas everywhere beh…_
 - **news693677**:  ([link](https://www.threads.com/@news693677/post/DhmaNuXnam4))
   - Photo: Description: The image displays several blue and yellow frangipani flowers with water droplets on their petals and surrounding green leaves, set against a blurred green background with a bright light source in the upper left. Photograph read: The composition is a close-up with shallow depth of field, emphasizing the flowers in the foreground. Lighting is bright and diffused, with a sun flare visible in the upper left corner. The rendering shows smooth surfaces and saturated colors, with visible water droplets and leaf veins. Photo type: Digital illustration
 - **thallam08**:  ([link](https://www.threads.com/@thallam08/post/Dhm4rJTjytC))
