@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (102)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhoTztMEqS2))
+  - Photo: (photo pending description - will be described on a future run)
 - **bevgallerani**: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))
   - Photo: Description: An old, weathered wooden window frame covered in moss and lichen, with glass panes reflecting a partly cloudy sky and distant trees and utility poles. Photograph read: The image is evenly lit with natural daylight, showing clear reflections on the glass. The composition is centered on the window, with the frame’s texture and growths dominating the foreground. Rendering is sharp enough to distinguish lichen types and wood grain, with no visible motion blur or chromatic aberration. Photo type: Documentary
 - **swishykitty**: Picture was taken low. The sea oats are 2-3feet tall ([link](https://www.threads.com/@swishykitty/post/DhoQc5IGHpB))
@@ -21,6 +23,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Two droplets holding all those blurred lights like tiny lan…_
 - **johnpetriella**: Every evening is a surprise , but more often than not we enjoy a colorful show! ([link](https://www.threads.com/@johnpetriella/post/DhoPT5oFkKl))
   - _Replying to: Agreed, they never do - especially with that gold sneaking …_
+- **smilingjeannie**: We were at a ranch outside of Santa Fe this morning and the wind catching that piece of canvas as well as the light coming through it caught my eye ([link](https://www.threads.com/@smilingjeannie/post/DhoT8zona1x))
+  - _Replying to: Happy New Year to you too. That hanging piece glows like st…_
 - **sandyfox2021**: Quite possibly! Taken in Key West. Happy New Year! ([link](https://www.threads.com/@sandyfox2021/post/DhoOhMim53-))
   - _Replying to: Two sailboats, one sun, and the whole sea going orange. Wer…_
 - **julieegold15**: Found them already there. I like to imagine who they may have belonged to. ([link](https://www.threads.com/@julieegold15/post/DhoPZ3umVca))
