@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (71)
+## Needs Reply (75)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **___nila.savitri**: A single blade of grass meeting a wild fern after the rain—one stubborn droplet holding on to the whole world inside it. 🌿💧 ([link](https://www.threads.com/@___nila.savitri/post/DhmL62jGujJ))
+  - Photo: (photo pending description - will be described on a future run)
 - **chenguangzhan**:  ([link](https://www.threads.com/@chenguangzhan/post/DhmJOqKmO53))
   - Photo: Description: The image shows close-up plant stems covered in numerous small, frozen droplets, with a dark, blurred background featuring bokeh highlights. Photograph read: The foreground is in focus, revealing crystalline droplets and green stems. Background elements are out of focus, creating circular bokeh. Lighting appears diffused, illuminating the droplets with soft reflections. The image has a shallow depth of field. Photo type: Macro
 - **joeumba**: Poco the wet cow! ([link](https://www.threads.com/@joeumba/post/DhmHxo5ke-H))
@@ -19,12 +21,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Waves rolling in, dark sand, and that green foreground fram…_
 - **bnopp**: This was Pacifica Beach in August this year. It was mid afternoon and somewhat overcast. I do not know the surfer, and yes, was just catching anyone who caught a wave! It was fun for them and me!😊 ([link](https://www.threads.com/@bnopp/post/DhmJR9IlpdQ))
   - _Replying to: That green board against the gray water pops even mid-spray…_
+- **shannongb70**: It did! Super lucky I got it before it moved. This was taken at Hobbiton in New Zealand. ([link](https://www.threads.com/@shannongb70/post/DhmLbcdEWea))
+  - _Replying to: A monarch on a wet dahlia - the butterfly picked the best s…_
 - **debbiedunlap79**: 😄 They are there quite often... they don't seem to mind the colder winter weather... ([link](https://www.threads.com/@debbiedunlap79/post/DhmGneplf8X))
   - _Replying to: A whole gaggle lined up along the bank like they are waitin…_
 - **meoluoidilac2026**: Điện thoại samsung S25 Ultra ạ. ([link](https://www.threads.com/@meoluoidilac2026/post/DhmFlGppBu4))
   - _Replying to: Two droplets hanging off the leaf edge like they are decidi…_
 - **lilbitomagic**: after the storm ([link](https://www.threads.com/@lilbitomagic/post/Dhl6uEsmzRA))
   - Photo: Description: The photograph shows a low-angle view of a wet, textured surface in the foreground, with a blurred silhouette of a person standing on a deck or balcony in the midground, facing a sunset over distant hills and trees. Photograph read: The foreground surface is in focus, displaying water droplets reflecting light, while the background is softly blurred. The sun is low and bright, creating lens flare and backlighting the silhouette. The sky transitions from golden near the horizon to darker blue above. Photo type: Aesthetic
+- **lilbitomagic**: Thank you. It was both really. ([link](https://www.threads.com/@lilbitomagic/post/DhmMO32m6o5))
+  - _Replying to: That wet railing is carrying the sunset all the way to the …_
 - **patriciafullerforcier**: It stayed for a while. The photo was taken in Cairns Australia ([link](https://www.threads.com/@patriciafullerforcier/post/DhmE5elmCtK))
   - _Replying to: A double rainbow over the waterfront - the second one is fa…_
 - **mikapulk**: This small stream is in the woods near where I used to live. I don’t return to the spot often. Just a few times a year. ([link](https://www.threads.com/@mikapulk/post/DhmJ_DUkaoP))
@@ -45,6 +51,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Mid-December roses are a gift. Thanks for bringing this one…_
 - **oznatureart**: I was using the zoom on my digital camera and quite close. It was natural daylight and I just loved the ethereal feel of softness rather than sharp clear focus ([link](https://www.threads.com/@oznatureart/post/DhlumG5GNWx))
   - _Replying to: That yellow petal is all folds and droplets, almost abstrac…_
+- **mamawokka**: He was eating. ([link](https://www.threads.com/@mamawokka/post/DhmMy2bJbHl))
+  - _Replying to: Droplets caught all through that white fuzz - he is wearing…_
 - **semolacarla**: If you know the 405, it's rarely peaceful, lol. It's a pain if you have to use it. ([link](https://www.threads.com/@semolacarla/post/DhmF2C5GD_4))
   - _Replying to: The 405 looks almost peaceful from a conference room. Thank…_
 - **gebus_krinkle**: Yes, and he likes to loll around in the funk at the edge of the pond just next to this one. He doesn't like kiddie pools, tho. ([link](https://www.threads.com/@gebus_krinkle/post/DhmId9oDXCJ))
