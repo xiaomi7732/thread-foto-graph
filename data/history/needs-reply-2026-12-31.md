@@ -4,20 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (78)
+## Needs Reply (75)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
-- **olde_hippie_dude**: Sunrise Cerrillos Hills State Park New Year's Eve 12/31/26 ([link](https://www.threads.com/@olde_hippie_dude/post/DhnmKgljsRO))
-  - Photo: Description: A mountain range under a vast sky painted with pink, purple, and blue hues, framed by dark silhouettes of trees and shrubs in the foreground. Photograph read: The sky dominates the frame with layered clouds exhibiting soft gradients and color transitions. The mountains appear as dark, textured silhouettes against the sky. Foreground vegetation is rendered in muted, shadowy tones with minimal visible texture. The image has a smooth, slightly soft appearance with no visible sharp edges or high-contrast areas. Photo type: Landscape
-- **32groove**: The light we’re leaving behind: Dry Tortugas, Gulf of Mexico. ([link](https://www.threads.com/@32groove/post/DhnlfKBmG1g))
-  - Photo: Description: A silhouetted bird in flight is positioned against a bright, diffuse orange-yellow light source, likely the sun, partially obscured by clouds. Photograph read: The bird is rendered as a dark silhouette with visible wing and tail outlines. The background consists of a glowing, out-of-focus circular area of warm light surrounded by darker, indistinct cloud formations. The image exhibits a shallow depth of field, with the bird in relative focus and the background blurred. Photo type: Abstract
-    - Watch-outs: The bird’s silhouette is indistinct, lacking fine feather detail due to backlighting and low contrast. The background light source is overexposed, causing a loss of texture and detail in the surrounding clouds.
-- **silmarillioncollector**: Late afternoon sun on the clouds. ([link](https://www.threads.com/@silmarillioncollector/post/Dhnk7HhAMxO))
-  - Photo: Description: The image shows a rural scene with a wooden gate in the foreground, leading to a green field bordered by a fence and a line of bare trees under a partly cloudy sky with soft pink and blue hues. Photograph read: The composition is horizontal, with the gate and foreground foliage occupying the lower half and the sky and treeline above. Lighting is diffuse, with the sky showing subtle color gradients; foreground elements are in shadow, while the field and sky are moderately illuminated. Photo type: Landscape
-- **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/DhnkzTUmQfz))
-  - Photo: Description: A white heron stands on wet sand at the shoreline, with waves breaking in the midground and a bright sun setting on the horizon, casting orange light across the sky and water. Photograph read: The sun is centered near the horizon, illuminating the sky and reflecting on the wet sand. Waves are visible with white foam. The heron is in focus and clearly identifiable, though the image has a slightly soft resolution. The lighting is warm and directional, with strong contrast between the bright sun and darker ocean. Photo type: Natural landscape
-- **auerbach_photos**: I watched it pass by but felt the power of it, if that makes sense ([link](https://www.threads.com/@auerbach_photos/post/DhnmkhiJIjm))
-  - _Replying to: A rainbow that low feels like it is trying to stay out of t…_
+- **silmarillioncollector**: Thank you! It is near my father's house, and is a regular walk when I am there, at least. ([link](https://www.threads.com/@silmarillioncollector/post/DhnnIvHgH3Q))
+  - _Replying to: The field is still holding its green while everything above…_
+- **jessgperry**: It was very still while I slowly approached it for the shot. ([link](https://www.threads.com/@jessgperry/post/DhnnL77GbMi))
+  - _Replying to: That little pool of orange right at the heron's feet, like …_
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
