@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (86)
+
+### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
+- **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
+  - _Replying to: @nyankichi5656 slide four of the Wet Wednesday favorites, t…_
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **j3ffreydwilliams**:  ([link](https://www.threads.com/@j3ffreydwilliams/post/Dhnb2mgDSbY))
+  - Photo: (photo pending description - will be described on a future run)
 - **kickboxing24hoursaday**:  ([link](https://www.threads.com/@kickboxing24hoursaday/post/DhnYAyJkzvv))
   - Photo: Description: An outdoor basketball court with a wet surface and visible court lines is framed by a fence, a shipping container, and a corrugated metal shed. In the background, a grassy field and a line of trees are visible under an overcast, foggy sky. Photograph read: The image is captured under diffuse, flat lighting with a muted color palette. The sky is uniformly gray, and the wet court surface reflects the sky and surrounding elements. The basketball hoop is in focus and prominent, while the background is softly blurred due to atmospheric haze and distance. Photo type: Documentary
 - **keltainentalorannalla**:  ([link](https://www.threads.com/@keltainentalorannalla/post/DhnJs7fFol-))
