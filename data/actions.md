@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (66)
+## Needs Reply (67)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **joeumba**: Poco the wet cow! ([link](https://www.threads.com/@joeumba/post/DhmHxo5ke-H))
@@ -104,6 +104,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @chasingbob slide three of the Pattern Tuesday favorites, f…_
 
 ### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
+- **codydog3**:  ([link](https://www.threads.com/@codydog3/post/DhmJB-Gm2n7))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **amandagoay**: World Expo 2025 ([link](https://www.threads.com/@amandagoay/post/DhlA4GhoHa6))
   - Photo: Description: A modern building with a geometric, repeating pattern of protruding rectangular elements is shown against a clear blue sky. The structure’s facade is composed of alternating light and dark-toned panels, creating a rhythmic visual texture. Photograph read: The image is taken at a low angle, emphasizing the building’s upward slope. Lighting is directional, casting distinct shadows between the geometric elements. The sky is uniform and uncluttered, with a single small bird visible in the distance. The image appears sharp and well-focused, with no visible motion blur or chromatic aberration. Photo type: Architectural
 - **masaki3430**:  ([link](https://www.threads.com/@masaki3430/post/Dhk4lUQmK9Q))
