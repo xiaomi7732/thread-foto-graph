@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **chris26fu**:  ([link](https://www.threads.com/@chris26fu/post/Dhmw7BejgPG))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: Performers in elaborate, colorful traditional costumes dance in the rain on a wet surface, with spectators holding umbrellas seated on tiered steps behind them. Photograph read: The image captures motion with visible rain droplets and motion blur on the dancers. Lighting is diffuse, likely from overcast conditions, with saturated colors. The foreground dancers are in sharper focus than the background spectators, who are blurred and partially obscured by umbrellas and rain. Photo type: Cultural Performance
 - **mcdonald6162**:  ([link](https://www.threads.com/@mcdonald6162/post/DhmsX4gGOQy))
   - Photo: Description: A brown and white dog is in shallow water, yawning widely with its mouth open. The water is clear enough to see the bottom, which has visible pebbles and ripples. Photograph read: The image is taken from a slightly elevated angle, with bright, direct sunlight creating reflections on the water’s surface. The dog is in focus, and the water’s clarity allows for visible texture of the bottom. The composition centers the dog, with water ripples radiating outward. Photo type: Natural
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhmmCIIkdGB))
