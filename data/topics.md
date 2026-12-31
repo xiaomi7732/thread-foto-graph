@@ -2,11 +2,16 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, image, read
+## Topic: plants, horizon, near, light
 
 - **Thread** [18167852293506422](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT): The Light We're Leaving Behind 🌅 Last day of the year. Show me the light you're carrying out of it - a sunset, a window, a streetlamp, the last glow on something you love. Mine: desert plants in silhouette near Albuquerque, watching the sun go down. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What light are you leaving behind?
   - Photo: Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape
-  - All 1 reply already answered. ✅ ([full thread](threads/18167852293506422.md))
+  - **[NEEDS REPLY]** Reply by oneillwendie: Kitchener Ontario December sunset ([link](https://www.threads.com/@oneillwendie/post/DhngKDTDXNi))
+    - Photo: (photo pending description - will be described on a future run)
+  _(+1 more reply elsewhere in this thread already answered, see [full thread](threads/18167852293506422.md))_
+
+## Topic: photograph, image, photo, lighting
+
 - **Thread** [18326116612304838](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe): Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll: @shotsbybirch - droplet necklace, orange petals @globetoppers - red rain boots, puddle splash simona.koenig_09 - ladybug in a yellow rose @nyankichi5656 - cat shaking off water @jemalovett - feather on wet stones Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhmyEmiOnS2/
   - Photo: Description: The photograph shows two pointed, orange-tinted plant structures with a line of spherical water droplets resting along their upper edge, set against a blurred green and dark background. Photograph read: The composition is a close-up with shallow depth of field, focusing on the droplets and the tips of the plant structures. Lighting appears to be diffused, illuminating the droplets and the plant surfaces with soft highlights. The background is out of focus, creating a smooth bokeh effect. Photo type: Macro
   - Photo: Description: A child in a yellow shirt and dark shorts is mid-step through a shallow puddle, splashing water, while a pair of red Lightning McQueen-themed rain boots sits abandoned in the puddle nearby. In the background, a man walks with a dog on a suburban street with parked cars and trees. Photograph read: The image is shot from a low angle, focusing on the child’s lower body and the boots. Lighting is flat and diffused, suggesting an overcast day. The foreground is in focus, while the background is slightly out of focus. Water droplets are visible in mid-air and on the child’s shorts. Photo type: Documentary
