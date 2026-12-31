@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (65)
+## Needs Reply (66)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **joeumba**: Poco the wet cow! ([link](https://www.threads.com/@joeumba/post/DhmHxo5ke-H))
@@ -32,6 +32,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That yellow petal is all folds and droplets, almost abstrac…_
 - **semolacarla**: If you know the 405, it's rarely peaceful, lol. It's a pain if you have to use it. ([link](https://www.threads.com/@semolacarla/post/DhmF2C5GD_4))
   - _Replying to: The 405 looks almost peaceful from a conference room. Thank…_
+- **gebus_krinkle**: Yes, and he likes to loll around in the funk at the edge of the pond just next to this one. He doesn't like kiddie pools, tho. ([link](https://www.threads.com/@gebus_krinkle/post/DhmId9oDXCJ))
+  - _Replying to: Committed. That dog is not waiting for better weather. Does…_
 - **westheadmonicamarie**:  ([link](https://www.threads.com/@westheadmonicamarie/post/DhlXYofoLwW))
   - Photo: Description: A partially consumed Stella Artois beer can and a frosted glass sit on a granite countertop, beside a lit candle in a glass jar and a tray with snacks. A pair of sunglasses rests nearby, with a window and outdoor patio furniture visible in the background. Photograph read: The image is taken from a slightly elevated angle, with natural daylight illuminating the scene. The candle provides a warm, localized glow, contrasting with the cooler ambient light. The focus is generally adequate, though some areas, like the glass and can, show slight softness. Reflections and condensation are visible on the glass. Photo type: Casual lifestyle
 - **the_corona_kitties**: I was going for urban meets nature shot 👀 ([link](https://www.threads.com/@the_corona_kitties/post/DhluLRpn1g1))
