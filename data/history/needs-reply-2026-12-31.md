@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/DhoFeQVGH_X))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a tree with bare branches silhouetted against a vibrant orange sky, with utility wires and a wooden fence in the foreground. A small building with a tiled roof is visible in the lower right. Photograph read: The image is dominated by strong backlighting from the sky, creating high contrast between the dark branches and the bright background. The foreground elements, including wires and fence, are in relative shadow. The tree’s structure is clearly defined by the backlighting, but finer details are obscured. Photo type: Aesthetic
 - **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDEtwgSoe))
   - Photo: Description: The photograph shows a low-angle view looking upward through a structure made of intertwined, weathered wooden logs and branches, with bright yellow autumn leaves visible through gaps in the canopy above. Photograph read: The composition is dominated by converging vertical and diagonal lines of wood, creating a sense of depth toward a bright, sunlit sky. Lighting is high-contrast, with strong backlighting from above, causing some areas to be overexposed and others to be in deep shadow. Rendering is naturalistic, with visible texture in the wood grain and bark. Photo type: Naturalistic
 - **rikki_nidley**: Yellowstone 10/2/26 ([link](https://www.threads.com/@rikki_nidley/post/DhoCN06DyIG))
