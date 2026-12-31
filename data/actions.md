@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (103)
+## Needs Reply (107)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **johnpetriella**: Palm silhouettes never get old … ([link](https://www.threads.com/@johnpetriella/post/Dhn7qZvlore))
+  - Photo: (photo pending description - will be described on a future run)
+- **smilingjeannie**: Breezing out of 2026 and into 2027. Happy New Year. Photo taken 12.31.2026. ([link](https://www.threads.com/@smilingjeannie/post/Dhn7prpERNb))
+  - Photo: (photo pending description - will be described on a future run)
+- **sandyfox2021**:  ([link](https://www.threads.com/@sandyfox2021/post/Dhn7naJGomu))
+  - Photo: (photo pending description - will be described on a future run)
 - **leoleo693005**:  ([link](https://www.threads.com/@leoleo693005/post/Dhn6hyvmnvP))
   - Photo: Description: The image shows footprints in wet sand, with visible wave-like ripples across the surface. The footprints are partially filled with sand, suggesting recent foot traffic or tidal conditions. Photograph read: The image is evenly lit with natural daylight, casting soft shadows within the footprints. The surface texture is visible, with fine grain and subtle undulations. No signs of motion blur, focus issues, or color distortion are apparent. Photo type: Texture
 - **wendyloveswalking**:  ([link](https://www.threads.com/@wendyloveswalking/post/Dhn5w7GGikv))
@@ -67,6 +73,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: One small sailboat, perfectly placed under all that pink an…_
 - **hollymm63**: This is a view to the vineyards at Monte Creek Winery near Kamloops, BC. We pass the winery often, but this view takes a special drive up to the winery itself. ([link](https://www.threads.com/@hollymm63/post/DhnzIbUzpuh))
   - _Replying to: Those two dark trees make a perfect doorway for that orange…_
+- **ulrike6417**: Ich hab es gesehen, und gedacht das könnte cool aussehen!🤷‍♀️🤩 ([link](https://www.threads.com/@ulrike6417/post/Dhn7qWYAJMP))
+  - _Replying to: Pink sky, black hedge, and just the top leaves catching fir…_
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **jaimeperezc**:  ([link](https://www.threads.com/@jaimeperezc/post/Dhng7MpIOma))
