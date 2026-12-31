@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (102)
+## Needs Reply (105)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhoTztMEqS2))
@@ -29,10 +29,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Footprints and that low light raking across the ripples - l…_
 - **aimeeday5883**: I don’t remember but Ithibk Iwant to try to paint this ([link](https://www.threads.com/@aimeeday5883/post/DhoQ34zgYbV))
   - _Replying to: Mostly grey, then that thin gold line along the horizon ref…_
+- **steve.cozort**: Venice, Italy last year….I wish it was today but… ([link](https://www.threads.com/@steve.cozort/post/DhoU4z9HaAp))
+  - _Replying to: Orange to red with nothing in the way, and that one dark po…_
+- **steve.cozort**: Oh, and only minor editing was done to this frame ([link](https://www.threads.com/@steve.cozort/post/DhoVBg7nZ4x))
+  - _Replying to: Venice, Italy last year….I wish it was today but…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
 - **mlaj69**: Probably about 25° ([link](https://www.threads.com/@mlaj69/post/DhoO4Von5at))
   - _Replying to: A sun pillar to start New Year's Eve - the year showing off…_
+- **thedaveatkins**: It's my down the street neighbor ([link](https://www.threads.com/@thedaveatkins/post/DhoVBX-gT83))
+  - _Replying to: One lit doorway, a magenta sky, and the trees swallowing th…_
 - **suzannecheavens**: Yes, alarmingly so. Felt it in my throat and eyes during my morning walk. ([link](https://www.threads.com/@suzannecheavens/post/DhoStYpBKVy))
   - _Replying to: Wildfire smoke turning the sun into a small orange coin ove…_
 - **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
