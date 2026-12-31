@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **ranger1dog**:  ([link](https://www.threads.com/@ranger1dog/post/DhmD8lDnQ6j))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A painted canvas depicts a stylized sunset or sunrise with a gradient sky transitioning from purple to pink to orange, featuring a white circular sun. Silhouettes of tall, spiky trees and grasses occupy the foreground against a purple-hued ground. Photograph read: The composition is divided horizontally, with the sky occupying the upper two-thirds and the land the lower third. The rendering is painterly, with visible canvas texture and brushstrokes. The sun is a simple white disc, and the trees are rendered in dark, sketchy outlines. No lighting effects beyond the painted gradient are visible. Photo type: Painting
 - **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhmCHB2H505))
   - Photo: Description: A coastal scene shows waves breaking on a dark sand beach under a cloudy sky, with lush green foliage in the foreground. Photograph read: The image has a wide view with soft, diffused lighting. Clouds dominate the upper frame, and the sea shows gentle waves. Foreground foliage is in focus, while the beach and ocean are slightly softer, suggesting a shallow depth of field or atmospheric haze. Photo type: Landscape
 - **detc.ig**:  ([link](https://www.threads.com/@detc.ig/post/DhmAUKyHefe))
