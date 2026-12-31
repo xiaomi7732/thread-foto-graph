@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (84)
+## Needs Reply (85)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **hollymm63**:  ([link](https://www.threads.com/@hollymm63/post/Dhnpv1rGh8-))
+  - Photo: (photo pending description - will be described on a future run)
 - **fhinafee2023**:  ([link](https://www.threads.com/@fhinafee2023/post/DhnpgjFgHZt))
   - Photo: Description: The image shows a paved promenade with a dark metal railing, leading toward a body of water under an overcast sky. Two flagpoles with dark flags stand near the water’s edge, with a rocky or cliff-like structure visible in the distance. Photograph read: The composition is a low-angle view along the promenade, with the horizon line dividing the frame. Lighting is flat and diffuse, with no strong directional light or shadows. The image exhibits a stylized, high-contrast rendering with visible digital artifacts, including a grainy or posterized texture and overexposed water areas. Photo type: Unclear
     - Watch-outs: - The water and sky are overexposed, causing loss of detail and texture in those areas. - The foreground pavement and railing are underexposed, appearing as dark, indistinct shapes with minimal texture or definition.
