@@ -4,28 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (85)
-
-### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
-- **hollymm63**:  ([link](https://www.threads.com/@hollymm63/post/Dhnpv1rGh8-))
-  - Photo: Description: The photograph shows a vineyard at sunset, framed by dark, leafy tree branches in the foreground, with a row of tall, slender trees silhouetted against a bright orange and yellow sky. Photograph read: The composition is framed by foreground trees, with the sun low on the horizon behind a line of tall trees. The sky exhibits strong gradient tones, and the vineyard rows are visible but not sharply defined. Lighting is directional, backlighting the trees and creating silhouettes. Photo type: Landscape
-- **fhinafee2023**:  ([link](https://www.threads.com/@fhinafee2023/post/DhnpgjFgHZt))
-  - Photo: Description: The image shows a paved promenade with a dark metal railing, leading toward a body of water under an overcast sky. Two flagpoles with dark flags stand near the water’s edge, with a rocky or cliff-like structure visible in the distance. Photograph read: The composition is a low-angle view along the promenade, with the horizon line dividing the frame. Lighting is flat and diffuse, with no strong directional light or shadows. The image exhibits a stylized, high-contrast rendering with visible digital artifacts, including a grainy or posterized texture and overexposed water areas. Photo type: Unclear
-    - Watch-outs: - The water and sky are overexposed, causing loss of detail and texture in those areas. - The foreground pavement and railing are underexposed, appearing as dark, indistinct shapes with minimal texture or definition.
-- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhnoM7dAGyY))
-  - Photo: Description: The photograph shows a view through a window frame, with a dark, indistinct foreground and a sky at dusk or dawn displaying pink and orange hues above silhouetted vegetation. Photograph read: The composition is framed by a window’s wooden and metallic border. The sky occupies the upper portion, with clouds illuminated by low light. The lower portion is dominated by a dark, featureless mass, likely foliage or a wall, with only the top edge showing silhouetted branches. Photo type: Still life
-- **thomchesney**:  ([link](https://www.threads.com/@thomchesney/post/Dhnn-uxkp_R))
-  - Photo: Description: A panoramic view of a vibrant sunset sky with fiery red and orange clouds above a dark, silhouetted treeline and distant mountains. The horizon shows a thin band of yellow light. Photograph read: The sky dominates the frame with rich color gradients and cloud textures. The foreground is uniformly dark, with trees appearing as solid silhouettes. The distant mountains are faintly visible as dark shapes against the glowing horizon. No visible motion blur or chromatic aberration. Photo type: Landscape
-- **jh1962bike**: Last rays of sunlight for the year. Happy new year to all. ([link](https://www.threads.com/@jh1962bike/post/DhnnynvpbYU))
-  - Photo: Description: An open grassy field stretches toward a dark tree line under a cloudy sky with a bright, diffused light source near the horizon. Photograph read: The sky dominates the upper portion with layered clouds, some illuminated from below. The field is evenly lit with soft, diffuse light, showing texture in the grass. The tree line is a dark silhouette. No visible lens distortion or chromatic aberration. Photo type: Landscape
-- **olde_hippie_dude**: I always look out the window when I get up. If I see the sky developing, I grab my camera and walk around my property. This is from my porch. ([link](https://www.threads.com/@olde_hippie_dude/post/Dhnn14fjsvl))
-  - _Replying to: New Year's Eve sunrise - starting the last day right at the…_
-- **32groove**: The Great Frigatebird was a true moment of serendipity! I was actually photographing a Dry Tortugas sunrise from the ramparts of Fort Jefferson as the bird arrived in frame. It was totally unplanned and only discovered in post-edit!!! ([link](https://www.threads.com/@32groove/post/Dhnnn66mESK))
-  - _Replying to: That bird cuts a perfect black shape out of all that fire. …_
-- **silmarillioncollector**: Thank you! It is near my father's house, and is a regular walk when I am there, at least. ([link](https://www.threads.com/@silmarillioncollector/post/DhnnIvHgH3Q))
-  - _Replying to: The field is still holding its green while everything above…_
-- **jessgperry**: It was very still while I slowly approached it for the shot. ([link](https://www.threads.com/@jessgperry/post/DhnnL77GbMi))
-  - _Replying to: That little pool of orange right at the heron's feet, like …_
+## Needs Reply (76)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
