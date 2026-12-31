@@ -96,7 +96,7 @@
       "photos": [
         "Description: A close-up of a sharply pointed, dark green leaf with small water droplets clinging to its surface, set against a softly blurred background. Photograph read: The leaf is in focus and occupies the center of the frame, with water droplets visible along its edge. The background is uniformly out of focus with indistinct color gradients. Lighting appears even and diffused, without harsh shadows or highlights. Photo type: Macro"
       ],
-      "reply_count": 555,
+      "reply_count": 557,
       "replies": [
         {
           "username": "j3ffreydwilliams",
@@ -117,7 +117,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "j3ffreydwilliams",
+                  "text": "Just one. I noticed a drop falling about every 2 seconds and just timed it. I let about 6 or 7 go by as I got the timing down. The droplet trail was not noticed with the naked eye. That part was just a serendipitous extra. I shot it at f/1.4 to isolate the drop which I had already focused on the spot where it was dripping.",
+                  "permalink": "https://www.threads.com/@j3ffreydwilliams/post/Dhndh7bDT36",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -241,7 +252,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "biggestbeardphotography74",
+                  "text": "Rain on a window of a train from Bristol. I'm surprised it actually came out, my camera, all my gear and even my undies were totally soaked.",
+                  "permalink": "https://www.threads.com/@biggestbeardphotography74/post/DhndbfpCKXK",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

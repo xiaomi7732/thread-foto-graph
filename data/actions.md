@@ -6,15 +6,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (67)
+## Needs Reply (69)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
   - _Replying to: @nyankichi5656 slide four of the Wet Wednesday favorites, t…_
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **j3ffreydwilliams**: Just one. I noticed a drop falling about every 2 seconds and just timed it. I let about 6 or 7 go by as I got the timing down. The droplet trail was not noticed with the naked eye. That part was just a serendipitous extra. I shot it at f/1.4 to isolate the drop which I had already focused on the spot where it was dripping. ([link](https://www.threads.com/@j3ffreydwilliams/post/Dhndh7bDT36))
+  - _Replying to: That falling droplet, caught mid-drop with its little trail…_
 - **gertvk79**: Yes, i had to lay down and waited 1 hour to taken this foto's ([link](https://www.threads.com/@gertvk79/post/Dhnc8BFlySE))
   - _Replying to: Those few droplets on the blade, with everything else melte…_
+- **biggestbeardphotography74**: Rain on a window of a train from Bristol. I'm surprised it actually came out, my camera, all my gear and even my undies were totally soaked. ([link](https://www.threads.com/@biggestbeardphotography74/post/DhndbfpCKXK))
+  - _Replying to: Black and white suits this - the streaks read like a little…_
 - **news693677**:  ([link](https://www.threads.com/@news693677/post/DhmaNuXnam4))
   - Photo: Description: The image displays several blue and yellow frangipani flowers with water droplets on their petals and surrounding green leaves, set against a blurred green background with a bright light source in the upper left. Photograph read: The composition is a close-up with shallow depth of field, emphasizing the flowers in the foreground. Lighting is bright and diffused, with a sun flare visible in the upper left corner. The rendering shows smooth surfaces and saturated colors, with visible water droplets and leaf veins. Photo type: Digital illustration
 - **thallam08**:  ([link](https://www.threads.com/@thallam08/post/Dhm4rJTjytC))
