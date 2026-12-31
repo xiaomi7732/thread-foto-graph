@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (105)
+## Needs Reply (107)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhoTztMEqS2))
@@ -19,6 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: All that dark wood, and the light still finds the gaps at t…_
 - **demidova_nadezda**: These are the lights of the cars and the traffic light. ([link](https://www.threads.com/@demidova_nadezda/post/DhoRCtwCOSf))
   - _Replying to: Two droplets holding all those blurred lights like tiny lan…_
+- **kona_bob_4**: I didn’t see it until I was reviewing the photo later. ([link](https://www.threads.com/@kona_bob_4/post/DhoXnzTk8oV))
+  - _Replying to: A rainbow over the garden, with a second one trying to join…_
 - **johnpetriella**: Every evening is a surprise , but more often than not we enjoy a colorful show! ([link](https://www.threads.com/@johnpetriella/post/DhoPT5oFkKl))
   - _Replying to: Agreed, they never do - especially with that gold sneaking …_
 - **smilingjeannie**: We were at a ranch outside of Santa Fe this morning and the wind catching that piece of canvas as well as the light coming through it caught my eye ([link](https://www.threads.com/@smilingjeannie/post/DhoT8zona1x))
@@ -118,6 +120,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That yellow petal is all folds and droplets, almost abstrac…_
 - **jacquiadams71**: It is and im always captivated by trees in streams and puddles ([link](https://www.threads.com/@jacquiadams71/post/Dhnnqy3CuXh))
   - _Replying to: The bare trees get a second life in that still creek water.…_
+- **mountains_n_wildflowers**: Thanks for the invitation :) ([link](https://www.threads.com/@mountains_n_wildflowers/post/DhoX8GGGSrN))
+  - _Replying to: A random morning phone capture out of the trailer - those a…_
 - **mcblubbernuggs**: He had just surfaced. Was kicking up sediment with its feet and then bobbing under. ([link](https://www.threads.com/@mcblubbernuggs/post/DhnpSzklvOb))
   - _Replying to: That last drip off the beak - perfect timing. Was he shakin…_
 - **semolacarla**: If you know the 405, it's rarely peaceful, lol. It's a pain if you have to use it. ([link](https://www.threads.com/@semolacarla/post/DhmF2C5GD_4))
