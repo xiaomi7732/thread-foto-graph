@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (91)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **glendagh25**: Highland cow on a friend's farm on a December afternoon ([link](https://www.threads.com/@glendagh25/post/Dhn0gb0j4oo))
@@ -18,6 +18,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The image captures a sunset over the ocean with silhouettes of birds in flight, a sailboat on the horizon, and people on the beach. The sun is bright and partially visible on the left, casting a warm orange glow across the sky and water. Photograph read: The composition is dominated by the expansive sky and sea, with the sun positioned in the upper-left quadrant. Lighting is high-contrast, with the sun creating a bright glare and silhouettes of the subjects. Rendering is uniform in tone, with no visible texture or detail in the silhouettes or water surface. Photo type: Silhouette
 - **suzannecheavens**: Wildfire smoke over the valley one summer morning ([link](https://www.threads.com/@suzannecheavens/post/DhnyKwZmW2a))
   - Photo: Description: A stream flows through a grassy valley with scattered rocks and a lone pine tree, set against layered mountain ranges under a hazy, golden sky with a visible sun. Photograph read: The sun casts a warm, diffuse glow across the scene, with its reflection shimmering on the water. The foreground shows textured rocks and grass, while midground and background mountains recede in atmospheric haze. The image has a soft, slightly muted tonal range with no obvious sharpness or contrast issues. Photo type: Landscape
+- **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: 31. 12.2027 Vietnam_
+- **wilfriedschagl**: Its the evening, but the morning was nice too ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0nfJmJBW))
+  - _Replying to: That sidewalk turned into a runway of gold, with the sun la…_
 - **bojonvelvet2.0**: It’s a fish eye. The entire SF Embarcadero is full of large scale art. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhn0SQzkcHX))
   - Photo: Description: A large metallic fish sculpture with a reflective eye and scale-like body dominates the foreground, with a suspension bridge visible in the background under a cloudy sky. A smaller, dark, ornate sculpture stands to the left. Photograph read: The image is taken from a slightly elevated angle, capturing the sculptures and the bridge. Lighting is diffuse, with no harsh shadows, suggesting overcast conditions. The sky is filled with soft clouds, and the scene is evenly illuminated without obvious overexposure or underexposure. Photo type: Documentary
   - _Replying to: The whole waterfront squeezed into one shiny dome, sky and …_
@@ -25,6 +30,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Pyramids reduced to two dark triangles under all that gold …_
 - **vuurenbernadettevan**: No... just got darker. ([link](https://www.threads.com/@vuurenbernadettevan/post/Dhnyfbyksas))
   - _Replying to: Just embers of sun left under all that grey, like the day i…_
+- **hannele.heikkinen**: It was first and last time till now 🙂 perfect timing. ([link](https://www.threads.com/@hannele.heikkinen/post/Dhn0rYhgLo5))
+  - _Replying to: The sun sitting right on the bridge, with its reflection ru…_
 - **ben.bennion**: I tried to take a photo from my window before it disappeared but went outside to get a better angle . It could be better but pleased with it even the reflection on its own ([link](https://www.threads.com/@ben.bennion/post/DhnzfvIGEQH))
   - Photo: Description: The image shows silhouetted bare trees against a vibrant, streaked sky with dominant red and orange hues, with a dark roofline visible at the bottom. Photograph read: The composition is dominated by the vertical forms of the trees and the horizontal band of sky. Lighting is high-contrast, with the sky brightly illuminated and the foreground elements in silhouette. Rendering appears soft and slightly blurred, with visible motion or focus artifacts across the entire frame. Photo type: Abstract
     - Watch-outs: Whole-image blur obscures fine detail in tree branches and roof texture. The sky’s color gradients are smeared, reducing tonal definition and detail clarity.
@@ -32,6 +39,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The image shows a reflective surface, likely water, mirroring a sky with warm orange and pink hues, along with dark, branching silhouettes that appear to be tree limbs or reeds. Photograph read: The composition is dominated by a horizontal band of reflected sky and silhouettes, with swirling, concentric patterns of color and shadow in the foreground. Lighting is diffuse and warm, suggesting sunset or sunrise. Rendering is smooth and painterly, with no visible texture or grain. Photo type: Abstract
   - Photo: Description: The photograph shows silhouetted bare trees against a vibrant, colorful sky at dusk or dawn, with rooftops visible in the foreground. Photograph read: The sky displays a gradient of pink, orange, and purple hues, with clouds partially illuminated. Tree branches form intricate, dark silhouettes. The foreground rooftops are dark and textured, with minimal detail visible. Lighting is backlit, creating strong contrast between the sky and foreground elements. Photo type: Aesthetic
   - _Replying to: Four years of sunsets and the white car finally earns its k…_
+- **harleynana60**: Every one was heading in and this was the last one heading home. ([link](https://www.threads.com/@harleynana60/post/Dhn0z8cFu0l))
+  - _Replying to: One small sailboat, perfectly placed under all that pink an…_
 - **hollymm63**: This is a view to the vineyards at Monte Creek Winery near Kamloops, BC. We pass the winery often, but this view takes a special drive up to the winery itself. ([link](https://www.threads.com/@hollymm63/post/DhnzIbUzpuh))
   - _Replying to: Those two dark trees make a perfect doorway for that orange…_
 
