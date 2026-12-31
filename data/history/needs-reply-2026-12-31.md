@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **swishykitty**: Pensacola FL ([link](https://www.threads.com/@swishykitty/post/DhoGaE4li04))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a beach scene with tall, slender grasses in the foreground, set against a bright blue sky with scattered clouds and a distant ocean horizon. The sand appears white and textured, with footprints visible. Photograph read: The image is taken from a low angle, with the grasses framing the view. Lighting is bright and even, suggesting daylight. The sky and ocean are rendered with high contrast, and the grasses are mostly in silhouette or mid-tone. No visible signs of motion blur, focus issues, or color distortion. Photo type: Landscape
 - **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/DhoFeQVGH_X))
   - Photo: Description: The photograph shows a tree with bare branches silhouetted against a vibrant orange sky, with utility wires and a wooden fence in the foreground. A small building with a tiled roof is visible in the lower right. Photograph read: The image is dominated by strong backlighting from the sky, creating high contrast between the dark branches and the bright background. The foreground elements, including wires and fence, are in relative shadow. The tree’s structure is clearly defined by the backlighting, but finer details are obscured. Photo type: Aesthetic
 - **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDEtwgSoe))
