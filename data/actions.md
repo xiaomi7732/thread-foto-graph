@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (75)
+## Needs Reply (77)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **biggestbeardphotography74**:  ([link](https://www.threads.com/@biggestbeardphotography74/post/Dhm8b7LCOrn))
@@ -35,6 +35,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **thallam08**:  ([link](https://www.threads.com/@thallam08/post/Dhm4rJTjytC))
   - Photo: Description: A red umbrella and matching chairs surround a small table on a wet sidewalk, adjacent to a red Australia Post mailbox and a stop sign. A street with vehicles and trees is visible in the background under an overcast sky. Photograph read: The image is taken under diffuse, overcast lighting with no harsh shadows. The wet pavement reflects ambient light. The composition centers on the outdoor seating area, with the umbrella and table as the primary focus. The rendering is clear enough to discern objects and their relative positions, though the image lacks sharpness in fine detail. Photo type: Documentary
   - _Replying to: (photo reply, no text)_
+- **yvettemjarrell**: I like taking pictures near or on the ground and spotted it, like hidden treasure. ([link](https://www.threads.com/@yvettemjarrell/post/DhnE_cCFjwM))
+  - _Replying to: A feather wearing raindrops like jewelry, tucked into the l…_
 - **ranger1dog**:  ([link](https://www.threads.com/@ranger1dog/post/DhmD8lDnQ6j))
   - Photo: Description: A painted canvas depicts a stylized sunset or sunrise with a gradient sky transitioning from purple to pink to orange, featuring a white circular sun. Silhouettes of tall, spiky trees and grasses occupy the foreground against a purple-hued ground. Photograph read: The composition is divided horizontally, with the sky occupying the upper two-thirds and the land the lower third. The rendering is painterly, with visible canvas texture and brushstrokes. The sun is a simple white disc, and the trees are rendered in dark, sketchy outlines. No lighting effects beyond the painted gradient are visible. Photo type: Painting
 - **meoluoidilac2026**: Điện thoại samsung S25 Ultra ạ. ([link](https://www.threads.com/@meoluoidilac2026/post/DhmFlGppBu4))
@@ -57,6 +59,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Mid-December roses are a gift. Thanks for bringing this one…_
 - **oznatureart**: I was using the zoom on my digital camera and quite close. It was natural daylight and I just loved the ethereal feel of softness rather than sharp clear focus ([link](https://www.threads.com/@oznatureart/post/DhlumG5GNWx))
   - _Replying to: That yellow petal is all folds and droplets, almost abstrac…_
+- **kennethstevenson9**: This was taken through a side window, I stopped and took the photo of a stationary car. ([link](https://www.threads.com/@kennethstevenson9/post/DhnEGQXEr1A))
+  - _Replying to: Graffiti through a rainy windshield, chain-link and all - l…_
 - **semolacarla**: If you know the 405, it's rarely peaceful, lol. It's a pain if you have to use it. ([link](https://www.threads.com/@semolacarla/post/DhmF2C5GD_4))
   - _Replying to: The 405 looks almost peaceful from a conference room. Thank…_
 - **westheadmonicamarie**:  ([link](https://www.threads.com/@westheadmonicamarie/post/DhlXYofoLwW))
@@ -218,9 +222,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (29)
+## Needs Like (30)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- gertvk79:  ([link](https://www.threads.com/@gertvk79/post/DhnB8EiDfxF))
 - detc.ig: Catharanthus roseus ([link](https://www.threads.com/@detc.ig/post/DhmG0cMnWoG))
 - mikapulk: My pleasure🙂 ([link](https://www.threads.com/@mikapulk/post/Dhmks2ZEerh))
 - grpalisade: Loveland Colorado ([link](https://www.threads.com/@grpalisade/post/DhlxIvtIGqA))
