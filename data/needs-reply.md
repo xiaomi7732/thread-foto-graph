@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (116)
+## Needs Reply (118)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **aaronschwartz1**:  ([link](https://www.threads.com/@aaronschwartz1/post/DhoFeQVGH_X))
+  - Photo: (photo pending description - will be described on a future run)
 - **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDEtwgSoe))
   - Photo: Description: The photograph shows a low-angle view looking upward through a structure made of intertwined, weathered wooden logs and branches, with bright yellow autumn leaves visible through gaps in the canopy above. Photograph read: The composition is dominated by converging vertical and diagonal lines of wood, creating a sense of depth toward a bright, sunlit sky. Lighting is high-contrast, with strong backlighting from above, causing some areas to be overexposed and others to be in deep shadow. Rendering is naturalistic, with visible texture in the wood grain and bark. Photo type: Naturalistic
 - **rikki_nidley**: Yellowstone 10/2/26 ([link](https://www.threads.com/@rikki_nidley/post/DhoCN06DyIG))
@@ -90,6 +92,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Those two dark trees make a perfect doorway for that orange…_
 - **ulrike6417**: Ich hab es gesehen, und gedacht das könnte cool aussehen!🤷‍♀️🤩 ([link](https://www.threads.com/@ulrike6417/post/Dhn7qWYAJMP))
   - _Replying to: Pink sky, black hedge, and just the top leaves catching fir…_
+- **granfran66**: Half way... From Perth to Bennett Lake ([link](https://www.threads.com/@granfran66/post/DhoFJSwn42Y))
+  - _Replying to: I think giving the sky most of the frame is exactly right h…_
 - **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDIEvgQSW))
   - Photo: Description: A turbulent, muddy river flows through a channel, with a brown brick building elevated on stilts in the background. The scene is overcast, with trees and hills visible on the right and distant structures on the left. Photograph read: The image is captured under diffuse, flat lighting with no strong directional light source. The river’s surface shows motion blur and texture, while the building and surrounding elements are relatively in focus. The color palette is muted, dominated by browns and grays. Photo type: Documentary
   - _Replying to: And if you missed them: the Wet Wednesday favorites are up …_

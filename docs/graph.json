@@ -10,8 +10,20 @@
       "photos": [
         "Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape"
       ],
-      "reply_count": 113,
+      "reply_count": 115,
       "replies": [
+        {
+          "username": "aaronschwartz1",
+          "text": "",
+          "permalink": "https://www.threads.com/@aaronschwartz1/post/DhoFeQVGH_X",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "anneseaweed",
           "text": "",
@@ -1289,7 +1301,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "granfran66",
+                  "text": "Half way... From Perth to Bennett Lake",
+                  "permalink": "https://www.threads.com/@granfran66/post/DhoFJSwn42Y",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
