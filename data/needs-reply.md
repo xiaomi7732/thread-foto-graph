@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (91)
+## Needs Reply (93)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **abbytabby13**: Evening view from my porch...never gets old. ([link](https://www.threads.com/@abbytabby13/post/Dhn1UV1lqhr))
+  - Photo: (photo pending description - will be described on a future run)
+- **mlaj69**: Here's NYE '26 sunrise with a sun pillar and sundog ([link](https://www.threads.com/@mlaj69/post/Dhn1NLsJUjp))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **glendagh25**: Highland cow on a friend's farm on a December afternoon ([link](https://www.threads.com/@glendagh25/post/Dhn0gb0j4oo))
   - Photo: Description: A cow stands in a field at sunset, silhouetted against a bright sun, with bare trees framing the scene. The foreground is dark and indistinct, with a large tree trunk visible on the right. Photograph read: The sun is directly behind the cow, creating a strong backlight and lens flare. The cow’s form is mostly silhouetted, with minimal visible detail. The background shows bare trees and a gradient sky. The foreground is dark and lacks discernible texture. Photo type: Silhouette
     - Watch-outs: The cow’s head and body are obscured by backlighting, with only a faint green reflection visible in its eye. The foreground is underexposed, making ground texture and any nearby objects unreadable.
