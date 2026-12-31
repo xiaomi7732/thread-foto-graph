@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18167852293506422",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "The Light We're Leaving Behind \ud83c\udf05 Last day of the year. Show\u2026",
       "text": "The Light We're Leaving Behind \ud83c\udf05 Last day of the year. Show me the light you're carrying out of it - a sunset, a window, a streetlamp, the last glow on something you love. Mine: desert plants in silhouette near Albuquerque, watching the sun go down. ONE photo. Yours. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel What light are you leaving behind?",
@@ -10,8 +10,20 @@
       "photos": [
         "Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape"
       ],
-      "reply_count": 119,
+      "reply_count": 160,
       "replies": [
+        {
+          "username": "bevgallerani",
+          "text": "The sky reflected in the windows of a beaten-up fisherman's shack in Maine.",
+          "permalink": "https://www.threads.com/@bevgallerani/post/DhoOyozm4K7",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "giedregasiunas",
           "text": "",
@@ -22,10 +34,21 @@
           "watch_outs": [
             "Whole image is blurred, obscuring fine detail and texture of the water surface. Bright highlights dominate the frame, reducing contrast and obscuring darker areas of the water and background."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That sparkle broke into a whole scatter of coins on the water. Was the sun doing that all on its own, or did you catch a lucky gust?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoN6HZj7JU",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "wj.fox",
@@ -44,10 +67,21 @@
           "photos": [
             "Description: The photograph shows a beach scene with tall, slender grasses in the foreground, set against a bright blue sky with scattered clouds and a distant ocean horizon. The sand appears white and textured, with footprints visible. Photograph read: The image is taken from a low angle, with the grasses framing the view. Lighting is bright and even, suggesting daylight. The sky and ocean are rendered with high contrast, and the grasses are mostly in silhouette or mid-tone. No visible signs of motion blur, focus issues, or color distortion. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Pensacola looking very sure of itself in that blue. Are those sea oats as tall as they look, or is the sand doing the flattering?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoN7M0gcmf",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "aaronschwartz1",
@@ -56,10 +90,21 @@
           "photos": [
             "Description: The photograph shows a tree with bare branches silhouetted against a vibrant orange sky, with utility wires and a wooden fence in the foreground. A small building with a tiled roof is visible in the lower right. Photograph read: The image is dominated by strong backlighting from the sky, creating high contrast between the dark branches and the bright background. The foreground elements, including wires and fence, are in relative shadow. The tree\u2019s structure is clearly defined by the backlighting, but finer details are obscured. Photo type: Aesthetic"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The sky went full bonfire and left the tree and wires to draw on it. How long did that orange hold before it faded?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoN8QPD1YD",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "anneseaweed",
@@ -68,10 +113,21 @@
           "photos": [
             "Description: The photograph shows a low-angle view looking upward through a structure made of intertwined, weathered wooden logs and branches, with bright yellow autumn leaves visible through gaps in the canopy above. Photograph read: The composition is dominated by converging vertical and diagonal lines of wood, creating a sense of depth toward a bright, sunlit sky. Lighting is high-contrast, with strong backlighting from above, causing some areas to be overexposed and others to be in deep shadow. Rendering is naturalistic, with visible texture in the wood grain and bark. Photo type: Naturalistic"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "All that dark wood, and the light still finds the gaps at the top. What is this structure - a shelter someone built, or something older?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoN9YbDx74",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "rikki_nidley",
@@ -80,10 +136,21 @@
           "photos": [
             "Description: A bison stands in a field of dry, golden grass near a body of water, with its head lowered and one horn visible. The foreground includes a low stone barrier. Photograph read: The image is taken in bright, directional light casting strong shadows, with the bison\u2019s body partially silhouetted. The grass and water show natural texture, and the stone barrier is clearly defined. No visible signs of motion blur or focus issues. Photo type: Natural landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A bison in golden grass is a strong way to carry October into the new year. Did he stay put for you, or were you quick on the shutter?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoN-hTjzka",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "monaw17",
@@ -92,10 +159,21 @@
           "photos": [
             "Description: A silhouette of a bird in flight is centered against a dramatic sky at sunset over a rocky coastline with ocean waves. The sky displays layered clouds illuminated in orange and yellow hues, with a darker horizon. Photograph read: The image captures a wide coastal scene with the bird as a central subject. Lighting is low-contrast, with the bird and foreground rocks appearing dark against a softly lit sky. The sky\u2019s color gradient is visible, but details are not sharply defined. The water surface shows gentle motion and reflects the sky\u2019s tones. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One bird, right in the warm part of the sky. Did you wait for a flyer to cross, or did it photobomb the sunset?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoN_jjD-yN",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "demidova_nadezda",
@@ -104,10 +182,21 @@
           "photos": [
             "Description: The photograph shows two water droplets clinging to a dark, wet branch against a blurred background of out-of-focus lights and tree limbs. The scene appears to be taken at night or in low-light conditions. Photograph read: The image has a shallow depth of field, with the droplets in sharp focus while the background is heavily blurred. Lighting is low, with bokeh from distant artificial lights. The droplets reflect light, creating bright specular highlights. The branch surface shows minor texture and moisture. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Two droplets holding all those blurred lights like tiny lanterns. What were the red glows behind them?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOAsAjybo",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "kona_bob_4",
@@ -116,10 +205,21 @@
           "photos": [
             "Description: A rainbow arcs across a partly cloudy sky above a tropical garden with palm trees, banana plants, and colorful foliage. In the foreground, rocks, garden hoses, and variegated plants are visible, with distant hills and houses in the background. Photograph read: The image has a warm, golden-hour lighting quality, with soft, diffused illumination from the sky. The rainbow is visible as a distinct arc, though its colors are somewhat muted and blended with the clouds. The foreground garden elements are in focus, while the distant hills and structures are slightly softer. The sky shows a mix of light and dark cloud masses, with the rainbow\u2019s colors appearing as a gentle gradient. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A rainbow over the garden, with a second one trying to join in. Did it stick around long enough to enjoy, or vanish while you watched?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOBs8j6pI",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "oznatureart",
@@ -128,10 +228,21 @@
           "photos": [
             "Description: The photograph shows a dense canopy of trees with leaves illuminated by warm, low-angle sunlight, viewed through a foreground branch structure. The background is softly blurred, suggesting depth and a forested environment. Photograph read: The image is composed with foreground branches framing the view, and light filters through leaves, casting golden highlights. Rendering is naturalistic, with visible texture in bark and foliage, and a shallow depth of field blurring the background. Photo type: Nature"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Last rays through the leaves, gold on green - that is a gentle way to leave a year. Is this a regular walk for you?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOCxCAXbT",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "johnpetriella",
@@ -140,10 +251,21 @@
           "photos": [
             "Description: A tall palm tree silhouette dominates the foreground against a twilight sky with layered clouds and warm, fading light. Other palm trees and foliage are visible in the lower portion of the frame. Photograph read: The image is composed with a vertical palm tree as the central subject, set against a sky transitioning from deep purple to golden yellow near the horizon. The sky contains visible cloud formations with varying density and color. The foreground elements are dark silhouettes, with no discernible texture or detail. Photo type: Silhouette"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Agreed, they never do - especially with that gold sneaking under the purple. Is this your usual evening view?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOEcMAX0y",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "smilingjeannie",
@@ -152,10 +274,21 @@
           "photos": [
             "Description: A large, rust-colored fabric hangs from a metal bar inside a wooden barn, with hay bales visible below and a window behind it. The barn\u2019s vertical wood siding and angled roof beams frame the scene. Photograph read: The fabric is illuminated by strong backlight from a window, creating a glowing, translucent effect with visible texture and stains. The barn\u2019s wood grain and knots are clearly visible. The composition is centered on the fabric, with the window and hay providing context. Photo type: Documentary"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Happy New Year to you too. That hanging piece glows like stained glass in the barn light - what is it, and was it really breezing around in there?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOFsjD6Ug",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "sandyfox2021",
@@ -164,10 +297,32 @@
           "photos": [
             "Description: A sunset over a large body of water with two sailboats silhouetted against the horizon. The sun is low and partially obscured by clouds, casting warm orange and yellow tones across the sky and reflecting on the water\u2019s surface. Photograph read: The composition is horizontal, with the horizon near the center. The sun is a bright, slightly elongated disc near the left-center. The water shows gentle ripples with scattered reflections. The sailboats are dark silhouettes, with one multi-masted and one single-masted, positioned at different distances. The sky has layered clouds with color gradients from yellow to orange to muted gray. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Two sailboats, one sun, and the whole sea going orange. Were they racing the light home, do you think?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOG3TAWZi",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": [
+                {
+                  "username": "sandyfox2021",
+                  "text": "Quite possibly! Taken in Key West. Happy New Year!",
+                  "permalink": "https://www.threads.com/@sandyfox2021/post/DhoOhMim53-",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
+            }
+          ]
         },
         {
           "username": "julieegold15",
@@ -176,10 +331,21 @@
           "photos": [
             "Description: The image shows footprints in wet sand, with visible wave-like ripples across the surface. The footprints are partially filled with sand, suggesting recent foot traffic or tidal conditions. Photograph read: The image is evenly lit with natural daylight, casting soft shadows within the footprints. The surface texture is visible, with fine grain and subtle undulations. No signs of motion blur, focus issues, or color distortion are apparent. Photo type: Texture"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Footprints and that low light raking across the ripples - leaving the year behind, quite literally. Yours, or did you find them already there?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOIDsjzVh",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "wendyloveswalking",
@@ -188,10 +354,21 @@
           "photos": [
             "Description: A four-lamp streetlight fixture dominates the foreground, illuminated against a twilight sky, with modern office buildings and a frozen, partially ice-covered water surface in the background. Photograph read: The image is taken from a low angle, emphasizing the streetlight against a sky with soft, wispy clouds. The lamps emit a warm, yellow glow, contrasting with the cool blue tones of the sky and buildings. Reflections of the buildings and sky are visible on the icy surface. The composition is framed by the streetlight, with the buildings and water occupying the midground and background. Photo type: Urban landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Four lamps on duty while the sky is still deciding. I think that frozen water doubling everything is the best part - how cold was it out there?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOJLugaP4",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "aimeeday5883",
@@ -200,10 +377,21 @@
           "photos": [
             "Description: The photograph shows a cloudy sky with a visible sunlit break near the horizon, framed by the silhouettes of bare trees. The foreground contains thin branches, and distant hills are faintly visible beneath the glow. Photograph read: The sky dominates the frame with layered clouds, some illuminated by a low sun. Trees are rendered as dark silhouettes against the horizon glow. A thin, straight object, possibly a stick or wire, extends diagonally across the image. The image lacks visible sharpness or texture in the clouds or foliage. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Mostly grey, then that thin gold line along the horizon refuses to quit. Did the break widen, or was that the whole show?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOKZ5gRMk",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "steve.cozort",
@@ -212,10 +400,21 @@
           "photos": [
             "Description: A wide expanse of water under a gradient sky transitioning from orange to deep red, with distant mountain silhouettes and a small, dark structure in the water. Photograph read: The sky dominates the frame with smooth, horizontal color bands. The sun is a faint glow near the horizon. Water reflects the sky\u2019s hues with gentle ripples. A single vertical structure stands in the water on the right. The foreground is dark and indistinct. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Orange to red with nothing in the way, and that one dark post standing in it. Where were you watching this from?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOL-vj9aC",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "d1xshooter",
@@ -236,10 +435,21 @@
           "photos": [
             "Description: The photograph shows a silhouetted utility pole and tree branches against a vivid orange and yellow sky, suggesting sunset or sunrise. The sky is filled with diffuse cloud formations, and the foreground is dark, obscuring ground-level detail. Photograph read: The image is dominated by a warm, saturated color palette with high contrast between the dark silhouettes and the bright sky. The composition places the pole centrally, with branches framing the right side. Rendering appears flat, with no visible texture or depth in the silhouettes, and the sky lacks fine detail. Photo type: Silhouette"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "'A visit from the spirit in the sky' - with a sky that orange, I believe it. How long did it stay that saturated?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoONHtgU19",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "mazpaz46",
@@ -248,10 +458,21 @@
           "photos": [
             "Description: The photograph shows a canal scene under a brick bridge, with sunlight casting diagonal shadows across the wall and its reflection in the water. A narrowboat is moored on the right, and modern buildings are visible in the background. Photograph read: The composition is framed by the bridge\u2019s structure, with strong diagonal light patterns. Lighting is directional, creating high contrast between sunlit and shadowed areas. Reflections in the water are visible but distorted by ripples. The image appears to be captured with a standard camera, showing natural depth of field and no obvious distortion. Photo type: Urban landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That diagonal slice of sun on the brick, doubled in the canal. Did you catch it by luck, or do you know this bridge's timing?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOOKRAVwc",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "newtoem",
@@ -260,10 +481,21 @@
           "photos": [
             "Description: The image shows the interior of a grand, ornate church or cathedral with a high arched ceiling, illuminated by dramatic colored lighting. A central altar is flanked by stained-glass windows and adorned with religious iconography, while a starburst figure is visible above the altar. Photograph read: The composition is symmetrical, centered on the altar. Lighting is theatrical, with a blue, starry ceiling contrasting with warm orange and green illumination on the altar and walls. The rendering is detailed but lacks fine texture resolution, with some areas appearing slightly soft or indistinct. Photo type: Theatrical interior"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A blue starry ceiling and a glowing star over the altar - that is light with production values. Where is this, and was it a light show or a service?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOPRBATph",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "abbytabby13",
@@ -272,10 +504,21 @@
           "photos": [
             "Description: The photograph shows a twilight sky with layered clouds in shades of pink, purple, and orange, framed by the dark silhouettes of bare tree branches on the left. Photograph read: The sky occupies the majority of the frame, with horizontal cloud bands and a gradient from deep purple to warm orange near the horizon. Tree silhouettes are prominent on the left, with some branches showing sparse leaves. The lighting is atmospheric, with no direct light source visible, suggesting the sun is below the horizon. Photo type: Aesthetic landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A porch view in pink and purple stripes never getting old sounds about right. Do you get this show often, or was this a special one?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOQbID5QY",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "mlaj69",
@@ -286,10 +529,32 @@
             "Description: A wide view of a calm lake at sunset, with the sun low on the horizon, casting a golden reflection across the water. Bare trees and distant houses line the far shore under a layered sky of clouds. Photograph read: The composition is horizontal, with the sun centered near the horizon. The water reflects the sky and sun with smooth, even texture. The right edge shows a shoreline with a fence and bare branches. Lighting is soft and diffused, with no harsh shadows or overexposed areas. Photo type: Landscape",
             "Description: A stack of rocks, some with frost, sits atop a large boulder near a shoreline at sunset. The water reflects the sun\u2019s glow, with distant trees and a hazy horizon visible. Photograph read: The foreground rocks are in focus, with natural lighting from the setting sun casting warm tones across the scene. The background is softly blurred, with the sun appearing as a bright, slightly overexposed disc. The image has a shallow depth of field, emphasizing the rock stack. Photo type: Nature"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A sun pillar to start New Year's Eve - the year showing off on its last morning. How cold was it when you caught that?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoORnyj4tt",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": [
+                {
+                  "username": "mlaj69",
+                  "text": "Probably about 25\u00b0",
+                  "permalink": "https://www.threads.com/@mlaj69/post/DhoO4Von5at",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
+            }
+          ]
         },
         {
           "username": "glendagh25",
@@ -301,10 +566,21 @@
           "watch_outs": [
             "The cow\u2019s head and body are obscured by backlighting, with only a faint green reflection visible in its eye. The foreground is underexposed, making ground texture and any nearby objects unreadable."
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "The sun right behind her, turning a Highland cow into a horned silhouette. Did she pose like that for long?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOSw7j5zv",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "thedaveatkins",
@@ -313,10 +589,21 @@
           "photos": [
             "Description: A twilight scene shows a building with a lit number \u201c30\u201d and a streetlight against a sky transitioning from deep blue to magenta near the horizon, framed by dark tree silhouettes. Photograph read: The image captures a low-light urban or suburban setting with a warm artificial light source illuminating part of a wall, while the sky displays a gradient of twilight colors. Silhouettes of trees and utility poles dominate the foreground and midground. The overall exposure is uneven, with the sky and foreground elements appearing dark. Photo type: Urban twilight"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "One lit doorway, a magenta sky, and the trees swallowing the rest. Is that 30 home, or somewhere you were passing?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOT5PDx3h",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "amaginings",
@@ -325,10 +612,21 @@
           "photos": [
             "Description: The image captures a sunset over the ocean with silhouettes of birds in flight, a sailboat on the horizon, and people on the beach. The sun is bright and partially visible on the left, casting a warm orange glow across the sky and water. Photograph read: The composition is dominated by the expansive sky and sea, with the sun positioned in the upper-left quadrant. Lighting is high-contrast, with the sun creating a bright glare and silhouettes of the subjects. Rendering is uniform in tone, with no visible texture or detail in the silhouettes or water surface. Photo type: Silhouette"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Sun on the edge, one tiny sailboat, four birds heading out - Ocean Beach put on a tidy farewell. Were you there for the whole sunset?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOU_lAdBZ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "suzannecheavens",
@@ -337,10 +635,21 @@
           "photos": [
             "Description: A stream flows through a grassy valley with scattered rocks and a lone pine tree, set against layered mountain ranges under a hazy, golden sky with a visible sun. Photograph read: The sun casts a warm, diffuse glow across the scene, with its reflection shimmering on the water. The foreground shows textured rocks and grass, while midground and background mountains recede in atmospheric haze. The image has a soft, slightly muted tonal range with no obvious sharpness or contrast issues. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Wildfire smoke turning the sun into a small orange coin over the valley. Beautiful and a bit eerie at once - was the air as hazy as it looks?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhoOV9DjxZC",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "wilfriedschagl",
@@ -379,10 +688,21 @@
                   "text": "Its the evening, but the morning was nice too",
                   "permalink": "https://www.threads.com/@wilfriedschagl/post/Dhn0nfJmJBW",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Morning and evening both in gold - a fine way to close the year. Happy New Year.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOXDeAZi0",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -415,10 +735,21 @@
                   "photos": [
                     "Description: A snow-dusted mountain range under a clear blue sky, with a large, puffy cloud dominating the upper center. Bare tree branches frame the foreground on the left and right. Photograph read: The sky is bright blue with a single large, well-defined cloud. The mountain peaks are covered in snow, with darker, tree-covered slopes below. Lighting is direct, casting shadows on the mountain ridges. The foreground vegetation is in silhouette. Photo type: Landscape"
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A fine pair of mountain moods to end the year with. Thanks for sharing both.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOYOwgbEt",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 },
                 {
                   "username": "toddawg001",
@@ -461,10 +792,21 @@
                   "photos": [
                     "Description: A large metallic fish sculpture with a reflective eye and scale-like body dominates the foreground, with a suspension bridge visible in the background under a cloudy sky. A smaller, dark, ornate sculpture stands to the left. Photograph read: The image is taken from a slightly elevated angle, capturing the sculptures and the bridge. Lighting is diffuse, with no harsh shadows, suggesting overcast conditions. The sky is filled with soft clouds, and the scene is evenly illuminated without obvious overexposure or underexposure. Photo type: Documentary"
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A fish eye watching the bridge - the Embarcadero clearly does not do small. Thanks for the closer look.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOZKej_IY",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -495,10 +837,21 @@
                   "text": "Not too long. Between me moving and trying to get in the right place.",
                   "permalink": "https://www.threads.com/@abnerabel125/post/Dhn3_w1oxDe",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Worth every shuffle into place. Thanks for bringing that little sunrise along.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOaa3j6XL",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -529,10 +882,21 @@
                   "text": "Taken at a surprisingly smog free day from a hotel room in Cairo a month ago",
                   "permalink": "https://www.threads.com/@5938crest/post/Dhn0HpBGSLi",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A smog-free Cairo day is a gift worth keeping. Thanks for sharing that gold.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOb5GAUeR",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -566,10 +930,21 @@
                   "text": "No... just got darker.",
                   "permalink": "https://www.threads.com/@vuurenbernadettevan/post/Dhnyfbyksas",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Just darker is an honest ending too. Thanks for sitting with it and sharing the embers.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOga3j3w6",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -600,10 +975,21 @@
                   "text": "It was first and last time till now \ud83d\ude42 perfect timing.",
                   "permalink": "https://www.threads.com/@hannele.heikkinen/post/Dhn0rYhgLo5",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "First time and perfect timing - some light only visits once. Thanks for catching it for us.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOhccAWqS",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -651,7 +1037,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "tuckerstyle",
+                  "text": "4.5 mins",
+                  "permalink": "https://www.threads.com/@tuckerstyle/post/DhoOK4FBM-F",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
@@ -694,10 +1091,21 @@
                     "",
                     ""
                   ],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Going outside paid off, reflection and all. Thanks for the extra sunsets.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOikxj5cl",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -728,10 +1136,21 @@
                   "text": "Every one was heading in and this was the last one heading home.",
                   "permalink": "https://www.threads.com/@harleynana60/post/Dhn0z8cFu0l",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "The last one heading home under that sky - a perfect final frame. Thanks for watching it in.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOjySAZuF",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -762,10 +1181,21 @@
                   "text": "This is a view to the vineyards at Monte Creek Winery near Kamloops, BC. We pass the winery often, but this view takes a special drive up to the winery itself.",
                   "permalink": "https://www.threads.com/@hollymm63/post/DhnzIbUzpuh",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "A special drive for a view like that sounds well spent. Thanks for taking us along.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOk0ZgRuG",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1197,10 +1627,21 @@
                   "text": "That was the peak\u2014seemed like the sky opened an archway\u2014could it have been a stairway to heaven \ud83d\ude09?",
                   "permalink": "https://www.threads.com/@rhinebeck/post/DhoMAR7FRsr",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "An archway in the sky is a fine note to end the year on. Thanks for sharing the peak of it.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOl5Tj7zq",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1355,10 +1796,21 @@
                   "text": "Half way... From Perth to Bennett Lake",
                   "permalink": "https://www.threads.com/@granfran66/post/DhoFJSwn42Y",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Halfway from Perth to Bennett Lake, with that sky for company - not a bad place to be. Thanks for bringing it here.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhoOnF_j79_",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1414,7 +1866,7 @@
     },
     {
       "id": "18326116612304838",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @shotsbybirch - droplet necklace, orange petals @globetoppers - red rain boots, puddle splash simona.koenig_09 - ladybug in a yellow rose @nyankichi5656 - cat shaking off water @jemalovett - feather on wet stones Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhmyEmiOnS2/",
@@ -1521,7 +1973,7 @@
     },
     {
       "id": "18139152881500388",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Show me something wet - rain on a window, d\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Show me something wet - rain on a window, droplets on a leaf, a puddle holding the sky, steam, spray, anything still dripping. Mine is one leaf blade after the rain, every droplet holding on. ONE photo. Yours. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel What got wet in yours?",
@@ -8156,7 +8608,7 @@
     },
     {
       "id": "18119828921126673",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: @george.s.photo - chevron wall walker @powder_love_eat - spiral rings and tree @chasingbob - five gulls, five posts @fugitivelightphotoco - pier pilings receding @sfbaynative - atrium corridor tunnel Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhkJTp8OK5A/",
@@ -8299,7 +8751,7 @@
     },
     {
       "id": "18030023198941477",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83c\udf00 Show me a pattern - repeating shapes, tex\u2026",
       "text": "Pattern Tuesday \ud83c\udf00 Show me a pattern - repeating shapes, textures, shadows, tiles, anything that repeats until it becomes the picture. Mine is Karma by Do Ho Suh - figure stacked on figure, each covering the eyes of the one below, shrinking as it climbs. ONE photo. Yours. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel What pattern stopped you?",
@@ -11950,7 +12402,7 @@
     },
     {
       "id": "17921430159490561",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Cruise",
       "text": "Cruise",
