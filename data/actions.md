@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (97)
+## Needs Reply (98)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
+  - Photo: (photo pending description - will be described on a future run)
 - **kennethstevenson9**: A visit from the spirit in the sky. ([link](https://www.threads.com/@kennethstevenson9/post/Dhn21csmAzX))
   - Photo: Description: The photograph shows a silhouetted utility pole and tree branches against a vivid orange and yellow sky, suggesting sunset or sunrise. The sky is filled with diffuse cloud formations, and the foreground is dark, obscuring ground-level detail. Photograph read: The image is dominated by a warm, saturated color palette with high contrast between the dark silhouettes and the bright sky. The composition places the pole centrally, with branches framing the right side. Rendering appears flat, with no visible texture or depth in the silhouettes, and the sky lacks fine detail. Photo type: Silhouette
 - **mazpaz46**:  ([link](https://www.threads.com/@mazpaz46/post/Dhn2mBiCKwr))
