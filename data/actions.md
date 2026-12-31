@@ -6,37 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (91)
+## Needs Reply (79)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
-- **wilfriedschagl**: 31. 12.2027 Vietnam ([link](https://www.threads.com/@wilfriedschagl/post/DhnxhpimLA5))
-  - Photo: Description: A sunlit urban sidewalk stretches into the distance, flanked by trees on the left and a building on the right, with hazy mountains visible in the background. The sun is bright and low, casting strong lens flare and illuminating the pavement. Photograph read: The sun is positioned high in the upper center, emitting prominent lens flare rays. The sidewalk is illuminated by direct sunlight, creating bright reflections on its surface. Trees and buildings are rendered as silhouettes against the bright sky. A green spherical light fixture is visible in the mid-distance. Photo type: Urban landscape
-- **toddawg001**: I have a nice view of the South Peak of the Sandia Mountains from my yard in Albuquerque, and I love to track the many moods and colors of the mountain. This is from 12/26/26, catching the last rays before sundown, just before 5pm. The days the “Watermelon Mountains” show their stuff are treasures. ([link](https://www.threads.com/@toddawg001/post/DhnxQ-hloD4))
-  - Photo: Description: A mountain range under a clear sky, with sunlit slopes and shadowed valleys, featuring sparse vegetation and rocky outcrops. Photograph read: The image shows a mountain ridge against a pale blue sky, with strong directional lighting casting deep shadows across the terrain. The foreground includes dry brush, and a thin wire is visible across the midground. The image appears to be a standard landscape capture with no visible signs of motion blur or focus issues. Photo type: Landscape
-- **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DhnwhUfEXVk))
-  - Photo: Description: A convex spherical mirror reflects a panoramic view of a waterfront promenade, a grassy area, a distant bridge, and a partly cloudy sky, with a single person standing in the center of the reflection. Photograph read: The image is a fisheye or wide-angle reflection captured through a convex mirror, showing a distorted, circular panorama. Lighting is bright and even, suggesting daylight. The rendering is clear within the reflection, with no visible motion blur or chromatic aberration. Photo type: Reflection
-- **abnerabel125**: Rays of sunshine though a droplet. ([link](https://www.threads.com/@abnerabel125/post/DhnvbYXI4hC))
-  - Photo: Description: A close-up shows a textured, golden-brown plant structure against a dark background, with a bright specular highlight on a surface below it. Photograph read: The subject is sharply defined against a uniformly dark background. A bright, starburst-like reflection is visible on a glossy surface, suggesting a reflective element or droplet. The lighting is directional, creating strong contrast and highlights on the subject’s ridges. Photo type: Macro
-- **5938crest**:  ([link](https://www.threads.com/@5938crest/post/Dhntl3sGcPb))
-  - Photo: Description: The image shows a distant view of the pyramids of Giza silhouetted against a vibrant orange and yellow sky, with clouds illuminated by the setting or rising sun. A cityscape and an elevated roadway occupy the foreground. Photograph read: The sky dominates the frame with strong backlighting, creating bright, glowing cloud edges and deep shadows. The pyramids are rendered as dark, simplified shapes. The foreground buildings are mostly indistinct due to atmospheric haze and low contrast. The image exhibits a warm, monochromatic color cast. Photo type: Landscape
-- **vuurenbernadettevan**: A cloudy sunset, with little pieces of the setting sun breaking through ([link](https://www.threads.com/@vuurenbernadettevan/post/DhntYTLF9-W))
-  - Photo: Description: The image shows a hazy sky with diffuse, muted tones, featuring scattered dark shapes and faint orange glows near the horizon, suggesting atmospheric conditions or distant light sources. Photograph read: The composition is dominated by a uniform, low-contrast field with scattered dark patches and subtle warm highlights. Lighting is diffuse and even, with no discernible directionality or strong contrast. Rendering lacks sharpness and detail across the entire frame. Photo type: Unclear
-    - Watch-outs: Whole-image blur obscures fine detail and subject definition. Low contrast reduces visual distinction between foreground and background elements, making identifiable features indistinct.
-- **hannele.heikkinen**: A bridge in silhouette over a river, watching the last fiery glow fade. ([link](https://www.threads.com/@hannele.heikkinen/post/DhntQwSAByQ))
-  - Photo: Description: A sunset over a body of water with a bridge in silhouette, the sun partially obscured by clouds and hills. The sky displays warm orange and red hues, with reflections visible on the water surface. Photograph read: The composition is horizontal, with the sun centered near the horizon, casting a bright glow. Silhouettes of bridge supports and distant hills dominate the midground. The water reflects the sky’s colors and the bridge’s structure. Lighting is dominated by the sun’s glow, creating high contrast between illuminated sky and dark silhouettes. Photo type: Landscape
-- **shel_bee_g**: Flying out of this year, Great Blue Heron ([link](https://www.threads.com/@shel_bee_g/post/Dhns1RlkbH-))
-  - Photo: Description: A heron is captured in mid-flight against a uniform, solid blue sky. Its wings are fully extended, and its long neck is angled forward with the beak open. Photograph read: The image has a flat, even lighting with no visible shadows or highlights on the bird. The background is a solid, non-textured blue with no atmospheric or cloud detail. The bird’s feathers show some texture, but fine feather detail is not resolved. Photo type: Natural
-- **tuckerstyle**: Sunset West of the Pecos ([link](https://www.threads.com/@tuckerstyle/post/Dhns1CNIITS))
-  - Photo: Description: The image captures a twilight horizon with a narrow band of orange and yellow light near the horizon, silhouetted against a darkening sky. A single tree is visible as a dark outline on the left, with indistinct shapes in the foreground and distant background. Photograph read: The sky transitions from near-black at the top to a thin, glowing orange band along the horizon, with faint cloud layers. The foreground and midground are uniformly dark, obscuring detail. The tree’s silhouette is defined but lacks texture or branch detail. No visible motion blur or lens distortion. Photo type: Landscape
-- **ben.bennion**: I have live in this house for four years never seen the sun like this at 4.00pm and never had a white car to catch the reflection ([link](https://www.threads.com/@ben.bennion/post/DhnszbdmBJh))
-  - Photo: Description: A white car’s hood reflects a vibrant sunset sky and bare tree silhouettes, with residential rooftops and a second vehicle visible in the background. Photograph read: The foreground is dominated by the glossy reflection on the car’s hood, while the background shows brick houses and leafless trees against a gradient sky of orange, pink, and yellow. The reflection is distorted and elongated, creating a swirling pattern. The background elements are in silhouette, with minimal detail visible on the buildings. Photo type: Reflective
-    - Watch-outs: The car’s hood reflection is distorted and smeared, obscuring clear detail of the sky or trees within it. The background buildings are underexposed and lack discernible features beyond their shapes and rooflines.
-- **harleynana60**:  ([link](https://www.threads.com/@harleynana60/post/DhnsFY3lv3N))
-  - Photo: Description: A sailboat is silhouetted against a vibrant sunset sky over a body of water, with distant land and a bridge visible on the horizon. Photograph read: The sky displays a gradient from deep orange near the horizon to pale blue above, with clouds illuminated in pink and red. The water reflects these colors, and the sailboat and distant structures are dark silhouettes. The horizon line is distinct, and the image has a wide field of view. Photo type: Landscape
-- **fhinafee2023**: A calm, late summer's day on the North Sea. Oddly, this is a colour photo, the black and white effects caught me quite by surprise! ([link](https://www.threads.com/@fhinafee2023/post/DhnsTnJgHE-))
-  - _Replying to: The sea has turned into a sheet of white light here, with t…_
-- **thomchesney**: A long time, several minutes with shifting waves of red and indigo. 🌅 ([link](https://www.threads.com/@thomchesney/post/Dhnrwv7Eram))
-  - _Replying to: That sky is doing all the talking - red cloud after red clo…_
+- **suzannecheavens**: Wildfire smoke over the valley one summer morning ([link](https://www.threads.com/@suzannecheavens/post/DhnyKwZmW2a))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **jaimeperezc**:  ([link](https://www.threads.com/@jaimeperezc/post/Dhng7MpIOma))
@@ -257,10 +231,13 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (32)
+## Needs Like (33)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - qwerasd_0800: 那是在遠方作業的漁船燈光😆😆 ([link](https://www.threads.com/@qwerasd_0800/post/DhniKBJD6-k))
+
+### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
+- suzannecheavens: Exquisite! ([link](https://www.threads.com/@suzannecheavens/post/Dhnx3kJh0Xd))
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - keltainentalorannalla: The water💦 ([link](https://www.threads.com/@keltainentalorannalla/post/DhnkhSJGLwE))
