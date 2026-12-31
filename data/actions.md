@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (72)
+## Needs Reply (75)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **qwerasd_0800**:  ([link](https://www.threads.com/@qwerasd_0800/post/Dhng2l6D2wV))
+  - Photo: (photo pending description - will be described on a future run)
+- **granfran66**: I love my sunset drives home ([link](https://www.threads.com/@granfran66/post/Dhngp88ICVM))
+  - Photo: (photo pending description - will be described on a future run)
 - **oneillwendie**: Kitchener Ontario December sunset ([link](https://www.threads.com/@oneillwendie/post/DhngKDTDXNi))
   - Photo: Description: The photograph captures a twilight sky with streaks of pink, orange, and gray clouds above a dark silhouette of bare trees and residential rooftops. The foreground is dimly lit, showing a fence and pavement. Photograph read: The sky dominates the frame with layered cloud formations illuminated by the setting or rising sun. The horizon is dark, with tree and house silhouettes contrasting against the vibrant sky. The image lacks visible sharpness or texture in the foreground elements. Photo type: Landscape
 
@@ -17,6 +21,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @nyankichi5656 slide four of the Wet Wednesday favorites, t…_
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **jaimeperezc**:  ([link](https://www.threads.com/@jaimeperezc/post/Dhng7MpIOma))
+  - Photo: (photo pending description - will be described on a future run)
 - **actuallyashley_daily1**:  ([link](https://www.threads.com/@actuallyashley_daily1/post/DhnfW8zE9OZ))
   - Photo: Description: The photograph captures raindrops falling into a shallow puddle on a gravel surface, with a blurred background featuring trees and a building with arched colonnades. Photograph read: The foreground is in focus, showing water ripples and pebbles, while the background is softly out of focus. Lighting is diffuse and even, with no harsh shadows or highlights. The color palette is cool and muted, dominated by blues and grays. Photo type: Low-angle landscape
     - Watch-outs: Foreground: Water droplet impact is visible but lacks fine detail due to shallow depth of field. Background: Architectural features are indistinct due to bokeh and motion blur from rain.
