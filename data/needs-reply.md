@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (95)
+## Needs Reply (98)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **bevgallerani**: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))
@@ -13,12 +13,18 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Pensacola looking very sure of itself in that blue. Are tho…_
 - **aaronschwartz1**: Excellent question. Just seconds ([link](https://www.threads.com/@aaronschwartz1/post/DhoQXuamIaH))
   - _Replying to: The sky went full bonfire and left the tree and wires to dr…_
+- **anneseaweed**: This was in Yosemite. There’s a reimagined Native American village in the valley. ([link](https://www.threads.com/@anneseaweed/post/DhoRTSvGs6W))
+  - _Replying to: All that dark wood, and the light still finds the gaps at t…_
+- **demidova_nadezda**: These are the lights of the cars and the traffic light. ([link](https://www.threads.com/@demidova_nadezda/post/DhoRCtwCOSf))
+  - _Replying to: Two droplets holding all those blurred lights like tiny lan…_
 - **johnpetriella**: Every evening is a surprise , but more often than not we enjoy a colorful show! ([link](https://www.threads.com/@johnpetriella/post/DhoPT5oFkKl))
   - _Replying to: Agreed, they never do - especially with that gold sneaking …_
 - **sandyfox2021**: Quite possibly! Taken in Key West. Happy New Year! ([link](https://www.threads.com/@sandyfox2021/post/DhoOhMim53-))
   - _Replying to: Two sailboats, one sun, and the whole sea going orange. Wer…_
 - **julieegold15**: Found them already there. I like to imagine who they may have belonged to. ([link](https://www.threads.com/@julieegold15/post/DhoPZ3umVca))
   - _Replying to: Footprints and that low light raking across the ripples - l…_
+- **aimeeday5883**: I don’t remember but Ithibk Iwant to try to paint this ([link](https://www.threads.com/@aimeeday5883/post/DhoQ34zgYbV))
+  - _Replying to: Mostly grey, then that thin gold line along the horizon ref…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
 - **mlaj69**: Probably about 25° ([link](https://www.threads.com/@mlaj69/post/DhoO4Von5at))
