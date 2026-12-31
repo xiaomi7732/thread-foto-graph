@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (111)
+## Needs Reply (112)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DhoA1aMCNNW))
+  - Photo: (photo pending description - will be described on a future run)
 - **kona_bob_4**:  ([link](https://www.threads.com/@kona_bob_4/post/Dhn-u8SmBdJ))
   - Photo: Description: A rainbow arcs across a partly cloudy sky above a tropical garden with palm trees, banana plants, and colorful foliage. In the foreground, rocks, garden hoses, and variegated plants are visible, with distant hills and houses in the background. Photograph read: The image has a warm, golden-hour lighting quality, with soft, diffused illumination from the sky. The rainbow is visible as a distinct arc, though its colors are somewhat muted and blended with the clouds. The foreground garden elements are in focus, while the distant hills and structures are slightly softer. The sky shows a mix of light and dark cloud masses, with the rainbow’s colors appearing as a gentle gradient. Photo type: Landscape
 - **oznatureart**: Last rays ([link](https://www.threads.com/@oznatureart/post/Dhn8gEbmJx7))
