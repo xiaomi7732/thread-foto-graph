@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/Dhn4gfLHXsI))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A wide expanse of water under a gradient sky transitioning from orange to deep red, with distant mountain silhouettes and a small, dark structure in the water. Photograph read: The sky dominates the frame with smooth, horizontal color bands. The sun is a faint glow near the horizon. Water reflects the sky’s hues with gentle ripples. A single vertical structure stands in the water on the right. The foreground is dark and indistinct. Photo type: Landscape
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
 - **kennethstevenson9**: A visit from the spirit in the sky. ([link](https://www.threads.com/@kennethstevenson9/post/Dhn21csmAzX))
