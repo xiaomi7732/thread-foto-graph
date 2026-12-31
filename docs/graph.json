@@ -2,13 +2,13 @@
   "nodes": [
     {
       "id": "18167852293506422",
-      "label": "light, threads, leaving, wet",
+      "label": "photograph, photo, image, read",
       "group": 0,
       "snippet": "The Light We're Leaving Behind \ud83c\udf05 Last day of the year. Show\u2026",
       "text": "The Light We're Leaving Behind \ud83c\udf05 Last day of the year. Show me the light you're carrying out of it - a sunset, a window, a streetlamp, the last glow on something you love. Mine: desert plants in silhouette near Albuquerque, watching the sun go down. ONE photo. Yours. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel What light are you leaving behind?",
       "permalink": "https://www.threads.com/@saars.foto/post/DhnfgVdkaQT",
       "photos": [
-        "(photo pending description - will be described on a future run)"
+        "Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape"
       ],
       "reply_count": 1,
       "replies": [
@@ -26,8 +26,8 @@
     },
     {
       "id": "18326116612304838",
-      "label": "photograph, read, description, type",
-      "group": 1,
+      "label": "photograph, photo, image, read",
+      "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @shotsbybirch - droplet necklace, orange petals @globetoppers - red rain boots, puddle splash simona.koenig_09 - ladybug in a yellow rose @nyankichi5656 - cat shaking off water @jemalovett - feather on wet stones Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhmyEmiOnS2/",
       "permalink": "https://www.threads.com/@saars.foto/post/Dhmyep4lZZe",
@@ -112,8 +112,8 @@
     },
     {
       "id": "18139152881500388",
-      "label": "photograph, read, description, type",
-      "group": 1,
+      "label": "photograph, photo, image, read",
+      "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Show me something wet - rain on a window, d\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Show me something wet - rain on a window, droplets on a leaf, a puddle holding the sky, steam, spray, anything still dripping. Mine is one leaf blade after the rain, every droplet holding on. ONE photo. Yours. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel What got wet in yours?",
       "permalink": "https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv",
@@ -127,8 +127,12 @@
           "text": "",
           "permalink": "https://www.threads.com/@actuallyashley_daily1/post/DhnfW8zE9OZ",
           "photos": [
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)"
+            "Description: The photograph captures raindrops falling into a shallow puddle on a gravel surface, with a blurred background featuring trees and a building with arched colonnades. Photograph read: The foreground is in focus, showing water ripples and pebbles, while the background is softly out of focus. Lighting is diffuse and even, with no harsh shadows or highlights. The color palette is cool and muted, dominated by blues and grays. Photo type: Low-angle landscape",
+            "Description: The photograph shows a close-up view from inside a vehicle, focusing on a rain-speckled side window and a partially visible side mirror. The glass is covered in droplets, with reflections and distorted views of the exterior environment. Photograph read: The image is taken from within a car, with the side window and mirror in the foreground. Lighting is dim and diffuse, likely from an overcast sky or nighttime conditions. Reflections on the wet glass and mirror surface are visible, but details are obscured by water droplets and low contrast. Photo type: Close-up"
+          ],
+          "watch_outs": [
+            "Foreground: Water droplet impact is visible but lacks fine detail due to shallow depth of field. Background: Architectural features are indistinct due to bokeh and motion blur from rain.",
+            "- The side mirror\u2019s surface is covered in water droplets, obscuring clear reflection and reducing readability of the exterior scene. - The window glass is speckled with raindrops, causing blurring and distortion of the visible background and mirror reflections."
           ],
           "needs_response": true,
           "action": "reply",
@@ -6617,8 +6621,8 @@
     },
     {
       "id": "18119828921126673",
-      "label": "photograph, read, description, type",
-      "group": 1,
+      "label": "photograph, photo, image, read",
+      "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: @george.s.photo - chevron wall walker @powder_love_eat - spiral rings and tree @chasingbob - five gulls, five posts @fugitivelightphotoco - pier pilings receding @sfbaynative - atrium corridor tunnel Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhkJTp8OK5A/",
       "permalink": "https://www.threads.com/@saars.foto/post/DhkJhdoG1px",
@@ -6760,8 +6764,8 @@
     },
     {
       "id": "18030023198941477",
-      "label": "photograph, read, description, type",
-      "group": 1,
+      "label": "photograph, photo, image, read",
+      "group": 0,
       "snippet": "Pattern Tuesday \ud83c\udf00 Show me a pattern - repeating shapes, tex\u2026",
       "text": "Pattern Tuesday \ud83c\udf00 Show me a pattern - repeating shapes, textures, shadows, tiles, anything that repeats until it becomes the picture. Mine is Karma by Do Ho Suh - figure stacked on figure, each covering the eyes of the one below, shrinking as it climbs. ONE photo. Yours. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel What pattern stopped you?",
       "permalink": "https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8",
@@ -10400,8 +10404,8 @@
     },
     {
       "id": "17921430159490561",
-      "label": "photograph, read, description, type",
-      "group": 1,
+      "label": "photograph, photo, image, read",
+      "group": 0,
       "snippet": "Cruise",
       "text": "Cruise",
       "permalink": "https://www.threads.com/@saars.foto/post/DhevRDej7j8",
@@ -10428,19 +10432,23 @@
   ],
   "edges": [
     {
-      "from": "18326116612304838",
+      "from": "18167852293506422",
+      "to": "18326116612304838"
+    },
+    {
+      "from": "18167852293506422",
       "to": "18139152881500388"
     },
     {
-      "from": "18326116612304838",
+      "from": "18167852293506422",
       "to": "18119828921126673"
     },
     {
-      "from": "18326116612304838",
+      "from": "18167852293506422",
       "to": "18030023198941477"
     },
     {
-      "from": "18326116612304838",
+      "from": "18167852293506422",
       "to": "17921430159490561"
     }
   ]
