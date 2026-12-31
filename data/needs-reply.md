@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **detc.ig**:  ([link](https://www.threads.com/@detc.ig/post/DhmAUKyHefe))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up of a dark purple flower with water droplets covering its petals, centered around a pale, fuzzy throat with a hint of pink and yellow. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center. Lighting highlights the droplets and the central throat, while the background is uniformly dark and out of focus. The petals show texture and moisture, but some areas are slightly soft. Photo type: Macro
 - **bnopp**:  ([link](https://www.threads.com/@bnopp/post/Dhl_9nTFoX2))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A surfer in a black wetsuit rides a bright green surfboard on a choppy, gray ocean surface, with white water spray around the board. Photograph read: The image is captured with moderate resolution, showing motion blur in the water and some softness in the surfer’s form. Lighting is diffuse and even, with no harsh shadows or highlights. The surfboard and surfer are the primary focus, with the background ocean appearing as a textured, gray expanse. Photo type: Action
 - **shannongb70**:  ([link](https://www.threads.com/@shannongb70/post/Dhl_xZtEcrX))
   - Photo: Description: A monarch butterfly rests on a large, wet, peach-colored dahlia flower, with other similar blooms and purple flowers in the background. The scene is set outdoors, with visible water droplets on petals and stems. Photograph read: The foreground is in focus, showing the butterfly and flower in detail. The background is softly blurred, with purple flowers and a yellow wall. Lighting is even and diffused, with no harsh shadows or overexposed areas. The image has a shallow depth of field, emphasizing the butterfly and flower. Photo type: Natural
 - **debbiedunlap79**: A gaggle of geese down by the river... 😄 ([link](https://www.threads.com/@debbiedunlap79/post/Dhl-26YlZb7))
