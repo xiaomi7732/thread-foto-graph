@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **harleynana60**:  ([link](https://www.threads.com/@harleynana60/post/DhnsFY3lv3N))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A sailboat is silhouetted against a vibrant sunset sky over a body of water, with distant land and a bridge visible on the horizon. Photograph read: The sky displays a gradient from deep orange near the horizon to pale blue above, with clouds illuminated in pink and red. The water reflects these colors, and the sailboat and distant structures are dark silhouettes. The horizon line is distinct, and the image has a wide field of view. Photo type: Landscape
 - **fhinafee2023**: A calm, late summer's day on the North Sea. Oddly, this is a colour photo, the black and white effects caught me quite by surprise! ([link](https://www.threads.com/@fhinafee2023/post/DhnsTnJgHE-))
   - _Replying to: The sea has turned into a sheet of white light here, with t…_
 - **thomchesney**: A long time, several minutes with shifting waves of red and indigo. 🌅 ([link](https://www.threads.com/@thomchesney/post/Dhnrwv7Eram))
