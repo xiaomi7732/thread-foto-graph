@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **silmarillioncollector**: Late afternoon sun on the clouds. ([link](https://www.threads.com/@silmarillioncollector/post/Dhnk7HhAMxO))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a rural scene with a wooden gate in the foreground, leading to a green field bordered by a fence and a line of bare trees under a partly cloudy sky with soft pink and blue hues. Photograph read: The composition is horizontal, with the gate and foreground foliage occupying the lower half and the sky and treeline above. Lighting is diffuse, with the sky showing subtle color gradients; foreground elements are in shadow, while the field and sky are moderately illuminated. Photo type: Landscape
 - **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/DhnkzTUmQfz))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A white heron stands on wet sand at the shoreline, with waves breaking in the midground and a bright sun setting on the horizon, casting orange light across the sky and water. Photograph read: The sun is centered near the horizon, illuminating the sky and reflecting on the wet sand. Waves are visible with white foam. The heron is in focus and clearly identifiable, though the image has a slightly soft resolution. The lighting is warm and directional, with strong contrast between the bright sun and darker ocean. Photo type: Natural landscape
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
