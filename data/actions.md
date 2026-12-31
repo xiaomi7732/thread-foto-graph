@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (88)
+## Needs Reply (89)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DhnwhUfEXVk))
+  - Photo: (photo pending description - will be described on a future run)
 - **abnerabel125**: Rays of sunshine though a droplet. ([link](https://www.threads.com/@abnerabel125/post/DhnvbYXI4hC))
   - Photo: Description: A close-up shows a textured, golden-brown plant structure against a dark background, with a bright specular highlight on a surface below it. Photograph read: The subject is sharply defined against a uniformly dark background. A bright, starburst-like reflection is visible on a glossy surface, suggesting a reflective element or droplet. The lighting is directional, creating strong contrast and highlights on the subject’s ridges. Photo type: Macro
 - **5938crest**:  ([link](https://www.threads.com/@5938crest/post/Dhntl3sGcPb))
