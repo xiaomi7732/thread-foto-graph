@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (108)
+## Needs Reply (110)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **oznatureart**: Last rays ([link](https://www.threads.com/@oznatureart/post/Dhn8gEbmJx7))
@@ -15,7 +15,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A large, rust-colored fabric hangs from a metal bar inside a wooden barn, with hay bales visible below and a window behind it. The barn’s vertical wood siding and angled roof beams frame the scene. Photograph read: The fabric is illuminated by strong backlight from a window, creating a glowing, translucent effect with visible texture and stains. The barn’s wood grain and knots are clearly visible. The composition is centered on the fabric, with the window and hay providing context. Photo type: Documentary
 - **sandyfox2021**:  ([link](https://www.threads.com/@sandyfox2021/post/Dhn7naJGomu))
   - Photo: Description: A sunset over a large body of water with two sailboats silhouetted against the horizon. The sun is low and partially obscured by clouds, casting warm orange and yellow tones across the sky and reflecting on the water’s surface. Photograph read: The composition is horizontal, with the horizon near the center. The sun is a bright, slightly elongated disc near the left-center. The water shows gentle ripples with scattered reflections. The sailboats are dark silhouettes, with one multi-masted and one single-masted, positioned at different distances. The sky has layered clouds with color gradients from yellow to orange to muted gray. Photo type: Landscape
-- **leoleo693005**:  ([link](https://www.threads.com/@leoleo693005/post/Dhn6hyvmnvP))
+- **julieegold15**:  ([link](https://www.threads.com/@julieegold15/post/Dhn6hyvmnvP))
   - Photo: Description: The image shows footprints in wet sand, with visible wave-like ripples across the surface. The footprints are partially filled with sand, suggesting recent foot traffic or tidal conditions. Photograph read: The image is evenly lit with natural daylight, casting soft shadows within the footprints. The surface texture is visible, with fine grain and subtle undulations. No signs of motion blur, focus issues, or color distortion are apparent. Photo type: Texture
 - **wendyloveswalking**:  ([link](https://www.threads.com/@wendyloveswalking/post/Dhn5w7GGikv))
   - Photo: Description: A four-lamp streetlight fixture dominates the foreground, illuminated against a twilight sky, with modern office buildings and a frozen, partially ice-covered water surface in the background. Photograph read: The image is taken from a low angle, emphasizing the streetlight against a sky with soft, wispy clouds. The lamps emit a warm, yellow glow, contrasting with the cool blue tones of the sky and buildings. Reflections of the buildings and sky are visible on the icy surface. The composition is framed by the streetlight, with the buildings and water occupying the midground and background. Photo type: Urban landscape
@@ -51,6 +51,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: 31. 12.2027 Vietnam_
 - **wilfriedschagl**: Its the evening, but the morning was nice too ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0nfJmJBW))
   - _Replying to: That sidewalk turned into a runway of gold, with the sun la…_
+- **toddawg001**: From December 6th ([link](https://www.threads.com/@toddawg001/post/Dhn-KJFlm0s))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: A yard with a mountain that changes moods - I think that is…_
+- **toddawg001**: Pretty often… the watermelon color comes from a golden bright sunset to the west, usually from a clear sky. ([link](https://www.threads.com/@toddawg001/post/Dhn-CVrN-Ac))
+  - _Replying to: A yard with a mountain that changes moods - I think that is…_
 - **bojonvelvet2.0**: It’s a fish eye. The entire SF Embarcadero is full of large scale art. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhn0SQzkcHX))
   - Photo: Description: A large metallic fish sculpture with a reflective eye and scale-like body dominates the foreground, with a suspension bridge visible in the background under a cloudy sky. A smaller, dark, ornate sculpture stands to the left. Photograph read: The image is taken from a slightly elevated angle, capturing the sculptures and the bridge. Lighting is diffuse, with no harsh shadows, suggesting overcast conditions. The sky is filled with soft clouds, and the scene is evenly illuminated without obvious overexposure or underexposure. Photo type: Documentary
   - _Replying to: The whole waterfront squeezed into one shiny dome, sky and …_

@@ -10,7 +10,7 @@
       "photos": [
         "Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape"
       ],
-      "reply_count": 105,
+      "reply_count": 107,
       "replies": [
         {
           "username": "oznatureart",
@@ -61,9 +61,9 @@
           "replies": []
         },
         {
-          "username": "leoleo693005",
+          "username": "julieegold15",
           "text": "",
-          "permalink": "https://www.threads.com/@leoleo693005/post/Dhn6hyvmnvP",
+          "permalink": "https://www.threads.com/@julieegold15/post/Dhn6hyvmnvP",
           "photos": [
             "Description: The image shows footprints in wet sand, with visible wave-like ripples across the surface. The footprints are partially filled with sand, suggesting recent foot traffic or tidal conditions. Photograph read: The image is evenly lit with natural daylight, casting soft shadows within the footprints. The surface texture is visible, with fine grain and subtle undulations. No signs of motion blur, focus issues, or color distortion are apparent. Photo type: Texture"
           ],
@@ -298,7 +298,30 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "toddawg001",
+                  "text": "From December 6th",
+                  "permalink": "https://www.threads.com/@toddawg001/post/Dhn-KJFlm0s",
+                  "photos": [
+                    "(photo pending description - will be described on a future run)"
+                  ],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                },
+                {
+                  "username": "toddawg001",
+                  "text": "Pretty often\u2026 the watermelon color comes from a golden bright sunset to the west, usually from a clear sky.",
+                  "permalink": "https://www.threads.com/@toddawg001/post/Dhn-CVrN-Ac",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
