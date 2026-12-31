@@ -6,9 +6,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (77)
+## Needs Reply (82)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **writtentoteach**:  ([link](https://www.threads.com/@writtentoteach/post/DhmbT4DiF8G))
+  - Photo: (photo pending description - will be described on a future run)
+- **news693677**:  ([link](https://www.threads.com/@news693677/post/DhmaNuXnam4))
+  - Photo: (photo pending description - will be described on a future run)
+- **agausemel**:  ([link](https://www.threads.com/@agausemel/post/DhmZOLdDWRc))
+  - Photo: (photo pending description - will be described on a future run)
+- **themotherislife**:  ([link](https://www.threads.com/@themotherislife/post/DhmYWnwmnAl))
+  - Photo: (photo pending description - will be described on a future run)
 - **slcarlsonfarm**:  ([link](https://www.threads.com/@slcarlsonfarm/post/DhmPGy6luJh))
   - Photo: Description: A close-up photograph shows a green leaf with numerous water droplets resting on its surface. The leaf has fine hairs along its edges and a central vein, with some droplets reflecting light and showing internal leaf patterns. Photograph read: The image is a macro shot with shallow depth of field, focusing on the leaf and droplets. Lighting is even and diffused, illuminating the droplets and leaf texture. Rendering is clear in the focal plane, with visible surface detail and reflections. Photo type: Macro
 - **adriennemdenyer**:  ([link](https://www.threads.com/@adriennemdenyer/post/DhmOrHVgFVL))
@@ -105,6 +113,17 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Great capture!_
 - **simona.koenig_09**: One of my favourites ☺️✨. Thank you Nirmala ▓ ([link](https://www.threads.com/@simona.koenig_09/post/DhlnhQ7kXD5))
   - _Replying to: What a beautiful capture. So lovely 🤗💕_
+- **paulsparks85**: You’re welcome 🙂 ([link](https://www.threads.com/@paulsparks85/post/DhmYKmGiN9i))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Minehead Beach, noted. Thanks for bringing that shoreline h…_
 - **sireteris**: In Estonia, November and December are a time of golden light—provided, of course, that the sun makes an appearance. ([link](https://www.threads.com/@sireteris/post/DhlS8WFJQZv))
   - _Replying to: Mid-December light is stingy like that. Glad you caught som…_
 - **ben.bennion**: Thanks. I spotted this one in a stately home nearby that has been kept in the state it was when handed over to the National Trust . It preserved the house rather than repair and repaint ([link](https://www.threads.com/@ben.bennion/post/Dhk_HJQmks6))
