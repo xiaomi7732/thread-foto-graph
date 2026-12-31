@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhoTztMEqS2))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A sunlit lake stretches toward distant, hazy mountains under a clear blue sky, with foreground foliage in autumnal yellow tones and a tree on the right partially backlit by the sun. Photograph read: The sun is prominent in the upper right, casting lens flare across the frame. The water reflects bright highlights, while the mountains appear as dark silhouettes. Foreground foliage is in sharp focus, contrasting with the hazy background. The sky is uniform blue with no clouds. Photo type: Landscape
 - **bevgallerani**: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))
   - Photo: Description: An old, weathered wooden window frame covered in moss and lichen, with glass panes reflecting a partly cloudy sky and distant trees and utility poles. Photograph read: The image is evenly lit with natural daylight, showing clear reflections on the glass. The composition is centered on the window, with the frame’s texture and growths dominating the foreground. Rendering is sharp enough to distinguish lichen types and wood grain, with no visible motion blur or chromatic aberration. Photo type: Documentary
 - **swishykitty**: Picture was taken low. The sea oats are 2-3feet tall ([link](https://www.threads.com/@swishykitty/post/DhoQc5IGHpB))
