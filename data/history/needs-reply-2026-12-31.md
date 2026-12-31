@@ -4,15 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (75)
+## Needs Reply (73)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
-- **qwerasd_0800**:  ([link](https://www.threads.com/@qwerasd_0800/post/Dhng2l6D2wV))
-  - Photo: Description: The image captures a twilight seascape with a dark shoreline, a silhouetted breakwater, and a distant ship on the horizon under a gradient sky transitioning from orange to blue, with a visible moon and a small bright disc on the water. Photograph read: The sky displays a smooth color gradient from warm orange near the horizon to cooler blue above, with scattered dark clouds. The water reflects the sky’s hues, and the breakwater and ship are rendered as dark silhouettes. The moon is a distinct, bright circular point in the upper sky. Photo type: Landscape
-- **granfran66**: I love my sunset drives home ([link](https://www.threads.com/@granfran66/post/Dhngp88ICVM))
-  - Photo: Description: A wide field under a dramatic sky at sunset, with bare trees silhouetted against a cloud-filled horizon glowing with orange and yellow light. Photograph read: The sky dominates the frame with layered clouds illuminated by the setting sun. The foreground field is dark and flat, with the trees appearing as dark, leafless shapes. The horizon shows a bright band of light, but no discernible sun disc. The image lacks visible sharpness or texture in the field or trees. Photo type: Landscape
-- **oneillwendie**: Kitchener Ontario December sunset ([link](https://www.threads.com/@oneillwendie/post/DhngKDTDXNi))
-  - Photo: Description: The photograph captures a twilight sky with streaks of pink, orange, and gray clouds above a dark silhouette of bare trees and residential rooftops. The foreground is dimly lit, showing a fence and pavement. Photograph read: The sky dominates the frame with layered cloud formations illuminated by the setting or rising sun. The horizon is dark, with tree and house silhouettes contrasting against the vibrant sky. The image lacks visible sharpness or texture in the foreground elements. Photo type: Landscape
+- **dawnofriverranch**: Sunset in Karma's eyes ([link](https://www.threads.com/@dawnofriverranch/post/DhnhlkJIIJT))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
