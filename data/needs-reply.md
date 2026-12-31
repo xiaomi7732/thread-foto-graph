@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhmCHB2H505))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A coastal scene shows waves breaking on a dark sand beach under a cloudy sky, with lush green foliage in the foreground. Photograph read: The image has a wide view with soft, diffused lighting. Clouds dominate the upper frame, and the sea shows gentle waves. Foreground foliage is in focus, while the beach and ocean are slightly softer, suggesting a shallow depth of field or atmospheric haze. Photo type: Landscape
 - **detc.ig**:  ([link](https://www.threads.com/@detc.ig/post/DhmAUKyHefe))
   - Photo: Description: A close-up of a dark purple flower with water droplets covering its petals, centered around a pale, fuzzy throat with a hint of pink and yellow. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center. Lighting highlights the droplets and the central throat, while the background is uniformly dark and out of focus. The petals show texture and moisture, but some areas are slightly soft. Photo type: Macro
 - **bnopp**:  ([link](https://www.threads.com/@bnopp/post/Dhl_9nTFoX2))
