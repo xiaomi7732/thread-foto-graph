@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (83)
+## Needs Reply (84)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **kickboxing24hoursaday**:  ([link](https://www.threads.com/@kickboxing24hoursaday/post/DhnYAyJkzvv))
+  - Photo: (photo pending description - will be described on a future run)
 - **keltainentalorannalla**:  ([link](https://www.threads.com/@keltainentalorannalla/post/DhnJs7fFol-))
   - Photo: Description: The photograph shows close-up, top-down views of several green, palmate leaves with water droplets resting on their surfaces. The leaves radiate from central points, creating a radial pattern. Photograph read: The image is composed of overlapping leaf clusters, with visible veins and dew droplets. Lighting is even and diffused, highlighting surface texture and water beads. Rendering is sharp enough to discern leaf structure and droplet shapes, with no obvious signs of motion blur or chromatic aberration. Photo type: Macro
 - **patriceadamico**:  ([link](https://www.threads.com/@patriceadamico/post/DhnJTY3EUE5))
