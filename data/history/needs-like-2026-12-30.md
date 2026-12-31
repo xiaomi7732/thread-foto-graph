@@ -4,9 +4,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (27)
+## Needs Like (28)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- detc.ig: Catharanthus roseus ([link](https://www.threads.com/@detc.ig/post/DhmG0cMnWoG))
 - grpalisade: Loveland Colorado ([link](https://www.threads.com/@grpalisade/post/DhlxIvtIGqA))
 - sandyfox2021: Me too! ([link](https://www.threads.com/@sandyfox2021/post/DhlqJmiGhBu))
 - howellbch: Mi Garden ([link](https://www.threads.com/@howellbch/post/DhlFG-ij09V))
