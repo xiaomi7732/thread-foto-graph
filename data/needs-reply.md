@@ -12,7 +12,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **j3ffreydwilliams**:  ([link](https://www.threads.com/@j3ffreydwilliams/post/Dhnb2mgDSbY))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows a single water droplet suspended mid-fall from a wet, ridged surface, likely a roof tile or gutter, with a blurred background. Photograph read: The image is a shallow depth-of-field macro shot with a dark, monochromatic tone. The droplet is in focus, while the foreground and background are out of focus. Lighting appears diffused, creating soft highlights on the water and surface. Photo type: Macro
 - **kickboxing24hoursaday**:  ([link](https://www.threads.com/@kickboxing24hoursaday/post/DhnYAyJkzvv))
   - Photo: Description: An outdoor basketball court with a wet surface and visible court lines is framed by a fence, a shipping container, and a corrugated metal shed. In the background, a grassy field and a line of trees are visible under an overcast, foggy sky. Photograph read: The image is captured under diffuse, flat lighting with a muted color palette. The sky is uniformly gray, and the wet court surface reflects the sky and surrounding elements. The basketball hoop is in focus and prominent, while the background is softly blurred due to atmospheric haze and distance. Photo type: Documentary
 - **keltainentalorannalla**:  ([link](https://www.threads.com/@keltainentalorannalla/post/DhnJs7fFol-))
