@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (86)
+## Needs Reply (87)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **5938crest**:  ([link](https://www.threads.com/@5938crest/post/Dhntl3sGcPb))
@@ -50,6 +50,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Those few droplets on the blade, with everything else melte…_
 - **biggestbeardphotography74**: Rain on a window of a train from Bristol. I'm surprised it actually came out, my camera, all my gear and even my undies were totally soaked. ([link](https://www.threads.com/@biggestbeardphotography74/post/DhndbfpCKXK))
   - _Replying to: Black and white suits this - the streaks read like a little…_
+- **joey1love22**: Isn't it beautiful? 💜 I think it's a morning glory. It does open in the morning! The raindrops made it even prettier. 😊 ([link](https://www.threads.com/@joey1love22/post/Dhntw4ckULQ))
+  - _Replying to: That purple bloom holding its droplets like it dressed up f…_
 - **news693677**:  ([link](https://www.threads.com/@news693677/post/DhmaNuXnam4))
   - Photo: Description: The image displays several blue and yellow frangipani flowers with water droplets on their petals and surrounding green leaves, set against a blurred green background with a bright light source in the upper left. Photograph read: The composition is a close-up with shallow depth of field, emphasizing the flowers in the foreground. Lighting is bright and diffused, with a sun flare visible in the upper left corner. The rendering shows smooth surfaces and saturated colors, with visible water droplets and leaf veins. Photo type: Digital illustration
 - **thallam08**:  ([link](https://www.threads.com/@thallam08/post/Dhm4rJTjytC))

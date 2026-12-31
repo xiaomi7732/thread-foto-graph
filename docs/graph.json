@@ -794,7 +794,7 @@
       "photos": [
         "Description: A close-up of a sharply pointed, dark green leaf with small water droplets clinging to its surface, set against a softly blurred background. Photograph read: The leaf is in focus and occupies the center of the frame, with water droplets visible along its edge. The background is uniformly out of focus with indistinct color gradients. Lighting appears even and diffused, without harsh shadows or highlights. Photo type: Macro"
       ],
-      "reply_count": 566,
+      "reply_count": 567,
       "replies": [
         {
           "username": "jaimeperezc",
@@ -1047,7 +1047,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "joey1love22",
+                  "text": "Isn't it beautiful? \ud83d\udc9c I think it's a morning glory. It does open in the morning! The raindrops made it even prettier. \ud83d\ude0a",
+                  "permalink": "https://www.threads.com/@joey1love22/post/Dhntw4ckULQ",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },
