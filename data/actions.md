@@ -6,9 +6,20 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (83)
+## Needs Reply (87)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **meoluoidilac2026**:  ([link](https://www.threads.com/@meoluoidilac2026/post/Dhl7z6GpDK_))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+- **lsmiller1048**:  ([link](https://www.threads.com/@lsmiller1048/post/Dhl7SDbAOsK))
+  - Photo: (photo pending description - will be described on a future run)
+- **lilbitomagic**: after the storm ([link](https://www.threads.com/@lilbitomagic/post/Dhl6uEsmzRA))
+  - Photo: (photo pending description - will be described on a future run)
+- **lilbitomagic**: after the storm ([link](https://www.threads.com/@lilbitomagic/post/Dhl6MLYm4Cf))
+  - Photo: (photo pending description - will be described on a future run)
 - **localnavy433photography**:  ([link](https://www.threads.com/@localnavy433photography/post/Dhl44J9mIvF))
   - Photo: Description: A purple flower with a yellow center and water droplets is centered against a blurred green fern background. Photograph read: The flower is in focus with visible droplets, while the background ferns are softly out of focus. Lighting is even, illuminating the flower’s petals and center. Color saturation is high, with no visible noise or compression artifacts. Photo type: Macro
   - Photo: Description: The photograph shows a close-up of a large, fan-shaped green leaf with radial veins, wet with water droplets and specks of dark debris. The background is out of focus, containing indistinct green and brown plant matter. Photograph read: The image is a tight close-up with strong directional lighting highlighting the leaf’s texture and water. The leaf occupies the frame, with visible water trails and minor surface imperfections. The background is blurred, suggesting shallow depth of field. Photo type: Macro
