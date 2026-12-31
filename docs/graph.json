@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "18167852293506422",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "The Light We're Leaving Behind \ud83c\udf05 Last day of the year. Show\u2026",
       "text": "The Light We're Leaving Behind \ud83c\udf05 Last day of the year. Show me the light you're carrying out of it - a sunset, a window, a streetlamp, the last glow on something you love. Mine: desert plants in silhouette near Albuquerque, watching the sun go down. ONE photo. Yours. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel What light are you leaving behind?",
@@ -10,7 +10,7 @@
       "photos": [
         "Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape"
       ],
-      "reply_count": 17,
+      "reply_count": 22,
       "replies": [
         {
           "username": "tamara.p.smith",
@@ -19,10 +19,21 @@
           "photos": [
             "Description: A beach at dusk with a fire burning on the sand and fireworks exploding in the sky above the water. The horizon shows a gradient from deep blue to faint orange, with silhouettes of trees and people near the fire. Photograph read: The image is taken at night with a dark sky and a bright fire as the primary light source. The fireworks are captured as bursts of light against the dark background. The foreground is mostly dark, with the fire illuminating the immediate area. The composition is vertical, with the fire and fireworks on the right and the horizon on the left. Photo type: Night scene"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That tiny star holding its own between the bonfire and the fireworks is my favorite detail here. Was Lake Erie putting on this show for long, or did it all peak at once?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhnjDhElNwQ",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "auerbach_photos",
@@ -31,10 +42,21 @@
           "photos": [
             "Description: A beach scene with turquoise water and foamy waves washing ashore under a heavily clouded sky, featuring a faint rainbow arching over the horizon. Photograph read: The image presents a wide, horizontal composition with a low-angle perspective. Lighting is diffuse and muted due to overcast conditions, with no direct sunlight or harsh shadows. The rainbow is visible but faint and partially obscured by clouds. Water surface and sand textures are discernible, but lack sharpness. Photo type: Landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A rainbow that low feels like it is trying to stay out of the storm's way. Did the rain reach you, or did you get to watch it pass from the dry side?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhnjEcnkShp",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "rhinebeck",
@@ -43,10 +65,21 @@
           "photos": [
             "Description: The image captures a sunset sky dominated by warm orange and red hues, with scattered clouds and a faint vertical light beam visible. A small, silhouetted cloud formation appears in the lower-left corner. Photograph read: The sky fills the frame with a gradient from deep orange at the top to pale yellow near the horizon. A vertical beam of light is visible, suggesting atmospheric scattering. Clouds are mostly soft-edged and low-contrast, with some areas appearing slightly hazy or out of focus. Photo type: Atmospheric"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That orange is not holding back at all - I love how the pale streaks cut through it on the right. Was this the peak, or did it get even louder after?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhnjFonoHWo",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "dawnofriverranch",
@@ -73,10 +106,21 @@
                   "text": "She is always beautiful",
                   "permalink": "https://www.threads.com/@dawnofriverranch/post/Dhnh7XEIPUp",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "It shows - thank you for bringing her into the last light of the year.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhnjGxTHGCI",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -107,10 +151,21 @@
                   "text": "It's a new place, with bars and restaurants. The background is Sunderland football club stadium.",
                   "permalink": "https://www.threads.com/@brianroffe/post/Dhnh73jgPnF",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Sounds like a good corner to have found - thanks for adding its lights to the day.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhnjH2FEdTl",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -210,7 +265,7 @@
     },
     {
       "id": "18326116612304838",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll\u2026",
       "text": "Wet Wednesday favorites \ud83c\udfc6 5 wet ones that stopped my scroll: @shotsbybirch - droplet necklace, orange petals @globetoppers - red rain boots, puddle splash simona.koenig_09 - ladybug in a yellow rose @nyankichi5656 - cat shaking off water @jemalovett - feather on wet stones Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhmyEmiOnS2/",
@@ -296,7 +351,7 @@
     },
     {
       "id": "18139152881500388",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Wet Wednesday \ud83d\udca7 Show me something wet - rain on a window, d\u2026",
       "text": "Wet Wednesday \ud83d\udca7 Show me something wet - rain on a window, droplets on a leaf, a puddle holding the sky, steam, spray, anything still dripping. Mine is one leaf blade after the rain, every droplet holding on. ONE photo. Yours. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel What got wet in yours?",
@@ -6817,7 +6872,7 @@
     },
     {
       "id": "18119828921126673",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scro\u2026",
       "text": "Pattern Tuesday favorites \ud83c\udfc6 5 patterns that stopped my scroll: @george.s.photo - chevron wall walker @powder_love_eat - spiral rings and tree @chasingbob - five gulls, five posts @fugitivelightphotoco - pier pilings receding @sfbaynative - atrium corridor tunnel Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhkJTp8OK5A/",
@@ -6960,7 +7015,7 @@
     },
     {
       "id": "18030023198941477",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Pattern Tuesday \ud83c\udf00 Show me a pattern - repeating shapes, tex\u2026",
       "text": "Pattern Tuesday \ud83c\udf00 Show me a pattern - repeating shapes, textures, shadows, tiles, anything that repeats until it becomes the picture. Mine is Karma by Do Ho Suh - figure stacked on figure, each covering the eyes of the one below, shrinking as it climbs. ONE photo. Yours. Replying is consent: \u2022 Top 5 featured tomorrow on Threads, pinned \u2022 Top 3 also in the Instagram reel \u2022 Full credit to the author everywhere \u2022 Standouts may join a best-of-the-week reel What pattern stopped you?",
@@ -10600,7 +10655,7 @@
     },
     {
       "id": "17921430159490561",
-      "label": "photograph, photo, read, description",
+      "label": "photograph, photo, read, type",
       "group": 0,
       "snippet": "Cruise",
       "text": "Cruise",

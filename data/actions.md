@@ -6,19 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (77)
-
-### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
-- **tamara.p.smith**: July 4th - sunset, star, bonfire, fireworks - all favorites, all in one place Lake Erie, NY state ([link](https://www.threads.com/@tamara.p.smith/post/Dhnic07GvCt))
-  - Photo: Description: A beach at dusk with a fire burning on the sand and fireworks exploding in the sky above the water. The horizon shows a gradient from deep blue to faint orange, with silhouettes of trees and people near the fire. Photograph read: The image is taken at night with a dark sky and a bright fire as the primary light source. The fireworks are captured as bursts of light against the dark background. The foreground is mostly dark, with the fire illuminating the immediate area. The composition is vertical, with the fire and fireworks on the right and the horizon on the left. Photo type: Night scene
-- **auerbach_photos**: The light of a rainbow kissed by a storm. ([link](https://www.threads.com/@auerbach_photos/post/DhniXhKpBW2))
-  - Photo: Description: A beach scene with turquoise water and foamy waves washing ashore under a heavily clouded sky, featuring a faint rainbow arching over the horizon. Photograph read: The image presents a wide, horizontal composition with a low-angle perspective. Lighting is diffuse and muted due to overcast conditions, with no direct sunlight or harsh shadows. The rainbow is visible but faint and partially obscured by clouds. Water surface and sand textures are discernible, but lack sharpness. Photo type: Landscape
-- **rhinebeck**:  ([link](https://www.threads.com/@rhinebeck/post/DhnhzFpmzV-))
-  - Photo: Description: The image captures a sunset sky dominated by warm orange and red hues, with scattered clouds and a faint vertical light beam visible. A small, silhouetted cloud formation appears in the lower-left corner. Photograph read: The sky fills the frame with a gradient from deep orange at the top to pale yellow near the horizon. A vertical beam of light is visible, suggesting atmospheric scattering. Clouds are mostly soft-edged and low-contrast, with some areas appearing slightly hazy or out of focus. Photo type: Atmospheric
-- **dawnofriverranch**: She is always beautiful ([link](https://www.threads.com/@dawnofriverranch/post/Dhnh7XEIPUp))
-  - _Replying to: Karma picked a fine seat for the show - that puddle even ke…_
-- **brianroffe**: It's a new place, with bars and restaurants. The background is Sunderland football club stadium. ([link](https://www.threads.com/@brianroffe/post/Dhnh73jgPnF))
-  - _Replying to: The string lights are doing a lovely handoff from that blue…_
+## Needs Reply (72)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
