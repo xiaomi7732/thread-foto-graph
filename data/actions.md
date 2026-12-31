@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (107)
+## Needs Reply (108)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **kazz_bo_**: Perth Western Australia. ([link](https://www.threads.com/@kazz_bo_/post/DhoYgoXk6L4))
+  - Photo: (photo pending description - will be described on a future run)
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhoTztMEqS2))
   - Photo: Description: A sunlit lake stretches toward distant, hazy mountains under a clear blue sky, with foreground foliage in autumnal yellow tones and a tree on the right partially backlit by the sun. Photograph read: The sun is prominent in the upper right, casting lens flare across the frame. The water reflects bright highlights, while the mountains appear as dark silhouettes. Foreground foliage is in sharp focus, contrasting with the hazy background. The sky is uniform blue with no clouds. Photo type: Landscape
 - **bevgallerani**: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))

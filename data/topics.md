@@ -2,10 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, description
+## Topic: photograph, photo, read, type
 
 - **Thread** [18167852293506422](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT): The Light We're Leaving Behind 🌅 Last day of the year. Show me the light you're carrying out of it - a sunset, a window, a streetlamp, the last glow on something you love. Mine: desert plants in silhouette near Albuquerque, watching the sun go down. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What light are you leaving behind?
   - Photo: Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape
+  - **[NEEDS REPLY]** Reply by kazz_bo_: Perth Western Australia. ([link](https://www.threads.com/@kazz_bo_/post/DhoYgoXk6L4))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by therealranameehan:  ([link](https://www.threads.com/@therealranameehan/post/DhoTztMEqS2))
     - Photo: Description: A sunlit lake stretches toward distant, hazy mountains under a clear blue sky, with foreground foliage in autumnal yellow tones and a tree on the right partially backlit by the sun. Photograph read: The sun is prominent in the upper right, casting lens flare across the frame. The water reflects bright highlights, while the mountains appear as dark silhouettes. Foreground foliage is in sharp focus, contrasting with the hazy background. The sky is uniform blue with no clouds. Photo type: Landscape
   - **[NEEDS REPLY]** Reply by bevgallerani: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))
