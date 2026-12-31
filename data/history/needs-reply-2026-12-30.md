@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (65)
+## Needs Reply (66)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhmmCIIkdGB))
@@ -14,6 +14,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
     - Watch-outs: - Dewdrop reflection is small and distorted, limiting identifiable content within it. - Stem surface and thorns show soft focus, reducing fine detail clarity.
 - **marecki_photography**: That was fresh rain, as soon as rain stopped I jumped out with my camera 😁 ([link](https://www.threads.com/@marecki_photography/post/Dhml70zkSuV))
   - _Replying to: Those droplets turn the red petals into little red lenses, …_
+- **writtentoteach**: Some post-editing, I would say ([link](https://www.threads.com/@writtentoteach/post/DhmoWwFCJfM))
+  - _Replying to: The tower going dark while the sky is still putting on a sh…_
 - **news693677**:  ([link](https://www.threads.com/@news693677/post/DhmaNuXnam4))
   - Photo: Description: The image displays several blue and yellow frangipani flowers with water droplets on their petals and surrounding green leaves, set against a blurred green background with a bright light source in the upper left. Photograph read: The composition is a close-up with shallow depth of field, emphasizing the flowers in the foreground. Lighting is bright and diffused, with a sun flare visible in the upper left corner. The rendering shows smooth surfaces and saturated colors, with visible water droplets and leaf veins. Photo type: Digital illustration
 - **ranger1dog**:  ([link](https://www.threads.com/@ranger1dog/post/DhmD8lDnQ6j))
