@@ -17,7 +17,7 @@
           "text": "Flying out of this year, Great Blue Heron",
           "permalink": "https://www.threads.com/@shel_bee_g/post/Dhns1RlkbH-",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A heron is captured in mid-flight against a uniform, solid blue sky. Its wings are fully extended, and its long neck is angled forward with the beak open. Photograph read: The image has a flat, even lighting with no visible shadows or highlights on the bird. The background is a solid, non-textured blue with no atmospheric or cloud detail. The bird\u2019s feathers show some texture, but fine feather detail is not resolved. Photo type: Natural"
           ],
           "needs_response": true,
           "action": "reply",
@@ -29,7 +29,7 @@
           "text": "Sunset West of the Pecos",
           "permalink": "https://www.threads.com/@tuckerstyle/post/Dhns1CNIITS",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: The image captures a twilight horizon with a narrow band of orange and yellow light near the horizon, silhouetted against a darkening sky. A single tree is visible as a dark outline on the left, with indistinct shapes in the foreground and distant background. Photograph read: The sky transitions from near-black at the top to a thin, glowing orange band along the horizon, with faint cloud layers. The foreground and midground are uniformly dark, obscuring detail. The tree\u2019s silhouette is defined but lacks texture or branch detail. No visible motion blur or lens distortion. Photo type: Landscape"
           ],
           "needs_response": true,
           "action": "reply",
@@ -41,7 +41,10 @@
           "text": "I have live in this house for four years never seen the sun like this at 4.00pm and never had a white car to catch the reflection",
           "permalink": "https://www.threads.com/@ben.bennion/post/DhnszbdmBJh",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A white car\u2019s hood reflects a vibrant sunset sky and bare tree silhouettes, with residential rooftops and a second vehicle visible in the background. Photograph read: The foreground is dominated by the glossy reflection on the car\u2019s hood, while the background shows brick houses and leafless trees against a gradient sky of orange, pink, and yellow. The reflection is distorted and elongated, creating a swirling pattern. The background elements are in silhouette, with minimal detail visible on the buildings. Photo type: Reflective"
+          ],
+          "watch_outs": [
+            "The car\u2019s hood reflection is distorted and smeared, obscuring clear detail of the sky or trees within it. The background buildings are underexposed and lack discernible features beyond their shapes and rooflines."
           ],
           "needs_response": true,
           "action": "reply",
