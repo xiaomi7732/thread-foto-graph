@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (87)
+## Needs Reply (88)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **mandopoly**: This iris in my yard after the rain ☔️ ([link](https://www.threads.com/@mandopoly/post/Dhl9KX1mVtT))
+  - Photo: (photo pending description - will be described on a future run)
 - **meoluoidilac2026**:  ([link](https://www.threads.com/@meoluoidilac2026/post/Dhl7z6GpDK_))
   - Photo: Description: Two spherical water droplets rest on the tip of a green leaf, with blurred foliage in the background. The droplets reflect surrounding greenery and light, suggesting a close-up macro shot. Photograph read: The image has a shallow depth of field, with the droplets in focus and the background and foreground foliage blurred. Lighting is even and diffused, illuminating the droplets’ reflective surfaces. Rendering is clear on the droplets and leaf surface, with visible texture on the leaf. Photo type: Macro
   - Photo: Description: A close-up shows several dew droplets clinging to the edge of a green, hairy plant stem, with a softly blurred background of green foliage. Photograph read: The image has a shallow depth of field, with the foreground stem and droplets in focus. Lighting is even and diffused, illuminating the droplets’ translucency and surface texture. The background is uniformly out of focus, creating a smooth green bokeh. Photo type: Macro
