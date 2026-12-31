@@ -10,7 +10,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **fhinafee2023**:  ([link](https://www.threads.com/@fhinafee2023/post/DhnpgjFgHZt))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a paved promenade with a dark metal railing, leading toward a body of water under an overcast sky. Two flagpoles with dark flags stand near the water’s edge, with a rocky or cliff-like structure visible in the distance. Photograph read: The composition is a low-angle view along the promenade, with the horizon line dividing the frame. Lighting is flat and diffuse, with no strong directional light or shadows. The image exhibits a stylized, high-contrast rendering with visible digital artifacts, including a grainy or posterized texture and overexposed water areas. Photo type: Unclear
+    - Watch-outs: - The water and sky are overexposed, causing loss of detail and texture in those areas. - The foreground pavement and railing are underexposed, appearing as dark, indistinct shapes with minimal texture or definition.
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhnoM7dAGyY))
   - Photo: Description: The photograph shows a view through a window frame, with a dark, indistinct foreground and a sky at dusk or dawn displaying pink and orange hues above silhouetted vegetation. Photograph read: The composition is framed by a window’s wooden and metallic border. The sky occupies the upper portion, with clouds illuminated by low light. The lower portion is dominated by a dark, featureless mass, likely foliage or a wall, with only the top edge showing silhouetted branches. Photo type: Still life
 - **thomchesney**:  ([link](https://www.threads.com/@thomchesney/post/Dhnn-uxkp_R))
