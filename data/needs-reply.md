@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **kickboxing24hoursaday**:  ([link](https://www.threads.com/@kickboxing24hoursaday/post/DhnYAyJkzvv))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An outdoor basketball court with a wet surface and visible court lines is framed by a fence, a shipping container, and a corrugated metal shed. In the background, a grassy field and a line of trees are visible under an overcast, foggy sky. Photograph read: The image is captured under diffuse, flat lighting with a muted color palette. The sky is uniformly gray, and the wet court surface reflects the sky and surrounding elements. The basketball hoop is in focus and prominent, while the background is softly blurred due to atmospheric haze and distance. Photo type: Documentary
 - **keltainentalorannalla**:  ([link](https://www.threads.com/@keltainentalorannalla/post/DhnJs7fFol-))
   - Photo: Description: The photograph shows close-up, top-down views of several green, palmate leaves with water droplets resting on their surfaces. The leaves radiate from central points, creating a radial pattern. Photograph read: The image is composed of overlapping leaf clusters, with visible veins and dew droplets. Lighting is even and diffused, highlighting surface texture and water beads. Rendering is sharp enough to discern leaf structure and droplet shapes, with no obvious signs of motion blur or chromatic aberration. Photo type: Macro
 - **patriceadamico**:  ([link](https://www.threads.com/@patriceadamico/post/DhnJTY3EUE5))
