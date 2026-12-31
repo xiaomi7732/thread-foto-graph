@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (68)
+## Needs Reply (69)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **chris26fu**:  ([link](https://www.threads.com/@chris26fu/post/Dhmw7BejgPG))
+  - Photo: (photo pending description - will be described on a future run)
 - **mcdonald6162**:  ([link](https://www.threads.com/@mcdonald6162/post/DhmsX4gGOQy))
   - Photo: Description: A brown and white dog is in shallow water, yawning widely with its mouth open. The water is clear enough to see the bottom, which has visible pebbles and ripples. Photograph read: The image is taken from a slightly elevated angle, with bright, direct sunlight creating reflections on the water’s surface. The dog is in focus, and the water’s clarity allows for visible texture of the bottom. The composition centers the dog, with water ripples radiating outward. Photo type: Natural
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhmmCIIkdGB))
