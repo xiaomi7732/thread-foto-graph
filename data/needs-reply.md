@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (82)
+## Needs Reply (83)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **writtentoteach**:  ([link](https://www.threads.com/@writtentoteach/post/DhmbT4DiF8G))
@@ -71,6 +71,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Committed. That dog is not waiting for better weather. Does…_
 - **westheadmonicamarie**:  ([link](https://www.threads.com/@westheadmonicamarie/post/DhlXYofoLwW))
   - Photo: Description: A partially consumed Stella Artois beer can and a frosted glass sit on a granite countertop, beside a lit candle in a glass jar and a tray with snacks. A pair of sunglasses rests nearby, with a window and outdoor patio furniture visible in the background. Photograph read: The image is taken from a slightly elevated angle, with natural daylight illuminating the scene. The candle provides a warm, localized glow, contrasting with the cooler ambient light. The focus is generally adequate, though some areas, like the glass and can, show slight softness. Reflections and condensation are visible on the glass. Photo type: Casual lifestyle
+- **mdalida378**: The Ducks were swimming on Lake Ontario! ([link](https://www.threads.com/@mdalida378/post/DhmbtMpG785))
+  - _Replying to: Rings on rings on rings - the balcony got the full performa…_
 - **the_corona_kitties**: I was going for urban meets nature shot 👀 ([link](https://www.threads.com/@the_corona_kitties/post/DhluLRpn1g1))
   - _Replying to: Sunset ahead, wet road shining back - that drive looks bett…_
 - **the_corona_kitties**: I was heading home! Texas sunsets are the best ❤️ ([link](https://www.threads.com/@the_corona_kitties/post/Dhlr7D_nw5s))
