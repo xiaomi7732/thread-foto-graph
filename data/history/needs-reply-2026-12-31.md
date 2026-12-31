@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (101)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/Dhn46niGsUP))
+  - Photo: (photo pending description - will be described on a future run)
 - **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/Dhn4gfLHXsI))
   - Photo: Description: A wide expanse of water under a gradient sky transitioning from orange to deep red, with distant mountain silhouettes and a small, dark structure in the water. Photograph read: The sky dominates the frame with smooth, horizontal color bands. The sun is a faint glow near the horizon. Water reflects the sky’s hues with gentle ripples. A single vertical structure stands in the water on the right. The foreground is dark and indistinct. Photo type: Landscape
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
