@@ -359,7 +359,7 @@
       "photos": [
         "Description: A close-up of a sharply pointed, dark green leaf with small water droplets clinging to its surface, set against a softly blurred background. Photograph read: The leaf is in focus and occupies the center of the frame, with water droplets visible along its edge. The background is uniformly out of focus with indistinct color gradients. Lighting appears even and diffused, without harsh shadows or highlights. Photo type: Macro"
       ],
-      "reply_count": 560,
+      "reply_count": 561,
       "replies": [
         {
           "username": "jaimeperezc",
@@ -1715,7 +1715,22 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "colpod_movement",
+                          "text": "This is in an old quarry and is looked after to help nature make the most of the situation. Often something in bloom. It is a great place to wander around. This was happening earlier today. It's a little oasis of joy.",
+                          "permalink": "https://www.threads.com/@colpod_movement/post/DhnkYUcIByB",
+                          "photos": [
+                            "(photo pending description - will be described on a future run)",
+                            "(photo pending description - will be described on a future run)",
+                            "(photo pending description - will be described on a future run)"
+                          ],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }

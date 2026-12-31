@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (72)
+## Needs Reply (73)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
@@ -41,6 +41,11 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows a low-angle view of a wet, textured surface in the foreground, with a blurred silhouette of a person standing on a deck or balcony in the midground, facing a sunset over distant hills and trees. Photograph read: The foreground surface is in focus, displaying water droplets reflecting light, while the background is softly blurred. The sun is low and bright, creating lens flare and backlighting the silhouette. The sky transitions from golden near the horizon to darker blue above. Photo type: Aesthetic
 - **lilbitomagic**: You're welcome 😊 Honesty is the way 🙏 ([link](https://www.threads.com/@lilbitomagic/post/DhnTbcgm9WE))
   - _Replying to: Both at once is usually the honest answer. Thanks for sayin…_
+- **colpod_movement**: This is in an old quarry and is looked after to help nature make the most of the situation. Often something in bloom. It is a great place to wander around. This was happening earlier today. It's a little oasis of joy. ([link](https://www.threads.com/@colpod_movement/post/DhnkYUcIByB))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: We could all use a beacon in the winter gloom. Thanks for s…_
 - **smilingjeannie**: Kulen Mountains, Cambodia ([link](https://www.threads.com/@smilingjeannie/post/Dhls7Vunavg))
   - Photo: Description: A young boy sits in shallow water, laughing with his head tilted back, as water splashes around him. The background is a dense, bright spray of water droplets, obscuring any discernible environment. Photograph read: The image is captured with high contrast between the bright, sparkling water droplets and the darker tones of the boy’s skin and wet hair. The subject is centrally framed, but the water spray creates a textured, overexposed background. The water droplets are visible as individual bright spots, indicating motion or spray. Photo type: Action
     - Watch-outs: The water spray in the background is so bright and dense that it obscures background context and reduces contrast for the subject. The boy’s face and upper body are partially obscured by water droplets and motion blur, limiting facial detail and skin texture.
