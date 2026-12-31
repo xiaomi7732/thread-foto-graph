@@ -10,8 +10,45 @@
       "photos": [
         "Description: A close-up of a sharply pointed, dark green leaf with small water droplets clinging to its surface, set against a softly blurred background. Photograph read: The leaf is in focus and occupies the center of the frame, with water droplets visible along its edge. The background is uniformly out of focus with indistinct color gradients. Lighting appears even and diffused, without harsh shadows or highlights. Photo type: Macro"
       ],
-      "reply_count": 504,
+      "reply_count": 513,
       "replies": [
+        {
+          "username": "therealranameehan",
+          "text": "",
+          "permalink": "https://www.threads.com/@therealranameehan/post/DhmmCIIkdGB",
+          "photos": [
+            "(photo pending description - will be described on a future run)",
+            "(photo pending description - will be described on a future run)",
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
+        {
+          "username": "conny_bogers",
+          "text": "",
+          "permalink": "https://www.threads.com/@conny_bogers/post/DhmkqusAIcc",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": false,
+          "action": null,
+          "hidden": false,
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That single droplet at the twig tip, holding all that light against the soft green blur - I think leaving everything else out of focus was exactly right. How long did it hang there for you?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhmlgOckUvw",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
+        },
         {
           "username": "marecki_photography",
           "text": "",
@@ -19,10 +56,32 @@
           "photos": [
             "Description: A close-up shows the underside of a deep red, tubular flower, likely a trumpet vine or similar species, with numerous water droplets clinging to its surface. The flower\u2019s stem is visible at the top, transitioning from green to red, against a uniformly dark background. Photograph read: The image is a macro shot with strong directional lighting that highlights the texture and gloss of the petals and droplets. The background is completely black, isolating the subject. The droplets are rendered with high clarity, showing reflections and subtle surface detail. The flower\u2019s structure is visible, with distinct petal edges and a central stem. Photo type: Macro"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Those droplets turn the red petals into little red lenses, especially the big one near the point. Was this fresh rain, or did you mist it yourself?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhmlhSJkXzV",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": [
+                {
+                  "username": "marecki_photography",
+                  "text": "That was fresh rain, as soon as rain stopped I jumped out with my camera \ud83d\ude01",
+                  "permalink": "https://www.threads.com/@marecki_photography/post/Dhml70zkSuV",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
+            }
+          ]
         },
         {
           "username": "writtentoteach",
@@ -176,10 +235,21 @@
                   "text": "It was still hanging on when I left\u2014a tiny bit of quiet resilience in the dark. \ud83c\udf3f\ud83d\udca7",
                   "permalink": "https://www.threads.com/@___nila.savitri/post/Dhmh72MmtVv",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Still hanging on when you left - that is the perfect ending for it. Thanks for bringing that quiet one here.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhmliW8looL",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -227,7 +297,29 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "joeumba",
+                  "text": "He was definitely over the rain!!",
+                  "permalink": "https://www.threads.com/@joeumba/post/DhmksXWEV5p",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Poor Poco. That soaked, patient face says it all - thanks for sharing him.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/Dhmljb6FinV",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -729,7 +821,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "mikapulk",
+                          "text": "My pleasure\ud83d\ude42",
+                          "permalink": "https://www.threads.com/@mikapulk/post/Dhmks2ZEerh",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "like",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
