@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (98)
+## Needs Reply (100)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/Dhn4gfLHXsI))
+  - Photo: (photo pending description - will be described on a future run)
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
 - **kennethstevenson9**: A visit from the spirit in the sky. ([link](https://www.threads.com/@kennethstevenson9/post/Dhn21csmAzX))
@@ -40,6 +42,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **bojonvelvet2.0**: It’s a fish eye. The entire SF Embarcadero is full of large scale art. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhn0SQzkcHX))
   - Photo: Description: A large metallic fish sculpture with a reflective eye and scale-like body dominates the foreground, with a suspension bridge visible in the background under a cloudy sky. A smaller, dark, ornate sculpture stands to the left. Photograph read: The image is taken from a slightly elevated angle, capturing the sculptures and the bridge. Lighting is diffuse, with no harsh shadows, suggesting overcast conditions. The sky is filled with soft clouds, and the scene is evenly illuminated without obvious overexposure or underexposure. Photo type: Documentary
   - _Replying to: The whole waterfront squeezed into one shiny dome, sky and …_
+- **abnerabel125**: Not too long. Between me moving and trying to get in the right place. ([link](https://www.threads.com/@abnerabel125/post/Dhn3_w1oxDe))
+  - _Replying to: One droplet, doing the work of a whole sunrise. How long di…_
 - **5938crest**: Taken at a surprisingly smog free day from a hotel room in Cairo a month ago ([link](https://www.threads.com/@5938crest/post/Dhn0HpBGSLi))
   - _Replying to: Pyramids reduced to two dark triangles under all that gold …_
 - **vuurenbernadettevan**: No... just got darker. ([link](https://www.threads.com/@vuurenbernadettevan/post/Dhnyfbyksas))
