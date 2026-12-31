@@ -8,8 +8,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **localnavy433photography**:  ([link](https://www.threads.com/@localnavy433photography/post/Dhl44J9mIvF))
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A purple flower with a yellow center and water droplets is centered against a blurred green fern background. Photograph read: The flower is in focus with visible droplets, while the background ferns are softly out of focus. Lighting is even, illuminating the flower’s petals and center. Color saturation is high, with no visible noise or compression artifacts. Photo type: Macro
+  - Photo: Description: The photograph shows a close-up of a large, fan-shaped green leaf with radial veins, wet with water droplets and specks of dark debris. The background is out of focus, containing indistinct green and brown plant matter. Photograph read: The image is a tight close-up with strong directional lighting highlighting the leaf’s texture and water. The leaf occupies the frame, with visible water trails and minor surface imperfections. The background is blurred, suggesting shallow depth of field. Photo type: Macro
 - **patriciafullerforcier**:  ([link](https://www.threads.com/@patriciafullerforcier/post/Dhl3q5eGP7k))
   - Photo: Description: The image captures a cityscape along a waterfront with a visible rainbow arching across a cloudy sky, featuring buildings, trees, palm trees, and distant mountains. Photograph read: The composition is wide, with the rainbow dominating the upper half. Lighting is diffused by clouds, creating soft shadows and muted tones. The rendering shows natural color saturation and visible cloud texture, with no apparent distortion or compression artifacts. Photo type: Landscape
 - **mikapulk**:  ([link](https://www.threads.com/@mikapulk/post/Dhl01B9kQGJ))
