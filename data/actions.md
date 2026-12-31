@@ -6,11 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (73)
+## Needs Reply (75)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
-- **dawnofriverranch**: Sunset in Karma's eyes ([link](https://www.threads.com/@dawnofriverranch/post/DhnhlkJIIJT))
-  - Photo: Description: A horse’s head and neck are visible in profile, positioned near an open doorway, looking out over a muddy puddle toward a field under a vibrant sunset sky. Photograph read: The scene is illuminated by warm, low-angle sunlight from the horizon, casting a glow on the horse’s mane and shoulder. The sky displays a gradient from orange near the horizon to blue above. The foreground puddle reflects the sky and surrounding terrain. The horse’s face is partially in shadow, with visible texture in its coat and mane. Photo type: Natural
+- **rhinebeck**:  ([link](https://www.threads.com/@rhinebeck/post/DhnhzFpmzV-))
+  - Photo: (photo pending description - will be described on a future run)
+- **dawnofriverranch**: She is always beautiful ([link](https://www.threads.com/@dawnofriverranch/post/Dhnh7XEIPUp))
+  - _Replying to: Karma picked a fine seat for the show - that puddle even ke…_
+- **brianroffe**: It's a new place, with bars and restaurants. The background is Sunderland football club stadium. ([link](https://www.threads.com/@brianroffe/post/Dhnh73jgPnF))
+  - _Replying to: The string lights are doing a lovely handoff from that blue…_
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
@@ -218,7 +222,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (29)
+## Needs Like (30)
+
+### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- qwerasd_0800: 那是在遠方作業的漁船燈光😆😆 ([link](https://www.threads.com/@qwerasd_0800/post/DhniKBJD6-k))
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - detc.ig: Catharanthus roseus ([link](https://www.threads.com/@detc.ig/post/DhmG0cMnWoG))
