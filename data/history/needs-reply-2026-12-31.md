@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (120)
+## Needs Reply (122)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **giedregasiunas**:  ([link](https://www.threads.com/@giedregasiunas/post/DhoHlJEpe3g))
@@ -97,6 +97,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Those two dark trees make a perfect doorway for that orange…_
 - **ulrike6417**: Ich hab es gesehen, und gedacht das könnte cool aussehen!🤷‍♀️🤩 ([link](https://www.threads.com/@ulrike6417/post/Dhn7qWYAJMP))
   - _Replying to: Pink sky, black hedge, and just the top leaves catching fir…_
+- **rhinebeck**: That was the peak—seemed like the sky opened an archway—could it have been a stairway to heaven 😉? ([link](https://www.threads.com/@rhinebeck/post/DhoMAR7FRsr))
+  - _Replying to: That orange is not holding back at all - I love how the pal…_
 - **granfran66**: Half way... From Perth to Bennett Lake ([link](https://www.threads.com/@granfran66/post/DhoFJSwn42Y))
   - _Replying to: I think giving the sky most of the frame is exactly right h…_
 - **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDIEvgQSW))
@@ -123,6 +125,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That purple bloom holding its droplets like it dressed up f…_
 - **chris26fu**: That was at the temple festival in Thimphu / Bhutan ([link](https://www.threads.com/@chris26fu/post/Dhn2vpIhVGN))
   - _Replying to: Dancing in the rain in full color, umbrellas everywhere beh…_
+- **therealranameehan**: Yes..thank you! ([link](https://www.threads.com/@therealranameehan/post/DhoMMrsEn0k))
+  - _Replying to: A red rose beaded all over, with a droplet just about to dr…_
 - **news693677**:  ([link](https://www.threads.com/@news693677/post/DhmaNuXnam4))
   - Photo: Description: The image displays several blue and yellow frangipani flowers with water droplets on their petals and surrounding green leaves, set against a blurred green background with a bright light source in the upper left. Photograph read: The composition is a close-up with shallow depth of field, emphasizing the flowers in the foreground. Lighting is bright and diffused, with a sun flare visible in the upper left corner. The rendering shows smooth surfaces and saturated colors, with visible water droplets and leaf veins. Photo type: Digital illustration
 - **thallam08**:  ([link](https://www.threads.com/@thallam08/post/Dhm4rJTjytC))
