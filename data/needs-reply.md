@@ -12,7 +12,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **cnh_images**: This little pool of water in a hollowed-out tree stump stopped me dead in my tracks, especially after I saw the sky reflected within it. ([link](https://www.threads.com/@cnh_images/post/DhnfAm6IFJR))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a natural frame formed by a mossy, weathered tree root or branch, through which a small pool of water reflects a blue sky and tree silhouettes. The foreground is out of focus, with fallen leaves and bark visible. Photograph read: The composition uses a shallow depth of field, with the foreground elements blurred and the reflection in the water in focus. Lighting appears to be natural daylight, with highlights on the moss and leaves. The rendering shows a clear contrast between the blurred foreground and the sharp reflection. Photo type: Nature
 - **j3ffreydwilliams**: Just one. I noticed a drop falling about every 2 seconds and just timed it. I let about 6 or 7 go by as I got the timing down. The droplet trail was not noticed with the naked eye. That part was just a serendipitous extra. I shot it at f/1.4 to isolate the drop which I had already focused on the spot where it was dripping. ([link](https://www.threads.com/@j3ffreydwilliams/post/Dhndh7bDT36))
   - _Replying to: That falling droplet, caught mid-drop with its little trail…_
 - **gertvk79**: Yes, i had to lay down and waited 1 hour to taken this foto's ([link](https://www.threads.com/@gertvk79/post/Dhnc8BFlySE))
