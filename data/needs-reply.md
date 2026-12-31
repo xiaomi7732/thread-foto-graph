@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (96)
+## Needs Reply (97)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **kennethstevenson9**: A visit from the spirit in the sky. ([link](https://www.threads.com/@kennethstevenson9/post/Dhn21csmAzX))
+  - Photo: (photo pending description - will be described on a future run)
 - **mazpaz46**:  ([link](https://www.threads.com/@mazpaz46/post/Dhn2mBiCKwr))
   - Photo: Description: The photograph shows a canal scene under a brick bridge, with sunlight casting diagonal shadows across the wall and its reflection in the water. A narrowboat is moored on the right, and modern buildings are visible in the background. Photograph read: The composition is framed by the bridge’s structure, with strong diagonal light patterns. Lighting is directional, creating high contrast between sunlit and shadowed areas. Reflections in the water are visible but distorted by ripples. The image appears to be captured with a standard camera, showing natural depth of field and no obvious distortion. Photo type: Urban landscape
 - **newtoem**:  ([link](https://www.threads.com/@newtoem/post/Dhn16cTm9v2))
