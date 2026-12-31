@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **jh1962bike**: Last rays of sunlight for the year. Happy new year to all. ([link](https://www.threads.com/@jh1962bike/post/DhnnynvpbYU))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An open grassy field stretches toward a dark tree line under a cloudy sky with a bright, diffused light source near the horizon. Photograph read: The sky dominates the upper portion with layered clouds, some illuminated from below. The field is evenly lit with soft, diffuse light, showing texture in the grass. The tree line is a dark silhouette. No visible lens distortion or chromatic aberration. Photo type: Landscape
 - **olde_hippie_dude**: I always look out the window when I get up. If I see the sky developing, I grab my camera and walk around my property. This is from my porch. ([link](https://www.threads.com/@olde_hippie_dude/post/Dhnn14fjsvl))
   - _Replying to: New Year's Eve sunrise - starting the last day right at the…_
 - **32groove**: The Great Frigatebird was a true moment of serendipity! I was actually photographing a Dry Tortugas sunrise from the ramparts of Fort Jefferson as the bird arrived in frame. It was totally unplanned and only discovered in post-edit!!! ([link](https://www.threads.com/@32groove/post/Dhnnn66mESK))
