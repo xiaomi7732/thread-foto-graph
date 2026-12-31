@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (99)
+## Needs Reply (100)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **bevgallerani**: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))
@@ -31,6 +31,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
 - **mlaj69**: Probably about 25° ([link](https://www.threads.com/@mlaj69/post/DhoO4Von5at))
   - _Replying to: A sun pillar to start New Year's Eve - the year showing off…_
+- **suzannecheavens**: Yes, alarmingly so. Felt it in my throat and eyes during my morning walk. ([link](https://www.threads.com/@suzannecheavens/post/DhoStYpBKVy))
+  - _Replying to: Wildfire smoke turning the sun into a small orange coin ove…_
 - **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
   - Photo: Description: A sun near the horizon casts a bright, warm glow over a vast, calm body of water, with a long, shimmering reflection extending toward the viewer. A faint line of buoys stretches horizontally across the lower portion of the frame. Photograph read: The image is dominated by a monochromatic orange-yellow palette, with the sun as a bright disc and its reflection as a vertical streak of glittering light. The water surface shows gentle ripples, and the horizon is hazy with indistinct silhouettes. The overall rendering is smooth and uniform, lacking visible texture or sharpness. Photo type: Landscape
   - _Replying to: 31. 12.2027 Vietnam_
