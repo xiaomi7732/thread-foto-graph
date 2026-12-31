@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (101)
+## Needs Reply (102)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **wendyloveswalking**:  ([link](https://www.threads.com/@wendyloveswalking/post/Dhn5w7GGikv))
+  - Photo: (photo pending description - will be described on a future run)
 - **aimeeday5883**:  ([link](https://www.threads.com/@aimeeday5883/post/Dhn46niGsUP))
   - Photo: Description: The photograph shows a cloudy sky with a visible sunlit break near the horizon, framed by the silhouettes of bare trees. The foreground contains thin branches, and distant hills are faintly visible beneath the glow. Photograph read: The sky dominates the frame with layered clouds, some illuminated by a low sun. Trees are rendered as dark silhouettes against the horizon glow. A thin, straight object, possibly a stick or wire, extends diagonally across the image. The image lacks visible sharpness or texture in the clouds or foliage. Photo type: Landscape
 - **steve.cozort**:  ([link](https://www.threads.com/@steve.cozort/post/Dhn4gfLHXsI))
