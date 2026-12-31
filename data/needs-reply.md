@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **chenguangzhan**:  ([link](https://www.threads.com/@chenguangzhan/post/DhmJOqKmO53))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows close-up plant stems covered in numerous small, frozen droplets, with a dark, blurred background featuring bokeh highlights. Photograph read: The foreground is in focus, revealing crystalline droplets and green stems. Background elements are out of focus, creating circular bokeh. Lighting appears diffused, illuminating the droplets with soft reflections. The image has a shallow depth of field. Photo type: Macro
 - **joeumba**: Poco the wet cow! ([link](https://www.threads.com/@joeumba/post/DhmHxo5ke-H))
   - Photo: Description: A close-up black-and-white portrait of a cow’s face, focusing on its forehead, eyes, and nose, with wet or matted fur texture visible. Photograph read: The image is a high-contrast monochrome portrait with strong directional lighting from the front, emphasizing fur texture and facial contours. The subject is centrally framed, with the nose and eyes as primary focal points. The background is uniformly dark and indistinct. Photo type: Portrait
 - **yvettemjarrell**:  ([link](https://www.threads.com/@yvettemjarrell/post/DhmHZAOlh1U))
