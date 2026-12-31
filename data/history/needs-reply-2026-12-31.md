@@ -4,7 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (76)
+## Needs Reply (77)
+
+### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **thomchesney**: A long time, several minutes with shifting waves of red and indigo. 🌅 ([link](https://www.threads.com/@thomchesney/post/Dhnrwv7Eram))
+  - _Replying to: That sky is doing all the talking - red cloud after red clo…_
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
