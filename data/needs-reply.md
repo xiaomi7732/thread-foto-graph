@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **suzannecheavens**: Wildfire smoke over the valley one summer morning ([link](https://www.threads.com/@suzannecheavens/post/DhnyKwZmW2a))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A stream flows through a grassy valley with scattered rocks and a lone pine tree, set against layered mountain ranges under a hazy, golden sky with a visible sun. Photograph read: The sun casts a warm, diffuse glow across the scene, with its reflection shimmering on the water. The foreground shows textured rocks and grass, while midground and background mountains recede in atmospheric haze. The image has a soft, slightly muted tonal range with no obvious sharpness or contrast issues. Photo type: Landscape
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **jaimeperezc**:  ([link](https://www.threads.com/@jaimeperezc/post/Dhng7MpIOma))
