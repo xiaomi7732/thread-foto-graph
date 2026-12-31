@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **dawnofriverranch**: Sunset in Karma's eyes ([link](https://www.threads.com/@dawnofriverranch/post/DhnhlkJIIJT))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A horse’s head and neck are visible in profile, positioned near an open doorway, looking out over a muddy puddle toward a field under a vibrant sunset sky. Photograph read: The scene is illuminated by warm, low-angle sunlight from the horizon, casting a glow on the horse’s mane and shoulder. The sky displays a gradient from orange near the horizon to blue above. The foreground puddle reflects the sky and surrounding terrain. The horse’s face is partially in shadow, with visible texture in its coat and mane. Photo type: Natural
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
