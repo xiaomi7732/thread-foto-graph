@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **qwerasd_0800**:  ([link](https://www.threads.com/@qwerasd_0800/post/Dhng2l6D2wV))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image captures a twilight seascape with a dark shoreline, a silhouetted breakwater, and a distant ship on the horizon under a gradient sky transitioning from orange to blue, with a visible moon and a small bright disc on the water. Photograph read: The sky displays a smooth color gradient from warm orange near the horizon to cooler blue above, with scattered dark clouds. The water reflects the sky’s hues, and the breakwater and ship are rendered as dark silhouettes. The moon is a distinct, bright circular point in the upper sky. Photo type: Landscape
 - **granfran66**: I love my sunset drives home ([link](https://www.threads.com/@granfran66/post/Dhngp88ICVM))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A wide field under a dramatic sky at sunset, with bare trees silhouetted against a cloud-filled horizon glowing with orange and yellow light. Photograph read: The sky dominates the frame with layered clouds illuminated by the setting sun. The foreground field is dark and flat, with the trees appearing as dark, leafless shapes. The horizon shows a bright band of light, but no discernible sun disc. The image lacks visible sharpness or texture in the field or trees. Photo type: Landscape
 - **oneillwendie**: Kitchener Ontario December sunset ([link](https://www.threads.com/@oneillwendie/post/DhngKDTDXNi))
   - Photo: Description: The photograph captures a twilight sky with streaks of pink, orange, and gray clouds above a dark silhouette of bare trees and residential rooftops. The foreground is dimly lit, showing a fence and pavement. Photograph read: The sky dominates the frame with layered cloud formations illuminated by the setting or rising sun. The horizon is dark, with tree and house silhouettes contrasting against the vibrant sky. The image lacks visible sharpness or texture in the foreground elements. Photo type: Landscape
 
@@ -20,7 +20,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **jaimeperezc**:  ([link](https://www.threads.com/@jaimeperezc/post/Dhng7MpIOma))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A sea duck, likely a common eider, is captured mid-action in the water, splashing as it surfaces. The background consists of rippling, blue-gray water under diffuse lighting. Photograph read: The subject is centered in the frame, with dynamic water splashes around it. Lighting highlights the water’s surface and the bird’s head, while the water in the foreground is darker and less reflective. The image has a shallow depth of field, with the background water blurred. Photo type: Wildlife
 - **actuallyashley_daily1**:  ([link](https://www.threads.com/@actuallyashley_daily1/post/DhnfW8zE9OZ))
   - Photo: Description: The photograph captures raindrops falling into a shallow puddle on a gravel surface, with a blurred background featuring trees and a building with arched colonnades. Photograph read: The foreground is in focus, showing water ripples and pebbles, while the background is softly out of focus. Lighting is diffuse and even, with no harsh shadows or highlights. The color palette is cool and muted, dominated by blues and grays. Photo type: Low-angle landscape
     - Watch-outs: Foreground: Water droplet impact is visible but lacks fine detail due to shallow depth of field. Background: Architectural features are indistinct due to bokeh and motion blur from rain.
