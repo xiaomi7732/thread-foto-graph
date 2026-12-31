@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (96)
+## Needs Reply (97)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **ranger1dog**:  ([link](https://www.threads.com/@ranger1dog/post/DhmD8lDnQ6j))
+  - Photo: (photo pending description - will be described on a future run)
 - **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhmCHB2H505))
   - Photo: Description: A coastal scene shows waves breaking on a dark sand beach under a cloudy sky, with lush green foliage in the foreground. Photograph read: The image has a wide view with soft, diffused lighting. Clouds dominate the upper frame, and the sea shows gentle waves. Foreground foliage is in focus, while the beach and ocean are slightly softer, suggesting a shallow depth of field or atmospheric haze. Photo type: Landscape
 - **detc.ig**:  ([link](https://www.threads.com/@detc.ig/post/DhmAUKyHefe))
