@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **joey1love22**:  ([link](https://www.threads.com/@joey1love22/post/Dhm1AJLkRC6))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A close-up shows a purple morning glory flower with water droplets, surrounded by green leaves and vines. Other flowers and buds are visible in the blurred background. Photograph read: The main subject is in focus, with shallow depth of field blurring the background. Lighting is soft and diffused, likely from an overcast sky or indirect sunlight. Color saturation is moderate, with no visible color casts or overexposure. Photo type: Natural
 - **chris26fu**:  ([link](https://www.threads.com/@chris26fu/post/Dhmw7BejgPG))
   - Photo: Description: Performers in elaborate, colorful traditional costumes dance in the rain on a wet surface, with spectators holding umbrellas seated on tiered steps behind them. Photograph read: The image captures motion with visible rain droplets and motion blur on the dancers. Lighting is diffuse, likely from overcast conditions, with saturated colors. The foreground dancers are in sharper focus than the background spectators, who are blurred and partially obscured by umbrellas and rain. Photo type: Cultural Performance
 - **mcdonald6162**:  ([link](https://www.threads.com/@mcdonald6162/post/DhmsX4gGOQy))
