@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **monaw17**:  ([link](https://www.threads.com/@monaw17/post/DhoBZRamQC5))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A silhouette of a bird in flight is centered against a dramatic sky at sunset over a rocky coastline with ocean waves. The sky displays layered clouds illuminated in orange and yellow hues, with a darker horizon. Photograph read: The image captures a wide coastal scene with the bird as a central subject. Lighting is low-contrast, with the bird and foreground rocks appearing dark against a softly lit sky. The sky’s color gradient is visible, but details are not sharply defined. The water surface shows gentle motion and reflects the sky’s tones. Photo type: Landscape
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DhoA1aMCNNW))
   - Photo: Description: The photograph shows two water droplets clinging to a dark, wet branch against a blurred background of out-of-focus lights and tree limbs. The scene appears to be taken at night or in low-light conditions. Photograph read: The image has a shallow depth of field, with the droplets in sharp focus while the background is heavily blurred. Lighting is low, with bokeh from distant artificial lights. The droplets reflect light, creating bright specular highlights. The branch surface shows minor texture and moisture. Photo type: Macro
 - **kona_bob_4**:  ([link](https://www.threads.com/@kona_bob_4/post/Dhn-u8SmBdJ))
