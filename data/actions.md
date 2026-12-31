@@ -6,7 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (73)
+## Needs Reply (75)
+
+### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **silmarillioncollector**: Late afternoon sun on the clouds. ([link](https://www.threads.com/@silmarillioncollector/post/Dhnk7HhAMxO))
+  - Photo: (photo pending description - will be described on a future run)
+- **jessgperry**:  ([link](https://www.threads.com/@jessgperry/post/DhnkzTUmQfz))
+  - Photo: (photo pending description - will be described on a future run)
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
 - **nyankichi5656**: One chance, one shot. I am a cat photographer. I stumbled upon this scene by chance; the moment the cat appeared, completely soaked, I anticipated what would happen next—so I increased my shutter speed and waited for the cat to shake itself dry. ([link](https://www.threads.com/@nyankichi5656/post/Dhncd9nn_7c))
@@ -219,12 +225,13 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (30)
+## Needs Like (31)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - qwerasd_0800: 那是在遠方作業的漁船燈光😆😆 ([link](https://www.threads.com/@qwerasd_0800/post/DhniKBJD6-k))
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- keltainentalorannalla: The water💦 ([link](https://www.threads.com/@keltainentalorannalla/post/DhnkhSJGLwE))
 - detc.ig: Catharanthus roseus ([link](https://www.threads.com/@detc.ig/post/DhmG0cMnWoG))
 - mikapulk: My pleasure🙂 ([link](https://www.threads.com/@mikapulk/post/Dhmks2ZEerh))
 - grpalisade: Loveland Colorado ([link](https://www.threads.com/@grpalisade/post/DhlxIvtIGqA))
