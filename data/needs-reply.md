@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDEtwgSoe))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a low-angle view looking upward through a structure made of intertwined, weathered wooden logs and branches, with bright yellow autumn leaves visible through gaps in the canopy above. Photograph read: The composition is dominated by converging vertical and diagonal lines of wood, creating a sense of depth toward a bright, sunlit sky. Lighting is high-contrast, with strong backlighting from above, causing some areas to be overexposed and others to be in deep shadow. Rendering is naturalistic, with visible texture in the wood grain and bark. Photo type: Naturalistic
 - **rikki_nidley**: Yellowstone 10/2/26 ([link](https://www.threads.com/@rikki_nidley/post/DhoCN06DyIG))
   - Photo: Description: A bison stands in a field of dry, golden grass near a body of water, with its head lowered and one horn visible. The foreground includes a low stone barrier. Photograph read: The image is taken in bright, directional light casting strong shadows, with the bison’s body partially silhouetted. The grass and water show natural texture, and the stone barrier is clearly defined. No visible signs of motion blur or focus issues. Photo type: Natural landscape
 - **monaw17**:  ([link](https://www.threads.com/@monaw17/post/DhoBZRamQC5))
@@ -91,7 +91,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **ulrike6417**: Ich hab es gesehen, und gedacht das könnte cool aussehen!🤷‍♀️🤩 ([link](https://www.threads.com/@ulrike6417/post/Dhn7qWYAJMP))
   - _Replying to: Pink sky, black hedge, and just the top leaves catching fir…_
 - **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDIEvgQSW))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A turbulent, muddy river flows through a channel, with a brown brick building elevated on stilts in the background. The scene is overcast, with trees and hills visible on the right and distant structures on the left. Photograph read: The image is captured under diffuse, flat lighting with no strong directional light source. The river’s surface shows motion blur and texture, while the building and surrounding elements are relatively in focus. The color palette is muted, dominated by browns and grays. Photo type: Documentary
   - _Replying to: And if you missed them: the Wet Wednesday favorites are up …_
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
