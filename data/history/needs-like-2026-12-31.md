@@ -4,13 +4,14 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (31)
+## Needs Like (32)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - qwerasd_0800: 那是在遠方作業的漁船燈光😆😆 ([link](https://www.threads.com/@qwerasd_0800/post/DhniKBJD6-k))
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - keltainentalorannalla: The water💦 ([link](https://www.threads.com/@keltainentalorannalla/post/DhnkhSJGLwE))
+- patriceadamico: After rain ([link](https://www.threads.com/@patriceadamico/post/DhnqNpJEVvR))
 - detc.ig: Catharanthus roseus ([link](https://www.threads.com/@detc.ig/post/DhmG0cMnWoG))
 - mikapulk: My pleasure🙂 ([link](https://www.threads.com/@mikapulk/post/Dhmks2ZEerh))
 - grpalisade: Loveland Colorado ([link](https://www.threads.com/@grpalisade/post/DhlxIvtIGqA))
