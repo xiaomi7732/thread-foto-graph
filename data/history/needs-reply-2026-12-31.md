@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (75)
+## Needs Reply (80)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **jh1962bike**: Last rays of sunlight for the year. Happy new year to all. ([link](https://www.threads.com/@jh1962bike/post/DhnnynvpbYU))
+  - Photo: (photo pending description - will be described on a future run)
+- **olde_hippie_dude**: I always look out the window when I get up. If I see the sky developing, I grab my camera and walk around my property. This is from my porch. ([link](https://www.threads.com/@olde_hippie_dude/post/Dhnn14fjsvl))
+  - _Replying to: New Year's Eve sunrise - starting the last day right at the…_
+- **32groove**: The Great Frigatebird was a true moment of serendipity! I was actually photographing a Dry Tortugas sunrise from the ramparts of Fort Jefferson as the bird arrived in frame. It was totally unplanned and only discovered in post-edit!!! ([link](https://www.threads.com/@32groove/post/Dhnnn66mESK))
+  - _Replying to: That bird cuts a perfect black shape out of all that fire. …_
 - **silmarillioncollector**: Thank you! It is near my father's house, and is a regular walk when I am there, at least. ([link](https://www.threads.com/@silmarillioncollector/post/DhnnIvHgH3Q))
   - _Replying to: The field is still holding its green while everything above…_
 - **jessgperry**: It was very still while I slowly approached it for the shot. ([link](https://www.threads.com/@jessgperry/post/DhnnL77GbMi))
@@ -64,6 +70,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Mid-December roses are a gift. Thanks for bringing this one…_
 - **oznatureart**: I was using the zoom on my digital camera and quite close. It was natural daylight and I just loved the ethereal feel of softness rather than sharp clear focus ([link](https://www.threads.com/@oznatureart/post/DhlumG5GNWx))
   - _Replying to: That yellow petal is all folds and droplets, almost abstrac…_
+- **jacquiadams71**: It is and im always captivated by trees in streams and puddles ([link](https://www.threads.com/@jacquiadams71/post/Dhnnqy3CuXh))
+  - _Replying to: The bare trees get a second life in that still creek water.…_
 - **semolacarla**: If you know the 405, it's rarely peaceful, lol. It's a pain if you have to use it. ([link](https://www.threads.com/@semolacarla/post/DhmF2C5GD_4))
   - _Replying to: The 405 looks almost peaceful from a conference room. Thank…_
 - **westheadmonicamarie**:  ([link](https://www.threads.com/@westheadmonicamarie/post/DhlXYofoLwW))
@@ -201,6 +209,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **shel_bee_g**: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
 - **joffaboy1**: About 12-15 cm across ([link](https://www.threads.com/@joffaboy1/post/DhlYJu6H4Qm))
   - _Replying to: Nature carving its own calligraphy in there. How big is tha…_
+- **jacquiadams71**: A lucky snap ([link](https://www.threads.com/@jacquiadams71/post/DhnnyysipS5))
+  - _Replying to: Stripes on stripes - the moth brought its own pattern to a …_
 - **bojonvelvet2.0**: It didn’t really change it that much, just took some color out of the lower windows. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhjgph0ET7R))
   - _Replying to: After dark explains that sky - the filter just finished the…_
 - **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
