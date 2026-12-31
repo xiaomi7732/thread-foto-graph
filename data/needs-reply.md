@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (114)
+## Needs Reply (116)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDEtwgSoe))
+  - Photo: (photo pending description - will be described on a future run)
 - **rikki_nidley**: Yellowstone 10/2/26 ([link](https://www.threads.com/@rikki_nidley/post/DhoCN06DyIG))
   - Photo: Description: A bison stands in a field of dry, golden grass near a body of water, with its head lowered and one horn visible. The foreground includes a low stone barrier. Photograph read: The image is taken in bright, directional light casting strong shadows, with the bison’s body partially silhouetted. The grass and water show natural texture, and the stone barrier is clearly defined. No visible signs of motion blur or focus issues. Photo type: Natural landscape
 - **monaw17**:  ([link](https://www.threads.com/@monaw17/post/DhoBZRamQC5))
@@ -88,6 +90,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Those two dark trees make a perfect doorway for that orange…_
 - **ulrike6417**: Ich hab es gesehen, und gedacht das könnte cool aussehen!🤷‍♀️🤩 ([link](https://www.threads.com/@ulrike6417/post/Dhn7qWYAJMP))
   - _Replying to: Pink sky, black hedge, and just the top leaves catching fir…_
+- **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDIEvgQSW))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: And if you missed them: the Wet Wednesday favorites are up …_
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **jaimeperezc**:  ([link](https://www.threads.com/@jaimeperezc/post/Dhng7MpIOma))
