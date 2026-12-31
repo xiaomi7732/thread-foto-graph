@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **bevgallerani**: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An old, weathered wooden window frame covered in moss and lichen, with glass panes reflecting a partly cloudy sky and distant trees and utility poles. Photograph read: The image is evenly lit with natural daylight, showing clear reflections on the glass. The composition is centered on the window, with the frame’s texture and growths dominating the foreground. Rendering is sharp enough to distinguish lichen types and wood grain, with no visible motion blur or chromatic aberration. Photo type: Documentary
 - **sandyfox2021**: Quite possibly! Taken in Key West. Happy New Year! ([link](https://www.threads.com/@sandyfox2021/post/DhoOhMim53-))
   - _Replying to: Two sailboats, one sun, and the whole sea going orange. Wer…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
