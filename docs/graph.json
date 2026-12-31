@@ -17,9 +17,14 @@
           "text": "",
           "permalink": "https://www.threads.com/@therealranameehan/post/DhmmCIIkdGB",
           "photos": [
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)",
-            "(photo pending description - will be described on a future run)"
+            "Description: A close-up of a red rose with water droplets on its petals, set against a blurred background of green foliage and a partially visible orange fruit. Photograph read: The rose is in sharp focus with visible water droplets, while the background is softly blurred. Lighting is even and diffused, illuminating the petals without harsh shadows or overexposure. The rendering preserves texture and color saturation of the rose. Photo type: Portrait",
+            "Description: A close-up of a cluster of purple, tubular flowers, likely lilac, with numerous water droplets clinging to their surfaces. The background is a soft, out-of-focus green, suggesting foliage. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower cluster. Lighting is even and diffused, illuminating the droplets and petals without harsh shadows. The rendering is clear on the subject, with visible texture and detail on the petals and water beads. Photo type: Macro",
+            "Description: A curved green plant stem with thorns and a single dewdrop hanging from its tip, set against a uniformly gray, out-of-focus background. Photograph read: The image is a close-up with shallow depth of field, focusing on the stem and dewdrop. Lighting is even and diffused, with no harsh shadows. The dewdrop reflects a distorted, small, bright object. The stem\u2019s surface texture and thorns are visible but not sharply defined. Background is uniformly blurred. Photo type: Macro"
+          ],
+          "watch_outs": [
+            "",
+            "",
+            "- Dewdrop reflection is small and distorted, limiting identifiable content within it. - Stem surface and thorns show soft focus, reducing fine detail clarity."
           ],
           "needs_response": true,
           "action": "reply",
@@ -31,7 +36,7 @@
           "text": "",
           "permalink": "https://www.threads.com/@conny_bogers/post/DhmkqusAIcc",
           "photos": [
-            "(photo pending description - will be described on a future run)"
+            "Description: A single, glistening water droplet hangs from the tip of a slender, dark stem, with a blurred natural background of greens and browns. Photograph read: The droplet is in focus and reflects light, while the background is heavily blurred with bokeh. Lighting appears soft and diffused, illuminating the droplet\u2019s surface. The image has a shallow depth of field, with the droplet as the primary focal point. Photo type: Macro"
           ],
           "needs_response": false,
           "action": null,
