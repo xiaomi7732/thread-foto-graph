@@ -2,10 +2,14 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, description
+## Topic: photograph, photo, read, type
 
 - **Thread** [18167852293506422](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT): The Light We're Leaving Behind 🌅 Last day of the year. Show me the light you're carrying out of it - a sunset, a window, a streetlamp, the last glow on something you love. Mine: desert plants in silhouette near Albuquerque, watching the sun go down. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What light are you leaving behind?
   - Photo: Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape
+  - **[NEEDS REPLY]** Reply by wilfriedschagl: 31. 12.2027 Vietnam ([link](https://www.threads.com/@wilfriedschagl/post/DhnxhpimLA5))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by toddawg001: I have a nice view of the South Peak of the Sandia Mountains from my yard in Albuquerque, and I love to track the many moods and colors of the mountain. This is from 12/26/26, catching the last rays before sundown, just before 5pm. The days the “Watermelon Mountains” show their stuff are treasures. ([link](https://www.threads.com/@toddawg001/post/DhnxQ-hloD4))
+    - Photo: (photo pending description - will be described on a future run)
   - **[NEEDS REPLY]** Reply by bojonvelvet2.0:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DhnwhUfEXVk))
     - Photo: Description: A convex spherical mirror reflects a panoramic view of a waterfront promenade, a grassy area, a distant bridge, and a partly cloudy sky, with a single person standing in the center of the reflection. Photograph read: The image is a fisheye or wide-angle reflection captured through a convex mirror, showing a distorted, circular panorama. Lighting is bright and even, suggesting daylight. The rendering is clear within the reflection, with no visible motion blur or chromatic aberration. Photo type: Reflection
   - **[NEEDS REPLY]** Reply by abnerabel125: Rays of sunshine though a droplet. ([link](https://www.threads.com/@abnerabel125/post/DhnvbYXI4hC))

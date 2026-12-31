@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (89)
+## Needs Reply (91)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **wilfriedschagl**: 31. 12.2027 Vietnam ([link](https://www.threads.com/@wilfriedschagl/post/DhnxhpimLA5))
+  - Photo: (photo pending description - will be described on a future run)
+- **toddawg001**: I have a nice view of the South Peak of the Sandia Mountains from my yard in Albuquerque, and I love to track the many moods and colors of the mountain. This is from 12/26/26, catching the last rays before sundown, just before 5pm. The days the “Watermelon Mountains” show their stuff are treasures. ([link](https://www.threads.com/@toddawg001/post/DhnxQ-hloD4))
+  - Photo: (photo pending description - will be described on a future run)
 - **bojonvelvet2.0**:  ([link](https://www.threads.com/@bojonvelvet2.0/post/DhnwhUfEXVk))
   - Photo: Description: A convex spherical mirror reflects a panoramic view of a waterfront promenade, a grassy area, a distant bridge, and a partly cloudy sky, with a single person standing in the center of the reflection. Photograph read: The image is a fisheye or wide-angle reflection captured through a convex mirror, showing a distorted, circular panorama. Lighting is bright and even, suggesting daylight. The rendering is clear within the reflection, with no visible motion blur or chromatic aberration. Photo type: Reflection
 - **abnerabel125**: Rays of sunshine though a droplet. ([link](https://www.threads.com/@abnerabel125/post/DhnvbYXI4hC))
