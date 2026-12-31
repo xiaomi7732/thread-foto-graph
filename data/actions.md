@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (75)
+## Needs Reply (77)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **slcarlsonfarm**:  ([link](https://www.threads.com/@slcarlsonfarm/post/DhmPGy6luJh))
+  - Photo: (photo pending description - will be described on a future run)
+- **adriennemdenyer**:  ([link](https://www.threads.com/@adriennemdenyer/post/DhmOrHVgFVL))
+  - Photo: (photo pending description - will be described on a future run)
 - **___nila.savitri**: A single blade of grass meeting a wild fern after the rain—one stubborn droplet holding on to the whole world inside it. 🌿💧 ([link](https://www.threads.com/@___nila.savitri/post/DhmL62jGujJ))
   - Photo: Description: A single dewdrop hangs from a slender, light-green fern frond against a dark, out-of-focus background. The frond’s delicate, segmented structure is visible, with the droplet reflecting its surroundings. Photograph read: The image features a shallow depth of field, with the droplet and adjacent frond in focus while the background is uniformly dark and blurred. Lighting appears to be directional, illuminating the frond and droplet from the side, creating highlights and subtle shadows. The rendering is clean, with no visible noise or chromatic aberration. Photo type: Macro
 - **chenguangzhan**:  ([link](https://www.threads.com/@chenguangzhan/post/DhmJOqKmO53))
