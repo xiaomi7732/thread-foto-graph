@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (92)
+## Needs Reply (93)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **detc.ig**:  ([link](https://www.threads.com/@detc.ig/post/DhmAUKyHefe))
@@ -68,6 +68,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That yellow petal is all folds and droplets, almost abstrac…_
 - **tallymountain**: I was actually in behind it. ([link](https://www.threads.com/@tallymountain/post/DhlqrUvsLR4))
   - _Replying to: Spray everywhere - the trees look like they are standing in…_
+- **mountains_n_wildflowers**: Good eye :) this was one random morning phone capture in crested butte after I stepped out of my travel trailer. ([link](https://www.threads.com/@mountains_n_wildflowers/post/DhmAlr9GYOr))
+  - _Replying to: Purple lupine, beaded leaves, mountains going orange behind…_
 - **mr_carl_craig**: It's a great camera on a budget. I went from a d50 to d80 to this one so much better resolution and low light. Not to say I don't drool over the top tear gear 😁 ([link](https://www.threads.com/@mr_carl_craig/post/Dhlw7m0j0fR))
   - _Replying to: First frames with a new camera and you land on this - dropl…_
 - **philsphotohub**: Found it later ([link](https://www.threads.com/@philsphotohub/post/DhlqYaCgKAA))
