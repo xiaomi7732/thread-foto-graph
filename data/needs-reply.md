@@ -4,13 +4,17 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (89)
+## Needs Reply (92)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **bevgallerani**: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))
   - Photo: Description: An old, weathered wooden window frame covered in moss and lichen, with glass panes reflecting a partly cloudy sky and distant trees and utility poles. Photograph read: The image is evenly lit with natural daylight, showing clear reflections on the glass. The composition is centered on the window, with the frame’s texture and growths dominating the foreground. Rendering is sharp enough to distinguish lichen types and wood grain, with no visible motion blur or chromatic aberration. Photo type: Documentary
+- **johnpetriella**: Every evening is a surprise , but more often than not we enjoy a colorful show! ([link](https://www.threads.com/@johnpetriella/post/DhoPT5oFkKl))
+  - _Replying to: Agreed, they never do - especially with that gold sneaking …_
 - **sandyfox2021**: Quite possibly! Taken in Key West. Happy New Year! ([link](https://www.threads.com/@sandyfox2021/post/DhoOhMim53-))
   - _Replying to: Two sailboats, one sun, and the whole sea going orange. Wer…_
+- **julieegold15**: Found them already there. I like to imagine who they may have belonged to. ([link](https://www.threads.com/@julieegold15/post/DhoPZ3umVca))
+  - _Replying to: Footprints and that low light raking across the ripples - l…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
 - **mlaj69**: Probably about 25° ([link](https://www.threads.com/@mlaj69/post/DhoO4Von5at))
@@ -20,6 +24,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: 31. 12.2027 Vietnam_
 - **toddawg001**: Pretty often… the watermelon color comes from a golden bright sunset to the west, usually from a clear sky. ([link](https://www.threads.com/@toddawg001/post/Dhn-CVrN-Ac))
   - _Replying to: A yard with a mountain that changes moods - I think that is…_
+- **bojonvelvet2.0**: Don’t know if I shared this with you before but for all the big art placed around SF, you can check out.. Bigartloop.com ([link](https://www.threads.com/@bojonvelvet2.0/post/DhoPeoRgUAR))
+  - _Replying to: A fish eye watching the bridge - the Embarcadero clearly do…_
 - **tuckerstyle**: 4.5 mins ([link](https://www.threads.com/@tuckerstyle/post/DhoOK4FBM-F))
   - _Replying to: Almost everything has gone black except that one thin orang…_
 - **ulrike6417**: Ich hab es gesehen, und gedacht das könnte cool aussehen!🤷‍♀️🤩 ([link](https://www.threads.com/@ulrike6417/post/Dhn7qWYAJMP))
