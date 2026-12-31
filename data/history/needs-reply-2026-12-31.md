@@ -4,11 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (92)
+## Needs Reply (95)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **bevgallerani**: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))
   - Photo: Description: An old, weathered wooden window frame covered in moss and lichen, with glass panes reflecting a partly cloudy sky and distant trees and utility poles. Photograph read: The image is evenly lit with natural daylight, showing clear reflections on the glass. The composition is centered on the window, with the frame’s texture and growths dominating the foreground. Rendering is sharp enough to distinguish lichen types and wood grain, with no visible motion blur or chromatic aberration. Photo type: Documentary
+- **swishykitty**: Picture was taken low. The sea oats are 2-3feet tall ([link](https://www.threads.com/@swishykitty/post/DhoQc5IGHpB))
+  - _Replying to: Pensacola looking very sure of itself in that blue. Are tho…_
+- **aaronschwartz1**: Excellent question. Just seconds ([link](https://www.threads.com/@aaronschwartz1/post/DhoQXuamIaH))
+  - _Replying to: The sky went full bonfire and left the tree and wires to dr…_
 - **johnpetriella**: Every evening is a surprise , but more often than not we enjoy a colorful show! ([link](https://www.threads.com/@johnpetriella/post/DhoPT5oFkKl))
   - _Replying to: Agreed, they never do - especially with that gold sneaking …_
 - **sandyfox2021**: Quite possibly! Taken in Key West. Happy New Year! ([link](https://www.threads.com/@sandyfox2021/post/DhoOhMim53-))
@@ -30,6 +34,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Almost everything has gone black except that one thin orang…_
 - **ulrike6417**: Ich hab es gesehen, und gedacht das könnte cool aussehen!🤷‍♀️🤩 ([link](https://www.threads.com/@ulrike6417/post/Dhn7qWYAJMP))
   - _Replying to: Pink sky, black hedge, and just the top leaves catching fir…_
+- **longjonblu**: Very nice work olde-hippie_dude ([link](https://www.threads.com/@longjonblu/post/DhoQr5TIwQW))
+  - _Replying to: Sunrise Cerrillos Hills State Park New Year's Eve 12/31/26_
 - **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDIEvgQSW))
   - Photo: Description: A turbulent, muddy river flows through a channel, with a brown brick building elevated on stilts in the background. The scene is overcast, with trees and hills visible on the right and distant structures on the left. Photograph read: The image is captured under diffuse, flat lighting with no strong directional light source. The river’s surface shows motion blur and texture, while the building and surrounding elements are relatively in focus. The color palette is muted, dominated by browns and grays. Photo type: Documentary
   - _Replying to: And if you missed them: the Wet Wednesday favorites are up …_
