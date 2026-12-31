@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (113)
+## Needs Reply (114)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **rikki_nidley**: Yellowstone 10/2/26 ([link](https://www.threads.com/@rikki_nidley/post/DhoCN06DyIG))
+  - Photo: (photo pending description - will be described on a future run)
 - **monaw17**:  ([link](https://www.threads.com/@monaw17/post/DhoBZRamQC5))
   - Photo: Description: A silhouette of a bird in flight is centered against a dramatic sky at sunset over a rocky coastline with ocean waves. The sky displays layered clouds illuminated in orange and yellow hues, with a darker horizon. Photograph read: The image captures a wide coastal scene with the bird as a central subject. Lighting is low-contrast, with the bird and foreground rocks appearing dark against a softly lit sky. The sky’s color gradient is visible, but details are not sharply defined. The water surface shows gentle motion and reflects the sky’s tones. Photo type: Landscape
 - **demidova_nadezda**:  ([link](https://www.threads.com/@demidova_nadezda/post/DhoA1aMCNNW))
