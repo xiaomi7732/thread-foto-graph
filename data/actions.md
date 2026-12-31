@@ -48,7 +48,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **lilbitomagic**: after the storm ([link](https://www.threads.com/@lilbitomagic/post/Dhl6uEsmzRA))
   - Photo: Description: The photograph shows a low-angle view of a wet, textured surface in the foreground, with a blurred silhouette of a person standing on a deck or balcony in the midground, facing a sunset over distant hills and trees. Photograph read: The foreground surface is in focus, displaying water droplets reflecting light, while the background is softly blurred. The sun is low and bright, creating lens flare and backlighting the silhouette. The sky transitions from golden near the horizon to darker blue above. Photo type: Aesthetic
 - **yvonnepevie**: This close. That’s me in the Kayak earlier. Their spray is not pleasant. Lol. ([link](https://www.threads.com/@yvonnepevie/post/DhnJ3honhsU))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A whale’s dorsal fin and back emerge from calm water, with a kayaker visible in the distance. A green, hilly coastline forms the background under a hazy sky. Photograph read: The image has a flat, muted color palette with diffuse lighting. Reflections of light appear on the water surface near the whale. The whale and kayaker are visible but not sharply defined. The horizon is soft and indistinct. Photo type: Natural
   - _Replying to: Two spouts at once, almost in sync. How close were you when…_
 - **colpod_movement**: Yes it was a couple of weeks back, a welcome beacon in the winter gloom ([link](https://www.threads.com/@colpod_movement/post/Dhm4052oMT1))
   - _Replying to: White petals, green center, droplets everywhere - it looks …_
