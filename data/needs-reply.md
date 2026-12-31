@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **oznatureart**: Last rays ([link](https://www.threads.com/@oznatureart/post/Dhn8gEbmJx7))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a dense canopy of trees with leaves illuminated by warm, low-angle sunlight, viewed through a foreground branch structure. The background is softly blurred, suggesting depth and a forested environment. Photograph read: The image is composed with foreground branches framing the view, and light filters through leaves, casting golden highlights. Rendering is naturalistic, with visible texture in bark and foliage, and a shallow depth of field blurring the background. Photo type: Nature
 - **johnpetriella**: Palm silhouettes never get old … ([link](https://www.threads.com/@johnpetriella/post/Dhn7qZvlore))
   - Photo: Description: A tall palm tree silhouette dominates the foreground against a twilight sky with layered clouds and warm, fading light. Other palm trees and foliage are visible in the lower portion of the frame. Photograph read: The image is composed with a vertical palm tree as the central subject, set against a sky transitioning from deep purple to golden yellow near the horizon. The sky contains visible cloud formations with varying density and color. The foreground elements are dark silhouettes, with no discernible texture or detail. Photo type: Silhouette
 - **smilingjeannie**: Breezing out of 2026 and into 2027. Happy New Year. Photo taken 12.31.2026. ([link](https://www.threads.com/@smilingjeannie/post/Dhn7prpERNb))
