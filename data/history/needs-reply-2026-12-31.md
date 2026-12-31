@@ -4,9 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (83)
+## Needs Reply (86)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **5938crest**:  ([link](https://www.threads.com/@5938crest/post/Dhntl3sGcPb))
+  - Photo: (photo pending description - will be described on a future run)
+- **vuurenbernadettevan**: A cloudy sunset, with little pieces of the setting sun breaking through ([link](https://www.threads.com/@vuurenbernadettevan/post/DhntYTLF9-W))
+  - Photo: (photo pending description - will be described on a future run)
+- **hannele.heikkinen**: A bridge in silhouette over a river, watching the last fiery glow fade. ([link](https://www.threads.com/@hannele.heikkinen/post/DhntQwSAByQ))
+  - Photo: (photo pending description - will be described on a future run)
 - **shel_bee_g**: Flying out of this year, Great Blue Heron ([link](https://www.threads.com/@shel_bee_g/post/Dhns1RlkbH-))
   - Photo: Description: A heron is captured in mid-flight against a uniform, solid blue sky. Its wings are fully extended, and its long neck is angled forward with the beak open. Photograph read: The image has a flat, even lighting with no visible shadows or highlights on the bird. The background is a solid, non-textured blue with no atmospheric or cloud detail. The bird’s feathers show some texture, but fine feather detail is not resolved. Photo type: Natural
 - **tuckerstyle**: Sunset West of the Pecos ([link](https://www.threads.com/@tuckerstyle/post/Dhns1CNIITS))
