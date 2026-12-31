@@ -10,8 +10,21 @@
       "photos": [
         "Description: A close-up of a sharply pointed, dark green leaf with small water droplets clinging to its surface, set against a softly blurred background. Photograph read: The leaf is in focus and occupies the center of the frame, with water droplets visible along its edge. The background is uniformly out of focus with indistinct color gradients. Lighting appears even and diffused, without harsh shadows or highlights. Photo type: Macro"
       ],
-      "reply_count": 397,
+      "reply_count": 399,
       "replies": [
+        {
+          "username": "localnavy433photography",
+          "text": "",
+          "permalink": "https://www.threads.com/@localnavy433photography/post/Dhl44J9mIvF",
+          "photos": [
+            "(photo pending description - will be described on a future run)",
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "patriciafullerforcier",
           "text": "",
@@ -1348,7 +1361,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "gillyspangler6762",
+                  "text": "We were in Washington and I was shooting all day, rain on and off. It was a great day!",
+                  "permalink": "https://www.threads.com/@gillyspangler6762/post/Dhl4sTinS6h",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

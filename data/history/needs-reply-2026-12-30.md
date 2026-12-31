@@ -4,9 +4,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (81)
+## Needs Reply (83)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **localnavy433photography**:  ([link](https://www.threads.com/@localnavy433photography/post/Dhl44J9mIvF))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **patriciafullerforcier**:  ([link](https://www.threads.com/@patriciafullerforcier/post/Dhl3q5eGP7k))
   - Photo: Description: The image captures a cityscape along a waterfront with a visible rainbow arching across a cloudy sky, featuring buildings, trees, palm trees, and distant mountains. Photograph read: The composition is wide, with the rainbow dominating the upper half. Lighting is diffused by clouds, creating soft shadows and muted tones. The rendering shows natural color saturation and visible cloud texture, with no apparent distortion or compression artifacts. Photo type: Landscape
 - **mikapulk**:  ([link](https://www.threads.com/@mikapulk/post/Dhl01B9kQGJ))
@@ -87,6 +90,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph shows rain falling onto a wet, gray paved surface, with a patch of green grass and some dry leaves visible in the bottom right corner. Photograph read: The image is captured from a high angle, showing the raindrops impacting the pavement and creating ripples. Lighting is diffuse and even, with no strong directional highlights or shadows. The surface texture of the pavement is visible, though not sharply defined. The grass and leaves are in the lower right, slightly out of focus relative to the pavement. Photo type: Documentary
   - Photo: Description: A wet concrete sidewalk features a storm drain grate partially clogged with fallen leaves and debris, with a small puddle flowing toward it. A discarded card lies on the curb beside the drain. Photograph read: The image is taken from a high angle, showing the drain and surrounding wet pavement. Lighting is diffuse and even, suggesting overcast conditions. The image has no visible motion blur or lens distortion, and the focus is adequate for the subject, though not sharp. Photo type: Documentary
   - _Replying to: That puddle is holding a whole second treeline. Did the fal…_
+- **gillyspangler6762**: We were in Washington and I was shooting all day, rain on and off. It was a great day! ([link](https://www.threads.com/@gillyspangler6762/post/Dhl4sTinS6h))
+  - _Replying to: The checkered umbrella and those orange boots are doing all…_
 - **foxtrotet**: Thank you for all the well-wishes. The joy was entirely mine as well. Prayers and blessings, right back to you, in large quantities.😇 ([link](https://www.threads.com/@foxtrotet/post/DhlsuOIHiCE))
   - _Replying to: Rain at both ends and blessings all the way. Safe travels, …_
 - **howellbch**:  ([link](https://www.threads.com/@howellbch/post/DhlR43WGCDX))
