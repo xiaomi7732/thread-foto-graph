@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (90)
+## Needs Reply (92)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **detc.ig**:  ([link](https://www.threads.com/@detc.ig/post/DhmAUKyHefe))
+  - Photo: (photo pending description - will be described on a future run)
+- **bnopp**:  ([link](https://www.threads.com/@bnopp/post/Dhl_9nTFoX2))
+  - Photo: (photo pending description - will be described on a future run)
 - **shannongb70**:  ([link](https://www.threads.com/@shannongb70/post/Dhl_xZtEcrX))
   - Photo: Description: A monarch butterfly rests on a large, wet, peach-colored dahlia flower, with other similar blooms and purple flowers in the background. The scene is set outdoors, with visible water droplets on petals and stems. Photograph read: The foreground is in focus, showing the butterfly and flower in detail. The background is softly blurred, with purple flowers and a yellow wall. Lighting is even and diffused, with no harsh shadows or overexposed areas. The image has a shallow depth of field, emphasizing the butterfly and flower. Photo type: Natural
 - **debbiedunlap79**: A gaggle of geese down by the river... 😄 ([link](https://www.threads.com/@debbiedunlap79/post/Dhl-26YlZb7))
