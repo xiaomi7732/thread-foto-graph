@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **rhinebeck**:  ([link](https://www.threads.com/@rhinebeck/post/DhnhzFpmzV-))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image captures a sunset sky dominated by warm orange and red hues, with scattered clouds and a faint vertical light beam visible. A small, silhouetted cloud formation appears in the lower-left corner. Photograph read: The sky fills the frame with a gradient from deep orange at the top to pale yellow near the horizon. A vertical beam of light is visible, suggesting atmospheric scattering. Clouds are mostly soft-edged and low-contrast, with some areas appearing slightly hazy or out of focus. Photo type: Atmospheric
 - **dawnofriverranch**: She is always beautiful ([link](https://www.threads.com/@dawnofriverranch/post/Dhnh7XEIPUp))
   - _Replying to: Karma picked a fine seat for the show - that puddle even ke…_
 - **brianroffe**: It's a new place, with bars and restaurants. The background is Sunderland football club stadium. ([link](https://www.threads.com/@brianroffe/post/Dhnh73jgPnF))
