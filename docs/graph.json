@@ -10,8 +10,20 @@
       "photos": [
         "Description: A close-up of a sharply pointed, dark green leaf with small water droplets clinging to its surface, set against a softly blurred background. Photograph read: The leaf is in focus and occupies the center of the frame, with water droplets visible along its edge. The background is uniformly out of focus with indistinct color gradients. Lighting appears even and diffused, without harsh shadows or highlights. Photo type: Macro"
       ],
-      "reply_count": 409,
+      "reply_count": 410,
       "replies": [
+        {
+          "username": "kennenkaufmann",
+          "text": "",
+          "permalink": "https://www.threads.com/@kennenkaufmann/post/DhmCHB2H505",
+          "photos": [
+            "(photo pending description - will be described on a future run)"
+          ],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "detc.ig",
           "text": "",
@@ -4955,7 +4967,7 @@
       "photos": [
         "Description: A tall, metallic sculpture with a segmented, spiraling form stands outdoors, surrounded by trees with autumnal and evergreen foliage against a pale sky. Photograph read: The image is taken from a low angle, emphasizing the sculpture\u2019s verticality. Lighting is diffuse, casting soft reflections on the sculpture\u2019s faceted surface. Background trees are in focus but appear slightly soft, with no visible signs of motion blur or focus falloff. Photo type: Outdoor sculpture photography"
       ],
-      "reply_count": 315,
+      "reply_count": 316,
       "replies": [
         {
           "username": "amandagoay",
@@ -5136,7 +5148,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "coffeechocolaterunningmom",
+                  "text": "It was about 6 inches a am across!",
+                  "permalink": "https://www.threads.com/@coffeechocolaterunningmom/post/DhmB-eFgL4T",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

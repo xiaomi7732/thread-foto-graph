@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (95)
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
+- **kennenkaufmann**:  ([link](https://www.threads.com/@kennenkaufmann/post/DhmCHB2H505))
+  - Photo: (photo pending description - will be described on a future run)
 - **detc.ig**:  ([link](https://www.threads.com/@detc.ig/post/DhmAUKyHefe))
   - Photo: Description: A close-up of a dark purple flower with water droplets covering its petals, centered around a pale, fuzzy throat with a hint of pink and yellow. Photograph read: The image is a macro shot with shallow depth of field, focusing on the flower’s center. Lighting highlights the droplets and the central throat, while the background is uniformly dark and out of focus. The petals show texture and moisture, but some areas are slightly soft. Photo type: Macro
 - **bnopp**:  ([link](https://www.threads.com/@bnopp/post/Dhl_9nTFoX2))
@@ -179,6 +181,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The checkerboard just keeps going until the lamps take over…_
 - **abstiefvater**: Actually I don’t know. But as this was the only one in this botanical garden looking like that your idea about it being trained is a good explanation. It’s a wonderful place designed by André Heller in Gardone/Italy ([link](https://www.threads.com/@abstiefvater/post/Dhk-lsZFwEk))
   - _Replying to: The rings spiraling up that stalk look hand-tied. Is that h…_
+- **coffeechocolaterunningmom**: It was about 6 inches a am across! ([link](https://www.threads.com/@coffeechocolaterunningmom/post/DhmB-eFgL4T))
+  - _Replying to: Every gill fanning out from one point - it reads like a sun…_
 - **peterrimberth**: Thanks and it would say this is around lunchtime that I tock this one 🙏 ([link](https://www.threads.com/@peterrimberth/post/Dhk4fHTlU3e))
   - _Replying to: The shadows are doing as much building as the canopy is. Wh…_
 - **novannali**: Torrevieja?😃 ([link](https://www.threads.com/@novannali/post/DhkaYN3Gm_X))
