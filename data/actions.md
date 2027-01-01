@@ -6,9 +6,12 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (101)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **wellwench**: Sangre De Christo’s mountain 🏔️ sunset tonight ([link](https://www.threads.com/@wellwench/post/Dho0L3HFm26))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
 - **marcinewiese**:  ([link](https://www.threads.com/@marcinewiese/post/Dhoxa6cGH6W))
   - Photo: Description: A fireplace with a wooden mantel decorated with Christmas ornaments, including poinsettias, a nutcracker, and Santa figures. A black dog lies on the carpet in front, and a Santa plush sits on a chair to the left. A floor lamp stands to the right. Photograph read: The image is evenly lit with warm indoor lighting. The fireplace and mantel are in focus, with clear details visible. The dog and chair are in focus as well. The floor lamp’s shade casts a soft glow. No visible motion blur or focus issues. Photo type: Portrait
 - **corsi.mail**:  ([link](https://www.threads.com/@corsi.mail/post/DhounqsgPbP))
