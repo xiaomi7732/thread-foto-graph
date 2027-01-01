@@ -4,36 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (102)
+## Needs Reply (95)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
-- **marcinewiese**:  ([link](https://www.threads.com/@marcinewiese/post/Dhoxa6cGH6W))
-  - Photo: Description: A fireplace with a wooden mantel decorated with Christmas ornaments, including poinsettias, a nutcracker, and Santa figures. A black dog lies on the carpet in front, and a Santa plush sits on a chair to the left. A floor lamp stands to the right. Photograph read: The image is evenly lit with warm indoor lighting. The fireplace and mantel are in focus, with clear details visible. The dog and chair are in focus as well. The floor lamp’s shade casts a soft glow. No visible motion blur or focus issues. Photo type: Portrait
-- **corsi.mail**:  ([link](https://www.threads.com/@corsi.mail/post/DhounqsgPbP))
-  - Photo: Description: The image captures a fireworks display at night, with bright, explosive bursts of light against a dark sky, partially obscured by silhouettes of tall, conical evergreen trees and dense foliage in the foreground. Photograph read: The composition is dominated by the fireworks, which appear as scattered, bright points and smears of light. The foreground trees are dark and silhouetted, with no discernible texture or detail. The lighting is high-contrast, with the fireworks being the primary light source, casting no meaningful illumination on the foreground. The rendering is grainy and lacks fine detail in both the bright areas and the dark areas. Photo type: Event photography
-    - Watch-outs: - Foreground foliage is underexposed and lacks texture, appearing as a flat, dark mass with no discernible detail. - Fireworks are rendered as blurred, overexposed patches of light, obscuring individual sparks or patterns.
-- **trayjayhay**: First light of the last day of 2026 ([link](https://www.threads.com/@trayjayhay/post/DhouehHjjzv))
-  - Photo: Description: A twilight scene over a wide body of water, featuring a distant illuminated bridge and shoreline lights against a dramatic sky with streaks of orange and dark clouds. Bare trees are silhouetted in the foreground. Photograph read: The sky dominates the frame with layered cloud formations, lit by the fading sun along the horizon. The water reflects the sky’s glow and distant lights. The bridge’s structure is visible but not sharply defined. Lighting is low, with contrast between dark foreground elements and bright horizon. Photo type: Landscape
-- **astroheaux1.0**: A sunset from one of my daughter's football games she cheered at. I'm leaving behind my daughter being in high school to welcome her as a young adult in college. ([link](https://www.threads.com/@astroheaux1.0/post/DhotXKDoBNK))
-  - Photo: Description: An empty sports field at dusk, with artificial turf marked with yard lines and a soccer goal visible in the distance. A few people are scattered across the field, and stadium lights stand tall against a gradient sky. Photograph read: The image is taken from a low angle looking down the field, with the horizon dominated by a warm orange-to-yellow sky. The field’s markings are clear, and the distant goal and figures are discernible. Lighting is even across the field, with no visible shadows or overexposed areas. Photo type: Documentary
-- **gteam0**: Appreciate the kind words. No, it is from Palm Springs, CA. I stayed there a couple of days a few months ago. ([link](https://www.threads.com/@gteam0/post/DhopmDamCjS))
-  - _Replying to: A palm against that pink, hills going dark underneath - a v…_
-- **esmewanderer**: Natural light. It’s a strange space. I lived across from the Gulf of Mexico for 6 years until I lost my view. This one, compact. Inner courtyard. Different benefits. ([link](https://www.threads.com/@esmewanderer/post/DhowcK_oEct))
-  - _Replying to: Those clouds look lit from inside, with the building and ba…_
-- **fnpmaf**: About peak. Lots of purple after ([link](https://www.threads.com/@fnpmaf/post/Dhope_jIPNi))
-  - Photo: Description: A winter landscape at dusk, featuring a snow-dusted field, a dark treeline, and a vividly colored sky with orange, red, and gray clouds. A road and utility wire are visible in the foreground. Photograph read: The sky dominates the frame with layered cloud formations illuminated by the setting sun. The horizon is a solid band of orange. The foreground field and treeline are in silhouette, with minimal visible texture. A single utility wire stretches diagonally across the upper portion. Photo type: Landscape
-  - Photo: Description: A wide rural landscape at dusk, featuring a snow-dusted field, a road on the right, and a horizon with a vibrant orange and red sky. A utility pole stands on the left, and distant trees and structures are silhouetted against the sky. Photograph read: The image is a panoramic shot with a clear horizon line. The sky shows a gradient from pale blue to orange and red near the horizon, with scattered clouds catching the light. The foreground field is covered in light snow, and the road curves gently to the right. Lighting is even across the scene, with no visible shadows or overexposed areas. Photo type: Panoramic
-  - _Replying to: That red band sitting right on the treeline, with snow stil…_
-- **therealranameehan**: This is Lake George, NY, US ([link](https://www.threads.com/@therealranameehan/post/DhosjjFEfuw))
-  - _Replying to: I think that diagonal flare is doing half the work here, st…_
+- **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
+  - _Replying to: Palm Springs explains that pink perfectly. Thanks for the f…_
+- **fnpmaf**: It was. Happy New year! ([link](https://www.threads.com/@fnpmaf/post/DhpFEMNoLrz))
+  - _Replying to: Purple after a peak like that is a fine way to close the da…_
 - **steve.cozort**: Venice, Italy last year….I wish it was today but… ([link](https://www.threads.com/@steve.cozort/post/DhoU4z9HaAp))
   - _Replying to: Orange to red with nothing in the way, and that one dark po…_
 - **steve.cozort**: I’ve been to Italy and Venice about 10 times each..Italy is beyond magical… ([link](https://www.threads.com/@steve.cozort/post/DhouM3xHXJx))
   - _Replying to: Venice last year, barely edited, and still that orange. Wis…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
-- **newtoem**: It was a light and music show at St. Vincent de Paul Church in Chicago called Celestia. It was quite impressive. ([link](https://www.threads.com/@newtoem/post/Dho_DWLGxZ9))
-  - _Replying to: A blue starry ceiling and a glowing star over the altar - t…_
 - **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
   - Photo: Description: A sun near the horizon casts a bright, warm glow over a vast, calm body of water, with a long, shimmering reflection extending toward the viewer. A faint line of buoys stretches horizontally across the lower portion of the frame. Photograph read: The image is dominated by a monochromatic orange-yellow palette, with the sun as a bright disc and its reflection as a vertical streak of glittering light. The water surface shows gentle ripples, and the horizon is hazy with indistinct silhouettes. The overall rendering is smooth and uniform, lacking visible texture or sharpness. Photo type: Landscape
   - _Replying to: 31. 12.2027 Vietnam_
