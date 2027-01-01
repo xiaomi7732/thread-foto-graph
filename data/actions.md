@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **monaw17**: SoCal rain storm ([link](https://www.threads.com/@monaw17/post/DhqhqXQGEV8))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A potted plant with variegated leaves is positioned indoors near a glass door, looking out onto a rain-splattered window. Beyond the glass, a turquoise swimming pool and a red-tiled roof are visible, with green foliage in the background. Photograph read: The image is taken from inside a room, looking through a partially open glass door. The glass is covered in raindrops, creating a textured, slightly distorted view. Lighting appears diffuse, likely from an overcast sky. The plant is in focus, while the outdoor scene is slightly softer due to the wet glass and distance. Photo type: Documentary
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhqhLTlgLIV))
   - Photo: Description: Two cats are visible: one atop a multi-level cat tree with fluffy platforms, and another inside a small, house-shaped cat house at the base. The setting is an indoor room with wooden flooring, sheer curtains, and a window with blinds. Photograph read: The image is taken from a slightly low angle, capturing the cat tree and house in full. Lighting is even and diffused, likely from indoor sources, with no harsh shadows. The image appears in focus, with clear visibility of textures and details on the cat tree and the cats’ fur. Photo type: Documentary
 - **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/Dhqei3DmU1R))
