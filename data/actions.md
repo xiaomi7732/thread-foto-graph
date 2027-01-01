@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (109)
+## Needs Reply (110)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **hannele.heikkinen**: Happy New Year ([link](https://www.threads.com/@hannele.heikkinen/post/DhqS7mMAMDm))
+  - Photo: (photo pending description - will be described on a future run)
 - **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DhqRNzpncjd))
   - Photo: Description: A snowfall blankets a residential garden with a wooden gate, stone steps, and snow-laden evergreens and bare-branched trees. A low wall and a house are partially visible in the background. Photograph read: The image is captured in diffuse, overcast lighting with falling snow particles visible as motion blur. The scene is rendered in muted tones, with snow covering surfaces uniformly. The gate and steps are central, but details are soft due to atmospheric conditions. Photo type: Natural landscape
 - **globetoppers**: Best view ever. #NYE #Sunset #ducks ([link](https://www.threads.com/@globetoppers/post/DhqRNXRo_TN))
