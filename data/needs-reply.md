@@ -4,13 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (101)
 
 ### The Light We're Leaving Behind favorites 🏆 5 last lights th… ([thread](https://www.threads.com/@saars.foto/post/DhpUFgTFe3Z))
 - **mazpaz46**: Happened to be there at the right time for the light. ([link](https://www.threads.com/@mazpaz46/post/DhphfHciCfM))
   - _Replying to: @mazpaz46 slide four of The Light We're Leaving Behind favo…_
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **feywanderer**: The glow of street lamps through the fog. I went out for one final photo walk for my NYE and took this when I got home. This is my very last photo of 2026. ([link](https://www.threads.com/@feywanderer/post/DhpiE7aGrAf))
+  - Photo: (photo pending description - will be described on a future run)
 - **picsall**: Last sundown of 2026 for me. ([link](https://www.threads.com/@picsall/post/DhpVHs-G4bA))
   - Photo: Description: A low-contrast scene at dusk shows a dark, silhouetted building with illuminated windows and decorative lights, set against a colorful sky with pink and orange hues above a hill. Trees and utility lines are visible in silhouette. Photograph read: The sky exhibits smooth, horizontal cloud streaks with a gradient from warm to cool tones. Artificial lights—blue and green—are visible on the building and surrounding structures, with lens flare from a bright light source. The foreground and midground are dark, with minimal visible detail on the building or vehicles. Photo type: Night photography
 - **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
