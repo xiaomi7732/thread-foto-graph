@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (97)
+## Needs Reply (100)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **marcinewiese**:  ([link](https://www.threads.com/@marcinewiese/post/Dhoxa6cGH6W))
+  - Photo: (photo pending description - will be described on a future run)
 - **corsi.mail**:  ([link](https://www.threads.com/@corsi.mail/post/DhounqsgPbP))
   - Photo: Description: The image captures a fireworks display at night, with bright, explosive bursts of light against a dark sky, partially obscured by silhouettes of tall, conical evergreen trees and dense foliage in the foreground. Photograph read: The composition is dominated by the fireworks, which appear as scattered, bright points and smears of light. The foreground trees are dark and silhouetted, with no discernible texture or detail. The lighting is high-contrast, with the fireworks being the primary light source, casting no meaningful illumination on the foreground. The rendering is grainy and lacks fine detail in both the bright areas and the dark areas. Photo type: Event photography
     - Watch-outs: - Foreground foliage is underexposed and lacks texture, appearing as a flat, dark mass with no discernible detail. - Fireworks are rendered as blurred, overexposed patches of light, obscuring individual sparks or patterns.
@@ -18,6 +20,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: An empty sports field at dusk, with artificial turf marked with yard lines and a soccer goal visible in the distance. A few people are scattered across the field, and stadium lights stand tall against a gradient sky. Photograph read: The image is taken from a low angle looking down the field, with the horizon dominated by a warm orange-to-yellow sky. The field’s markings are clear, and the distant goal and figures are discernible. Lighting is even across the field, with no visible shadows or overexposed areas. Photo type: Documentary
 - **gteam0**: Appreciate the kind words. No, it is from Palm Springs, CA. I stayed there a couple of days a few months ago. ([link](https://www.threads.com/@gteam0/post/DhopmDamCjS))
   - _Replying to: A palm against that pink, hills going dark underneath - a v…_
+- **esmewanderer**: Natural light. It’s a strange space. I lived across from the Gulf of Mexico for 6 years until I lost my view. This one, compact. Inner courtyard. Different benefits. ([link](https://www.threads.com/@esmewanderer/post/DhowcK_oEct))
+  - _Replying to: Those clouds look lit from inside, with the building and ba…_
 - **fnpmaf**: About peak. Lots of purple after ([link](https://www.threads.com/@fnpmaf/post/Dhope_jIPNi))
   - Photo: Description: A winter landscape at dusk, featuring a snow-dusted field, a dark treeline, and a vividly colored sky with orange, red, and gray clouds. A road and utility wire are visible in the foreground. Photograph read: The sky dominates the frame with layered cloud formations illuminated by the setting sun. The horizon is a solid band of orange. The foreground field and treeline are in silhouette, with minimal visible texture. A single utility wire stretches diagonally across the upper portion. Photo type: Landscape
   - Photo: Description: A wide rural landscape at dusk, featuring a snow-dusted field, a road on the right, and a horizon with a vibrant orange and red sky. A utility pole stands on the left, and distant trees and structures are silhouetted against the sky. Photograph read: The image is a panoramic shot with a clear horizon line. The sky shows a gradient from pale blue to orange and red near the horizon, with scattered clouds catching the light. The foreground field is covered in light snow, and the road curves gently to the right. Lighting is even across the scene, with no visible shadows or overexposed areas. Photo type: Panoramic
@@ -67,6 +71,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That purple bloom holding its droplets like it dressed up f…_
 - **chris26fu**: That was at the temple festival in Thimphu / Bhutan ([link](https://www.threads.com/@chris26fu/post/Dhn2vpIhVGN))
   - _Replying to: Dancing in the rain in full color, umbrellas everywhere beh…_
+- **mcdonald6162**: She absolutely loved the water, could never keep her out. Sadly she passed two years ago this month from pancreatic cancer. ([link](https://www.threads.com/@mcdonald6162/post/DhowvIuGHny))
+  - _Replying to: That face in the shallows - pure joy, or mid-bark at you? E…_
 - **therealranameehan**: Yes..thank you! ([link](https://www.threads.com/@therealranameehan/post/DhoMMrsEn0k))
   - _Replying to: A red rose beaded all over, with a droplet just about to dr…_
 - **news693677**:  ([link](https://www.threads.com/@news693677/post/DhmaNuXnam4))
