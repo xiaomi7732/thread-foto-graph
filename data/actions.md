@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **syldelteglia**:  ([link](https://www.threads.com/@syldelteglia/post/Dhq3OsJFu0K))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A nighttime view of a rectangular swimming pool with blue mosaic tiles, illuminated from below, adjacent to a concrete deck. In the background, palm trees, grass, outdoor chairs, and a warmly lit wall are visible under a dark sky. Photograph read: The pool’s edge and water surface are in focus with bright, even illumination. Background elements are dimmer and less detailed. Lighting contrasts between the pool’s glow and ambient darkness. No visible lens distortion or chromatic aberration. Photo type: Night photography
 - **ahowardflfotos**: I'm not from here but I'm assuming he's dressed up for the holidays. ([link](https://www.threads.com/@ahowardflfotos/post/Dhq2PpoJJoZ))
   - _Replying to: A red scarf on an alligator statue is a strong start to any…_
 - **monaw17**: Yes. Pump has been running to drain the water. I didn't capture the wind later that was blowing the water surface and creating a pattern in the turquoise color. ([link](https://www.threads.com/@monaw17/post/Dhq0T-FmYif))
