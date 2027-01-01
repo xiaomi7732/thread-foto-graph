@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (109)
+## Needs Reply (110)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **cthornton1411**:  ([link](https://www.threads.com/@cthornton1411/post/DhqV1W5GM_h))
+  - Photo: (photo pending description - will be described on a future run)
 - **hannele.heikkinen**: Happy New Year ([link](https://www.threads.com/@hannele.heikkinen/post/DhqS7mMAMDm))
   - Photo: Description: A snow-laden coniferous tree dominates the center, its branches heavily weighted with snow, set against a flat, overcast sky and a snowy foreground with scattered smaller trees. Photograph read: The image is monochrome with high contrast between the bright snow and dark tree trunks. Lighting is diffuse, with no discernible direction or shadow cast. The tree’s texture is visible but not sharply defined. Background elements are less distinct due to depth and similar tonal values. Photo type: Black and white landscape
 - **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DhqRNzpncjd))
