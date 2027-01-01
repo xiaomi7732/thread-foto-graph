@@ -6,11 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (107)
+## Needs Reply (109)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **cthornton1411**: Yes he does!!!😊 ([link](https://www.threads.com/@cthornton1411/post/DhqYbzJmC-0))
   - _Replying to: Is that tongue the official sign the year can start slowly?…_
+- **meijering.jan**: Yes, I walk past here regularly; the buildings on the university of applied sciences campus are, fortunately, very photogenic in terms of their architecture. ([link](https://www.threads.com/@meijering.jan/post/DhqZE8viukL))
+  - _Replying to: Those round cutouts in the canopy turn a gray walk into a r…_
 - **demidova_nadezda**: You can already walk around calmly, and the fishermen are out, but it’s not worth taking any risks — this winter is still quite warm. ([link](https://www.threads.com/@demidova_nadezda/post/DhqSo0_CP9q))
   - _Replying to: One sign, two seasons of no - I love the summer warning gho…_
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))
@@ -48,6 +50,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Venice last year, barely edited, and still that orange. Wis…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
+- **mazpaz46**: Happy New Year ([link](https://www.threads.com/@mazpaz46/post/DhqYu1lmQ3u))
+  - _Replying to: The best light is the kind that ambushes you. Happy New Yea…_
 - **newtoem**: Happy New Year to you too! ([link](https://www.threads.com/@newtoem/post/DhpGDOmm-WQ))
   - _Replying to: Celestia sounds like a fitting name for it. Thanks for brin…_
 - **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
