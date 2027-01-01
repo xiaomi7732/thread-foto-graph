@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **demidova_nadezda**: The sign says: stepping onto the ice is prohibited. And underneath it, you can see the previous sign: swimming is prohibited. ([link](https://www.threads.com/@demidova_nadezda/post/DhqJUrkiLE4))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A red warning sign with white Cyrillic text reading "ВЫХОД НА ЛЕД ЗАПРЕЩЕН" (Exit on ice is prohibited) and a black silhouette of a person walking across a surface marked with a red diagonal line. The background shows stylized ice and water waves. Photograph read: The image is a close-up of a sign with clear, high-contrast text and symbols. Lighting is even and bright, with no visible shadows or overexposure. The sign’s surface appears smooth and slightly reflective, with minor surface imperfections and smudges visible. Photo type: Warning signage
 - **gloriamayerlyblanco**: Everything from my window ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqJPXdG2iK))
   - _Replying to: That sky is doing all the drama while the street below stay…_
 - **paul.moorman91**: The dog!! lol ([link](https://www.threads.com/@paul.moorman91/post/DhqJTPOljXU))
