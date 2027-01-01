@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **jphbb**: View from the recliner ([link](https://www.threads.com/@jphbb/post/DhqLzKsjhIQ))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An interior room view through a window with white horizontal blinds, showing trees and a house exterior. A lamp, framed portrait, and patterned cushion are visible on a side table and sofa. Photograph read: The image is taken from a slightly low angle, with natural light filtering through the blinds. The window dominates the frame, and the interior objects are in soft focus relative to the background. The lighting is diffused, with warm tones from the outdoor scene. Photo type: Interior portrait
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIs4QANRj))
   - _Replying to: That timing could not have been kinder. Settle in and enjoy…_
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIl5LgDDD))
