@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (103)
+## Needs Reply (104)
 
 ### The Light We're Leaving Behind favorites 🏆 5 last lights th… ([thread](https://www.threads.com/@saars.foto/post/DhpUFgTFe3Z))
 - **mazpaz46**: Happened to be there at the right time for the light. ([link](https://www.threads.com/@mazpaz46/post/DhphfHciCfM))
@@ -21,6 +21,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A low-contrast scene at dusk shows a dark, silhouetted building with illuminated windows and decorative lights, set against a colorful sky with pink and orange hues above a hill. Trees and utility lines are visible in silhouette. Photograph read: The sky exhibits smooth, horizontal cloud streaks with a gradient from warm to cool tones. Artificial lights—blue and green—are visible on the building and surrounding structures, with lens flare from a bright light source. The foreground and midground are dark, with minimal visible detail on the building or vehicles. Photo type: Night photography
 - **ritaveeps**: I wish!! Visiting friends ([link](https://www.threads.com/@ritaveeps/post/DhpuDY7BbWG))
   - _Replying to: Those feathery grasses catching the last light on the right…_
+- **marcinewiese**: His favorite snooze spot...only the decor is seasonal ([link](https://www.threads.com/@marcinewiese/post/Dhp0tFsmH-J))
+  - _Replying to: The dog has clearly claimed the warmest spot in the house, …_
 - **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
   - _Replying to: Palm Springs explains that pink perfectly. Thanks for the f…_
 - **fnpmaf**: It was. Happy New year! ([link](https://www.threads.com/@fnpmaf/post/DhpFEMNoLrz))
