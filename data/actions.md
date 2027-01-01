@@ -6,11 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (114)
+## Needs Reply (116)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **monaw17**: Yes. Pump has been running to drain the water. I didn't capture the wind later that was blowing the water surface and creating a pattern in the turquoise color. ([link](https://www.threads.com/@monaw17/post/Dhq0T-FmYif))
+  - _Replying to: Is the pool getting more rain than it knows what to do with…_
 - **ulrike6417**: Der Zazu ist oben richtig, das ist sein Lieblingsplatz! Die Nala liegt normalerweise auf der Fensterbank! ([link](https://www.threads.com/@ulrike6417/post/DhqzGBbADFP))
   - _Replying to: Top floor claimed, ground floor occupied - both cats have c…_
+- **auerbach_photos**: Home. Left Canada😩 ([link](https://www.threads.com/@auerbach_photos/post/Dhq0XGiJGRs))
+  - _Replying to: F84 to F99 and not a soul in the corridor. Where is the fir…_
 - **tomdotcommon**: A nice pint, fish n chips, decent match, can't complain! ([link](https://www.threads.com/@tomdotcommon/post/Dhqyvs5jURj))
   - _Replying to: A Guinness and a ticket for the three o'clock kickoff - a p…_
 - **hannele.heikkinen**: It's been snowing for a few days, no sun for a couple of weeks, and even some rain at times. ([link](https://www.threads.com/@hannele.heikkinen/post/DhqaE38gHlk))
