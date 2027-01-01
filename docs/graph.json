@@ -13152,33 +13152,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "17921430159490561",
-      "label": "photograph, photo, read, type",
-      "group": 0,
-      "snippet": "Cruise",
-      "text": "Cruise",
-      "permalink": "https://www.threads.com/@saars.foto/post/DhevRDej7j8",
-      "photos": [
-        "Description: Two large white cruise ships are docked side-by-side at a port, with a paved walkway between them where a few people are walking. The ships feature rows of circular portholes and yellow lifeboats mounted on their sides. Photograph read: The image is taken from a low angle along the walkway, with the ships framing the scene. Lighting is bright daylight with some cloud cover, casting soft shadows. The rendering is clear, with sharp edges on the ships\u2019 structures and visible details on the walkway and people. Photo type: Documentary"
-      ],
-      "reply_count": 1,
-      "replies": [
-        {
-          "username": "ulrike6417",
-          "text": "",
-          "permalink": "https://www.threads.com/@ulrike6417/post/DheyDfkgA4C",
-          "photos": [
-            "Description: A large cruise ship is visible across a body of water, viewed from a paved road lined with trees and flags. The sky is overcast, and a person walks along a path near the water\u2019s edge. Photograph read: The image has even, diffused lighting with no harsh shadows. The composition is straightforward, with the road leading toward the ship. The ship is the primary subject, though not sharply focused. The foreground shows parked cars and a flag, while the background features the ship and distant shoreline. Photo type: Documentary",
-            "Description: A large cruise ship sails on open water under a clear sky, with several kitesurfers and windsurfers active in the foreground. A small sign reading \u201cEIS CR\u00caPES STRANDKIOSK\u201d is visible on a roof in the lower right corner, alongside green foliage. Photograph read: The image is taken from a distance with a relatively wide field of view. Lighting is bright and even, suggesting midday conditions. The water surface shows moderate texture, and the ship and kites are clearly identifiable. The foreground sign and foliage are in focus, though not sharply detailed. Photo type: Documentary"
-          ],
-          "needs_response": true,
-          "action": "reply",
-          "hidden": false,
-          "replies": []
-        }
-      ]
     }
   ],
   "edges": [
@@ -13197,10 +13170,6 @@
     {
       "from": "18167852293506422",
       "to": "18030023198941477"
-    },
-    {
-      "from": "18167852293506422",
-      "to": "17921430159490561"
     }
   ]
 }
