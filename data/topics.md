@@ -2,7 +2,13 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, type
+## Topic: year, view, threads, reel
+
+- **Thread** [17937955398165724](https://www.threads.com/@saars.foto/post/DhqES0eG5JP): Happy New Year! The View From Here 🌤️ First day of the year. Show me where you're standing - your window, your street, your walk, the view that starts your year. Mine is a poster I can't argue with: everything will kill you, so choose something fun. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What's the view from there?
+  - Photo: (photo pending description - will be described on a future run)
+  - All 1 reply already answered. ✅ ([full thread](threads/17937955398165724.md))
+
+## Topic: photograph, read, type, description
 
 - **Thread** [18106661912408470](https://www.threads.com/@saars.foto/post/DhpUFgTFe3Z): The Light We're Leaving Behind favorites 🏆 5 last lights that stopped my scroll: @bojonvelvet2.0 - waterfront in a mirror dome @lilbitomagic - sun pillar over the ridge @dawnofriverranch - horse watching the sunset @mazpaz46 - sun stripes, canal bridge @smilingjeannie - glowing canvas in the barn Beautiful work, all of you. Reel: https://www.instagram.com/reel/DhpTk1RJivJ/
   - Photo: Description: A convex, metallic spherical mirror reflects a wide-angle view of a waterfront promenade, a green lawn, a distant bridge, and a partly cloudy sky, with a single person standing on the path. Photograph read: The image is captured from a low angle looking up at the mirror, which dominates the frame. Reflections are clear and detailed, showing the sky, water, and structures with natural lighting. The mirror’s frame and surrounding metal grid are visible in the foreground, with no apparent distortion or color aberration in the reflected scene. Photo type: Reflection
