@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **hannele.heikkinen**: Happy New Year ([link](https://www.threads.com/@hannele.heikkinen/post/DhqS7mMAMDm))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A snow-laden coniferous tree dominates the center, its branches heavily weighted with snow, set against a flat, overcast sky and a snowy foreground with scattered smaller trees. Photograph read: The image is monochrome with high contrast between the bright snow and dark tree trunks. Lighting is diffuse, with no discernible direction or shadow cast. The tree’s texture is visible but not sharply defined. Background elements are less distinct due to depth and similar tonal values. Photo type: Black and white landscape
 - **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DhqRNzpncjd))
   - Photo: Description: A snowfall blankets a residential garden with a wooden gate, stone steps, and snow-laden evergreens and bare-branched trees. A low wall and a house are partially visible in the background. Photograph read: The image is captured in diffuse, overcast lighting with falling snow particles visible as motion blur. The scene is rendered in muted tones, with snow covering surfaces uniformly. The gate and steps are central, but details are soft due to atmospheric conditions. Photo type: Natural landscape
 - **globetoppers**: Best view ever. #NYE #Sunset #ducks ([link](https://www.threads.com/@globetoppers/post/DhqRNXRo_TN))
