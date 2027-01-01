@@ -4,9 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (95)
+## Needs Reply (97)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **joanmduffy**: Tonight ([link](https://www.threads.com/@joanmduffy/post/DhpI1I7ltvS))
+  - Photo: (photo pending description - will be described on a future run)
+- **ritaveeps**: English Bay, BC ([link](https://www.threads.com/@ritaveeps/post/DhpIIjJDr2L))
+  - Photo: (photo pending description - will be described on a future run)
 - **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
   - _Replying to: Palm Springs explains that pink perfectly. Thanks for the f…_
 - **fnpmaf**: It was. Happy New year! ([link](https://www.threads.com/@fnpmaf/post/DhpFEMNoLrz))
