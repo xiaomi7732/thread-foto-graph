@@ -4,29 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (121)
+## Needs Reply (112)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
-- **ahowardflfotos**: On my walk just now while away for the weekend. ([link](https://www.threads.com/@ahowardflfotos/post/DhquhdGpD3J))
-  - Photo: Description: A bronze alligator statue with a red ribbon around its neck rests on a circular concrete base in a park-like setting with trees and grass. A black pickup truck and distant pedestrians are visible in the background. Photograph read: The image is taken in bright daylight with natural shadows cast by trees. The foreground subject is in focus, while the background shows shallow depth of field. The surface of the statue has visible texture and detail. Photo type: Documentary
-- **monaw17**: SoCal rain storm ([link](https://www.threads.com/@monaw17/post/DhqhqXQGEV8))
-  - Photo: Description: A potted plant with variegated leaves is positioned indoors near a glass door, looking out onto a rain-splattered window. Beyond the glass, a turquoise swimming pool and a red-tiled roof are visible, with green foliage in the background. Photograph read: The image is taken from inside a room, looking through a partially open glass door. The glass is covered in raindrops, creating a textured, slightly distorted view. Lighting appears diffuse, likely from an overcast sky. The plant is in focus, while the outdoor scene is slightly softer due to the wet glass and distance. Photo type: Documentary
-- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhqhLTlgLIV))
-  - Photo: Description: Two cats are visible: one atop a multi-level cat tree with fluffy platforms, and another inside a small, house-shaped cat house at the base. The setting is an indoor room with wooden flooring, sheer curtains, and a window with blinds. Photograph read: The image is taken from a slightly low angle, capturing the cat tree and house in full. Lighting is even and diffused, likely from indoor sources, with no harsh shadows. The image appears in focus, with clear visibility of textures and details on the cat tree and the cats’ fur. Photo type: Documentary
-- **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/Dhqei3DmU1R))
-  - Photo: Description: The photograph shows a long, narrow airport corridor with a directional sign on the left wall indicating “Gates Portes F84 - F99” in English and French, accompanied by an arrow and airplane icon. The corridor has a concrete floor, white vertical paneling on the walls, and a tiled ceiling with exposed pipes. Photograph read: The image is taken from a low angle, emphasizing the corridor’s length and the sign’s text. Lighting is even and artificial, with reflections visible on the floor. The sign is in focus, while the background recedes into soft perspective. No motion blur or chromatic aberration is visible. Photo type: Documentary
-- **tomdotcommon**:  ([link](https://www.threads.com/@tomdotcommon/post/DhqbKDejYJC))
-  - Photo: Description: A pint glass of Guinness beer and a football match ticket for a Blackpool FC versus Doncaster Rovers FC game are placed on a dark, round surface. The background is blurred, suggesting an indoor venue with ambient lighting. Photograph read: The image is taken with a shallow depth of field, focusing on the beer glass and ticket. Lighting is even and ambient, with no visible flash or harsh shadows. The background is out of focus, but some shapes and colors are discernible. The ticket and glass are in focus, with readable text and details. Photo type: Portrait
-- **cthornton1411**: Yes he does!!!😊 ([link](https://www.threads.com/@cthornton1411/post/DhqYbzJmC-0))
-  - _Replying to: Is that tongue the official sign the year can start slowly?…_
-- **hannele.heikkinen**: Does this tree have an eagle's head 🙂 ([link](https://www.threads.com/@hannele.heikkinen/post/Dhqao2YAJ1y))
-  - _Replying to: That tree is wearing its snow in great soft clumps, like it…_
 - **hannele.heikkinen**: It's been snowing for a few days, no sun for a couple of weeks, and even some rain at times. ([link](https://www.threads.com/@hannele.heikkinen/post/DhqaE38gHlk))
   - _Replying to: That tree is wearing its snow in great soft clumps, like it…_
-- **meijering.jan**: Yes, I walk past here regularly; the buildings on the university of applied sciences campus are, fortunately, very photogenic in terms of their architecture. ([link](https://www.threads.com/@meijering.jan/post/DhqZE8viukL))
-  - _Replying to: Those round cutouts in the canopy turn a gray walk into a r…_
-- **lucillepippetti**: Trees like that pop up all over the beach all year long. ([link](https://www.threads.com/@lucillepippetti/post/Dhqgh3HoLqM))
-  - _Replying to: Shells for a tree skirt - that is beach logic at its best. …_
 - **demidova_nadezda**: You can already walk around calmly, and the fishermen are out, but it’s not worth taking any risks — this winter is still quite warm. ([link](https://www.threads.com/@demidova_nadezda/post/DhqSo0_CP9q))
   - _Replying to: One sign, two seasons of no - I love the summer warning gho…_
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))
