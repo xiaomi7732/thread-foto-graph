@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (96)
+## Needs Reply (97)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
@@ -15,12 +15,16 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Purple after a peak like that is a fine way to close the da…_
 - **giedregasiunas**: I’d love to take the credit, but the sun and the wind planned the whole thing. I only collected the coins. ([link](https://www.threads.com/@giedregasiunas/post/DhpM4FOhMr4))
   - _Replying to: That sparkle broke into a whole scatter of coins on the wat…_
+- **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDIEvgQSW))
+  - Photo: Description: A turbulent, muddy river flows through a channel, with a brown brick building elevated on stilts in the background. The scene is overcast, with trees and hills visible on the right and distant structures on the left. Photograph read: The image is captured under diffuse, flat lighting with no strong directional light source. The river’s surface shows motion blur and texture, while the building and surrounding elements are relatively in focus. The color palette is muted, dominated by browns and grays. Photo type: Documentary
 - **steve.cozort**: Venice, Italy last year….I wish it was today but… ([link](https://www.threads.com/@steve.cozort/post/DhoU4z9HaAp))
   - _Replying to: Orange to red with nothing in the way, and that one dark po…_
 - **steve.cozort**: I’ve been to Italy and Venice about 10 times each..Italy is beyond magical… ([link](https://www.threads.com/@steve.cozort/post/DhouM3xHXJx))
   - _Replying to: Venice last year, barely edited, and still that orange. Wis…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
+- **kennethstevenson9**: This photo was taken during a period with several large fires burning in the region, the sunset was an orange glow. The sky wasn't blue for several days. ([link](https://www.threads.com/@kennethstevenson9/post/DhpS6OAG7ig))
+  - _Replying to: 'A visit from the spirit in the sky' - with a sky that oran…_
 - **newtoem**: Happy New Year to you too! ([link](https://www.threads.com/@newtoem/post/DhpGDOmm-WQ))
   - _Replying to: Celestia sounds like a fitting name for it. Thanks for brin…_
 - **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
@@ -36,9 +40,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Pink sky, black hedge, and just the top leaves catching fir…_
 - **longjonblu**: Very nice work olde-hippie_dude ([link](https://www.threads.com/@longjonblu/post/DhoQr5TIwQW))
   - _Replying to: Sunrise Cerrillos Hills State Park New Year's Eve 12/31/26_
-- **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDIEvgQSW))
-  - Photo: Description: A turbulent, muddy river flows through a channel, with a brown brick building elevated on stilts in the background. The scene is overcast, with trees and hills visible on the right and distant structures on the left. Photograph read: The image is captured under diffuse, flat lighting with no strong directional light source. The river’s surface shows motion blur and texture, while the building and surrounding elements are relatively in focus. The color palette is muted, dominated by browns and grays. Photo type: Documentary
-  - _Replying to: And if you missed them: the Wet Wednesday favorites are up …_
 
 ### Wet Wednesday 💧 Show me something wet - rain on a window, d… ([thread](https://www.threads.com/@saars.foto/post/Dhk6sOZEYiv))
 - **jaimeperezc**:  ([link](https://www.threads.com/@jaimeperezc/post/Dhng7MpIOma))
