@@ -19,6 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Venice last year, barely edited, and still that orange. Wis…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
+- **newtoem**: Happy New Year to you too! ([link](https://www.threads.com/@newtoem/post/DhpGDOmm-WQ))
+  - _Replying to: Celestia sounds like a fitting name for it. Thanks for brin…_
 - **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
   - Photo: Description: A sun near the horizon casts a bright, warm glow over a vast, calm body of water, with a long, shimmering reflection extending toward the viewer. A faint line of buoys stretches horizontally across the lower portion of the frame. Photograph read: The image is dominated by a monochromatic orange-yellow palette, with the sun as a bright disc and its reflection as a vertical streak of glittering light. The water surface shows gentle ripples, and the horizon is hazy with indistinct silhouettes. The overall rendering is smooth and uniform, lacking visible texture or sharpness. Photo type: Landscape
   - _Replying to: 31. 12.2027 Vietnam_
@@ -229,8 +231,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The ribs just keep coming, ring after ring, until the door …_
 - **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
   - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro
-- **atmananda1958**: Nice picture! Wish you a happy day❤️🌹🙏 ([link](https://www.threads.com/@atmananda1958/post/DhjYBcJjyGj))
-  - _Replying to: The quiet geometry of wild ferns. Looking closely at how ev…_
 - **jackiepassmore4**: It was fascinating... I don't think I've seen anything like it before! ([link](https://www.threads.com/@jackiepassmore4/post/Dhk4vy6pP2U))
   - _Replying to: A whole beach wearing that pattern sounds like a place wort…_
 - **42_z_photos**: Elevator shaft ([link](https://www.threads.com/@42_z_photos/post/DhlChU9lkMl))
