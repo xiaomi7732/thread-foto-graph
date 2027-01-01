@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (103)
+## Needs Reply (104)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **susan19382**:  ([link](https://www.threads.com/@susan19382/post/Dho5j3CCsxF))
@@ -80,6 +80,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A red rose beaded all over, with a droplet just about to dr…_
 - **news693677**:  ([link](https://www.threads.com/@news693677/post/DhmaNuXnam4))
   - Photo: Description: The image displays several blue and yellow frangipani flowers with water droplets on their petals and surrounding green leaves, set against a blurred green background with a bright light source in the upper left. Photograph read: The composition is a close-up with shallow depth of field, emphasizing the flowers in the foreground. Lighting is bright and diffused, with a sun flare visible in the upper left corner. The rendering shows smooth surfaces and saturated colors, with visible water droplets and leaf veins. Photo type: Digital illustration
+- **themotherislife**: It's only about a millimeter deep, just looks deeper from reflections. It was a lovely summer rain from July, I believe it rained most of the day that day. ([link](https://www.threads.com/@themotherislife/post/Dho6Yi1muj3))
+  - _Replying to: That is not a puddle anymore, that is a small lake with amb…_
 - **thallam08**:  ([link](https://www.threads.com/@thallam08/post/Dhm4rJTjytC))
   - Photo: Description: A red umbrella and matching chairs surround a small table on a wet sidewalk, adjacent to a red Australia Post mailbox and a stop sign. A street with vehicles and trees is visible in the background under an overcast sky. Photograph read: The image is taken under diffuse, overcast lighting with no harsh shadows. The wet pavement reflects ambient light. The composition centers on the outdoor seating area, with the umbrella and table as the primary focus. The rendering is clear enough to discern objects and their relative positions, though the image lacks sharpness in fine detail. Photo type: Documentary
   - _Replying to: (photo reply, no text)_
