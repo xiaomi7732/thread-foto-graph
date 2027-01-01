@@ -6,7 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (100)
+## Needs Reply (101)
+
+### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **silmarillioncollector**: I just happened to find it about to start on television, and was very happy to settle down to watch it. I might even get to see it all! :-) ([link](https://www.threads.com/@silmarillioncollector/post/DhqG9I8AHEB))
+  - _Replying to: Vertigo on the TV, tree still up, books everywhere - that i…_
 
 ### The Light We're Leaving Behind favorites 🏆 5 last lights th… ([thread](https://www.threads.com/@saars.foto/post/DhpUFgTFe3Z))
 - **rickthomas742**: Great choices! Congratulations Marie! ([link](https://www.threads.com/@rickthomas742/post/DhqBQrEmIV-))
