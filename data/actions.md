@@ -10,9 +10,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **gloriamayerlyblanco**:  ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqHwkpm2RP))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image shows a residential area with parked cars, trees, and multi-story buildings under a heavily clouded sky. The view appears to be from an elevated position, possibly a balcony or window, with foliage partially obscuring the foreground. Photograph read: The sky dominates the frame with dense, layered clouds, allowing some bright patches to break through. Lighting is diffused, casting soft shadows. The image has a moderate depth of field, with foreground foliage slightly out of focus and background buildings and cars relatively sharp. No visible signs of motion blur or chromatic aberration. Photo type: Urban landscape
 - **paul.moorman91**: The circle of home ([link](https://www.threads.com/@paul.moorman91/post/DhqHnrYFtsj))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A black-and-white photograph shows multiple Adirondack chairs covered in snow, arranged on a snowy surface with bare trees in the background. The scene is outdoors, likely on a patio or cleared area adjacent to a wooded area. Photograph read: The image is in monochrome, with high contrast between the white snow and dark tree trunks. The composition is centered on the chairs, with trees forming a dense, vertical background. Lighting appears diffuse, suggesting an overcast day, with no visible shadows or directional light. Photo type: Still Life
 
 ### The Light We're Leaving Behind favorites 🏆 5 last lights th… ([thread](https://www.threads.com/@saars.foto/post/DhpUFgTFe3Z))
 - **rickthomas742**: Great choices! Congratulations Marie! ([link](https://www.threads.com/@rickthomas742/post/DhqBQrEmIV-))
