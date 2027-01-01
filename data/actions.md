@@ -6,19 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (108)
+## Needs Reply (106)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
-- **meijering.jan**: Went for a walk near the Noordelijke Hogeschool today ([link](https://www.threads.com/@meijering.jan/post/DhqOS5ICqRH))
-  - Photo: Description: A modern building with a glass facade and red-framed windows lines a paved walkway, under a ceiling with circular skylights. To the right, a grassy area with trees and benches extends into the distance under an overcast sky. Photograph read: The image is taken from a low angle, emphasizing the building’s facade and the overhead skylights. Lighting is diffuse and even, with no harsh shadows. Reflections are visible on the glass surfaces. The composition leads the eye along the walkway toward the horizon. Photo type: Architectural
-- **jphbb**: View from the recliner ([link](https://www.threads.com/@jphbb/post/DhqLzKsjhIQ))
-  - Photo: Description: An interior room view through a window with white horizontal blinds, showing trees and a house exterior. A lamp, framed portrait, and patterned cushion are visible on a side table and sofa. Photograph read: The image is taken from a slightly low angle, with natural light filtering through the blinds. The window dominates the frame, and the interior objects are in soft focus relative to the background. The lighting is diffused, with warm tones from the outdoor scene. Photo type: Interior portrait
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))
   - _Replying to: Then your window is doing the year a favor already. Happy N…_
 - **paul.moorman91**: Happy New Year 🥳 ([link](https://www.threads.com/@paul.moorman91/post/DhqNkOKFvwx))
   - _Replying to: Of course. Best seat in the circle, and the dog knows it - …_
-- **dasimscas**: It's at the end of our short bush trail from the house. Happy New Year! ([link](https://www.threads.com/@dasimscas/post/DhqO4otpBw7))
-  - _Replying to: Your walking partner claimed the end of the dock like it wa…_
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIs4QANRj))
   - _Replying to: That timing could not have been kinder. Settle in and enjoy…_
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIl5LgDDD))
@@ -28,6 +22,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **rickthomas742**: Great choices! Congratulations Marie! ([link](https://www.threads.com/@rickthomas742/post/DhqBQrEmIV-))
 - **mazpaz46**: Happened to be there at the right time for the light. ([link](https://www.threads.com/@mazpaz46/post/DhphfHciCfM))
   - _Replying to: @mazpaz46 slide four of The Light We're Leaving Behind favo…_
+- **smilingjeannie**: I would expect so and wish I could be there an entire day to watch the shifting light. ([link](https://www.threads.com/@smilingjeannie/post/DhqPpvDHYMC))
+  - _Replying to: @smilingjeannie closes The Light We're Leaving Behind favor…_
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **clearivorystudio**: the cones of light cutting through the fog are gorgeous. love that you ended the year with a quiet empty street like this. did you shoot it on black and white film or convert it later? ([link](https://www.threads.com/@clearivorystudio/post/DhpijiMEmDn))
