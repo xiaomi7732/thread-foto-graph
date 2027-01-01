@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **tomdotcommon**:  ([link](https://www.threads.com/@tomdotcommon/post/DhqbKDejYJC))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A pint glass of Guinness beer and a football match ticket for a Blackpool FC versus Doncaster Rovers FC game are placed on a dark, round surface. The background is blurred, suggesting an indoor venue with ambient lighting. Photograph read: The image is taken with a shallow depth of field, focusing on the beer glass and ticket. Lighting is even and ambient, with no visible flash or harsh shadows. The background is out of focus, but some shapes and colors are discernible. The ticket and glass are in focus, with readable text and details. Photo type: Portrait
 - **cthornton1411**: Yes he does!!!😊 ([link](https://www.threads.com/@cthornton1411/post/DhqYbzJmC-0))
   - _Replying to: Is that tongue the official sign the year can start slowly?…_
 - **hannele.heikkinen**: Does this tree have an eagle's head 🙂 ([link](https://www.threads.com/@hannele.heikkinen/post/Dhqao2YAJ1y))
