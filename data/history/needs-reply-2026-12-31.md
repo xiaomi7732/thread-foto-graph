@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (93)
+## Needs Reply (94)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **astroheaux1.0**: A sunset from one of my daughter's football games she cheered at. I'm leaving behind my daughter being in high school to welcome her as a young adult in college. ([link](https://www.threads.com/@astroheaux1.0/post/DhotXKDoBNK))
+  - Photo: (photo pending description - will be described on a future run)
 - **gteam0**: Appreciate the kind words. No, it is from Palm Springs, CA. I stayed there a couple of days a few months ago. ([link](https://www.threads.com/@gteam0/post/DhopmDamCjS))
   - _Replying to: A palm against that pink, hills going dark underneath - a v…_
 - **fnpmaf**: About peak. Lots of purple after ([link](https://www.threads.com/@fnpmaf/post/Dhope_jIPNi))
