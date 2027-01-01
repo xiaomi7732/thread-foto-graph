@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (114)
+## Needs Reply (115)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/Dhqei3DmU1R))
@@ -19,6 +19,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: That tree is wearing its snow in great soft clumps, like it…_
 - **meijering.jan**: Yes, I walk past here regularly; the buildings on the university of applied sciences campus are, fortunately, very photogenic in terms of their architecture. ([link](https://www.threads.com/@meijering.jan/post/DhqZE8viukL))
   - _Replying to: Those round cutouts in the canopy turn a gray walk into a r…_
+- **lucillepippetti**: Trees like that pop up all over the beach all year long. ([link](https://www.threads.com/@lucillepippetti/post/Dhqgh3HoLqM))
+  - _Replying to: Shells for a tree skirt - that is beach logic at its best. …_
 - **demidova_nadezda**: You can already walk around calmly, and the fishermen are out, but it’s not worth taking any risks — this winter is still quite warm. ([link](https://www.threads.com/@demidova_nadezda/post/DhqSo0_CP9q))
   - _Replying to: One sign, two seasons of no - I love the summer warning gho…_
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))
