@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (120)
+## Needs Reply (121)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **ahowardflfotos**: On my walk just now while away for the weekend. ([link](https://www.threads.com/@ahowardflfotos/post/DhquhdGpD3J))
+  - Photo: (photo pending description - will be described on a future run)
 - **monaw17**: SoCal rain storm ([link](https://www.threads.com/@monaw17/post/DhqhqXQGEV8))
   - Photo: Description: A potted plant with variegated leaves is positioned indoors near a glass door, looking out onto a rain-splattered window. Beyond the glass, a turquoise swimming pool and a red-tiled roof are visible, with green foliage in the background. Photograph read: The image is taken from inside a room, looking through a partially open glass door. The glass is covered in raindrops, creating a textured, slightly distorted view. Lighting appears diffuse, likely from an overcast sky. The plant is in focus, while the outdoor scene is slightly softer due to the wet glass and distance. Photo type: Documentary
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhqhLTlgLIV))
