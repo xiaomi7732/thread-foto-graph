@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **astroheaux1.0**: A sunset from one of my daughter's football games she cheered at. I'm leaving behind my daughter being in high school to welcome her as a young adult in college. ([link](https://www.threads.com/@astroheaux1.0/post/DhotXKDoBNK))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: An empty sports field at dusk, with artificial turf marked with yard lines and a soccer goal visible in the distance. A few people are scattered across the field, and stadium lights stand tall against a gradient sky. Photograph read: The image is taken from a low angle looking down the field, with the horizon dominated by a warm orange-to-yellow sky. The field’s markings are clear, and the distant goal and figures are discernible. Lighting is even across the field, with no visible shadows or overexposed areas. Photo type: Documentary
 - **gteam0**: Appreciate the kind words. No, it is from Palm Springs, CA. I stayed there a couple of days a few months ago. ([link](https://www.threads.com/@gteam0/post/DhopmDamCjS))
   - _Replying to: A palm against that pink, hills going dark underneath - a v…_
 - **fnpmaf**: About peak. Lots of purple after ([link](https://www.threads.com/@fnpmaf/post/Dhope_jIPNi))
