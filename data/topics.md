@@ -2,10 +2,14 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, description
+## Topic: photograph, photo, read, type
 
 - **Thread** [17937955398165724](https://www.threads.com/@saars.foto/post/DhqES0eG5JP): Happy New Year! The View From Here 🌤️ First day of the year. Show me where you're standing - your window, your street, your walk, the view that starts your year. Mine is a poster I can't argue with: everything will kill you, so choose something fun. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What's the view from there?
   - Photo: Description: A framed poster hangs on a textured, solid green wall. The poster features a stylized illustration of a woman in a dress and a shadowy, horse-like figure, with text above them reading “EVERYTHING WILL KILL YOU SO CHOOSE SOMETHING FUN.” Photograph read: The image is taken from a frontal perspective with even, diffuse lighting. The poster’s frame is visible, and the wall’s texture is apparent. The poster itself shows signs of wear, including small frayed edges and minor surface damage. Photo type: Still life
+  - **[NEEDS REPLY]** Reply by newtoem:  ([link](https://www.threads.com/@newtoem/post/DhqRNzpncjd))
+    - Photo: (photo pending description - will be described on a future run)
+  - **[NEEDS REPLY]** Reply by globetoppers: Best view ever. #NYE #Sunset #ducks ([link](https://www.threads.com/@globetoppers/post/DhqRNXRo_TN))
+    - Photo: (photo pending description - will be described on a future run)
   - Reply by gloriamayerlyblanco:  ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqHwkpm2RP))
     - Photo: Description: The image shows a residential area with parked cars, trees, and multi-story buildings under a heavily clouded sky. The view appears to be from an elevated position, possibly a balcony or window, with foliage partially obscuring the foreground. Photograph read: The sky dominates the frame with dense, layered clouds, allowing some bright patches to break through. Lighting is diffused, casting soft shadows. The image has a moderate depth of field, with foreground foliage slightly out of focus and background buildings and cars relatively sharp. No visible signs of motion blur or chromatic aberration. Photo type: Urban landscape
     - Reply by saars.foto: That sky is doing all the drama while the street below stays quiet. Is this your usual morning view, or did those clouds pull you to look today? ([link](https://www.threads.com/@saars.foto/post/DhqI94QkWWK))

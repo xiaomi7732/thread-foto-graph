@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (106)
+## Needs Reply (108)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DhqRNzpncjd))
+  - Photo: (photo pending description - will be described on a future run)
+- **globetoppers**: Best view ever. #NYE #Sunset #ducks ([link](https://www.threads.com/@globetoppers/post/DhqRNXRo_TN))
+  - Photo: (photo pending description - will be described on a future run)
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))
   - _Replying to: Then your window is doing the year a favor already. Happy N…_
 - **paul.moorman91**: Happy New Year 🥳 ([link](https://www.threads.com/@paul.moorman91/post/DhqNkOKFvwx))
