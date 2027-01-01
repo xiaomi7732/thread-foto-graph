@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DhqRNzpncjd))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A snowfall blankets a residential garden with a wooden gate, stone steps, and snow-laden evergreens and bare-branched trees. A low wall and a house are partially visible in the background. Photograph read: The image is captured in diffuse, overcast lighting with falling snow particles visible as motion blur. The scene is rendered in muted tones, with snow covering surfaces uniformly. The gate and steps are central, but details are soft due to atmospheric conditions. Photo type: Natural landscape
 - **globetoppers**: Best view ever. #NYE #Sunset #ducks ([link](https://www.threads.com/@globetoppers/post/DhqRNXRo_TN))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A group of ducks stands on a concrete surface near a doorway, with a sunset behind tall evergreen trees and a gravel pile. The scene is viewed from inside a building, with a window frame visible on the right. Photograph read: The image is taken from a window, capturing a wide view of the outdoor scene. The sunset creates a warm glow behind the trees, with the foreground ducks in silhouette or mid-tone. The ducks are in focus relative to the background, but the image lacks sharpness in fine details. The composition is framed by the window, with the ducks clustered near the bottom. Photo type: Documentary
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))
   - _Replying to: Then your window is doing the year a favor already. Happy N…_
 - **paul.moorman91**: Happy New Year 🥳 ([link](https://www.threads.com/@paul.moorman91/post/DhqNkOKFvwx))
