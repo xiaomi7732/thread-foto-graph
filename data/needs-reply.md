@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **lilbitomagic**: Sunset from Brownfield, ME 12/19/26 4:06pm ([link](https://www.threads.com/@lilbitomagic/post/Dho-mWaGxOg))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The image captures a sunset over a mountain range, with a prominent vertical beam of light extending from the horizon into the sky, framed by bare tree branches in the foreground. Photograph read: The sky displays a gradient from orange near the horizon to muted purples and grays above, with a distinct vertical light column. Silhouettes of bare branches and distant hills dominate the foreground and midground. The light column appears as a bright, narrow vertical band, with no visible texture or detail within it. Photo type: Landscape
 - **susan19382**:  ([link](https://www.threads.com/@susan19382/post/Dho5j3CCsxF))
   - Photo: Description: A lit candle in a clear container is in focus at the bottom right, with a blurred background of multicolored circular bokeh lights against a black backdrop. Photograph read: The foreground candle emits a bright flame and illuminates its container. The background consists of out-of-focus, circular light sources in red, green, orange, and blue. The image has a shallow depth of field, with the candle sharply defined against the blurred background. Photo type: Abstract
 - **wellwench**: Sangre De Christo’s mountain 🏔️ sunset tonight ([link](https://www.threads.com/@wellwench/post/Dho0L3HFm26))
