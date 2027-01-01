@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (115)
+## Needs Reply (117)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhqhLTlgLIV))
+  - Photo: (photo pending description - will be described on a future run)
 - **auerbach_photos**:  ([link](https://www.threads.com/@auerbach_photos/post/Dhqei3DmU1R))
   - Photo: Description: The photograph shows a long, narrow airport corridor with a directional sign on the left wall indicating “Gates Portes F84 - F99” in English and French, accompanied by an arrow and airplane icon. The corridor has a concrete floor, white vertical paneling on the walls, and a tiled ceiling with exposed pipes. Photograph read: The image is taken from a low angle, emphasizing the corridor’s length and the sign’s text. Lighting is even and artificial, with reflections visible on the floor. The sign is in focus, while the background recedes into soft perspective. No motion blur or chromatic aberration is visible. Photo type: Documentary
 - **tomdotcommon**:  ([link](https://www.threads.com/@tomdotcommon/post/DhqbKDejYJC))
@@ -40,6 +42,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @smilingjeannie closes The Light We're Leaving Behind favor…_
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **feywanderer**: It was waiting for me when I got home. My wife and I had gone to the port and downtown for pictures. And the street looked like this when we pulled back into our driveway :) ([link](https://www.threads.com/@feywanderer/post/DhqhRcVmqQv))
+  - _Replying to: A fitting last frame - those lamp cones in the fog feel lik…_
 - **clearivorystudio**: the cones of light cutting through the fog are gorgeous. love that you ended the year with a quiet empty street like this. did you shoot it on black and white film or convert it later? ([link](https://www.threads.com/@clearivorystudio/post/DhpijiMEmDn))
   - _Replying to: The glow of street lamps through the fog. I went out for on…_
 - **susan19382**: There's is definitely something about looking at a candle flame! And yes it's calming! One of my favorite things to do this time of year is to light a few candles along with the Christmas lights and just sit and listen to Christmas music! It makes me very happy! ([link](https://www.threads.com/@susan19382/post/DhqODgTIBvj))
