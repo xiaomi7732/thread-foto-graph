@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (94)
+## Needs Reply (97)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **corsi.mail**:  ([link](https://www.threads.com/@corsi.mail/post/DhounqsgPbP))
+  - Photo: (photo pending description - will be described on a future run)
+- **trayjayhay**: First light of the last day of 2026 ([link](https://www.threads.com/@trayjayhay/post/DhouehHjjzv))
+  - Photo: (photo pending description - will be described on a future run)
 - **astroheaux1.0**: A sunset from one of my daughter's football games she cheered at. I'm leaving behind my daughter being in high school to welcome her as a young adult in college. ([link](https://www.threads.com/@astroheaux1.0/post/DhotXKDoBNK))
   - Photo: Description: An empty sports field at dusk, with artificial turf marked with yard lines and a soccer goal visible in the distance. A few people are scattered across the field, and stadium lights stand tall against a gradient sky. Photograph read: The image is taken from a low angle looking down the field, with the horizon dominated by a warm orange-to-yellow sky. The field’s markings are clear, and the distant goal and figures are discernible. Lighting is even across the field, with no visible shadows or overexposed areas. Photo type: Documentary
 - **gteam0**: Appreciate the kind words. No, it is from Palm Springs, CA. I stayed there a couple of days a few months ago. ([link](https://www.threads.com/@gteam0/post/DhopmDamCjS))
@@ -21,6 +25,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: I think that diagonal flare is doing half the work here, st…_
 - **steve.cozort**: Venice, Italy last year….I wish it was today but… ([link](https://www.threads.com/@steve.cozort/post/DhoU4z9HaAp))
   - _Replying to: Orange to red with nothing in the way, and that one dark po…_
+- **steve.cozort**: I’ve been to Italy and Venice about 10 times each..Italy is beyond magical… ([link](https://www.threads.com/@steve.cozort/post/DhouM3xHXJx))
+  - _Replying to: Venice last year, barely edited, and still that orange. Wis…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
 - **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
