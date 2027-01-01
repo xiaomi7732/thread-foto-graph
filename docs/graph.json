@@ -10,7 +10,7 @@
       "photos": [
         "Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape"
       ],
-      "reply_count": 240,
+      "reply_count": 241,
       "replies": [
         {
           "username": "joanmduffy",
@@ -496,7 +496,18 @@
               "needs_response": false,
               "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "giedregasiunas",
+                  "text": "I\u2019d love to take the credit, but the sun and the wind planned the whole thing. I only collected the coins.",
+                  "permalink": "https://www.threads.com/@giedregasiunas/post/DhpM4FOhMr4",
+                  "photos": [],
+                  "needs_response": true,
+                  "action": "reply",
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             }
           ]
         },

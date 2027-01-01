@@ -4,13 +4,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (95)
+## Needs Reply (96)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
   - _Replying to: Palm Springs explains that pink perfectly. Thanks for the f…_
 - **fnpmaf**: It was. Happy New year! ([link](https://www.threads.com/@fnpmaf/post/DhpFEMNoLrz))
   - _Replying to: Purple after a peak like that is a fine way to close the da…_
+- **giedregasiunas**: I’d love to take the credit, but the sun and the wind planned the whole thing. I only collected the coins. ([link](https://www.threads.com/@giedregasiunas/post/DhpM4FOhMr4))
+  - _Replying to: That sparkle broke into a whole scatter of coins on the wat…_
 - **steve.cozort**: Venice, Italy last year….I wish it was today but… ([link](https://www.threads.com/@steve.cozort/post/DhoU4z9HaAp))
   - _Replying to: Orange to red with nothing in the way, and that one dark po…_
 - **steve.cozort**: I’ve been to Italy and Venice about 10 times each..Italy is beyond magical… ([link](https://www.threads.com/@steve.cozort/post/DhouM3xHXJx))
