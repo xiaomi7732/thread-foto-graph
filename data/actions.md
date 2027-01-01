@@ -6,13 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (104)
+## Needs Reply (105)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **jphbb**: View from the recliner ([link](https://www.threads.com/@jphbb/post/DhqLzKsjhIQ))
   - Photo: Description: An interior room view through a window with white horizontal blinds, showing trees and a house exterior. A lamp, framed portrait, and patterned cushion are visible on a side table and sofa. Photograph read: The image is taken from a slightly low angle, with natural light filtering through the blinds. The window dominates the frame, and the interior objects are in soft focus relative to the background. The lighting is diffused, with warm tones from the outdoor scene. Photo type: Interior portrait
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))
   - _Replying to: Then your window is doing the year a favor already. Happy N…_
+- **paul.moorman91**: Happy New Year 🥳 ([link](https://www.threads.com/@paul.moorman91/post/DhqNkOKFvwx))
+  - _Replying to: Of course. Best seat in the circle, and the dog knows it - …_
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIs4QANRj))
   - _Replying to: That timing could not have been kinder. Settle in and enjoy…_
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIl5LgDDD))
