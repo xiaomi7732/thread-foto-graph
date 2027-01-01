@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (104)
+## Needs Reply (105)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **lilbitomagic**: Sunset from Brownfield, ME 12/19/26 4:06pm ([link](https://www.threads.com/@lilbitomagic/post/Dho-mWaGxOg))
+  - Photo: (photo pending description - will be described on a future run)
 - **susan19382**:  ([link](https://www.threads.com/@susan19382/post/Dho5j3CCsxF))
   - Photo: Description: A lit candle in a clear container is in focus at the bottom right, with a blurred background of multicolored circular bokeh lights against a black backdrop. Photograph read: The foreground candle emits a bright flame and illuminates its container. The background consists of out-of-focus, circular light sources in red, green, orange, and blue. The image has a shallow depth of field, with the candle sharply defined against the blurred background. Photo type: Abstract
 - **wellwench**: Sangre De Christo’s mountain 🏔️ sunset tonight ([link](https://www.threads.com/@wellwench/post/Dho0L3HFm26))
