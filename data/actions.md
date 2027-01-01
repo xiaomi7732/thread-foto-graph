@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **picsall**: Last sundown of 2026 for me. ([link](https://www.threads.com/@picsall/post/DhpVHs-G4bA))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A low-contrast scene at dusk shows a dark, silhouetted building with illuminated windows and decorative lights, set against a colorful sky with pink and orange hues above a hill. Trees and utility lines are visible in silhouette. Photograph read: The sky exhibits smooth, horizontal cloud streaks with a gradient from warm to cool tones. Artificial lights—blue and green—are visible on the building and surrounding structures, with lens flare from a bright light source. The foreground and midground are dark, with minimal visible detail on the building or vehicles. Photo type: Night photography
 - **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
   - _Replying to: Palm Springs explains that pink perfectly. Thanks for the f…_
 - **fnpmaf**: It was. Happy New year! ([link](https://www.threads.com/@fnpmaf/post/DhpFEMNoLrz))
