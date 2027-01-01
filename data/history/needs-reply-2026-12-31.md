@@ -4,13 +4,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (97)
+## Needs Reply (95)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
-- **joanmduffy**: Tonight ([link](https://www.threads.com/@joanmduffy/post/DhpI1I7ltvS))
-  - Photo: Description: The photograph captures a sunset over a body of water, framed by the silhouettes of bare trees in the foreground. The sun is low on the horizon, casting a golden reflection across the water’s surface. Photograph read: The composition is dominated by the dark, branching silhouettes of trees against a softly lit sky. The sun appears as a bright, slightly overexposed disc. The water reflects the sun’s glow, creating a vertical band of light. The foreground shows grass and low vegetation, rendered in shadow. Photo type: Landscape
-- **ritaveeps**: English Bay, BC ([link](https://www.threads.com/@ritaveeps/post/DhpIIjJDr2L))
-  - Photo: Description: The photograph captures a sunset over a body of water, with tall, feathery grasses silhouetted in the foreground and a distant shoreline under a partly cloudy sky. Photograph read: The sun is low on the horizon, casting a bright reflection across the water’s surface. The sky transitions from warm yellow near the sun to cooler blue above. Foreground grasses are dark and detailed only by silhouette, with no visible texture or color. The water shows gentle ripples and a clear path of reflected light. Photo type: Landscape
 - **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
   - _Replying to: Palm Springs explains that pink perfectly. Thanks for the f…_
 - **fnpmaf**: It was. Happy New year! ([link](https://www.threads.com/@fnpmaf/post/DhpFEMNoLrz))
