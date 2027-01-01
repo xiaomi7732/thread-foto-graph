@@ -4,53 +4,19 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (111)
+## Needs Reply (92)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
-- **gteam0**:  ([link](https://www.threads.com/@gteam0/post/DhoojYSmD3t))
-  - Photo: Description: A palm tree is silhouetted against a pink and white sky, with a dark, undetailed hill in the foreground. Photograph read: The image features a central palm tree with distinct fronds, set against a sky with soft, diffuse pink and white tones. The foreground hill is uniformly dark and lacks texture or detail. The tree’s trunk shows some surface texture, but the fronds are mostly dark and lack internal detail. Photo type: Silhouette
-- **esmewanderer**:  ([link](https://www.threads.com/@esmewanderer/post/DhooVGBoLfb))
-  - Photo: Description: The photograph shows a low-angle view of a building’s corner against a cloudy sky, with bare tree branches in the foreground. The sky is partially illuminated, suggesting twilight or early evening. Photograph read: The composition is dominated by the sky and building, with the tree branches framing the lower portion. Lighting is diffuse, casting soft shadows and muted tones. The image has a slightly grainy or textured appearance, with no visible signs of motion blur or focus issues. Photo type: Urban landscape
-- **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhoTztMEqS2))
-  - Photo: Description: A sunlit lake stretches toward distant, hazy mountains under a clear blue sky, with foreground foliage in autumnal yellow tones and a tree on the right partially backlit by the sun. Photograph read: The sun is prominent in the upper right, casting lens flare across the frame. The water reflects bright highlights, while the mountains appear as dark silhouettes. Foreground foliage is in sharp focus, contrasting with the hazy background. The sky is uniform blue with no clouds. Photo type: Landscape
-- **bevgallerani**: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))
-  - Photo: Description: An old, weathered wooden window frame covered in moss and lichen, with glass panes reflecting a partly cloudy sky and distant trees and utility poles. Photograph read: The image is evenly lit with natural daylight, showing clear reflections on the glass. The composition is centered on the window, with the frame’s texture and growths dominating the foreground. Rendering is sharp enough to distinguish lichen types and wood grain, with no visible motion blur or chromatic aberration. Photo type: Documentary
-- **swishykitty**: Picture was taken low. The sea oats are 2-3feet tall ([link](https://www.threads.com/@swishykitty/post/DhoQc5IGHpB))
-  - _Replying to: Pensacola looking very sure of itself in that blue. Are tho…_
-- **aaronschwartz1**: Excellent question. Just seconds ([link](https://www.threads.com/@aaronschwartz1/post/DhoQXuamIaH))
-  - _Replying to: The sky went full bonfire and left the tree and wires to dr…_
-- **anneseaweed**: This was in Yosemite. There’s a reimagined Native American village in the valley. ([link](https://www.threads.com/@anneseaweed/post/DhoRTSvGs6W))
-  - _Replying to: All that dark wood, and the light still finds the gaps at t…_
-- **rikki_nidley**: He was grazing and there was a female he was watching as well. Lots of time for photos. Stayed a respectful distance away from him. ([link](https://www.threads.com/@rikki_nidley/post/DhobQxBj_4I))
-  - _Replying to: A bison in golden grass is a strong way to carry October in…_
-- **demidova_nadezda**: These are the lights of the cars and the traffic light. ([link](https://www.threads.com/@demidova_nadezda/post/DhoRCtwCOSf))
-  - _Replying to: Two droplets holding all those blurred lights like tiny lan…_
-- **kona_bob_4**: I didn’t see it until I was reviewing the photo later. ([link](https://www.threads.com/@kona_bob_4/post/DhoXnzTk8oV))
-  - _Replying to: A rainbow over the garden, with a second one trying to join…_
-- **johnpetriella**: Every evening is a surprise , but more often than not we enjoy a colorful show! ([link](https://www.threads.com/@johnpetriella/post/DhoPT5oFkKl))
-  - _Replying to: Agreed, they never do - especially with that gold sneaking …_
-- **smilingjeannie**: We were at a ranch outside of Santa Fe this morning and the wind catching that piece of canvas as well as the light coming through it caught my eye ([link](https://www.threads.com/@smilingjeannie/post/DhoT8zona1x))
-  - _Replying to: Happy New Year to you too. That hanging piece glows like st…_
-- **sandyfox2021**: Quite possibly! Taken in Key West. Happy New Year! ([link](https://www.threads.com/@sandyfox2021/post/DhoOhMim53-))
-  - _Replying to: Two sailboats, one sun, and the whole sea going orange. Wer…_
-- **julieegold15**: Found them already there. I like to imagine who they may have belonged to. ([link](https://www.threads.com/@julieegold15/post/DhoPZ3umVca))
-  - _Replying to: Footprints and that low light raking across the ripples - l…_
-- **aimeeday5883**: I don’t remember but Ithibk Iwant to try to paint this ([link](https://www.threads.com/@aimeeday5883/post/DhoQ34zgYbV))
-  - _Replying to: Mostly grey, then that thin gold line along the horizon ref…_
+- **gteam0**: Appreciate the kind words. No, it is from Palm Springs, CA. I stayed there a couple of days a few months ago. ([link](https://www.threads.com/@gteam0/post/DhopmDamCjS))
+  - _Replying to: A palm against that pink, hills going dark underneath - a v…_
+- **fnpmaf**: About peak. Lots of purple after ([link](https://www.threads.com/@fnpmaf/post/Dhope_jIPNi))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: That red band sitting right on the treeline, with snow stil…_
 - **steve.cozort**: Venice, Italy last year….I wish it was today but… ([link](https://www.threads.com/@steve.cozort/post/DhoU4z9HaAp))
   - _Replying to: Orange to red with nothing in the way, and that one dark po…_
-- **steve.cozort**: Oh, and only minor editing was done to this frame ([link](https://www.threads.com/@steve.cozort/post/DhoVBg7nZ4x))
-  - _Replying to: Venice, Italy last year….I wish it was today but…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
-- **abbytabby13**: Surprisingly rather often...never get tired of it. Oh...and I can also see the mountains in the distance.. ([link](https://www.threads.com/@abbytabby13/post/DhohO7XFpfd))
-  - _Replying to: A porch view in pink and purple stripes never getting old s…_
-- **mlaj69**: Probably about 25° ([link](https://www.threads.com/@mlaj69/post/DhoO4Von5at))
-  - _Replying to: A sun pillar to start New Year's Eve - the year showing off…_
-- **thedaveatkins**: It's my down the street neighbor ([link](https://www.threads.com/@thedaveatkins/post/DhoVBX-gT83))
-  - _Replying to: One lit doorway, a magenta sky, and the trees swallowing th…_
-- **suzannecheavens**: Yes, alarmingly so. Felt it in my throat and eyes during my morning walk. ([link](https://www.threads.com/@suzannecheavens/post/DhoStYpBKVy))
-  - _Replying to: Wildfire smoke turning the sun into a small orange coin ove…_
 - **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
   - Photo: Description: A sun near the horizon casts a bright, warm glow over a vast, calm body of water, with a long, shimmering reflection extending toward the viewer. A faint line of buoys stretches horizontally across the lower portion of the frame. Photograph read: The image is dominated by a monochromatic orange-yellow palette, with the sun as a bright disc and its reflection as a vertical streak of glittering light. The water surface shows gentle ripples, and the horizon is hazy with indistinct silhouettes. The overall rendering is smooth and uniform, lacking visible texture or sharpness. Photo type: Landscape
   - _Replying to: 31. 12.2027 Vietnam_
@@ -58,8 +24,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A yard with a mountain that changes moods - I think that is…_
 - **bojonvelvet2.0**: Don’t know if I shared this with you before but for all the big art placed around SF, you can check out.. Bigartloop.com ([link](https://www.threads.com/@bojonvelvet2.0/post/DhoPeoRgUAR))
   - _Replying to: A fish eye watching the bridge - the Embarcadero clearly do…_
-- **tuckerstyle**: 4.5 mins ([link](https://www.threads.com/@tuckerstyle/post/DhoOK4FBM-F))
-  - _Replying to: Almost everything has gone black except that one thin orang…_
 - **ben.bennion**: The car was clean ! ([link](https://www.threads.com/@ben.bennion/post/DhoR23ZgKkL))
   - _Replying to: Four years of sunsets and the white car finally earns its k…_
 - **ulrike6417**: Ich hab es gesehen, und gedacht das könnte cool aussehen!🤷‍♀️🤩 ([link](https://www.threads.com/@ulrike6417/post/Dhn7qWYAJMP))
