@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **meijering.jan**: Went for a walk near the Noordelijke Hogeschool today ([link](https://www.threads.com/@meijering.jan/post/DhqOS5ICqRH))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A modern building with a glass facade and red-framed windows lines a paved walkway, under a ceiling with circular skylights. To the right, a grassy area with trees and benches extends into the distance under an overcast sky. Photograph read: The image is taken from a low angle, emphasizing the building’s facade and the overhead skylights. Lighting is diffuse and even, with no harsh shadows. Reflections are visible on the glass surfaces. The composition leads the eye along the walkway toward the horizon. Photo type: Architectural
 - **jphbb**: View from the recliner ([link](https://www.threads.com/@jphbb/post/DhqLzKsjhIQ))
   - Photo: Description: An interior room view through a window with white horizontal blinds, showing trees and a house exterior. A lamp, framed portrait, and patterned cushion are visible on a side table and sofa. Photograph read: The image is taken from a slightly low angle, with natural light filtering through the blinds. The window dominates the frame, and the interior objects are in soft focus relative to the background. The lighting is diffused, with warm tones from the outdoor scene. Photo type: Interior portrait
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))
