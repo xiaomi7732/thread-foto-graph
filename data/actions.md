@@ -6,13 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (104)
+## Needs Reply (107)
 
 ### The Light We're Leaving Behind favorites 🏆 5 last lights th… ([thread](https://www.threads.com/@saars.foto/post/DhpUFgTFe3Z))
 - **mazpaz46**: Happened to be there at the right time for the light. ([link](https://www.threads.com/@mazpaz46/post/DhphfHciCfM))
   - _Replying to: @mazpaz46 slide four of The Light We're Leaving Behind favo…_
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **pccowboyto**:  ([link](https://www.threads.com/@pccowboyto/post/DhqAtohEbPB))
+  - Photo: (photo pending description - will be described on a future run)
 - **feywanderer**: The glow of street lamps through the fog. I went out for one final photo walk for my NYE and took this when I got home. This is my very last photo of 2026. ([link](https://www.threads.com/@feywanderer/post/DhpiE7aGrAf))
   - Photo: Description: A black-and-white nighttime street scene with multiple streetlights casting beams through fog, illuminating a wet asphalt road and surrounding dark silhouettes of trees and utility poles. Photograph read: The image features strong contrast between bright light beams and deep shadows. Light sources exhibit starburst effects. The fog diffuses light, creating soft gradients and obscuring fine detail. The composition is centered on the illuminated road receding into the fog. Photo type: Urban night photography
 - **clearivorystudio**: the cones of light cutting through the fog are gorgeous. love that you ended the year with a quiet empty street like this. did you shoot it on black and white film or convert it later? ([link](https://www.threads.com/@clearivorystudio/post/DhpijiMEmDn))
@@ -23,6 +25,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Those feathery grasses catching the last light on the right…_
 - **marcinewiese**: His favorite snooze spot...only the decor is seasonal ([link](https://www.threads.com/@marcinewiese/post/Dhp0tFsmH-J))
   - _Replying to: The dog has clearly claimed the warmest spot in the house, …_
+- **corsi.mail**: I am glad you appreciate the effect of fireworks sparkling between the dark cypresses ([link](https://www.threads.com/@corsi.mail/post/DhqAsPuAEj4))
+  - _Replying to: Fireworks blooming behind those tall dark trees - the trees…_
+- **corsi.mail**: We were in the city centre of my home town, Prato, Tuscany, Italy , during the celebration of 8th september, feast of Virgin Mary. ([link](https://www.threads.com/@corsi.mail/post/DhqAe_WACpA))
+  - _Replying to: Fireworks blooming behind those tall dark trees - the trees…_
 - **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
   - _Replying to: Palm Springs explains that pink perfectly. Thanks for the f…_
 - **fnpmaf**: It was. Happy New year! ([link](https://www.threads.com/@fnpmaf/post/DhpFEMNoLrz))
