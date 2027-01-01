@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (105)
+## Needs Reply (106)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **lucillepippetti**:  ([link](https://www.threads.com/@lucillepippetti/post/DhqKJtEoC9M))
+  - Photo: (photo pending description - will be described on a future run)
 - **demidova_nadezda**: The sign says: stepping onto the ice is prohibited. And underneath it, you can see the previous sign: swimming is prohibited. ([link](https://www.threads.com/@demidova_nadezda/post/DhqJUrkiLE4))
   - Photo: Description: A red warning sign with white Cyrillic text reading "ВЫХОД НА ЛЕД ЗАПРЕЩЕН" (Exit on ice is prohibited) and a black silhouette of a person walking across a surface marked with a red diagonal line. The background shows stylized ice and water waves. Photograph read: The image is a close-up of a sign with clear, high-contrast text and symbols. Lighting is even and bright, with no visible shadows or overexposure. The sign’s surface appears smooth and slightly reflective, with minor surface imperfections and smudges visible. Photo type: Warning signage
 - **gloriamayerlyblanco**: Everything from my window ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqJPXdG2iK))
