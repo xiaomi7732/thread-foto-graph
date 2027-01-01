@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (109)
+## Needs Reply (110)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **kazz_bo_**: Perth Western Australia. ([link](https://www.threads.com/@kazz_bo_/post/DhoYgoXk6L4))
@@ -41,6 +41,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Venice, Italy last year….I wish it was today but…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
+- **abbytabby13**: Surprisingly rather often...never get tired of it. Oh...and I can also see the mountains in the distance.. ([link](https://www.threads.com/@abbytabby13/post/DhohO7XFpfd))
+  - _Replying to: A porch view in pink and purple stripes never getting old s…_
 - **mlaj69**: Probably about 25° ([link](https://www.threads.com/@mlaj69/post/DhoO4Von5at))
   - _Replying to: A sun pillar to start New Year's Eve - the year showing off…_
 - **thedaveatkins**: It's my down the street neighbor ([link](https://www.threads.com/@thedaveatkins/post/DhoVBX-gT83))
