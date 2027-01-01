@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (110)
+## Needs Reply (109)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **hannele.heikkinen**: Happy New Year ([link](https://www.threads.com/@hannele.heikkinen/post/DhqS7mMAMDm))
@@ -21,8 +21,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Then your window is doing the year a favor already. Happy N…_
 - **paul.moorman91**: Happy New Year 🥳 ([link](https://www.threads.com/@paul.moorman91/post/DhqNkOKFvwx))
   - _Replying to: Of course. Best seat in the circle, and the dog knows it - …_
-- **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIs4QANRj))
-  - _Replying to: That timing could not have been kinder. Settle in and enjoy…_
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIl5LgDDD))
   - _Replying to: That timing could not have been kinder. Settle in and enjoy…_
 
