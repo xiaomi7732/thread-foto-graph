@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (112)
+## Needs Reply (113)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **tomdotcommon**:  ([link](https://www.threads.com/@tomdotcommon/post/DhqbKDejYJC))
@@ -30,6 +30,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind favorites 🏆 5 last lights th… ([thread](https://www.threads.com/@saars.foto/post/DhpUFgTFe3Z))
 - **rickthomas742**: Great choices! Congratulations Marie! ([link](https://www.threads.com/@rickthomas742/post/DhqBQrEmIV-))
+- **bojonvelvet2.0**: The lone figure is me taking the pic and the main walkway was on the opposite side.. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhqc1dcmL9u))
+  - _Replying to: @bojonvelvet2.0 opens The Light We're Leaving Behind favori…_
 - **mazpaz46**: Happened to be there at the right time for the light. ([link](https://www.threads.com/@mazpaz46/post/DhphfHciCfM))
   - _Replying to: @mazpaz46 slide four of The Light We're Leaving Behind favo…_
 - **smilingjeannie**: I would expect so and wish I could be there an entire day to watch the shifting light. ([link](https://www.threads.com/@smilingjeannie/post/DhqPpvDHYMC))
