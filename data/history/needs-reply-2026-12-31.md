@@ -8,7 +8,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **fnpmaf**:  ([link](https://www.threads.com/@fnpmaf/post/DhokJHsH5HE))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A dramatic sky at dusk or dawn displays layered clouds illuminated in orange, red, and gray, above a dark silhouetted treeline and a snow-dusted field in the foreground. Photograph read: The sky dominates the frame with richly colored cloud formations, transitioning from deep orange near the horizon to muted grays above. The foreground is dark and low-contrast, with snow visible but lacking texture. The horizon is sharply defined, separating the sky from the land. Photo type: Landscape
 - **kazz_bo_**: Perth Western Australia. ([link](https://www.threads.com/@kazz_bo_/post/DhoYgoXk6L4))
   - Photo: Description: A sunset over a body of water with a bright sun near the horizon, silhouetted buildings and trees on the far shore, and a small boat visible in the midground. Photograph read: The sun is centrally positioned, casting strong reflections on the water’s surface. The water shows texture and movement. Silhouettes of structures and vegetation are visible against the bright sky. The image has a warm color cast and moderate contrast. Photo type: Landscape
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhoTztMEqS2))
