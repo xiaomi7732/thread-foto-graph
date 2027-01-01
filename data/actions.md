@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (119)
+## Needs Reply (120)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **syldelteglia**:  ([link](https://www.threads.com/@syldelteglia/post/Dhq3OsJFu0K))
@@ -56,6 +56,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Palm Springs explains that pink perfectly. Thanks for the f…_
 - **fnpmaf**: It was. Happy New year! ([link](https://www.threads.com/@fnpmaf/post/DhpFEMNoLrz))
   - _Replying to: Purple after a peak like that is a fine way to close the da…_
+- **kazz_bo_**: I saw it coming so waited a few seconds to capture it. ([link](https://www.threads.com/@kazz_bo_/post/Dhq-JsDE4_R))
+  - _Replying to: Perth, and a sailboat crossing straight through the sun - t…_
 - **giedregasiunas**: Happy new year to you too!!! ([link](https://www.threads.com/@giedregasiunas/post/DhqBiwxhrjn))
   - _Replying to: Collecting coins is an honorable job when the light is that…_
 - **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDIEvgQSW))
