@@ -6,9 +6,15 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (102)
+## Needs Reply (105)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **demidova_nadezda**: The sign says: stepping onto the ice is prohibited. And underneath it, you can see the previous sign: swimming is prohibited. ([link](https://www.threads.com/@demidova_nadezda/post/DhqJUrkiLE4))
+  - Photo: (photo pending description - will be described on a future run)
+- **gloriamayerlyblanco**: Everything from my window ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqJPXdG2iK))
+  - _Replying to: That sky is doing all the drama while the street below stay…_
+- **paul.moorman91**: The dog!! lol ([link](https://www.threads.com/@paul.moorman91/post/DhqJTPOljXU))
+  - _Replying to: A circle of chairs all tucked in for winter - nobody has cl…_
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIs4QANRj))
   - _Replying to: That timing could not have been kinder. Settle in and enjoy…_
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIl5LgDDD))
