@@ -261,11 +261,12 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (35)
+## Needs Like (36)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - wj.fox: 👏👏👏👏 ([link](https://www.threads.com/@wj.fox/post/DhoGr0TmJvE))
 - monaw17: I waited 😊 ([link](https://www.threads.com/@monaw17/post/DhoSQOkmYf1))
+- sandyfox2021: 😊 ([link](https://www.threads.com/@sandyfox2021/post/DhoptkIGnnP))
 - qwerasd_0800: 那是在遠方作業的漁船燈光😆😆 ([link](https://www.threads.com/@qwerasd_0800/post/DhniKBJD6-k))
 
 ### Wet Wednesday favorites 🏆 5 wet ones that stopped my scroll… ([thread](https://www.threads.com/@saars.foto/post/Dhmyep4lZZe))
