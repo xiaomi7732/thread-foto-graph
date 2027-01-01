@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (119)
+## Needs Reply (120)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **monaw17**: SoCal rain storm ([link](https://www.threads.com/@monaw17/post/DhqhqXQGEV8))
@@ -68,6 +68,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Venice last year, barely edited, and still that orange. Wis…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
+- **kennethstevenson9**: I look forward to the days of clear skies! I live in the PNW where for months the skies may be grey. I enjoy your photography, thank you! Have a Happy New Year! ([link](https://www.threads.com/@kennethstevenson9/post/Dhqm8TXk6cp))
+  - _Replying to: That context makes the orange heavier. I hope this year bri…_
 - **mazpaz46**: Happy New Year ([link](https://www.threads.com/@mazpaz46/post/DhqYu1lmQ3u))
   - _Replying to: The best light is the kind that ambushes you. Happy New Yea…_
 - **newtoem**: Happy New Year to you too! ([link](https://www.threads.com/@newtoem/post/DhpGDOmm-WQ))
