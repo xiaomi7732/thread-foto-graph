@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **ahowardflfotos**: On my walk just now while away for the weekend. ([link](https://www.threads.com/@ahowardflfotos/post/DhquhdGpD3J))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A bronze alligator statue with a red ribbon around its neck rests on a circular concrete base in a park-like setting with trees and grass. A black pickup truck and distant pedestrians are visible in the background. Photograph read: The image is taken in bright daylight with natural shadows cast by trees. The foreground subject is in focus, while the background shows shallow depth of field. The surface of the statue has visible texture and detail. Photo type: Documentary
 - **monaw17**: SoCal rain storm ([link](https://www.threads.com/@monaw17/post/DhqhqXQGEV8))
   - Photo: Description: A potted plant with variegated leaves is positioned indoors near a glass door, looking out onto a rain-splattered window. Beyond the glass, a turquoise swimming pool and a red-tiled roof are visible, with green foliage in the background. Photograph read: The image is taken from inside a room, looking through a partially open glass door. The glass is covered in raindrops, creating a textured, slightly distorted view. Lighting appears diffuse, likely from an overcast sky. The plant is in focus, while the outdoor scene is slightly softer due to the wet glass and distance. Photo type: Documentary
 - **ulrike6417**:  ([link](https://www.threads.com/@ulrike6417/post/DhqhLTlgLIV))
