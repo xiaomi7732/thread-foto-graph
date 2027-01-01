@@ -6,17 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (106)
+## Needs Reply (103)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
-- **lucillepippetti**:  ([link](https://www.threads.com/@lucillepippetti/post/DhqKJtEoC9M))
-  - Photo: Description: A decorated Christmas tree stands on a sandy beach, adorned with ornaments and a wooden star, with the ocean and sky in the background. Silhouettes of people are visible walking along the shoreline. Photograph read: The sun is bright in the upper left, casting strong backlighting. The tree is in partial shadow, with the base surrounded by shells. The beach and ocean stretch across the frame, with distant figures. The image appears to be taken with a standard camera, showing natural exposure and composition without evident distortion or cropping. Photo type: Documentary
-- **demidova_nadezda**: The sign says: stepping onto the ice is prohibited. And underneath it, you can see the previous sign: swimming is prohibited. ([link](https://www.threads.com/@demidova_nadezda/post/DhqJUrkiLE4))
-  - Photo: Description: A red warning sign with white Cyrillic text reading "ВЫХОД НА ЛЕД ЗАПРЕЩЕН" (Exit on ice is prohibited) and a black silhouette of a person walking across a surface marked with a red diagonal line. The background shows stylized ice and water waves. Photograph read: The image is a close-up of a sign with clear, high-contrast text and symbols. Lighting is even and bright, with no visible shadows or overexposure. The sign’s surface appears smooth and slightly reflective, with minor surface imperfections and smudges visible. Photo type: Warning signage
-- **gloriamayerlyblanco**: Everything from my window ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqJPXdG2iK))
-  - _Replying to: That sky is doing all the drama while the street below stay…_
-- **paul.moorman91**: The dog!! lol ([link](https://www.threads.com/@paul.moorman91/post/DhqJTPOljXU))
-  - _Replying to: A circle of chairs all tucked in for winter - nobody has cl…_
+- **jphbb**: View from the recliner ([link](https://www.threads.com/@jphbb/post/DhqLzKsjhIQ))
+  - Photo: (photo pending description - will be described on a future run)
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIs4QANRj))
   - _Replying to: That timing could not have been kinder. Settle in and enjoy…_
 - **silmarillioncollector**: Happy New Year! ([link](https://www.threads.com/@silmarillioncollector/post/DhqIl5LgDDD))
