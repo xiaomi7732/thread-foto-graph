@@ -2,12 +2,12 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
-## Topic: photograph, photo, read, visible
+## Topic: photograph, photo, read, type
 
 - **Thread** [17937955398165724](https://www.threads.com/@saars.foto/post/DhqES0eG5JP): Happy New Year! The View From Here 🌤️ First day of the year. Show me where you're standing - your window, your street, your walk, the view that starts your year. Mine is a poster I can't argue with: everything will kill you, so choose something fun. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What's the view from there?
   - Photo: Description: A framed poster hangs on a textured, solid green wall. The poster features a stylized illustration of a woman in a dress and a shadowy, horse-like figure, with text above them reading “EVERYTHING WILL KILL YOU SO CHOOSE SOMETHING FUN.” Photograph read: The image is taken from a frontal perspective with even, diffuse lighting. The poster’s frame is visible, and the wall’s texture is apparent. The poster itself shows signs of wear, including small frayed edges and minor surface damage. Photo type: Still life
   - **[NEEDS REPLY]** Reply by cthornton1411:  ([link](https://www.threads.com/@cthornton1411/post/DhqV1W5GM_h))
-    - Photo: (photo pending description - will be described on a future run)
+    - Photo: Description: A pug lies on a weathered wooden deck, tongue slightly out, with a pet bowl and chew toy nearby. The scene is outdoors under bright sunlight, casting distinct shadows. Photograph read: The image is taken from a high angle, with strong directional sunlight creating sharp shadows. The deck planks show clear grain and wear. The pug is in focus, with the background and surrounding objects also discernible. Photo type: Natural
   - **[NEEDS REPLY]** Reply by hannele.heikkinen: Happy New Year ([link](https://www.threads.com/@hannele.heikkinen/post/DhqS7mMAMDm))
     - Photo: Description: A snow-laden coniferous tree dominates the center, its branches heavily weighted with snow, set against a flat, overcast sky and a snowy foreground with scattered smaller trees. Photograph read: The image is monochrome with high contrast between the bright snow and dark tree trunks. Lighting is diffuse, with no discernible direction or shadow cast. The tree’s texture is visible but not sharply defined. Background elements are less distinct due to depth and similar tonal values. Photo type: Black and white landscape
   - **[NEEDS REPLY]** Reply by newtoem:  ([link](https://www.threads.com/@newtoem/post/DhqRNzpncjd))
