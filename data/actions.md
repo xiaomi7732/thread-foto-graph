@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (110)
+## Needs Reply (111)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
+- **fnpmaf**:  ([link](https://www.threads.com/@fnpmaf/post/DhokJHsH5HE))
+  - Photo: (photo pending description - will be described on a future run)
 - **kazz_bo_**: Perth Western Australia. ([link](https://www.threads.com/@kazz_bo_/post/DhoYgoXk6L4))
   - Photo: Description: A sunset over a body of water with a bright sun near the horizon, silhouetted buildings and trees on the far shore, and a small boat visible in the midground. Photograph read: The sun is centrally positioned, casting strong reflections on the water’s surface. The water shows texture and movement. Silhouettes of structures and vegetation are visible against the bright sky. The image has a warm color cast and moderate contrast. Photo type: Landscape
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhoTztMEqS2))
