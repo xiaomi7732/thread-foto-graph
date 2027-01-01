@@ -4,11 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (101)
-
-### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
-- **d1xshooter**: I walk over the Wells St. Bridge every day!!!! Ice is finally starting to form on the Milwaukee River ([link](https://www.threads.com/@d1xshooter/post/DhqFmIQlizf))
-  - Photo: Description: A calm river reflects a cityscape featuring a prominent high-rise building and a building with a “USINGER’S FAMOUS SAUSAGE” sign, with a bridge crossing the water in the mid-ground. Photograph read: The image is taken under overcast skies, with even, diffused lighting. Reflections in the water are clear and detailed, though the water surface has minor ripples. The buildings are in focus, with no visible motion blur or chromatic aberration. Photo type: Urban landscape
+## Needs Reply (100)
 
 ### The Light We're Leaving Behind favorites 🏆 5 last lights th… ([thread](https://www.threads.com/@saars.foto/post/DhpUFgTFe3Z))
 - **rickthomas742**: Great choices! Congratulations Marie! ([link](https://www.threads.com/@rickthomas742/post/DhqBQrEmIV-))
