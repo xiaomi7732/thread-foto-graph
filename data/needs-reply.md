@@ -8,9 +8,9 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **gteam0**:  ([link](https://www.threads.com/@gteam0/post/DhoojYSmD3t))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A palm tree is silhouetted against a pink and white sky, with a dark, undetailed hill in the foreground. Photograph read: The image features a central palm tree with distinct fronds, set against a sky with soft, diffuse pink and white tones. The foreground hill is uniformly dark and lacks texture or detail. The tree’s trunk shows some surface texture, but the fronds are mostly dark and lack internal detail. Photo type: Silhouette
 - **esmewanderer**:  ([link](https://www.threads.com/@esmewanderer/post/DhooVGBoLfb))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: The photograph shows a low-angle view of a building’s corner against a cloudy sky, with bare tree branches in the foreground. The sky is partially illuminated, suggesting twilight or early evening. Photograph read: The composition is dominated by the sky and building, with the tree branches framing the lower portion. Lighting is diffuse, casting soft shadows and muted tones. The image has a slightly grainy or textured appearance, with no visible signs of motion blur or focus issues. Photo type: Urban landscape
 - **therealranameehan**:  ([link](https://www.threads.com/@therealranameehan/post/DhoTztMEqS2))
   - Photo: Description: A sunlit lake stretches toward distant, hazy mountains under a clear blue sky, with foreground foliage in autumnal yellow tones and a tree on the right partially backlit by the sun. Photograph read: The sun is prominent in the upper right, casting lens flare across the frame. The water reflects bright highlights, while the mountains appear as dark silhouettes. Foreground foliage is in sharp focus, contrasting with the hazy background. The sky is uniform blue with no clouds. Photo type: Landscape
 - **bevgallerani**: The sky reflected in the windows of a beaten-up fisherman's shack in Maine. ([link](https://www.threads.com/@bevgallerani/post/DhoOyozm4K7))
