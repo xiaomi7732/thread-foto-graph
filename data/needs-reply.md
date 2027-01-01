@@ -4,11 +4,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (109)
+## Needs Reply (110)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **cthornton1411**: Yes he does!!!😊 ([link](https://www.threads.com/@cthornton1411/post/DhqYbzJmC-0))
   - _Replying to: Is that tongue the official sign the year can start slowly?…_
+- **hannele.heikkinen**: It's been snowing for a few days, no sun for a couple of weeks, and even some rain at times. ([link](https://www.threads.com/@hannele.heikkinen/post/DhqaE38gHlk))
+  - _Replying to: That tree is wearing its snow in great soft clumps, like it…_
 - **meijering.jan**: Yes, I walk past here regularly; the buildings on the university of applied sciences campus are, fortunately, very photogenic in terms of their architecture. ([link](https://www.threads.com/@meijering.jan/post/DhqZE8viukL))
   - _Replying to: Those round cutouts in the canopy turn a gray walk into a r…_
 - **demidova_nadezda**: You can already walk around calmly, and the fishermen are out, but it’s not worth taking any risks — this winter is still quite warm. ([link](https://www.threads.com/@demidova_nadezda/post/DhqSo0_CP9q))
