@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (98)
+## Needs Reply (99)
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **picsall**: Last sundown of 2026 for me. ([link](https://www.threads.com/@picsall/post/DhpVHs-G4bA))
@@ -25,6 +25,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
 - **kennethstevenson9**: This photo was taken during a period with several large fires burning in the region, the sunset was an orange glow. The sky wasn't blue for several days. ([link](https://www.threads.com/@kennethstevenson9/post/DhpS6OAG7ig))
   - _Replying to: 'A visit from the spirit in the sky' - with a sky that oran…_
+- **mazpaz46**: I went there to take photo's but had no idea the light would be so cool. ([link](https://www.threads.com/@mazpaz46/post/DhpfvsLiCmT))
+  - _Replying to: That diagonal slice of sun on the brick, doubled in the can…_
 - **newtoem**: Happy New Year to you too! ([link](https://www.threads.com/@newtoem/post/DhpGDOmm-WQ))
   - _Replying to: Celestia sounds like a fitting name for it. Thanks for brin…_
 - **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
