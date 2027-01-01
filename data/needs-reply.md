@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (105)
+## Needs Reply (107)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **meijering.jan**: Went for a walk near the Noordelijke Hogeschool today ([link](https://www.threads.com/@meijering.jan/post/DhqOS5ICqRH))
+  - Photo: (photo pending description - will be described on a future run)
 - **jphbb**: View from the recliner ([link](https://www.threads.com/@jphbb/post/DhqLzKsjhIQ))
   - Photo: Description: An interior room view through a window with white horizontal blinds, showing trees and a house exterior. A lamp, framed portrait, and patterned cushion are visible on a side table and sofa. Photograph read: The image is taken from a slightly low angle, with natural light filtering through the blinds. The window dominates the frame, and the interior objects are in soft focus relative to the background. The lighting is diffused, with warm tones from the outdoor scene. Photo type: Interior portrait
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))
@@ -26,6 +28,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
 - **clearivorystudio**: the cones of light cutting through the fog are gorgeous. love that you ended the year with a quiet empty street like this. did you shoot it on black and white film or convert it later? ([link](https://www.threads.com/@clearivorystudio/post/DhpijiMEmDn))
   - _Replying to: The glow of street lamps through the fog. I went out for on…_
+- **susan19382**: There's is definitely something about looking at a candle flame! And yes it's calming! One of my favorite things to do this time of year is to light a few candles along with the Christmas lights and just sit and listen to Christmas music! It makes me very happy! ([link](https://www.threads.com/@susan19382/post/DhqODgTIBvj))
+  - _Replying to: One sharp flame, and the rest of the lights turned into con…_
 - **corsi.mail**: We were in the city centre of my home town, Prato, Tuscany, Italy , during the celebration of 8th september, feast of Virgin Mary. ([link](https://www.threads.com/@corsi.mail/post/DhqAe_WACpA))
   - _Replying to: Fireworks blooming behind those tall dark trees - the trees…_
 - **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
