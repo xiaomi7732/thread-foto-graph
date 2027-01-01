@@ -6,9 +6,13 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (116)
+## Needs Reply (118)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **syldelteglia**:  ([link](https://www.threads.com/@syldelteglia/post/Dhq3OsJFu0K))
+  - Photo: (photo pending description - will be described on a future run)
+- **ahowardflfotos**: I'm not from here but I'm assuming he's dressed up for the holidays. ([link](https://www.threads.com/@ahowardflfotos/post/Dhq2PpoJJoZ))
+  - _Replying to: A red scarf on an alligator statue is a strong start to any…_
 - **monaw17**: Yes. Pump has been running to drain the water. I didn't capture the wind later that was blowing the water surface and creating a pattern in the turquoise color. ([link](https://www.threads.com/@monaw17/post/Dhq0T-FmYif))
   - _Replying to: Is the pool getting more rain than it knows what to do with…_
 - **ulrike6417**: Der Zazu ist oben richtig, das ist sein Lieblingsplatz! Die Nala liegt normalerweise auf der Fensterbank! ([link](https://www.threads.com/@ulrike6417/post/DhqzGBbADFP))
