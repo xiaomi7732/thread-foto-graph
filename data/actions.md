@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (113)
+## Needs Reply (114)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **ulrike6417**: Der Zazu ist oben richtig, das ist sein Lieblingsplatz! Die Nala liegt normalerweise auf der Fensterbank! ([link](https://www.threads.com/@ulrike6417/post/DhqzGBbADFP))
+  - _Replying to: Top floor claimed, ground floor occupied - both cats have c…_
 - **tomdotcommon**: A nice pint, fish n chips, decent match, can't complain! ([link](https://www.threads.com/@tomdotcommon/post/Dhqyvs5jURj))
   - _Replying to: A Guinness and a ticket for the three o'clock kickoff - a p…_
 - **hannele.heikkinen**: It's been snowing for a few days, no sun for a couple of weeks, and even some rain at times. ([link](https://www.threads.com/@hannele.heikkinen/post/DhqaE38gHlk))
