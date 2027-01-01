@@ -6,15 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (103)
+## Needs Reply (101)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **d1xshooter**: I walk over the Wells St. Bridge every day!!!! Ice is finally starting to form on the Milwaukee River ([link](https://www.threads.com/@d1xshooter/post/DhqFmIQlizf))
   - Photo: Description: A calm river reflects a cityscape featuring a prominent high-rise building and a building with a “USINGER’S FAMOUS SAUSAGE” sign, with a bridge crossing the water in the mid-ground. Photograph read: The image is taken under overcast skies, with even, diffused lighting. Reflections in the water are clear and detailed, though the water surface has minor ripples. The buildings are in focus, with no visible motion blur or chromatic aberration. Photo type: Urban landscape
-- **dasimscas**: Just came back from our morning walk. This is our view. ([link](https://www.threads.com/@dasimscas/post/DhqFSBpEXGE))
-  - Photo: Description: A dog stands on a wooden dock overlooking a calm lake, with a tree-lined shore in the distance and a bright, overexposed sun in the upper left corner. Photograph read: The sky is uniformly gray and hazy, with the sun appearing as a bright, blown-out disc. The water surface is smooth and reflective. The dock and dog are in focus, but the overall image has a flat, washed-out appearance with minimal contrast. Photo type: Natural
-- **silmarillioncollector**: Bookcase, Christmas decorations, and Vertigo on the television. ([link](https://www.threads.com/@silmarillioncollector/post/DhqEpiyAL9m))
-  - Photo: Description: An indoor living space with a Christmas tree, bookshelves, a television, and furniture, viewed from a corner near a built-in shelving unit. An arched doorway leads to a dining area with another tree and windows. Photograph read: The image is taken from a slightly elevated angle, with natural light illuminating the room. The television screen is on, displaying a scene. Bookshelves are densely packed with books and miscellaneous items. The ceiling has a textured finish, and a hanging light fixture is visible. The image is not sharply focused, but details are generally discernible. Photo type: Domestic interior
 
 ### The Light We're Leaving Behind favorites 🏆 5 last lights th… ([thread](https://www.threads.com/@saars.foto/post/DhpUFgTFe3Z))
 - **rickthomas742**: Great choices! Congratulations Marie! ([link](https://www.threads.com/@rickthomas742/post/DhqBQrEmIV-))
