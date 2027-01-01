@@ -21,8 +21,18 @@
         "",
         ""
       ],
-      "reply_count": 6,
+      "reply_count": 7,
       "replies": [
+        {
+          "username": "rickthomas742",
+          "text": "Great choices! Congratulations Marie!",
+          "permalink": "https://www.threads.com/@rickthomas742/post/DhqBQrEmIV-",
+          "photos": [],
+          "needs_response": true,
+          "action": "reply",
+          "hidden": false,
+          "replies": []
+        },
         {
           "username": "saars.foto",
           "text": "@bojonvelvet2.0 opens The Light We're Leaving Behind favorites with the waterfront in the mirror dome - was the lone figure in the middle luck, or did you wait for the promenade to clear?",
@@ -96,7 +106,7 @@
       "photos": [
         "Description: Silhouettes of three tall, slender plants stand against a twilight sky with streaks of orange and pink near the horizon, above a dark, flat landscape. Photograph read: The sky shows a gradient from deep blue to orange near the horizon, with wispy cloud streaks and a prominent contrail. The foreground plants are dark and sharply defined as silhouettes. The horizon is a thin, bright band of color, with distant hills barely visible. Photo type: Landscape"
       ],
-      "reply_count": 251,
+      "reply_count": 261,
       "replies": [
         {
           "username": "pccowboyto",
@@ -105,10 +115,21 @@
           "photos": [
             "Description: The image captures a dramatic sunset sky with intense red and orange hues, silhouetted trees, a residential house, and street signs in the foreground. The sky dominates the frame, with clouds and power lines visible. Photograph read: The sky is the primary visual element, rendered in saturated warm tones. Foreground elements are dark silhouettes, including trees, a house, and street signs. The lighting is directional, coming from the horizon, casting strong contrast. Rendering appears flat with no visible texture or depth cues beyond silhouette. Photo type: Aerial/landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That sky is on fire from top to bottom, and the street below just carries on as usual. Was that sunset, or sunrise starting the year loud?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhqBO8ZFQ5o",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "feywanderer",
@@ -117,10 +138,20 @@
           "photos": [
             "Description: A black-and-white nighttime street scene with multiple streetlights casting beams through fog, illuminating a wet asphalt road and surrounding dark silhouettes of trees and utility poles. Photograph read: The image features strong contrast between bright light beams and deep shadows. Light sources exhibit starburst effects. The fog diffuses light, creating soft gradients and obscuring fine detail. The composition is centered on the illuminated road receding into the fog. Photo type: Urban night photography"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
           "replies": [
+            {
+              "username": "saars.foto",
+              "text": "A fitting last frame - those lamp cones in the fog feel like stage lights with nobody left on stage. Did the fog roll in during your walk, or was it waiting for you at home?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhqBM8cEQ1F",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            },
             {
               "username": "clearivorystudio",
               "text": "the cones of light cutting through the fog are gorgeous. love that you ended the year with a quiet empty street like this. did you shoot it on black and white film or convert it later?",
@@ -140,10 +171,21 @@
           "photos": [
             "Description: A low-contrast scene at dusk shows a dark, silhouetted building with illuminated windows and decorative lights, set against a colorful sky with pink and orange hues above a hill. Trees and utility lines are visible in silhouette. Photograph read: The sky exhibits smooth, horizontal cloud streaks with a gradient from warm to cool tones. Artificial lights\u2014blue and green\u2014are visible on the building and surrounding structures, with lens flare from a bright light source. The foreground and midground are dark, with minimal visible detail on the building or vehicles. Photo type: Night photography"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "Pink sky up top, green and blue house lights down below - the last sundown got a little help. Is that your place lit up, or a neighbor's?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhqBN8eEfha",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "joanmduffy",
@@ -193,10 +235,21 @@
                   "text": "I wish!! Visiting friends",
                   "permalink": "https://www.threads.com/@ritaveeps/post/DhpuDY7BbWG",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Visiting friends with a view like that sounds like a fine way to end the year. Happy New Year.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhqBP6zlIwz",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -297,10 +350,21 @@
                   "text": "His favorite snooze spot...only the decor is seasonal",
                   "permalink": "https://www.threads.com/@marcinewiese/post/Dhp0tFsmH-J",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Seasonal decor, permanent claim on the warm spot. Happy New Year to you both.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhqBQxoIYO_",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -334,10 +398,21 @@
                   "text": "I am glad you appreciate the effect of fireworks sparkling between the dark cypresses",
                   "permalink": "https://www.threads.com/@corsi.mail/post/DhqAsPuAEj4",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Prato in September, fireworks through the cypresses - that memory clearly kept its sparkle. Happy New Year, and thank you.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhqBYePETGV",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 },
                 {
                   "username": "corsi.mail",
@@ -689,10 +764,32 @@
                   "text": "I\u2019d love to take the credit, but the sun and the wind planned the whole thing. I only collected the coins.",
                   "permalink": "https://www.threads.com/@giedregasiunas/post/DhpM4FOhMr4",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "Collecting coins is an honorable job when the light is that generous. Happy New Year.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhqBR4lEZNK",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": [
+                        {
+                          "username": "giedregasiunas",
+                          "text": "Happy new year to you too!!!",
+                          "permalink": "https://www.threads.com/@giedregasiunas/post/DhqBiwxhrjn",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -1410,10 +1507,21 @@
                   "text": "This photo was taken during a period with several large fires burning in the region, the sunset was an orange glow. The sky wasn't blue for several days.",
                   "permalink": "https://www.threads.com/@kennethstevenson9/post/DhpS6OAG7ig",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "That context makes the orange heavier. I hope this year brings clearer skies - Happy New Year.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhqBWOKkeC0",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }
@@ -1444,10 +1552,21 @@
                   "text": "I went there to take photo's but had no idea the light would be so cool.",
                   "permalink": "https://www.threads.com/@mazpaz46/post/DhpfvsLiCmT",
                   "photos": [],
-                  "needs_response": true,
-                  "action": "reply",
+                  "needs_response": false,
+                  "action": null,
                   "hidden": false,
-                  "replies": []
+                  "replies": [
+                    {
+                      "username": "saars.foto",
+                      "text": "The best light is the kind that ambushes you. Happy New Year.",
+                      "permalink": "https://www.threads.com/@saars.foto/post/DhqBXL1FGfw",
+                      "photos": [],
+                      "needs_response": false,
+                      "action": null,
+                      "hidden": false,
+                      "replies": []
+                    }
+                  ]
                 }
               ]
             }

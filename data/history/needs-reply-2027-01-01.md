@@ -4,35 +4,24 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (107)
+## Needs Reply (100)
 
 ### The Light We're Leaving Behind favorites 🏆 5 last lights th… ([thread](https://www.threads.com/@saars.foto/post/DhpUFgTFe3Z))
+- **rickthomas742**: Great choices! Congratulations Marie! ([link](https://www.threads.com/@rickthomas742/post/DhqBQrEmIV-))
 - **mazpaz46**: Happened to be there at the right time for the light. ([link](https://www.threads.com/@mazpaz46/post/DhphfHciCfM))
   - _Replying to: @mazpaz46 slide four of The Light We're Leaving Behind favo…_
 
 ### The Light We're Leaving Behind 🌅 Last day of the year. Show… ([thread](https://www.threads.com/@saars.foto/post/DhnfgVdkaQT))
-- **pccowboyto**:  ([link](https://www.threads.com/@pccowboyto/post/DhqAtohEbPB))
-  - Photo: Description: The image captures a dramatic sunset sky with intense red and orange hues, silhouetted trees, a residential house, and street signs in the foreground. The sky dominates the frame, with clouds and power lines visible. Photograph read: The sky is the primary visual element, rendered in saturated warm tones. Foreground elements are dark silhouettes, including trees, a house, and street signs. The lighting is directional, coming from the horizon, casting strong contrast. Rendering appears flat with no visible texture or depth cues beyond silhouette. Photo type: Aerial/landscape
-- **feywanderer**: The glow of street lamps through the fog. I went out for one final photo walk for my NYE and took this when I got home. This is my very last photo of 2026. ([link](https://www.threads.com/@feywanderer/post/DhpiE7aGrAf))
-  - Photo: Description: A black-and-white nighttime street scene with multiple streetlights casting beams through fog, illuminating a wet asphalt road and surrounding dark silhouettes of trees and utility poles. Photograph read: The image features strong contrast between bright light beams and deep shadows. Light sources exhibit starburst effects. The fog diffuses light, creating soft gradients and obscuring fine detail. The composition is centered on the illuminated road receding into the fog. Photo type: Urban night photography
 - **clearivorystudio**: the cones of light cutting through the fog are gorgeous. love that you ended the year with a quiet empty street like this. did you shoot it on black and white film or convert it later? ([link](https://www.threads.com/@clearivorystudio/post/DhpijiMEmDn))
   - _Replying to: The glow of street lamps through the fog. I went out for on…_
-- **picsall**: Last sundown of 2026 for me. ([link](https://www.threads.com/@picsall/post/DhpVHs-G4bA))
-  - Photo: Description: A low-contrast scene at dusk shows a dark, silhouetted building with illuminated windows and decorative lights, set against a colorful sky with pink and orange hues above a hill. Trees and utility lines are visible in silhouette. Photograph read: The sky exhibits smooth, horizontal cloud streaks with a gradient from warm to cool tones. Artificial lights—blue and green—are visible on the building and surrounding structures, with lens flare from a bright light source. The foreground and midground are dark, with minimal visible detail on the building or vehicles. Photo type: Night photography
-- **ritaveeps**: I wish!! Visiting friends ([link](https://www.threads.com/@ritaveeps/post/DhpuDY7BbWG))
-  - _Replying to: Those feathery grasses catching the last light on the right…_
-- **marcinewiese**: His favorite snooze spot...only the decor is seasonal ([link](https://www.threads.com/@marcinewiese/post/Dhp0tFsmH-J))
-  - _Replying to: The dog has clearly claimed the warmest spot in the house, …_
-- **corsi.mail**: I am glad you appreciate the effect of fireworks sparkling between the dark cypresses ([link](https://www.threads.com/@corsi.mail/post/DhqAsPuAEj4))
-  - _Replying to: Fireworks blooming behind those tall dark trees - the trees…_
 - **corsi.mail**: We were in the city centre of my home town, Prato, Tuscany, Italy , during the celebration of 8th september, feast of Virgin Mary. ([link](https://www.threads.com/@corsi.mail/post/DhqAe_WACpA))
   - _Replying to: Fireworks blooming behind those tall dark trees - the trees…_
 - **gteam0**: Same to you ([link](https://www.threads.com/@gteam0/post/DhpE9PymJDy))
   - _Replying to: Palm Springs explains that pink perfectly. Thanks for the f…_
 - **fnpmaf**: It was. Happy New year! ([link](https://www.threads.com/@fnpmaf/post/DhpFEMNoLrz))
   - _Replying to: Purple after a peak like that is a fine way to close the da…_
-- **giedregasiunas**: I’d love to take the credit, but the sun and the wind planned the whole thing. I only collected the coins. ([link](https://www.threads.com/@giedregasiunas/post/DhpM4FOhMr4))
-  - _Replying to: That sparkle broke into a whole scatter of coins on the wat…_
+- **giedregasiunas**: Happy new year to you too!!! ([link](https://www.threads.com/@giedregasiunas/post/DhqBiwxhrjn))
+  - _Replying to: Collecting coins is an honorable job when the light is that…_
 - **anneseaweed**:  ([link](https://www.threads.com/@anneseaweed/post/DhoDIEvgQSW))
   - Photo: Description: A turbulent, muddy river flows through a channel, with a brown brick building elevated on stilts in the background. The scene is overcast, with trees and hills visible on the right and distant structures on the left. Photograph read: The image is captured under diffuse, flat lighting with no strong directional light source. The river’s surface shows motion blur and texture, while the building and surrounding elements are relatively in focus. The color palette is muted, dominated by browns and grays. Photo type: Documentary
 - **steve.cozort**: Venice, Italy last year….I wish it was today but… ([link](https://www.threads.com/@steve.cozort/post/DhoU4z9HaAp))
@@ -41,10 +30,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Venice last year, barely edited, and still that orange. Wis…_
 - **d1xshooter**: Sunset in the Rez, GRIC, Distric 2. You even get a Rez Dog in this peaceful scene ([link](https://www.threads.com/@d1xshooter/post/Dhn3dmkmL1_))
   - Photo: Description: A dog walks on a paved path toward a playground under a large canopy, with the sun setting behind it. People and other dogs are visible in the background, with palm trees and a cloudy sky above. Photograph read: The sun is low and bright, creating lens flare and backlighting the scene. The foreground dog is in motion, slightly out of focus. The playground equipment and people are partially silhouetted against the sun. The sky shows defined cloud formations with warm hues near the horizon. Photo type: Outdoor
-- **kennethstevenson9**: This photo was taken during a period with several large fires burning in the region, the sunset was an orange glow. The sky wasn't blue for several days. ([link](https://www.threads.com/@kennethstevenson9/post/DhpS6OAG7ig))
-  - _Replying to: 'A visit from the spirit in the sky' - with a sky that oran…_
-- **mazpaz46**: I went there to take photo's but had no idea the light would be so cool. ([link](https://www.threads.com/@mazpaz46/post/DhpfvsLiCmT))
-  - _Replying to: That diagonal slice of sun on the brick, doubled in the can…_
 - **newtoem**: Happy New Year to you too! ([link](https://www.threads.com/@newtoem/post/DhpGDOmm-WQ))
   - _Replying to: Celestia sounds like a fitting name for it. Thanks for brin…_
 - **wilfriedschagl**:  ([link](https://www.threads.com/@wilfriedschagl/post/Dhn0rCOmGqC))
