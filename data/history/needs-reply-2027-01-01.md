@@ -4,17 +4,9 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (110)
+## Needs Reply (106)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
-- **cthornton1411**:  ([link](https://www.threads.com/@cthornton1411/post/DhqV1W5GM_h))
-  - Photo: Description: A pug lies on a weathered wooden deck, tongue slightly out, with a pet bowl and chew toy nearby. The scene is outdoors under bright sunlight, casting distinct shadows. Photograph read: The image is taken from a high angle, with strong directional sunlight creating sharp shadows. The deck planks show clear grain and wear. The pug is in focus, with the background and surrounding objects also discernible. Photo type: Natural
-- **hannele.heikkinen**: Happy New Year ([link](https://www.threads.com/@hannele.heikkinen/post/DhqS7mMAMDm))
-  - Photo: Description: A snow-laden coniferous tree dominates the center, its branches heavily weighted with snow, set against a flat, overcast sky and a snowy foreground with scattered smaller trees. Photograph read: The image is monochrome with high contrast between the bright snow and dark tree trunks. Lighting is diffuse, with no discernible direction or shadow cast. The tree’s texture is visible but not sharply defined. Background elements are less distinct due to depth and similar tonal values. Photo type: Black and white landscape
-- **newtoem**:  ([link](https://www.threads.com/@newtoem/post/DhqRNzpncjd))
-  - Photo: Description: A snowfall blankets a residential garden with a wooden gate, stone steps, and snow-laden evergreens and bare-branched trees. A low wall and a house are partially visible in the background. Photograph read: The image is captured in diffuse, overcast lighting with falling snow particles visible as motion blur. The scene is rendered in muted tones, with snow covering surfaces uniformly. The gate and steps are central, but details are soft due to atmospheric conditions. Photo type: Natural landscape
-- **globetoppers**: Best view ever. #NYE #Sunset #ducks ([link](https://www.threads.com/@globetoppers/post/DhqRNXRo_TN))
-  - Photo: Description: A group of ducks stands on a concrete surface near a doorway, with a sunset behind tall evergreen trees and a gravel pile. The scene is viewed from inside a building, with a window frame visible on the right. Photograph read: The image is taken from a window, capturing a wide view of the outdoor scene. The sunset creates a warm glow behind the trees, with the foreground ducks in silhouette or mid-tone. The ducks are in focus relative to the background, but the image lacks sharpness in fine details. The composition is framed by the window, with the ducks clustered near the bottom. Photo type: Documentary
 - **demidova_nadezda**: You can already walk around calmly, and the fishermen are out, but it’s not worth taking any risks — this winter is still quite warm. ([link](https://www.threads.com/@demidova_nadezda/post/DhqSo0_CP9q))
   - _Replying to: One sign, two seasons of no - I love the summer warning gho…_
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))
