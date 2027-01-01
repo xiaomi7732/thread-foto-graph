@@ -12,8 +12,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **gteam0**: Appreciate the kind words. No, it is from Palm Springs, CA. I stayed there a couple of days a few months ago. ([link](https://www.threads.com/@gteam0/post/DhopmDamCjS))
   - _Replying to: A palm against that pink, hills going dark underneath - a v…_
 - **fnpmaf**: About peak. Lots of purple after ([link](https://www.threads.com/@fnpmaf/post/Dhope_jIPNi))
-  - Photo: (photo pending description - will be described on a future run)
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A winter landscape at dusk, featuring a snow-dusted field, a dark treeline, and a vividly colored sky with orange, red, and gray clouds. A road and utility wire are visible in the foreground. Photograph read: The sky dominates the frame with layered cloud formations illuminated by the setting sun. The horizon is a solid band of orange. The foreground field and treeline are in silhouette, with minimal visible texture. A single utility wire stretches diagonally across the upper portion. Photo type: Landscape
+  - Photo: Description: A wide rural landscape at dusk, featuring a snow-dusted field, a road on the right, and a horizon with a vibrant orange and red sky. A utility pole stands on the left, and distant trees and structures are silhouetted against the sky. Photograph read: The image is a panoramic shot with a clear horizon line. The sky shows a gradient from pale blue to orange and red near the horizon, with scattered clouds catching the light. The foreground field is covered in light snow, and the road curves gently to the right. Lighting is even across the scene, with no visible shadows or overexposed areas. Photo type: Panoramic
   - _Replying to: That red band sitting right on the treeline, with snow stil…_
 - **steve.cozort**: Venice, Italy last year….I wish it was today but… ([link](https://www.threads.com/@steve.cozort/post/DhoU4z9HaAp))
   - _Replying to: Orange to red with nothing in the way, and that one dark po…_
