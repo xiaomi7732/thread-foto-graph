@@ -6,10 +6,14 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (122)
+## Needs Reply (123)
 
 ### The View From Here favorites 🏆 5 views that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dhr1q3bG4up))
 - **meijering.jan**: @saars.foto Thanx! ([link](https://www.threads.com/@meijering.jan/post/Dhr2UJ5itRL))
+- **shiawasemainichi5**: Thank you very much. Mount Fuji is most beautiful during the cold, dry season. You can see it all day long, and snow-covered Mount Fuji is absolutely stunning!❄︎🗻 This is Mount Fuji at sunset. I took this photo at the beginning of December. ([link](https://www.threads.com/@shiawasemainichi5/post/Dhr6n75o7zu))
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: @shiawasemainichi5 opens The View From Here favorites with …_
 - **meijering.jan**: Not during this period. But once the sun is higher in the sky during spring and summer—then, definitely. ([link](https://www.threads.com/@meijering.jan/post/Dhr2PS_igQ8))
   - _Replying to: @meijering.jan closes The View From Here favorites with the…_
 
