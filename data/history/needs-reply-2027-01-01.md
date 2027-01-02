@@ -14,7 +14,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 - **ulrike6417**: Der Zazu ist oben richtig, das ist sein Lieblingsplatz! Die Nala liegt normalerweise auf der Fensterbank! ([link](https://www.threads.com/@ulrike6417/post/DhqzGBbADFP))
   - _Replying to: Top floor claimed, ground floor occupied - both cats have c…_
 - **auerbach_photos**: Happy New year to you as well! The hardest part of that long empty hallway was carrying my 25 pound blind pug! ([link](https://www.threads.com/@auerbach_photos/post/DhrPbolJLmH))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A pug wearing a colorful harness and leash stands on a patterned carpet, looking upward. The leash has a blue tag with “BLINDDOG” printed on it. Photograph read: The image is taken from a high angle, with even indoor lighting. The subject is in focus, and the carpet’s texture and pattern are visible. The leash tag is clearly legible. Photo type: Portrait
   - _Replying to: Home is a fine place to land after that corridor. Happy New…_
 - **hannele.heikkinen**: It's been snowing for a few days, no sun for a couple of weeks, and even some rain at times. ([link](https://www.threads.com/@hannele.heikkinen/post/DhqaE38gHlk))
   - _Replying to: That tree is wearing its snow in great soft clumps, like it…_
