@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (118)
+## Needs Reply (119)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **shiawasemainichi5**: Thank you very much. I don't know if it's due to global warming, but there have been so many crows lately that it's become a real nuisance. They're so noisy from early in the morning. I took this photo in the morning too.🌅 ([link](https://www.threads.com/@shiawasemainichi5/post/DhrSGJKo-Ib))
+  - _Replying to: The bird crossing in front of a pink-lit Fuji is perfect ti…_
 - **syldelteglia**: Just the perfect background for a hot South American New Year's Eve. Happy New Year! ([link](https://www.threads.com/@syldelteglia/post/DhrPI-gluPH))
   - _Replying to: That pool is glowing like it is the only thing awake in the…_
 - **monaw17**: Thanks! Same to you ([link](https://www.threads.com/@monaw17/post/DhrOP4boFdo))
