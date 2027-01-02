@@ -6,9 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (121)
+## Needs Reply (122)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **leearthur1109**: Pacific ocean, from a train I took along the eastern coast of Taiwan. ([link](https://www.threads.com/@leearthur1109/post/DhrJ1-TDw7g))
+  - Photo: (photo pending description - will be described on a future run)
 - **shiawasemainichi5**: Happy New Year!✨ Cityscape and Mount Fuji ([link](https://www.threads.com/@shiawasemainichi5/post/DhrGDfQkxDJ))
   - Photo: Description: A bird in silhouette flies across the sky above a cityscape, with Mount Fuji visible in the distance under a hazy, muted sky. Photograph read: The image features a wide view with a distant mountain peak and urban structures in the midground. Lighting is diffuse and soft, casting a pale, even tone across the scene. The sky is uniform in color, with no visible sun or strong directional light. The bird is sharply defined against the background, while the city and mountain show atmospheric haze and reduced contrast. Photo type: Landscape
 - **syldelteglia**:  ([link](https://www.threads.com/@syldelteglia/post/Dhq3OsJFu0K))
