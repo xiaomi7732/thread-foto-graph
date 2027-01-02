@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (123)
+## Needs Reply (125)
 
 ### The View From Here favorites 🏆 5 views that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dhr1q3bG4up))
 - **meijering.jan**: @saars.foto Thanx! ([link](https://www.threads.com/@meijering.jan/post/Dhr2UJ5itRL))
@@ -12,6 +12,10 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - Photo: Description: The photograph captures a silhouette of Mount Fuji against a twilight sky with orange and purple hues, framed by dark clouds. Below, a cityscape with illuminated buildings and power lines is visible in the foreground. Photograph read: The sky exhibits a smooth gradient from orange to purple, with prominent dark cloud formations. Mount Fuji is clearly silhouetted, and city lights are visible but not sharp. The foreground is mostly dark, with minimal detail discernible. Photo type: Landscape
   - Photo: Description: The photograph captures a silhouette of Mount Fuji against a vibrant orange and dusky sky at twilight, with a cityscape and power lines visible in the foreground. Dark clouds partially obscure the upper sky. Photograph read: The sky displays a smooth gradient from deep orange near the horizon to dark blue at the top, with scattered dark cloud formations. Mount Fuji is rendered as a dark, sharp silhouette, and the city below shows scattered artificial lights. The image lacks visible motion blur or chromatic aberration. Photo type: Landscape
   - _Replying to: @shiawasemainichi5 opens The View From Here favorites with …_
+- **ahowardflfotos**: Thanks for sharing and I have no idea! Guess I need to do some homework to find out. ([link](https://www.threads.com/@ahowardflfotos/post/DhsK5x1JIll))
+  - _Replying to: @ahowardflfotos slide three of The View From Here favorites…_
+- **ahowardflfotos**: Apparently his name is Old Joe. Meet Old Joe: The 15-Foot Alligator Who Became a Mount Dora Legend. - Blog ([link](https://www.threads.com/@ahowardflfotos/post/DhsLS2UpNtR))
+  - _Replying to: Thanks for sharing and I have no idea! Guess I need to do s…_
 - **meijering.jan**: Not during this period. But once the sun is higher in the sky during spring and summer—then, definitely. ([link](https://www.threads.com/@meijering.jan/post/Dhr2PS_igQ8))
   - _Replying to: @meijering.jan closes The View From Here favorites with the…_
 
