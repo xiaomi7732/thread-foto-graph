@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (120)
+## Needs Reply (121)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **shiawasemainichi5**: Thank you very much. I don't know if it's due to global warming, but there have been so many crows lately that it's become a real nuisance. They're so noisy from early in the morning. I took this photo in the morning too.🌅 ([link](https://www.threads.com/@shiawasemainichi5/post/DhrSGJKo-Ib))
@@ -47,6 +47,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: A fitting last frame - those lamp cones in the fog feel lik…_
 - **clearivorystudio**: the cones of light cutting through the fog are gorgeous. love that you ended the year with a quiet empty street like this. did you shoot it on black and white film or convert it later? ([link](https://www.threads.com/@clearivorystudio/post/DhpijiMEmDn))
   - _Replying to: The glow of street lamps through the fog. I went out for on…_
+- **lilbitomagic**: I see that! ([link](https://www.threads.com/@lilbitomagic/post/Dhrg_Q7G8ij))
+  - _Replying to: That vertical beam rising off the hill looks like the sunse…_
 - **susan19382**: There's is definitely something about looking at a candle flame! And yes it's calming! One of my favorite things to do this time of year is to light a few candles along with the Christmas lights and just sit and listen to Christmas music! It makes me very happy! ([link](https://www.threads.com/@susan19382/post/DhqODgTIBvj))
   - _Replying to: One sharp flame, and the rest of the lights turned into con…_
 - **corsi.mail**: We were in the city centre of my home town, Prato, Tuscany, Italy , during the celebration of 8th september, feast of Virgin Mary. ([link](https://www.threads.com/@corsi.mail/post/DhqAe_WACpA))
