@@ -6,27 +6,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (123)
+## Needs Reply (115)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
-- **kimspettel**:  ([link](https://www.threads.com/@kimspettel/post/DhrM0NCkdx-))
-  - Photo: Description: A golden retriever wearing a purple harness stands on a leaf-covered trail in a deciduous forest with bare trees, looking forward along the path. A wooden post with signs is visible ahead, and the sky is partially visible through the branches. Photograph read: The image is taken from a low angle, with even, diffused daylight illuminating the scene. The foreground dog is in focus, while the background trail and trees show natural depth of field blur. The ground is covered in dry leaves, and the sky is visible through the tree canopy. Photo type: Natural
-- **leearthur1109**: Pacific ocean, from a train I took along the eastern coast of Taiwan. ([link](https://www.threads.com/@leearthur1109/post/DhrJ1-TDw7g))
-  - Photo: Description: A wide coastal scene with a sunlit ocean, scattered rocks in the foreground, distant mountains, and a layered sky with scattered clouds. Photograph read: The image captures a broad seascape under bright daylight, with strong specular reflection on the water surface. The horizon is defined by a cloud layer and distant landmasses. The foreground rocks are dark and silhouetted against the bright water. The sky is clear blue with sparse, distinct clouds. Photo type: Landscape
-- **shiawasemainichi5**: Happy New Year!✨ Cityscape and Mount Fuji ([link](https://www.threads.com/@shiawasemainichi5/post/DhrGDfQkxDJ))
-  - Photo: Description: A bird in silhouette flies across the sky above a cityscape, with Mount Fuji visible in the distance under a hazy, muted sky. Photograph read: The image features a wide view with a distant mountain peak and urban structures in the midground. Lighting is diffuse and soft, casting a pale, even tone across the scene. The sky is uniform in color, with no visible sun or strong directional light. The bird is sharply defined against the background, while the city and mountain show atmospheric haze and reduced contrast. Photo type: Landscape
-- **syldelteglia**:  ([link](https://www.threads.com/@syldelteglia/post/Dhq3OsJFu0K))
-  - Photo: Description: A nighttime view of a rectangular swimming pool with blue mosaic tiles, illuminated from below, adjacent to a concrete deck. In the background, palm trees, grass, outdoor chairs, and a warmly lit wall are visible under a dark sky. Photograph read: The pool’s edge and water surface are in focus with bright, even illumination. Background elements are dimmer and less detailed. Lighting contrasts between the pool’s glow and ambient darkness. No visible lens distortion or chromatic aberration. Photo type: Night photography
-- **ahowardflfotos**: I'm not from here but I'm assuming he's dressed up for the holidays. ([link](https://www.threads.com/@ahowardflfotos/post/Dhq2PpoJJoZ))
-  - _Replying to: A red scarf on an alligator statue is a strong start to any…_
-- **monaw17**: Yes. Pump has been running to drain the water. I didn't capture the wind later that was blowing the water surface and creating a pattern in the turquoise color. ([link](https://www.threads.com/@monaw17/post/Dhq0T-FmYif))
-  - _Replying to: Is the pool getting more rain than it knows what to do with…_
 - **ulrike6417**: Der Zazu ist oben richtig, das ist sein Lieblingsplatz! Die Nala liegt normalerweise auf der Fensterbank! ([link](https://www.threads.com/@ulrike6417/post/DhqzGBbADFP))
   - _Replying to: Top floor claimed, ground floor occupied - both cats have c…_
-- **auerbach_photos**: Home. Left Canada😩 ([link](https://www.threads.com/@auerbach_photos/post/Dhq0XGiJGRs))
-  - _Replying to: F84 to F99 and not a soul in the corridor. Where is the fir…_
-- **tomdotcommon**: A nice pint, fish n chips, decent match, can't complain! ([link](https://www.threads.com/@tomdotcommon/post/Dhqyvs5jURj))
-  - _Replying to: A Guinness and a ticket for the three o'clock kickoff - a p…_
 - **hannele.heikkinen**: It's been snowing for a few days, no sun for a couple of weeks, and even some rain at times. ([link](https://www.threads.com/@hannele.heikkinen/post/DhqaE38gHlk))
   - _Replying to: That tree is wearing its snow in great soft clumps, like it…_
 - **demidova_nadezda**: You can already walk around calmly, and the fishermen are out, but it’s not worth taking any risks — this winter is still quite warm. ([link](https://www.threads.com/@demidova_nadezda/post/DhqSo0_CP9q))
