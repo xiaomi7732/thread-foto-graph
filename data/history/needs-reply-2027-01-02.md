@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (125)
+## Needs Reply (94)
 
 ### The View From Here favorites 🏆 5 views that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dhr1q3bG4up))
 - **meijering.jan**: @saars.foto Thanx! ([link](https://www.threads.com/@meijering.jan/post/Dhr2UJ5itRL))
@@ -247,77 +247,4 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @george.s.photo opens the Pattern Tuesday favorites with th…_
 - **chasingbob**: This photo is a long time coming; it's one of the places I take my dogs for their evening walk, and I always bring my Fujifilm compact. This evening, it was low tide; the birds were lined up, and I could go deep enough to line them up square. And the middle one, having something to say, was where luck meets opportunity. ([link](https://www.threads.com/@chasingbob/post/DhkcGtDCAmG))
   - _Replying to: @chasingbob slide three of the Pattern Tuesday favorites, f…_
-
-### Pattern Tuesday 🌀 Show me a pattern - repeating shapes, tex… ([thread](https://www.threads.com/@saars.foto/post/DhiV9h5Gyr8))
-- **codydog3**:  ([link](https://www.threads.com/@codydog3/post/DhmJB-Gm2n7))
-  - Photo: Description: The image displays a symmetrical, kaleidoscopic pattern composed of red heart shapes and dark blueberries arranged in concentric circular bands, with a central mandala-like design. Photograph read: The composition is radial and highly symmetrical, with bright, warm-toned highlights framing the central motif. Rendering appears digitally manipulated or generated, with repeating, stylized fruit elements and a uniform, non-photographic texture. Lighting is flat and even across the pattern, with no discernible depth or natural shadows. Photo type: Digital Art
-  - Photo: Description: The image displays a close-up of a mosaic surface composed of numerous small, leaf-shaped glass or plastic tiles set into a textured, light-colored base material. The tiles vary in color, including reds, blues, greens, yellows, and transparent or frosted hues. Photograph read: The composition is dense and repetitive, with the mosaic tiles arranged in overlapping, curved patterns. Lighting is even and diffuse, illuminating the surface without harsh shadows or highlights. The rendering is clear enough to distinguish individual tile shapes, colors, and some surface imperfections, such as minor scratches or discoloration. Photo type: Mosaic texture
-  - Photo: Description: The image displays a dense, abstract composition of overlapping circular fan-like patterns radiating from centers, filled with gradients of color and texture. Photograph read: The composition consists of numerous concentric and overlapping radial segments, rendered with smooth gradients and soft transitions between hues. Lighting appears uniform across the image, with no discernible directional source or shadows. The rendering is consistent with digital or algorithmic generation, lacking photographic artifacts like lens distortion or sensor noise. Photo type: Abstract
-  - Photo: Description: The image depicts a tunnel-like structure with a ceiling and floor covered in a pattern of colorful, oval-shaped light projections, creating a symmetrical, radial visual effect that converges toward a dark center. Photograph read: The composition is symmetrical, with light patterns radiating from the center. Lighting is artificial and uniform across the surface, with high contrast between the illuminated shapes and dark background. The rendering is abstract, with no discernible depth cues beyond the pattern’s repetition. Photo type: Abstract
-    - Watch-outs: The entire image exhibits a uniform softness, making fine detail within the colored shapes indistinct. The convergence point is completely dark and lacks any visible texture or object, reducing subject clarity.
-- **amandagoay**: World Expo 2025 ([link](https://www.threads.com/@amandagoay/post/DhlA4GhoHa6))
-  - Photo: Description: A modern building with a geometric, repeating pattern of protruding rectangular elements is shown against a clear blue sky. The structure’s facade is composed of alternating light and dark-toned panels, creating a rhythmic visual texture. Photograph read: The image is taken at a low angle, emphasizing the building’s upward slope. Lighting is directional, casting distinct shadows between the geometric elements. The sky is uniform and uncluttered, with a single small bird visible in the distance. The image appears sharp and well-focused, with no visible motion blur or chromatic aberration. Photo type: Architectural
-- **masaki3430**:  ([link](https://www.threads.com/@masaki3430/post/Dhk4lUQmK9Q))
-  - Photo: Description: The photograph shows a large industrial loom in operation, with numerous threads of varying colors hanging vertically from the machine’s structure. Spools of white thread are mounted overhead, and the loom’s mechanical components are visible in the background. Photograph read: The image is taken from a frontal perspective, capturing the loom’s threads and upper structure. Lighting is functional, with overhead fluorescent fixtures illuminating the scene. The rendering is clear enough to discern thread patterns and machine parts, though some areas are slightly out of focus or show minor dust accumulation. Photo type: Industrial documentation
-  - Photo: Description: The photograph shows a close-up of an industrial machine with numerous cylindrical components arranged in rows on a green metal grid, with mechanical parts and levers visible in the background. Photograph read: The image is taken with a shallow depth of field, focusing on the foreground cylinders while the background machinery is blurred. Lighting is even and diffuse, illuminating the scene without harsh shadows or overexposure. The rendering preserves texture and surface detail on the focused elements. Photo type: Industrial documentation
-  - Photo: Description: The photograph shows a close-up of a loom in operation, with warp threads and a partially woven textile featuring a red, white, and pale yellow pattern. A metallic tool rests on the fabric, and the loom’s wooden frame is visible in the foreground. Photograph read: The image is taken from a low angle, focusing on the loom’s mechanism and the emerging textile. Lighting is even and functional, illuminating the threads and tool without harsh shadows. The foreground is slightly out of focus, while the midground shows sharper detail in the threads and weaving pattern. Photo type: Industrial documentation
-- **soficars**: It was this empty (Livorno) ([link](https://www.threads.com/@soficars/post/Dhk4OuEACD-))
-  - Photo: Description: A black-and-white photograph shows a wide, checkered pavement leading to a balustraded promenade with lampposts and distant figures. The sky is overcast with soft, horizontal cloud layers. Photograph read: The image is rendered in monochrome with even, diffused lighting. The checkered floor creates strong geometric patterns, and lampposts cast distinct shadows. The horizon is flat, with minimal foreground or midground detail beyond the pavement and railings. Photo type: Architectural
-  - Photo: Description: An evening coastal promenade with illuminated lampposts, balustrades, and steps leading toward the sea under a twilight sky with soft gradient hues. Photograph read: The image features a wide, low-angle view of a paved promenade with evenly spaced, glowing lampposts. The sky shows a smooth transition from pale blue to soft pink and orange near the horizon. The foreground is slightly overexposed in warm tones, while distant figures and the sea appear subdued. The image has a visible grainy texture and mild softness. Photo type: Aesthetic
-  - Photo: Description: The photograph captures a coastal promenade at sunset, featuring a curved walkway, a classical-style pavilion, and a distant ship on the horizon, all bathed in warm, golden light. Photograph read: The image displays a wide-angle view with a bright sun near the horizon casting strong reflections on the water. The sky is filled with soft, streaky clouds. The scene is rendered with visible color saturation and contrast, and the foreground promenade and pavilion are clearly identifiable, though some details are soft. Photo type: Aesthetic
-  - _Replying to: The checkerboard just keeps going until the lamps take over…_
-- **abstiefvater**: Actually I don’t know. But as this was the only one in this botanical garden looking like that your idea about it being trained is a good explanation. It’s a wonderful place designed by André Heller in Gardone/Italy ([link](https://www.threads.com/@abstiefvater/post/Dhk-lsZFwEk))
-  - _Replying to: The rings spiraling up that stalk look hand-tied. Is that h…_
-- **coffeechocolaterunningmom**: It was about 6 inches a am across! ([link](https://www.threads.com/@coffeechocolaterunningmom/post/DhmB-eFgL4T))
-  - _Replying to: Every gill fanning out from one point - it reads like a sun…_
-- **peterrimberth**: Thanks and it would say this is around lunchtime that I tock this one 🙏 ([link](https://www.threads.com/@peterrimberth/post/Dhk4fHTlU3e))
-  - _Replying to: The shadows are doing as much building as the canopy is. Wh…_
-- **novannali**: Torrevieja?😃 ([link](https://www.threads.com/@novannali/post/DhkaYN3Gm_X))
-  - _Replying to: (photo reply, no text)_
-- **peterrimberth**: Stämmer bra det ☺️ ([link](https://www.threads.com/@peterrimberth/post/DhknqNNFY2E))
-  - _Replying to: Torrevieja?😃_
-- **kennethekelov**: Long before, I was waiting for the right light ([link](https://www.threads.com/@kennethekelov/post/Dhk6L_ACvVl))
-  - _Replying to: The railing shadows land like a second fence laid flat. Did…_
-- **madebyrenars**: I’m not sure… approximately 40m 🤷🏻‍♂️ ([link](https://www.threads.com/@madebyrenars/post/Dhk-puUERkJ))
-  - _Replying to: Those planks pull you straight across, and the railings clo…_
-- **pb_201pv8**: It's part of a street. ([link](https://www.threads.com/@pb_201pv8/post/Dhk59KEEkbb))
-  - _Replying to: Every diamond gets its own sign and its own color - a patte…_
-- **ulkaraut211**:  ([link](https://www.threads.com/@ulkaraut211/post/DhkB1lMlpJh))
-  - Photo: Description: An elevated view of a residential street with parked cars, bare trees, and a multi-story building in the background, viewed through a window with visible condensation or fog. Photograph read: The image is captured from a high vantage point, with tree branches in the foreground partially obscuring the view. Lighting is diffuse and muted, suggesting overcast or foggy conditions. The image has a soft, slightly hazy quality, with no sharp focus or defined depth of field evident. Photo type: Urban documentary
-    - Watch-outs: - Foreground tree branches obscure significant portions of the scene, reducing visibility of vehicles and street details. - Overall image has a hazy, low-contrast appearance, limiting detail resolution across the entire frame.
-- **68nursekelly**: You bet! It was pretty spectacular! ([link](https://www.threads.com/@68nursekelly/post/Dhl1AcpHY-S))
-  - _Replying to: A staircase at Graceland, even better. Thanks for setting t…_
-- **7oquinn**: Nah, they were chit chatting on their break and oblivious to us pedestrians below ([link](https://www.threads.com/@7oquinn/post/DhlZBpiH981))
-  - _Replying to: Nine windows, and the middle row is the only one with peopl…_
-- **john_bilderback**: I’m sorry, we never exchanged names. ([link](https://www.threads.com/@john_bilderback/post/DhlIqlNHchb))
-  - _Replying to: Red and orange all the way to the edges, with a few purple …_
-- **robingpaulsen**: This is a bunker outside Ottawa Canada https://diefenbunker.ca/ ([link](https://www.threads.com/@robingpaulsen/post/DhlwJ5OlIUR))
-  - _Replying to: The ribs just keep coming, ring after ring, until the door …_
-- **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
-  - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro
-- **jackiepassmore4**: It was fascinating... I don't think I've seen anything like it before! ([link](https://www.threads.com/@jackiepassmore4/post/Dhk4vy6pP2U))
-  - _Replying to: A whole beach wearing that pattern sounds like a place wort…_
-- **42_z_photos**: Elevator shaft ([link](https://www.threads.com/@42_z_photos/post/DhlChU9lkMl))
-  - Photo: Description: The photograph shows a high-ceilinged atrium with multiple elevators running vertically, flanked by white architectural columns. Suspended glass orbs and linear light fixtures form a decorative, geometric pattern across the space. Photograph read: The image is taken from a low angle looking upward, emphasizing the verticality of the structure. Lighting is bright and even, with reflections visible on the glass orbs and elevator shafts. The rendering is clean and sharp, with no visible distortion or chromatic aberration. Photo type: Architectural
-  - _Replying to: Level after level of railings, and the globe lights dotted …_
-- **whoissilver**: They are on the pillars of a fence/screen around a hotel car park in the Perth centre. ([link](https://www.threads.com/@whoissilver/post/DhjElPOETsu))
-  - _Replying to: It reads like a volume meter for a very quiet song. What ar…_
-- **shel_bee_g**: Beautiful, thanks for sharing ([link](https://www.threads.com/@shel_bee_g/post/Dhi-YQdGM71))
-- **joffaboy1**: About 12-15 cm across ([link](https://www.threads.com/@joffaboy1/post/DhlYJu6H4Qm))
-  - _Replying to: Nature carving its own calligraphy in there. How big is tha…_
-- **jacquiadams71**: A lucky snap ([link](https://www.threads.com/@jacquiadams71/post/DhnnyysipS5))
-  - _Replying to: Stripes on stripes - the moth brought its own pattern to a …_
-- **bojonvelvet2.0**: It didn’t really change it that much, just took some color out of the lower windows. ([link](https://www.threads.com/@bojonvelvet2.0/post/Dhjgph0ET7R))
-  - _Replying to: After dark explains that sky - the filter just finished the…_
-- **ssquiresc1290**: This is fascinating. ([link](https://www.threads.com/@ssquiresc1290/post/DhizwJqmnf8))
-- **steve.cozort**: Let me do some digging on the town in Germany…stay tuned ([link](https://www.threads.com/@steve.cozort/post/Dhivnk2HV28))
-  - _Replying to: The crossing tracks turn the cobblestones into diamonds, ge…_
-- **32groove**: You bet. Thanks for giving me the opportunity!🙏 ([link](https://www.threads.com/@32groove/post/DhipgHUj9ic))
-  - _Replying to: I love when editing reveals something the eye walked past i…_
-- **gnd_moments_in_paradise**: Thanks for the kind feedback. It’s one of my all time favourites that I have taken. 📸📸 ([link](https://www.threads.com/@gnd_moments_in_paradise/post/Dhiphm9COPl))
-  - _Replying to: Patience clearly paid off here. Thanks for sharing this one._
-- **marcia.wills**: Thanks for your comment. An old shop front Magill Adelaide. ([link](https://www.threads.com/@marcia.wills/post/Dho0zCGnd4L))
-  - _Replying to: That little green heart tile in the middle of all that gree…_
-- **ulrike6417**: Es ist eine Tischlampe! ([link](https://www.threads.com/@ulrike6417/post/DhiY2cdAC2Q))
-  - _Replying to: I keep changing my mind about what this is - jewelry, a cur…_
 
