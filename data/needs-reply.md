@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (119)
+## Needs Reply (120)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **shiawasemainichi5**: Thank you very much. I don't know if it's due to global warming, but there have been so many crows lately that it's become a real nuisance. They're so noisy from early in the morning. I took this photo in the morning too.🌅 ([link](https://www.threads.com/@shiawasemainichi5/post/DhrSGJKo-Ib))
@@ -20,6 +20,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Home is a fine place to land after that corridor. Happy New…_
 - **hannele.heikkinen**: It's been snowing for a few days, no sun for a couple of weeks, and even some rain at times. ([link](https://www.threads.com/@hannele.heikkinen/post/DhqaE38gHlk))
   - _Replying to: That tree is wearing its snow in great soft clumps, like it…_
+- **lucillepippetti**: Most of the time they are decorated with things the tide left behind . ([link](https://www.threads.com/@lucillepippetti/post/DhrW_i4IGoN))
+  - _Replying to: Year-round beach trees sound like a fine local tradition. H…_
 - **demidova_nadezda**: You can already walk around calmly, and the fishermen are out, but it’s not worth taking any risks — this winter is still quite warm. ([link](https://www.threads.com/@demidova_nadezda/post/DhqSo0_CP9q))
   - _Replying to: One sign, two seasons of no - I love the summer warning gho…_
 - **gloriamayerlyblanco**: Happy New Year 🙏👏💫 ([link](https://www.threads.com/@gloriamayerlyblanco/post/DhqMoLkm0YN))

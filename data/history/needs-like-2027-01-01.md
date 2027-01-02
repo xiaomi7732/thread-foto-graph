@@ -4,9 +4,10 @@ _Flat list of short text-only acknowledgements and common thanks/praise still aw
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Like (41)
+## Needs Like (42)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- leearthur1109: Just occasionally, ([link](https://www.threads.com/@leearthur1109/post/DhrWZbnDyqI))
 - newtoem: Staying in! ([link](https://www.threads.com/@newtoem/post/DhqYmkmHaTe))
 - jphbb: Absolutely ([link](https://www.threads.com/@jphbb/post/DhqpDTAGK2a))
 
