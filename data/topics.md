@@ -2,6 +2,16 @@
 
 _Compact, actionable-first view: only replies still awaiting a response are shown in full, marked **[NEEDS REPLY]** (photo, question, or substantive text) or **[NEEDS LIKE]** (short acknowledgement or common thanks/praise). Already-answered replies collapse to a count -- see the linked archive for the complete conversation._
 
+## Topic: view, favorites, shiawasemainichi5, d1xshooter
+
+- **Thread** [17920940997483956](https://www.threads.com/@saars.foto/post/Dhr1q3bG4up): The View From Here favorites 🏆 5 views that stopped my scroll: @shiawasemainichi5 - Fuji over the city @paul.moorman91 - chairs in the snow @ahowardflfotos - alligator in a scarf @d1xshooter - tower in the river @meijering.jan - moons over the walkway Beautiful work, all of you. Reel: https://www.instagram.com/reel/Dhr1hFLvDbw/
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - Photo: (photo pending description - will be described on a future run)
+  - All 5 replies already answered. ✅ ([full thread](threads/17920940997483956.md))
+
 ## Topic: photograph, photo, visible, read
 
 - **Thread** [17937955398165724](https://www.threads.com/@saars.foto/post/DhqES0eG5JP): Happy New Year! The View From Here 🌤️ First day of the year. Show me where you're standing - your window, your street, your walk, the view that starts your year. Mine is a poster I can't argue with: everything will kill you, so choose something fun. ONE photo. Yours. Replying is consent: • Top 5 featured tomorrow on Threads, pinned • Top 3 also in the Instagram reel • Full credit to the author everywhere • Standouts may join a best-of-the-week reel What's the view from there?
