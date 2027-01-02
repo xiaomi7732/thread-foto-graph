@@ -20,6 +20,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: Home is a fine place to land after that corridor. Happy New…_
 - **hannele.heikkinen**: It's been snowing for a few days, no sun for a couple of weeks, and even some rain at times. ([link](https://www.threads.com/@hannele.heikkinen/post/DhqaE38gHlk))
   - _Replying to: That tree is wearing its snow in great soft clumps, like it…_
+- **meijering.jan**: Wishing you a happy and very photogenic New Year! ([link](https://www.threads.com/@meijering.jan/post/Dhrzy-OCl2z))
+  - _Replying to: A photogenic campus on a regular walk is a real perk. Happy…_
 - **lucillepippetti**: Most of the time they are decorated with things the tide left behind . ([link](https://www.threads.com/@lucillepippetti/post/DhrW_i4IGoN))
   - _Replying to: Year-round beach trees sound like a fine local tradition. H…_
 - **demidova_nadezda**: You can already walk around calmly, and the fishermen are out, but it’s not worth taking any risks — this winter is still quite warm. ([link](https://www.threads.com/@demidova_nadezda/post/DhqSo0_CP9q))
@@ -37,8 +39,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @bojonvelvet2.0 opens The Light We're Leaving Behind favori…_
 - **mazpaz46**: Happened to be there at the right time for the light. ([link](https://www.threads.com/@mazpaz46/post/DhphfHciCfM))
   - _Replying to: @mazpaz46 slide four of The Light We're Leaving Behind favo…_
-- **smilingjeannie**: Thank you Saars.foto for the recognition. Really appreciate these challenges and look forward to more in 2027 ([link](https://www.threads.com/@smilingjeannie/post/DhqlISCmD6A))
-  - _Replying to: @smilingjeannie closes The Light We're Leaving Behind favor…_
 - **smilingjeannie**: I would expect so and wish I could be there an entire day to watch the shifting light. ([link](https://www.threads.com/@smilingjeannie/post/DhqPpvDHYMC))
   - _Replying to: @smilingjeannie closes The Light We're Leaving Behind favor…_
 

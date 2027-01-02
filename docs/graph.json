@@ -10,7 +10,7 @@
       "photos": [
         "Description: A framed poster hangs on a textured, solid green wall. The poster features a stylized illustration of a woman in a dress and a shadowy, horse-like figure, with text above them reading \u201cEVERYTHING WILL KILL YOU SO CHOOSE SOMETHING FUN.\u201d Photograph read: The image is taken from a frontal perspective with even, diffuse lighting. The poster\u2019s frame is visible, and the wall\u2019s texture is apparent. The poster itself shows signs of wear, including small frayed edges and minor surface damage. Photo type: Still life"
       ],
-      "reply_count": 88,
+      "reply_count": 89,
       "replies": [
         {
           "username": "joanmduffy",
@@ -625,7 +625,18 @@
                       "needs_response": false,
                       "action": null,
                       "hidden": false,
-                      "replies": []
+                      "replies": [
+                        {
+                          "username": "meijering.jan",
+                          "text": "Wishing you a happy and very photogenic New Year!",
+                          "permalink": "https://www.threads.com/@meijering.jan/post/Dhrzy-OCl2z",
+                          "photos": [],
+                          "needs_response": true,
+                          "action": "reply",
+                          "hidden": false,
+                          "replies": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -1026,7 +1037,7 @@
         "",
         ""
       ],
-      "reply_count": 10,
+      "reply_count": 11,
       "replies": [
         {
           "username": "rickthomas742",
@@ -1114,10 +1125,21 @@
               "text": "Thank you Saars.foto for the recognition. Really appreciate these challenges and look forward to more in 2027",
               "permalink": "https://www.threads.com/@smilingjeannie/post/DhqlISCmD6A",
               "photos": [],
-              "needs_response": true,
-              "action": "reply",
+              "needs_response": false,
+              "action": null,
               "hidden": false,
-              "replies": []
+              "replies": [
+                {
+                  "username": "saars.foto",
+                  "text": "You are welcome! Thank you for sharing the photo!",
+                  "permalink": "https://www.threads.com/@saars.foto/post/DhryZl0mmm5",
+                  "photos": [],
+                  "needs_response": false,
+                  "action": null,
+                  "hidden": false,
+                  "replies": []
+                }
+              ]
             },
             {
               "username": "smilingjeannie",
