@@ -6,13 +6,18 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (116)
+## Needs Reply (118)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **syldelteglia**: Just the perfect background for a hot South American New Year's Eve. Happy New Year! ([link](https://www.threads.com/@syldelteglia/post/DhrPI-gluPH))
+  - _Replying to: That pool is glowing like it is the only thing awake in the…_
 - **monaw17**: Thanks! Same to you ([link](https://www.threads.com/@monaw17/post/DhrOP4boFdo))
   - _Replying to: Wind patterns on turquoise water sound worth waiting for. H…_
 - **ulrike6417**: Der Zazu ist oben richtig, das ist sein Lieblingsplatz! Die Nala liegt normalerweise auf der Fensterbank! ([link](https://www.threads.com/@ulrike6417/post/DhqzGBbADFP))
   - _Replying to: Top floor claimed, ground floor occupied - both cats have c…_
+- **auerbach_photos**: Happy New year to you as well! The hardest part of that long empty hallway was carrying my 25 pound blind pug! ([link](https://www.threads.com/@auerbach_photos/post/DhrPbolJLmH))
+  - Photo: (photo pending description - will be described on a future run)
+  - _Replying to: Home is a fine place to land after that corridor. Happy New…_
 - **hannele.heikkinen**: It's been snowing for a few days, no sun for a couple of weeks, and even some rain at times. ([link](https://www.threads.com/@hannele.heikkinen/post/DhqaE38gHlk))
   - _Replying to: That tree is wearing its snow in great soft clumps, like it…_
 - **demidova_nadezda**: You can already walk around calmly, and the fishermen are out, but it’s not worth taking any risks — this winter is still quite warm. ([link](https://www.threads.com/@demidova_nadezda/post/DhqSo0_CP9q))
