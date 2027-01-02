@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **kimspettel**:  ([link](https://www.threads.com/@kimspettel/post/DhrM0NCkdx-))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A golden retriever wearing a purple harness stands on a leaf-covered trail in a deciduous forest with bare trees, looking forward along the path. A wooden post with signs is visible ahead, and the sky is partially visible through the branches. Photograph read: The image is taken from a low angle, with even, diffused daylight illuminating the scene. The foreground dog is in focus, while the background trail and trees show natural depth of field blur. The ground is covered in dry leaves, and the sky is visible through the tree canopy. Photo type: Natural
 - **leearthur1109**: Pacific ocean, from a train I took along the eastern coast of Taiwan. ([link](https://www.threads.com/@leearthur1109/post/DhrJ1-TDw7g))
   - Photo: Description: A wide coastal scene with a sunlit ocean, scattered rocks in the foreground, distant mountains, and a layered sky with scattered clouds. Photograph read: The image captures a broad seascape under bright daylight, with strong specular reflection on the water surface. The horizon is defined by a cloud layer and distant landmasses. The foreground rocks are dark and silhouetted against the bright water. The sky is clear blue with sparse, distinct clouds. Photo type: Landscape
 - **shiawasemainichi5**: Happy New Year!✨ Cityscape and Mount Fuji ([link](https://www.threads.com/@shiawasemainichi5/post/DhrGDfQkxDJ))
