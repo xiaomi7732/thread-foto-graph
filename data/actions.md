@@ -25,7 +25,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **wj.fox**:  ([link](https://www.threads.com/@wj.fox/post/Dhs2sZPGmqC))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A snow-covered forest with bare, snow-dusted trees, viewed through a dense network of branches. The sun is visible through the canopy, creating a bright glare behind the trees. Photograph read: The image features a high-contrast scene with the sun as a bright, overexposed disc behind tree trunks. Foreground and midground trees are dark silhouettes, with snow on the ground and branches. The composition is framed by tree trunks and branches, with some foreground elements slightly out of focus. Photo type: Natural landscape
 - **shiawasemainichi5**: Thank you.🙏🏻 This situation has been going on for over a year now, and the crow population is increasing, so it looks like things are going to get quite difficult. ([link](https://www.threads.com/@shiawasemainichi5/post/DhrsXf_I8WQ))
   - _Replying to: I hope the crows ease off and let the morning be quiet. Hap…_
 - **monaw17**: Thanks! Same to you ([link](https://www.threads.com/@monaw17/post/DhrOP4boFdo))
