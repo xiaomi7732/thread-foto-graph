@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (122)
+## Needs Reply (123)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **kimspettel**:  ([link](https://www.threads.com/@kimspettel/post/DhrM0NCkdx-))
+  - Photo: (photo pending description - will be described on a future run)
 - **leearthur1109**: Pacific ocean, from a train I took along the eastern coast of Taiwan. ([link](https://www.threads.com/@leearthur1109/post/DhrJ1-TDw7g))
   - Photo: Description: A wide coastal scene with a sunlit ocean, scattered rocks in the foreground, distant mountains, and a layered sky with scattered clouds. Photograph read: The image captures a broad seascape under bright daylight, with strong specular reflection on the water surface. The horizon is defined by a cloud layer and distant landmasses. The foreground rocks are dark and silhouetted against the bright water. The sky is clear blue with sparse, distinct clouds. Photo type: Landscape
 - **shiawasemainichi5**: Happy New Year!✨ Cityscape and Mount Fuji ([link](https://www.threads.com/@shiawasemainichi5/post/DhrGDfQkxDJ))
