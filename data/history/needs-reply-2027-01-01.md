@@ -4,9 +4,11 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (120)
+## Needs Reply (121)
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **shiawasemainichi5**: Happy New Year!✨ Cityscape and Mount Fuji ([link](https://www.threads.com/@shiawasemainichi5/post/DhrGDfQkxDJ))
+  - Photo: (photo pending description - will be described on a future run)
 - **syldelteglia**:  ([link](https://www.threads.com/@syldelteglia/post/Dhq3OsJFu0K))
   - Photo: Description: A nighttime view of a rectangular swimming pool with blue mosaic tiles, illuminated from below, adjacent to a concrete deck. In the background, palm trees, grass, outdoor chairs, and a warmly lit wall are visible under a dark sky. Photograph read: The pool’s edge and water surface are in focus with bright, even illumination. Background elements are dimmer and less detailed. Lighting contrasts between the pool’s glow and ambient darkness. No visible lens distortion or chromatic aberration. Photo type: Night photography
 - **ahowardflfotos**: I'm not from here but I'm assuming he's dressed up for the holidays. ([link](https://www.threads.com/@ahowardflfotos/post/Dhq2PpoJJoZ))
