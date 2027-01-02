@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (126)
+## Needs Reply (127)
 
 ### The View From Here favorites 🏆 5 views that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dhr1q3bG4up))
 - **meijering.jan**: @saars.foto Thanx! ([link](https://www.threads.com/@meijering.jan/post/Dhr2UJ5itRL))
@@ -299,6 +299,8 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: The ribs just keep coming, ring after ring, until the door …_
 - **___nila.savitri**: The quiet geometry of wild ferns. Looking closely at how every tiny leaflet repeats the exact same rhythm until the whole frame becomes a living pattern🌿. ([link](https://www.threads.com/@___nila.savitri/post/DhjTbUtI_q0))
   - Photo: Description: The photograph shows a close-up of a fern frond with multiple leaflets radiating from a central stem, displaying a vibrant green color and visible surface texture. Photograph read: The image is a vertical composition with the fern frond filling the frame. Lighting is even and diffused, highlighting the leaflets’ veins and surface details. Rendering is clear, with no visible noise or compression artifacts. Photo type: Macro
+- **atmananda1958**: Nice picture! Wish you a happy day❤️🌹🙏 ([link](https://www.threads.com/@atmananda1958/post/DhjYBcJjyGj))
+  - _Replying to: The quiet geometry of wild ferns. Looking closely at how ev…_
 - **jackiepassmore4**: It was fascinating... I don't think I've seen anything like it before! ([link](https://www.threads.com/@jackiepassmore4/post/Dhk4vy6pP2U))
   - _Replying to: A whole beach wearing that pattern sounds like a place wort…_
 - **42_z_photos**: Elevator shaft ([link](https://www.threads.com/@42_z_photos/post/DhlChU9lkMl))
