@@ -4,7 +4,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (127)
+## Needs Reply (126)
 
 ### The View From Here favorites 🏆 5 views that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dhr1q3bG4up))
 - **meijering.jan**: @saars.foto Thanx! ([link](https://www.threads.com/@meijering.jan/post/Dhr2UJ5itRL))
@@ -22,8 +22,6 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @meijering.jan closes The View From Here favorites with the…_
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
-- **___nila.savitri**: My morning walk to start the year—chasing golden sunbeams filtering through a quiet forest path in Bali. 🌿☀️✨ ([link](https://www.threads.com/@___nila.savitri/post/DhsftA7GpcJ))
-  - Photo: Description: A dirt path winds through dense, leafy vegetation, with sunlight filtering through the canopy and creating bright rays. The path is flanked by thick undergrowth and trees, leading toward a brighter area in the distance. Photograph read: The image is shot from a low angle looking down the path, with strong backlighting from the sun breaking through the foliage. Sun rays are visible as streaks and flares, and the path is partially illuminated while surrounding areas are in shadow. The foreground path is relatively in focus, but details are not sharply defined. Photo type: Natural landscape
 - **shiawasemainichi5**: Thank you.🙏🏻 This situation has been going on for over a year now, and the crow population is increasing, so it looks like things are going to get quite difficult. ([link](https://www.threads.com/@shiawasemainichi5/post/DhrsXf_I8WQ))
   - _Replying to: I hope the crows ease off and let the morning be quiet. Hap…_
 - **monaw17**: Thanks! Same to you ([link](https://www.threads.com/@monaw17/post/DhrOP4boFdo))

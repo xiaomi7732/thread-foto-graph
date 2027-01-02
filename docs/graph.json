@@ -153,7 +153,7 @@
       "photos": [
         "Description: A framed poster hangs on a textured, solid green wall. The poster features a stylized illustration of a woman in a dress and a shadowy, horse-like figure, with text above them reading \u201cEVERYTHING WILL KILL YOU SO CHOOSE SOMETHING FUN.\u201d Photograph read: The image is taken from a frontal perspective with even, diffuse lighting. The poster\u2019s frame is visible, and the wall\u2019s texture is apparent. The poster itself shows signs of wear, including small frayed edges and minor surface damage. Photo type: Still life"
       ],
-      "reply_count": 90,
+      "reply_count": 91,
       "replies": [
         {
           "username": "___nila.savitri",
@@ -162,10 +162,21 @@
           "photos": [
             "Description: A dirt path winds through dense, leafy vegetation, with sunlight filtering through the canopy and creating bright rays. The path is flanked by thick undergrowth and trees, leading toward a brighter area in the distance. Photograph read: The image is shot from a low angle looking down the path, with strong backlighting from the sun breaking through the foliage. Sun rays are visible as streaks and flares, and the path is partially illuminated while surrounding areas are in shadow. The foreground path is relatively in focus, but details are not sharply defined. Photo type: Natural landscape"
           ],
-          "needs_response": true,
-          "action": "reply",
+          "needs_response": false,
+          "action": null,
           "hidden": false,
-          "replies": []
+          "replies": [
+            {
+              "username": "saars.foto",
+              "text": "That path looks lit from the far end just for you, sunbeams and all. Is this your regular morning walk in Bali, or a first-day detour?",
+              "permalink": "https://www.threads.com/@saars.foto/post/DhsmO1GG9ah",
+              "photos": [],
+              "needs_response": false,
+              "action": null,
+              "hidden": false,
+              "replies": []
+            }
+          ]
         },
         {
           "username": "joanmduffy",
