@@ -1,37 +1,52 @@
 # Needs Outward
 
-Generated 2027-01-01T10:41:22.431376-08:00 for @saars.foto. 120 of 243 registered replies checked (last 14 days; limit 120).
+Generated 2027-01-02T06:26:53.517329-08:00 for @saars.foto. 120 of 255 registered replies checked (last 14 days; limit 120).
 
 _API-only pilot. Full answer text; no photo descriptions or Threads writes. Target authors and styles come from the registry. New means first observed since the previous published snapshot, not unread._
 
-Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 48 discovery IDs not registered.
+Registry mode: the registry defines the tracked set; discovery is audit-only. 0 registered IDs absent from discovery; 50 discovery IDs not registered.
 
 **Scope capped: older registered replies were not checked.**
 
-## New Answers (7)
+## New Answers (6)
 
-- **@pappaga11a**: It was entirely the sunrise 🌅 ([answer](<https://www.threads.com/@pappaga11a/post/DhqN2bxE6Xd>))
-  - Our comment: That orange glow around the window does half the work - it turns a seat-back view into a frame inside a frame. Was the light that warm in person, or did the cabin tint help it along? ([our reply](<https://www.threads.com/@saars.foto/post/DhqKmVKmnh6>)); answered after 0.5h.
+- **@7oquinn**: Yeah, it was all fishing. Found an interesting spot and camped out for a few minutes. Thanks for the like and interest ([answer](<https://www.threads.com/@7oquinn/post/DhrWwYrH1NQ>))
+  - Our comment: The shadow walking ahead of him is my favorite part - like he is following himself out of the year. Did you wait for someone to cross that patch of light, or did he just walk into it? ([our reply](<https://www.threads.com/@saars.foto/post/DhqKnaImtUW>)); answered after 11.1h.
 
-- **@hardwaterhacker**: He stuck within about 10 yards or so. I think he was pretty used to visitors at the wildlife refuge. ([answer](<https://www.threads.com/@hardwaterhacker/post/DhqLSuZFsGK>))
-  - Our comment: He really is posing - that red shoulder patch against all that soft green is hard to miss. How close did he let you get before the modeling session ended? ([our reply](<https://www.threads.com/@saars.foto/post/DhqKoToGuRP>)); answered after 0.1h.
+- **@icapturetheaction**: I did take a series of shots while he hovered and moved about ([answer](<https://www.threads.com/@icapturetheaction/post/DhrTcq1JRC2>))
+  - Our comment: Wings out, tail fanned, and that red throat catching the light - he looks like he is showing off for the camera. How many frames did this pose take? ([our reply](<https://www.threads.com/@saars.foto/post/DhqjwQgj2zA>)); answered after 6.9h.
 
-- **@si\_photorambles**: It's in my front garden so have taken different shots during the year. This one is from 23rd Dec. ([answer](<https://www.threads.com/@si_photorambles/post/DhqJ0CtDpF->))
-  - Our comment: One daisy, sharp against all that soft green. Is this a New Year find, or one you have been watching for a while? ([our reply](<https://www.threads.com/@saars.foto/post/DhqCMw-G5KJ>)); answered after 1.1h.
+- **@unfettered\_feather\_photography**: I always use burst mode! ([answer](<https://www.threads.com/@unfettered_feather_photography/post/DhqtnOHGEuF>))
+  - Our comment: That black cap and bib against the soft background - a proper portrait sitting. Do yours hold still for this, or is it a hundred frames for one keeper? ([our reply](<https://www.threads.com/@saars.foto/post/Dhqjt-fDyux>)); answered after 1.4h.
 
-- **@findjoel**: I hope does! He was so excited when I laughed and took the picture ([answer](<https://www.threads.com/@findjoel/post/DhqHqDzCB2c>))
-  - Our comment: That wave through the bus window is pure joy - you can feel how much he wanted to be in the frame. Do you think he will ever find this? ([our reply](<https://www.threads.com/@saars.foto/post/DhqCDwHG1VX>)); answered after 0.8h.
+- **@jaime\_lynn\_dlacruz**: I live here! I can’t see these mountains from my house but it’s a short drive! ([answer](<https://www.threads.com/@jaime_lynn_dlacruz/post/DhqqCfOGSpI>))
+  - Our comment: Happy New Year. That thin band of snow peaks under all that dark cloud is a fine way to start the year. Is that your everyday view from Whidbey, or a spot you go to? ([our reply](<https://www.threads.com/@saars.foto/post/DhqjzriD54F>)); answered after 0.9h.
 
-- **@\_polizzigaetano**: The geometry first. Then the colours. I immediately pictured how it would have looked ([answer](<https://www.threads.com/@_polizzigaetano/post/DhqDBs_Hoz9>))
-  - Our comment: Teal windows in a strict grid, then the corner folds the whole pattern in half. What pulled you to this building first, the color or the geometry? ([our reply](<https://www.threads.com/@saars.foto/post/DhqCOoUm7tt>)); answered after 0.1h.
+- **@elsewhere\_notes\_**: Thank you! I shoot them right in the field. I love capturing these little moments in their natural surroundings ([answer](<https://www.threads.com/@elsewhere_notes_/post/DhqlAnHjt_c>))
+  - Our comment: Quiet is right. I think letting most of it fall out of focus is a good call - just a few delicate stems holding on. Do you shoot these in the field or bring them home? ([our reply](<https://www.threads.com/@saars.foto/post/DhqjxYkj7-Q>)); answered after 0.2h.
 
-- **@findjoel**: I hope does! He was so excited when I laughed and took the picture ([answer](<https://www.threads.com/@findjoel/post/DhqC5yviKAJ>))
-  - Our comment: That wave through the bus window is pure joy - you can feel how much he wanted to be in the frame. Do you think he will ever find this? ([our reply](<https://www.threads.com/@saars.foto/post/DhqCDwHG1VX>)); answered after 0.1h.
+- **@places.that.feel.like.home**: A bit of both, actually! I hung back for a moment after getting off the train. It was still fairly early in the morning, just after rush hour, so I was lucky that the station was relatively quiet. 😊 ([answer](<https://www.threads.com/@places.that.feel.like.home/post/Dhqkr_ugBB->))
+  - Our comment: The platform curving away and that Way Out sign doing the storytelling. Do you wait for the platform to empty, or shoot it as you find it? ([our reply](<https://www.threads.com/@saars.foto/post/Dhqj3Y5D_b7>)); answered after 0.1h.
 
-- **@landscapewanderer**: These compositions lasted about 3-5 secs …. It becomes very dream like watching the clouds shape shift extremely calming ([answer](<https://www.threads.com/@landscapewanderer/post/DhqCorKIIAS>))
-  - Our comment: I think leaving so much cloud in the frame is a good call - the peaks feel like they are surfacing. How fast was the fog moving through? ([our reply](<https://www.threads.com/@saars.foto/post/DhqCHvNG4oI>)); answered after 0.1h.
+## Needs Reply (62)
 
-## Needs Reply (60)
+- **@7oquinn**: Yeah, it was all fishing. Found an interesting spot and camped out for a few minutes. Thanks for the like and interest ([answer](<https://www.threads.com/@7oquinn/post/DhrWwYrH1NQ>))
+  - Our comment: The shadow walking ahead of him is my favorite part - like he is following himself out of the year. Did you wait for someone to cross that patch of light, or did he just walk into it? ([our reply](<https://www.threads.com/@saars.foto/post/DhqKnaImtUW>)); answered after 11.1h.
+
+- **@icapturetheaction**: I did take a series of shots while he hovered and moved about ([answer](<https://www.threads.com/@icapturetheaction/post/DhrTcq1JRC2>))
+  - Our comment: Wings out, tail fanned, and that red throat catching the light - he looks like he is showing off for the camera. How many frames did this pose take? ([our reply](<https://www.threads.com/@saars.foto/post/DhqjwQgj2zA>)); answered after 6.9h.
+
+- **@unfettered\_feather\_photography**: I always use burst mode! ([answer](<https://www.threads.com/@unfettered_feather_photography/post/DhqtnOHGEuF>))
+  - Our comment: That black cap and bib against the soft background - a proper portrait sitting. Do yours hold still for this, or is it a hundred frames for one keeper? ([our reply](<https://www.threads.com/@saars.foto/post/Dhqjt-fDyux>)); answered after 1.4h.
+
+- **@jaime\_lynn\_dlacruz**: I live here! I can’t see these mountains from my house but it’s a short drive! ([answer](<https://www.threads.com/@jaime_lynn_dlacruz/post/DhqqCfOGSpI>))
+  - Our comment: Happy New Year. That thin band of snow peaks under all that dark cloud is a fine way to start the year. Is that your everyday view from Whidbey, or a spot you go to? ([our reply](<https://www.threads.com/@saars.foto/post/DhqjzriD54F>)); answered after 0.9h.
+
+- **@elsewhere\_notes\_**: Thank you! I shoot them right in the field. I love capturing these little moments in their natural surroundings ([answer](<https://www.threads.com/@elsewhere_notes_/post/DhqlAnHjt_c>))
+  - Our comment: Quiet is right. I think letting most of it fall out of focus is a good call - just a few delicate stems holding on. Do you shoot these in the field or bring them home? ([our reply](<https://www.threads.com/@saars.foto/post/DhqjxYkj7-Q>)); answered after 0.2h.
+
+- **@places.that.feel.like.home**: A bit of both, actually! I hung back for a moment after getting off the train. It was still fairly early in the morning, just after rush hour, so I was lucky that the station was relatively quiet. 😊 ([answer](<https://www.threads.com/@places.that.feel.like.home/post/Dhqkr_ugBB->))
+  - Our comment: The platform curving away and that Way Out sign doing the storytelling. Do you wait for the platform to empty, or shoot it as you find it? ([our reply](<https://www.threads.com/@saars.foto/post/Dhqj3Y5D_b7>)); answered after 0.1h.
 
 - **@pappaga11a**: It was entirely the sunrise 🌅 ([answer](<https://www.threads.com/@pappaga11a/post/DhqN2bxE6Xd>))
   - Our comment: That orange glow around the window does half the work - it turns a seat-back view into a frame inside a frame. Was the light that warm in person, or did the cabin tint help it along? ([our reply](<https://www.threads.com/@saars.foto/post/DhqKmVKmnh6>)); answered after 0.5h.
@@ -155,9 +170,6 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - **@george.s.photo**: Thank you. 🙏☺️ I genuinely don't remember, I spent quite a while at this location, probably close to 10. 🤔 ([answer](<https://www.threads.com/@george.s.photo/post/DhizBmKnwXi>))
   - Our comment: Solemn is right - one blurred walker, shutters above, dark tile below, nothing else moving. How many passersby did you let go before this one? ([our reply](<https://www.threads.com/@saars.foto/post/DhixUN6mkIe>)); answered after 0.2h.
 
-- **@three\_oaks\_nature\_photography**: Thanks, this one was easier as was taken in a hide so managed to get a beautiful pose 🙏 ([answer](<https://www.threads.com/@three_oaks_nature_photography/post/DhiutLHnpYn>))
-  - Our comment: That heart-shaped face turned straight to the lens, frost still on the fence below. How long did it sit on that stump for you? ([our reply](<https://www.threads.com/@saars.foto/post/DhgMeJYGRS4>)); answered after 23.6h.
-
 - **@photooasis\_**: Always appreciated my friend ([answer](<https://www.threads.com/@photooasis_/post/DhisI10mLzV>))
   - Our comment: Every inch of that booth has a sticker or a tag on it, and the payphone still holds the middle like it owns the place. Great find. ([our reply](<https://www.threads.com/@saars.foto/post/Dhib71AoA8L>)); answered after 2.4h.
 
@@ -180,17 +192,8 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - **@michael\_bosanko**: I was chasing the last remaining night as sunset was near, but I still managed to squeeze out 27 seconds at f/11 ands ISO 50 ([answer](<https://www.threads.com/@michael_bosanko/post/DhiOSNbCNsn>))
   - Our comment: The light trails bend with the road and the trees close in dark on both sides. I think monochrome suits this one. How long was the exposure? ([our reply](<https://www.threads.com/@saars.foto/post/DhgMagbGb78>)); answered after 18.9h.
 
-- **@bugsandslugs.photography**: Honestly it’s been a while since I took this photo. I just checked and my camera was set to 1/250s, and based on experience with these guys, I would imagine he paused for a moment to interpret his surroundings when he came out of the hole and I got the photo then. :). Thanks for asking! ([answer](<https://www.threads.com/@bugsandslugs.photography/post/DhgcLV_kuOL>))
-  - Our comment: Those orange segments against the rough bark - it looks armored and a little translucent at once. How still did it stay for the macro? ([our reply](<https://www.threads.com/@saars.foto/post/DhgMmX5mWEo>)); answered after 2.3h.
-
-- **@mazpaz46**: They eventually dropped back down just before reaching me ([answer](<https://www.threads.com/@mazpaz46/post/DhgXoFZGb8B>))
-  - Our comment: Incoming is right - those white wings skimming straight at the lens over dark water. How close did they get before you ducked? ([our reply](<https://www.threads.com/@saars.foto/post/DhgMdFemUwn>)); answered after 1.6h.
-
 - **@kylabylilabe**: I've been here before. It's about an hour from home, without a lot of effort to find. A popular spot in warmer weather too because that water is nice and chilly 😄 ([answer](<https://www.threads.com/@kylabylilabe/post/DhgWOU3k80J>))
   - Our comment: Silky water over those dark rocks, forest closed in all around. Day 1080 and still finding spots like this - is this a regular stop or a new find? ([our reply](<https://www.threads.com/@saars.foto/post/DhfwszIlMyM>)); answered after 5.5h.
-
-- **@eyeswideangle**: About 8 am ([answer](<https://www.threads.com/@eyeswideangle/post/DhgWMkTJG8y>))
-  - Our comment: The silhouette in front, steam lit gold behind, and that one red light holding the corner. How early was this? ([our reply](<https://www.threads.com/@saars.foto/post/DhgMgYbGX13>)); answered after 1.4h.
 
 - **@catherinebreslin**: Thanks! These were all out in the wild, during previous winters ❄️ ([answer](<https://www.threads.com/@catherinebreslin/post/DhgFC_VANXO>))
   - Our comment: That first frame is mostly darkness, then the ice ridge along the bottom like a tiny mountain range. I think leaving all that black above it is what makes it work. Do you shoot these on glass, or find them out in the wild? ([our reply](<https://www.threads.com/@saars.foto/post/Dhf3jFGlbTi>)); answered after 2.0h.
@@ -216,7 +219,7 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - **@valeriejardin**: Thank you! It was an amazing day ([answer](<https://www.threads.com/@valeriejardin/post/DhfxwXikWpW>))
   - Our comment: Silhouettes over the agave, smoke rising, hills behind. The monochrome gives the work its weight. A strong frame. ([our reply](<https://www.threads.com/@saars.foto/post/DhfwxsnEa_k>)); answered after 0.1h.
 
-## Needs Like (4)
+## Needs Like (3)
 
 - **@birdsofrey**: Thank you!! ☺️🙏 ([answer](<https://www.threads.com/@birdsofrey/post/DhlZje6GHKD>))
   - Our comment: That pink hat and the framed prints behind you make for a proper hello. Welcome in. ([our reply](<https://www.threads.com/@saars.foto/post/DhlXA5-FhOo>)); answered after 0.4h.
@@ -227,15 +230,12 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - **@jason\_d\_morgan\_photo**: Milliseconds ([answer](<https://www.threads.com/@jason_d_morgan_photo/post/DhiUf9kitJ8>))
   - Our comment: Head-down on the bark, seed in beak, like gravity is just a suggestion. How long did it stay put in that low light? ([our reply](<https://www.threads.com/@saars.foto/post/DhiUPTUG5iu>)); answered after 0.0h.
 
-- **@szopsi**: Fushimi Inari ([answer](<https://www.threads.com/@szopsi/post/DhiAhFzEfwC>))
-  - Our comment: Everything here is green except those red banners and little torii. Where is this one hiding? ([our reply](<https://www.threads.com/@saars.foto/post/DhgMfOimXgO>)); answered after 16.9h.
-
 ## All Tracked Replies
 
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhqB6wMmyip>) (2027-01-01T14:35:38+0000): **no_answer**; likes: 0; answers: 0.
   - Happy New Year. That hard diagonal of shadow cutting across, with the figure sitting right on its edge - the light did the composing. How long did you wait for someone to settle into that sliver?
   - Target: @just\_take\_pictures\_\_\_; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhqB72Lm3tI>) (2027-01-01T14:35:45+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhqB72Lm3tI>) (2027-01-01T14:35:45+0000): **no_answer**; likes: 1; answers: 0.
   - One small cat, all that empty wall, and the tiles doing quiet pattern work underneath. Which of the four was the hardest to catch sitting still?
   - Target: @made\_in\_ae; style: question; source: outward-batch-early.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhqCDwHG1VX>) (2027-01-01T14:36:50+0000): **answered_by_author**; likes: 0; answers: 2.
@@ -265,12 +265,48 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhqKmVKmnh6>) (2027-01-01T15:51:28+0000): **answered_by_author**; likes: 0; answers: 1.
   - That orange glow around the window does half the work - it turns a seat-back view into a frame inside a frame. Was the light that warm in person, or did the cabin tint help it along?
   - Target: @pappaga11a; style: question; source: morning-briefing.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhqKnaImtUW>) (2027-01-01T15:51:37+0000): **no_answer**; likes: 0; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhqKnaImtUW>) (2027-01-01T15:51:37+0000): **answered_by_author**; likes: 1; answers: 1.
   - The shadow walking ahead of him is my favorite part - like he is following himself out of the year. Did you wait for someone to cross that patch of light, or did he just walk into it?
   - Target: @7oquinn; style: question; source: morning-briefing.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhqKoToGuRP>) (2027-01-01T15:51:44+0000): **answered_by_author**; likes: 1; answers: 1.
   - He really is posing - that red shoulder patch against all that soft green is hard to miss. How close did he let you get before the modeling session ended?
   - Target: @hardwaterhacker; style: question; source: morning-briefing.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dhqjt-fDyux>) (2027-01-01T19:30:59+0000): **answered_by_author**; likes: 1; answers: 1.
+  - That black cap and bib against the soft background - a proper portrait sitting. Do yours hold still for this, or is it a hundred frames for one keeper?
+  - Target: @unfettered\_feather\_photography; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhqjvPyj1Cc>) (2027-01-01T19:31:09+0000): **no_answer**; likes: 1; answers: 0.
+  - Frost on every blade and the background melted away - winter in miniature. Was this a morning you went looking for frost, or did it stop you on the way somewhere?
+  - Target: @catherinebreslin; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhqjwQgj2zA>) (2027-01-01T19:31:17+0000): **answered_by_author**; likes: 0; answers: 1.
+  - Wings out, tail fanned, and that red throat catching the light - he looks like he is showing off for the camera. How many frames did this pose take?
+  - Target: @icapturetheaction; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhqjxYkj7-Q>) (2027-01-01T19:31:26+0000): **answered_by_author**; likes: 1; answers: 1.
+  - Quiet is right. I think letting most of it fall out of focus is a good call - just a few delicate stems holding on. Do you shoot these in the field or bring them home?
+  - Target: @elsewhere\_notes\_; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dhqjyg8D1RQ>) (2027-01-01T19:31:35+0000): **no_answer**; likes: 0; answers: 0.
+  - One trolley, a red fence, and a pool of light on the grass - it looks like it is waiting for a bus that never comes. Did you light this, or was that glow already there?
+  - Target: @sabphotos69; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/DhqjzriD54F>) (2027-01-01T19:31:45+0000): **answered_by_author**; likes: 1; answers: 1.
+  - Happy New Year. That thin band of snow peaks under all that dark cloud is a fine way to start the year. Is that your everyday view from Whidbey, or a spot you go to?
+  - Target: @jaime\_lynn\_dlacruz; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dhqj06UD1Bg>) (2027-01-01T19:31:55+0000): **no_answer**; likes: 0; answers: 0.
+  - A whole wall of brick and one small blue window holding its own. What made you stop for this one?
+  - Target: @allevifrancesco; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dhqj2IIj7tD>) (2027-01-01T19:32:05+0000): **no_answer**; likes: 0; answers: 0.
+  - First pictures of the year and the mountain showed up in soft pink light. How far from your door is this view?
+  - Target: @andymeltoninoregon; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dhqj3Y5D_b7>) (2027-01-01T19:32:16+0000): **answered_by_author**; likes: 1; answers: 1.
+  - The platform curving away and that Way Out sign doing the storytelling. Do you wait for the platform to empty, or shoot it as you find it?
+  - Target: @places.that.feel.like.home; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dhqj4oXE573>) (2027-01-01T19:32:26+0000): **no_answer**; likes: 0; answers: 0.
+  - Blue fireworks over the Needle to open the year - that is a strong first frame. Where did you watch from?
+  - Target: @framesbyastha; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dhqj56QgSyW>) (2027-01-01T19:32:36+0000): **no_answer**; likes: 0; answers: 0.
+  - She knew exactly where the camera was. That direct look over the snow is hard to walk past. How long did she give you before moving on?
+  - Target: @gmbexposures; style: question; source: outward-batch.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dhqj7Grj-cS>) (2027-01-01T19:32:46+0000): **no_answer**; likes: 0; answers: 0.
+  - A lit Tokyo storefront at night, colors glowing against the dark street. Film suits this scene beautifully.
+  - Target: @joewhoward; style: closer; source: outward-batch.
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhneEGMESZj>) (2026-12-31T14:43:50+0000): **no_answer**; likes: 0; answers: 0.
   - Snow, bare trees, and that tower lit up at the end of the path - Toronto putting on a show for the last walk of the year. How cold was that walk, honestly?
   - Target: @ashtontekno; style: question; source: outward-batch-early.
@@ -352,7 +388,7 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - [Our reply](<https://www.threads.com/@saars.foto/post/Dhn7MlBFF0x>) (2026-12-31T18:58:24+0000): **no_answer**; likes: 0; answers: 0.
   - That white gown catching the light against all that darkness. A beautiful frame to lead the set with.
   - Target: @emackphoto; style: closer; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/Dhn7NiFiRSw>) (2026-12-31T18:58:33+0000): **no_answer**; likes: 1; answers: 0.
+- [Our reply](<https://www.threads.com/@saars.foto/post/Dhn7NiFiRSw>) (2026-12-31T18:58:33+0000): **no_answer**; likes: 2; answers: 0.
   - Bare trees fading into the fog under that pink and purple sky. Quiet, and it stays with you.
   - Target: @floydy81; style: closer; source: outward-batch.
 - [Our reply](<https://www.threads.com/@saars.foto/post/Dhk5f-3G4gH>) (2026-12-30T14:45:53+0000): **no_answer**; likes: 1; answers: 0.
@@ -557,39 +593,3 @@ Registry mode: the registry defines the tracked set; discovery is audit-only. 0 
 - [Our reply](<https://www.threads.com/@saars.foto/post/DhgMagbGb78>) (2026-12-28T18:54:58+0000): **answered_by_author**; likes: 0; answers: 1.
   - The light trails bend with the road and the trees close in dark on both sides. I think monochrome suits this one. How long was the exposure?
   - Target: @michael\_bosanko; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhgMb59mUBG>) (2026-12-28T18:55:07+0000): **no_answer**; likes: 0; answers: 0.
-  - A red boat, a white wake, and all that turquoise with nothing else in it. A strong opener for a favorites set.
-  - Target: @sulzie; style: closer; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhgMdFemUwn>) (2026-12-28T18:55:17+0000): **answered_by_author**; likes: 1; answers: 1.
-  - Incoming is right - those white wings skimming straight at the lens over dark water. How close did they get before you ducked?
-  - Target: @mazpaz46; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhgMeJYGRS4>) (2026-12-28T18:55:26+0000): **answered_by_author**; likes: 1; answers: 1.
-  - That heart-shaped face turned straight to the lens, frost still on the fence below. How long did it sit on that stump for you?
-  - Target: @three\_oaks\_nature\_photography; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhgMfOimXgO>) (2026-12-28T18:55:35+0000): **answered_by_author**; likes: 0; answers: 1.
-  - Everything here is green except those red banners and little torii. Where is this one hiding?
-  - Target: @szopsi; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhgMgYbGX13>) (2026-12-28T18:55:45+0000): **answered_by_author**; likes: 1; answers: 1.
-  - The silhouette in front, steam lit gold behind, and that one red light holding the corner. How early was this?
-  - Target: @eyeswideangle; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhgMlHWj9Sy>) (2026-12-28T18:56:23+0000): **no_answer**; likes: 0; answers: 0.
-  - Wet pavement, lit windows, and one checkered umbrella crossing through it all. Was the rain still falling, or just the shine left behind?
-  - Target: @hatzikirou; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhgMmX5mWEo>) (2026-12-28T18:56:34+0000): **answered_by_author**; likes: 0; answers: 1.
-  - Those orange segments against the rough bark - it looks armored and a little translucent at once. How still did it stay for the macro?
-  - Target: @bugsandslugs.photography; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhgMnlbmc_q>) (2026-12-28T18:56:43+0000): **no_answer**; likes: 0; answers: 0.
-  - The near bridge cuts across and the far ones sit small underneath, water smoothed to glass. How often do you get down there for it?
-  - Target: @fifescoob; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhgMorqD5v9>) (2026-12-28T18:56:53+0000): **no_answer**; likes: 0; answers: 0.
-  - A mirror in a mirror, red jacket, and the whole street bent around the edges. Did you spot the smaller mirror before or after you took it?
-  - Target: @walaloophotos; style: question; source: outward-batch.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhdOqidpUAt>) (2026-12-27T15:16:53+0000): **no_answer**; likes: 0; answers: 0.
-  - That mane going everywhere while she just stares straight through it - the stillness in her face against all that movement. How many frames did the wind give you before it settled?
-  - Target: @ahmad\_a.taam; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhdOr0qFIWg>) (2026-12-27T15:17:03+0000): **no_answer**; likes: 0; answers: 0.
-  - Fluffed up to twice his usual size, yellow eyes locked on, palm fronds for a throne. Was he shaking out after a bath, or just showing off?
-  - Target: @kwk\_wildlife\_photography; style: question; source: outward-batch-early.
-- [Our reply](<https://www.threads.com/@saars.foto/post/DhdOtDVEQfc>) (2026-12-27T15:17:13+0000): **no_answer**; likes: 0; answers: 0.
-  - The ripple rings and that wobbly reflection underneath - she looks like she is checking her work. How long did she keep to that one patch of shallows?
-  - Target: @miss\_dilettante; style: question; source: outward-batch-early.
