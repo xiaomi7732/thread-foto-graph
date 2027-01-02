@@ -6,7 +6,7 @@ _Flat list of photos, questions, and substantive text replies still awaiting a w
 
 _This needs a browser session to actually post -- the Threads API has no endpoint to like a reply (returns HTTP 400), so drafting here doesn't mean "API-actionable": every item below still ends with a human/browser posting it._
 
-## Needs Reply (124)
+## Needs Reply (126)
 
 ### The View From Here favorites 🏆 5 views that stopped my scro… ([thread](https://www.threads.com/@saars.foto/post/Dhr1q3bG4up))
 - **meijering.jan**: @saars.foto Thanx! ([link](https://www.threads.com/@meijering.jan/post/Dhr2UJ5itRL))
@@ -18,10 +18,14 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
   - _Replying to: @ahowardflfotos slide three of The View From Here favorites…_
 - **ahowardflfotos**: Apparently his name is Old Joe. Meet Old Joe: The 15-Foot Alligator Who Became a Mount Dora Legend. - Blog ([link](https://www.threads.com/@ahowardflfotos/post/DhsLS2UpNtR))
   - _Replying to: Thanks for sharing and I have no idea! Guess I need to do s…_
+- **d1xshooter**: The river starts to freeze over, the calm is the ice solidification process ([link](https://www.threads.com/@d1xshooter/post/Dhshg_jlmei))
+  - _Replying to: @d1xshooter slide four of The View From Here favorites, the…_
 - **meijering.jan**: Not during this period. But once the sun is higher in the sky during spring and summer—then, definitely. ([link](https://www.threads.com/@meijering.jan/post/Dhr2PS_igQ8))
   - _Replying to: @meijering.jan closes The View From Here favorites with the…_
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
+- **___nila.savitri**: My morning walk to start the year—chasing golden sunbeams filtering through a quiet forest path in Bali. 🌿☀️✨ ([link](https://www.threads.com/@___nila.savitri/post/DhsftA7GpcJ))
+  - Photo: (photo pending description - will be described on a future run)
 - **shiawasemainichi5**: Thank you.🙏🏻 This situation has been going on for over a year now, and the crow population is increasing, so it looks like things are going to get quite difficult. ([link](https://www.threads.com/@shiawasemainichi5/post/DhrsXf_I8WQ))
   - _Replying to: I hope the crows ease off and let the morning be quiet. Hap…_
 - **monaw17**: Thanks! Same to you ([link](https://www.threads.com/@monaw17/post/DhrOP4boFdo))
