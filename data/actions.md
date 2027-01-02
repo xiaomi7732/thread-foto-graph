@@ -10,7 +10,7 @@ _This needs a browser session to actually post -- the Threads API has no endpoin
 
 ### Happy New Year! The View From Here 🌤️ First day of the year… ([thread](https://www.threads.com/@saars.foto/post/DhqES0eG5JP))
 - **leearthur1109**: Pacific ocean, from a train I took along the eastern coast of Taiwan. ([link](https://www.threads.com/@leearthur1109/post/DhrJ1-TDw7g))
-  - Photo: (photo pending description - will be described on a future run)
+  - Photo: Description: A wide coastal scene with a sunlit ocean, scattered rocks in the foreground, distant mountains, and a layered sky with scattered clouds. Photograph read: The image captures a broad seascape under bright daylight, with strong specular reflection on the water surface. The horizon is defined by a cloud layer and distant landmasses. The foreground rocks are dark and silhouetted against the bright water. The sky is clear blue with sparse, distinct clouds. Photo type: Landscape
 - **shiawasemainichi5**: Happy New Year!✨ Cityscape and Mount Fuji ([link](https://www.threads.com/@shiawasemainichi5/post/DhrGDfQkxDJ))
   - Photo: Description: A bird in silhouette flies across the sky above a cityscape, with Mount Fuji visible in the distance under a hazy, muted sky. Photograph read: The image features a wide view with a distant mountain peak and urban structures in the midground. Lighting is diffuse and soft, casting a pale, even tone across the scene. The sky is uniform in color, with no visible sun or strong directional light. The bird is sharply defined against the background, while the city and mountain show atmospheric haze and reduced contrast. Photo type: Landscape
 - **syldelteglia**:  ([link](https://www.threads.com/@syldelteglia/post/Dhq3OsJFu0K))
